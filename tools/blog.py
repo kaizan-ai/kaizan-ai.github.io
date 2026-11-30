@@ -275,6 +275,8 @@ _LOGOS = {
     'Dock': 'dock.svg', 'ChatGPT': 'chatgpt.svg', 'Claude': 'claude.svg', 'Gemini': 'gemini.png',
     'Microsoft Teams': 'microsoft-teams.svg', 'Zoom': 'zoom.svg', 'Gmail': 'gmail.svg',
     'Outlook': 'outlook.svg', 'Google Drive': 'google-drive.svg', 'SharePoint': 'sharepoint.svg',
+    'Microsoft Copilot': 'microsoft-copilot.svg',
+    'Custify': 'custify.png', 'Survicate': 'survicate.png',
 }
 
 

@@ -2090,7 +2090,7 @@ button { font-family: inherit; }
 .kz-post-body .kz-table-wide td:first-child { min-width: 0; }
 .kz-post-body .kz-table-wide .kz-tl { padding: 4px 8px; gap: 6px; }
 .kz-post-body .kz-table-wide .kz-tl-wm { height: 15px; max-width: 84px; }
-.kz-post-body .kz-table-wide .kz-tl img[src*="vitally"] { height: 26px; max-width: 92px; }
+.kz-post-body .kz-table-wide .kz-tl img[src*="vitally"] { height: 21px; max-width: 80px; }
 @media (max-width: 1200px) {
   .kz-post-body .kz-table-wide th, .kz-post-body .kz-table-wide td { padding: 10px 7px; font-size: 13.5px; }
   .kz-post-body .kz-table-wide .kz-tl { padding: 3px 6px; gap: 4px; font-size: 12px; }
@@ -2309,7 +2309,7 @@ button { font-family: inherit; }
 .kz-post-body .kz-table tbody tr.kz-row-kaizan td:first-child { box-shadow: inset 5px 0 0 var(--kz-yellow); }
 .kz-post-body .kz-table tbody td.kz-col-kaizan { background: #FFF3C4; font-weight: 600; }
 /* The Vitally file has wide padding around the wordmark. */
-.kz-post-body .kz-tl img[src*="vitally"] { height: 30px; max-width: 120px; margin: -6px -8px -6px 0; }
+.kz-post-body .kz-tl img[src*="vitally"] { height: 24px; max-width: 96px; }  /* no negative margins: they pushed the logo out of its pill */
 /* Tool logos in table cells. */
 .kz-tl {
   display: inline-flex; align-items: center; gap: 8px; background: #fff;
@@ -2317,10 +2317,13 @@ button { font-family: inherit; }
   font-weight: 700; white-space: nowrap; box-shadow: 2px 2px 0 var(--kz-ink);
 }
 .kz-post-body .kz-tl img { margin: 0; border: 0; border-radius: 0; box-shadow: none; width: auto; }
-.kz-post-body .kz-tl-icon { height: 20px; width: auto; }
+.kz-post-body .kz-tl-icon { height: 20px; width: auto; max-width: none; flex-shrink: 0; }
+/* max-width: none matters: the site-wide img max-width: 100% makes the browser leave the icon
+   out when sizing the table column, so the name spilled out of its pill. */
 .kz-post-body .kz-tl-wm { height: 18px; width: auto; max-width: 112px; object-fit: contain; }
 /* The ChurnZero logo file is white; show it in ink. */
 .kz-post-body .kz-tl img[src*="churnzero"] { filter: brightness(0); }
+.kz-post-body .kz-tl img[src*="survicate"] { mix-blend-mode: multiply; }  /* logo file has a white background */
 .kz-tl-note { display: block; font-size: 13px; font-weight: 600; color: var(--kz-mute); margin-top: 6px; }
 /* Pale gold pills so logos stand off white and cream rows; white on the gold Kaizan row and black header. */
 .kz-post-body td .kz-tl { background: #FFF3C4; }
