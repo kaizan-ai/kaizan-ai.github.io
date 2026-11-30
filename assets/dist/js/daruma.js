@@ -146,6 +146,22 @@ if (!form || !sent) return;
 var errorBox = form.querySelector('.dm-form-error');
 var submit = form.querySelector('.dm-submit');
 var POSTCODE = /^[A-Z]{1,2}[0-9][A-Z0-9]? ?[0-9][A-Z]{2}$/i;
+(function () {
+var STORE = 'kz-utm', saved = {};
+try { saved = JSON.parse(sessionStorage.getItem(STORE) || '{}') || {}; } catch (e) {}
+var params = new URLSearchParams(window.location.search);
+var inputs = form.querySelectorAll('input[data-utm]'), fromUrl = false, replaceSet = false;
+inputs.forEach(function (el) {
+var k = el.getAttribute('data-utm');
+if (params.has(k)) { fromUrl = true; if (k !== 'gclid') replaceSet = true; }
+});
+inputs.forEach(function (el) {
+var k = el.getAttribute('data-utm');
+el.value = (replaceSet ? (params.get(k) || '') : (params.has(k) ? params.get(k) : (saved[k] || ''))).slice(0, 255);
+saved[k] = el.value;
+});
+if (fromUrl) { try { sessionStorage.setItem(STORE, JSON.stringify(saved)); } catch (e) {} }
+})();
 function val(name) { var el = form.elements[name]; return el ? el.value.trim() : ''; }
 function setError(name, msg) {
 var el = form.elements[name];
@@ -212,10 +228,9 @@ var q = new URLSearchParams();
 q.set('ADDRESS[state]', '');
 q.set('ADDRESS[zip]', val('zip').toUpperCase());
 q.set('ADDRESS[country]', 'United Kingdom');
-var params = new URLSearchParams(location.search);
-[['utm_source', 'UTMSRC'], ['utm_medium', 'UTMMED'], ['utm_campaign', 'UTMCAMP'],
-['utm_term', 'UTMTRM'], ['utm_content', 'UTMCONT']
-].forEach(function (u) { if (params.get(u[0])) q.set(u[1], params.get(u[0])); });
+Array.prototype.forEach.call(form.querySelectorAll('input[data-utm]'), function (el) {
+if (el.value) q.set(el.name, el.value);
+});
 if (form.getAttribute('data-mc-tag')) q.set('tags', form.getAttribute('data-mc-tag'));
 q.set(form.getAttribute('data-mc-honeypot'), '');
 submit.disabled = true;
