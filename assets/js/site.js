@@ -586,6 +586,24 @@
       var msg = form.querySelector('.kz-footer-news-msg');
       var btn = form.querySelector('button[type=submit]');
       var role = form.querySelector('[name=ROLE]');
+      // Attribution: fill hidden UTM fields from the URL, sharing the
+      // 'kz-utm' session store with trial-form.js.
+      (function () {
+        var fields = form.querySelectorAll('input[data-utm]');
+        var saved = {}, STORE = 'kz-utm';
+        try { saved = JSON.parse(sessionStorage.getItem(STORE) || '{}') || {}; } catch (e) {}
+        var params = new URLSearchParams(window.location.search), fromUrl = false;
+        Array.prototype.forEach.call(fields, function (el) {
+          if (params.has(el.getAttribute('data-utm'))) fromUrl = true;
+        });
+        Array.prototype.forEach.call(fields, function (el) {
+          var key = el.getAttribute('data-utm');
+          var val = fromUrl ? (params.get(key) || '') : (saved[key] || '');
+          el.value = val.slice(0, 255);
+          saved[key] = el.value;
+        });
+        if (fromUrl) { try { sessionStorage.setItem(STORE, JSON.stringify(saved)); } catch (e) {} }
+      })();
       // Job role opens once the email box is used, and stays open.
       var emailIn = form.querySelector('[name=EMAIL]');
       // Hidden UTM merge fields: same sessionStorage store and rule as trial-form.js / book-call.js
