@@ -4888,6 +4888,10 @@ def render_daruma() -> str:
         field('zip', 'Postcode', auto='postal-code'),
     ])
 
+    # Hidden attribution fields (same set as the trial / playbook forms), filled from the URL by daruma.js.
+    utm_hidden = ''.join(
+        f'<input type="hidden" name="{tag}" value="" data-utm="{param}">' for tag, param in TRIAL_UTM_FIELDS)
+
     body = f'''
     {nav_html(1)}
     <main class="dm">
@@ -5028,6 +5032,7 @@ def render_daruma() -> str:
             <div class="dm-form-card" id="dm-form-card">
               <form id="dm-form" class="dm-form" novalidate data-mc-json="{E(DARUMA_MC_JSON)}" data-mc-tag="{E(DARUMA_MC_TAG)}" data-mc-honeypot="{E(DARUMA_MC_HONEYPOT)}">
                 <h3 class="dm-form-title">Your details</h3>
+                {utm_hidden}
                 <div class="dm-fields">{fields_you}
                 </div>
                 <button type="button" class="dm-continue" aria-expanded="false" aria-controls="dm-more">Continue: where should we post it?</button>
