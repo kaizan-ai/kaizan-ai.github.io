@@ -1389,6 +1389,11 @@ def footer_html(depth: int) -> str:
     # site.js initNewsletter submits it via JSONP.
     role_options = '<option value="">Select your role…</option>' + ''.join(
         f'<option>{E(name)}</option>' for _, name in PERSONA_LIST) + '<option>Other</option>'
+    # Hidden attribution fields from the Mailchimp embed (audience 40f0f855d8).
+    # Merge tags differ from TRIAL_UTM_FIELDS (UTMANGLE / UTMADGROUP here).
+    nl_utm = '\n          '.join(
+        f'<input type="hidden" name="{tag}" id="kz-nl-{tag}" value="" data-utm="{param}">'
+        for tag, param in NEWSLETTER_UTM_FIELDS)
     newsletter = f'''<div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -4527,6 +4532,16 @@ def render_about() -> str:
 MC_POST = 'https://kaizan.us6.list-manage.com/subscribe/post?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_JSON = 'https://kaizan.us6.list-manage.com/subscribe/post-json?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_HONEYPOT = 'b_b61e5cb1cebf0c30b44ebb455_40f0f855d8'
+# Newsletter footer form: Mailchimp tag ID (not name) and hidden attribution merge fields.
+NEWSLETTER_MC_TAGS = '3789803'
+NEWSLETTER_UTM_FIELDS = [
+    ('UTMSRC', 'utm_source'), ('UTMMED', 'utm_medium'), ('UTMTRM', 'utm_term'),
+    ('UTMQRPLC', 'qr_placement'), ('UTMCTA', 'utm_cta'),
+    ('UTMCAMP', 'utm_campaign'), ('UTMCONT', 'utm_content'),
+    ('UTMCOUNTRY', 'utm_country'),
+    ('UTMUSP', 'utm_usp'), ('UTMANGLE', 'utm_angle'), ('UTMHOOK', 'utm_hook'),
+    ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGROUP', 'utm_adgroup'),
+]
 
 
 JULY_OFFER_STYLE = '''
