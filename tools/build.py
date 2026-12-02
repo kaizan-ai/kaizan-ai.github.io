@@ -7913,7 +7913,7 @@ def us_dates(html: str) -> str:
 
 _US_BLOG_LINK_RE = re.compile(
     r'(<a\b[^>]*?\bhref=")https://(?:www\.)?kaizan\.ai(?:/((?:pricing|product|integrations|security|faq|white-paper|resources|blog|for|demo|about|'
-    r'customers|case-studies|knowledge-hub|hall-of-fame|referral-partners|client-success-software|care-framework)[^"]*))?/?"')
+    r'customers|case-studies|knowledge-hub|hall-of-fame|referral-partners|client-success-software|care-framework|privacy-policy)[^"]*))?/?"')
 
 
 def us_blog_links(html: str) -> str:
@@ -8961,12 +8961,17 @@ def _wp_inner_html() -> str:
              'Founder / CEO', 'Head of AI / CTO', 'VP / Commercial Leader', 'Marketing / Operations',
              'Agency Leader', 'Other']
     options = '\n'.join(f'<option>{E(r)}</option>' for r in roles)
-    pages = ''.join(f'<img src="/assets/img/white-paper/{n}.png" alt="" width="92" loading="lazy">'
+    _wp_alts = {
+        'report-page-01': 'Report page, Finding 01: a bar chart comparing the conversation mix of top and bottom accounts, headed "Top accounts aren\'t afraid to talk about money!"',
+        'report-page-08': 'Report page, Finding 08: a bar chart of calls per year by account manager, headed "AMs do two-thirds more comms on Clients that grow."',
+        'report-page-care': 'Report page: "The benchmark, in full", a table of sixteen metrics comparing the top and bottom cohorts across the four CARE pillars.',
+    }
+    pages = ''.join(f'<img src="/assets/img/white-paper/{n}.png" alt="{E(_wp_alts[n])}" width="92" loading="lazy">'
                     for n in ('report-page-01', 'report-page-08', 'report-page-care'))
     return f'''<div class="wp-strip__in">
         <div class="wp-strip__copy">
           <span class="wp-strip__badge"><i></i>The 2026 Client Service Report &middot; Free</span>
-          <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of clients.</h2>
+          <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of account teams</h2>
           <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
           <div class="wp-strip__pages" aria-hidden="true">{pages}</div>
         </div>

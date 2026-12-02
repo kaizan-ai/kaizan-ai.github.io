@@ -1,4 +1,4 @@
-**NP Digital client service managers: Time back for strategy**
+**Time back for strategy**
 
 **Time saved:** up to 8 hours a month saved by some NP Digital client service managers on manual admin.
 

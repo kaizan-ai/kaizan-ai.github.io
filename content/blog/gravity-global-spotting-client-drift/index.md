@@ -12,7 +12,7 @@ draft: false
 tags: [client-relationship, artificial-intelligence, advertising, client-retention, account-management]
 schema: true
 date_modified: 2026-10-09
-cover_alt: "Ada Cavalmoretti, Group Account Director at Gravity Global, on an interview card titled How Gravity Global Uses AI to See a Client Relationship Slipping."
+cover_alt: "Title card with a portrait of Ada Cavalmoretti, Group Account Director, and the Gravity logo, beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late."
 ---
 
 **Ada Cavalmoretti, Group Account Director at Gravity Global, says tools like Kaizan help client teams spot the quiet signals of a slipping relationship early, back up instinct with data, cut manual admin, and protect the time for the human work that keeps clients close.**
@@ -33,7 +33,7 @@ The conversation covers the client relationship challenges that tend to stay hid
 
 Prefer to hear it in Ada's own words? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/iEmMPkblbs8?si=3RlKsQe-YM_zKZu2" target="_blank" rel="noopener">Watch the full video →</a>
+<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/iEmMPkblbs8" target="_blank" rel="noopener">Watch the full video →</a>
 
 ## More with less, without dropping the human part
 
@@ -109,7 +109,7 @@ Client drift is the gradual erosion of a client relationship. Ada Cavalmoretti o
 
 ### How can account teams spot a client relationship slipping early?
 
-Ada looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's view of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
+Ada looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's client memory of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
 
 ### Why use data when account directors already have good instincts?
 
