@@ -6,24 +6,26 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A 40-question client onboarding questionnaire for agencies, with a reason for every question, a filled example, and variants for creative and consulting firms.
+meta_description: "A 40-question client onboarding questionnaire for agencies: a reason for every question, a filled example and variants for creative and consulting firms."
 cover: onboarding-stakeholder-map.png
+cover_alt: "Questionnaire answers 13 to 18 feeding a stakeholder map of sponsor, decision-maker, approver and day-to-day contact"
 draft: false
 tags: [client onboarding, onboarding questionnaire, new client onboarding, stakeholder map, agencies, account management]
 ---
 
 A client onboarding questionnaire is a structured set of questions an agency sends a new client before or during kickoff, covering goals, stakeholders, brand, working style and reporting. This one has 40 questions in seven groups, with a filled example beside each blank and variants for marketing, creative and consulting firms.
 
-Most onboarding questionnaires online stop at 15 questions, because anything longer gets abandoned. That's the wrong trade-off. The problem with a short questionnaire isn't length. It's that nobody tells the account team which question actually matters and why. Below, every one of the 40 questions carries a one-line reason it's there, so a junior account manager can cut the list to what the engagement needs without guessing which ten to drop.
+Most onboarding questionnaires online stop at 15 questions, because anything longer gets abandoned. That's the wrong trade-off. The problem with a short questionnaire isn't length. It's that nobody tells the account team which question actually matters and why. Below, every one of the 40 questions carries a one-line reason it's there, so a [junior account manager](/for/account-manager/) can cut the list to what the engagement needs without guessing which ten to drop.
 
 ## What's in it
 
-- **40 questions** across seven groups: company and commercial context, goals and success metrics, stakeholders and decision-making, brand and positioning, working style and communication, reporting and measurement, and risk and history. Send it within 48 hours of contract signing and before kickoff, with a brief note on the purpose—understanding the client's business, needs, and expectations, setting expectations early—and how long it should take so people can complete it in a timely manner.
+- **40 questions** across seven groups: company and commercial context, goals and success metrics, stakeholders and decision-making, brand and positioning, working style and communication, reporting and measurement, and risk and history. Send it within 48 hours of contract signing and before kickoff, with a brief note on the purpose (understanding the client's business, needs and expectations, and setting expectations early) and how long it should take so people can complete it in a timely manner.
 - **A reason for every question**, so you know what a good answer unlocks and what a missing one puts at risk.
 - **A filled, anonymised example** from a mid-sized agency's engagement, so you can see what a completed row looks like next to the blank.
 - **Three variants**: the default set below works for most marketing and advertising agencies as written; a creative-agency variant and a consulting-firm variant swap out six of the questions (Group 4) for ones suited to brand work and advisory engagements.
 - **A decision guide** for when to send a short form first and when the full questionnaire earns its length, collecting essential information and information upfront so you can spot risks, understand client information, avoid rework, reduce misunderstandings, and set realistic expectations before project work starts.
 
-Pre-filling what you already know from the sales team saves time, reduces client effort, and makes the onboarding process feel more organised and professional from the start of the client relationship. When you use a shorter cut, keep it to 10 to 15 targeted questions that take less than 15 minutes, while still creating realistic expectations for the work ahead.
+Pre-filling what you already know from the sales team saves time, reduces client effort, and makes [the onboarding process](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/) feel more organised and professional from the start of the client relationship. When you use a shorter cut, keep it to 10 to 15 targeted questions that take less than 15 minutes, while still creating realistic expectations for the work ahead.
 
 ## How to use it
 
@@ -151,7 +153,7 @@ The practical pattern most firms land on: a short form clears logistics in the s
 
 ### Account tiers
 
-Not every tier needs all 40 questions filled out with the same depth.
+[Not every tier needs](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/) all 40 questions filled out with the same depth.
 
 - **New business and small retainers.** Groups 1, 2 and 3 in full. Groups 4-7 can be a shorter conversation on the kickoff call rather than a written questionnaire.
 - **Core accounts.** All 40 questions, written, logged, and revisited at the first quarterly review.
@@ -185,7 +187,7 @@ The honest limitation of any static questionnaire, Word doc or Google Form inclu
 
 This is the specific gap a [client success platform](https://kaizan.ai/) is built to close rather than a static document. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In CARE, Kaizan's the predictive model for client relationships, this maps to the Activity with Stakeholders dimension, specifically Key Stakeholder Coverage against target: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
 
-![A stakeholder map built from onboarding questionnaire answers 13 to 18, showing the decision-maker, day-to-day contact, approver and senior sponsor, each with a last-engaged marker.](onboarding-stakeholder-map.png)
+![Questionnaire answers 13 to 18 feeding a stakeholder map of sponsor, decision-maker, approver and day-to-day contact](onboarding-stakeholder-map.png)
 
 ## Frequently asked questions
 

@@ -6,6 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A QBR, an EBR and an MBR answer three different questions for three different audiences. Here is which review each client tier needs, and when.
 cover: qbr-vs-ebr-vs-mbr-hero.png
+cover_alt: "Three cards defining the quarterly, executive and monthly business review, and the audience each one serves"
 draft: false
 tags: [qbr, ebr, mbr, business reviews, client tiers, client success]
 ---
@@ -25,7 +26,7 @@ If you only read one line of this guide: a QBR, an EBR and an MBR are not three 
 
 ### What's a QBR?
 
-A QBR, quarterly business review, is a structured meeting between an agency and a client, held roughly every quarter, that helps both parties align with clarity on goals, track progress, and agree the next quarter's priorities while reviewing delivered value against the client's own stated goals, surfacing risk and opportunity. Most agencies run it monthly for their biggest accounts and keep the literal quarterly cadence for everyone else. It is the working-level review, not the executive one.
+A QBR, [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/), is a structured meeting between an agency and a client, held roughly every quarter, that helps both parties align with clarity on goals, track progress, and agree the next quarter's priorities while reviewing delivered value against the client's own stated goals, surfacing risk and opportunity. Most agencies run it monthly for their biggest accounts and keep the literal quarterly cadence for everyone else. It is the working-level review, not the executive one.
 
 ### What is an EBR?
 
@@ -102,7 +103,7 @@ That's the view a tiered cadence needs to actually hold: not just a rule for whi
 
 If you're currently running one review format for every account regardless of size, here's the order that avoids redoing the work twice.
 
-- **Tier the book first.** Don't pick cadences before you've grouped accounts by value and risk. If you haven't formally segmented your client list, do that first; it should focus on the importance of each account to the business and decides everything downstream.
+- **Tier the book first.** Don't pick cadences before you've grouped accounts by value and risk. If you haven't [formally segmented your client list](/blog/playbooks-and-templates/client-segmentation/), do that first; it should focus on the importance of each account to the business and decides everything downstream.
 - **Set the default cadence per tier.** Use the three-tier model above as a starting point, not a final answer. Adjust it to how many accounts actually sit in your Tier 1, and to post-sale realities as accounts grow or change.
 - **Separate the QBR deck from the EBR deck.** They answer different questions for different audiences. Trying to force one deck across both formats is a common failure, leaving it too detailed for the executive and too strategic for the quarterly working session.
 - **Keep the MBR internal unless a client specifically asks for a monthly cadence.** Don't schedule one preemptively; it adds a meeting nobody requested.
@@ -144,7 +145,7 @@ Traditionally, QBRs are held every quarter. In practice, the right cadence depen
 That depends on the account, but attendees often include the account manager, client lead, delivery or client success owner, and relevant client stakeholders. For more strategic reviews, it can also make sense to include senior sponsors or decision-makers on both sides.
 
 **Are QBRs only for client success teams?**
-No. QBRs are used across client success, account management, client services, consulting, and agency teams—anywhere ongoing relationships, retention, delivery quality, and growth matter. The format may change by industry, but the purpose is the same: create alignment, show value, and improve the next phase of the relationship.
+No. QBRs are used across client success, account management, client services, consulting, and agency teams, anywhere ongoing relationships, retention, delivery quality, and growth matter. The format may change by industry, but the purpose is the same: create alignment, show value, and improve the next phase of the relationship.
 
 **Can you switch a QBR to an EBR?**
 Yes. Many companies do this as they move from a service or support-led review to a more strategic conversation with senior stakeholders. For example, switching usually means changing the deck, the audience, and the prep so the review stays focused on the right outcome. The key is not just changing the name, but changing the content, the audience, and the objective behind the meeting.

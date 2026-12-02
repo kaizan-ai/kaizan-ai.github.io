@@ -6,6 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A practical guide to re-engaging inactive clients and winning back lost clients. Why clients go quiet, a step by step approach, and re-engagement email examples you can use.
 cover: cover.png
+cover_alt: "Black and yellow title card for a guide to re-engaging inactive clients"
 draft: false
 meta_title: "How to Re-Engage Inactive Clients Before You Lose Them"
 meta_description: "Why clients go quiet, a step-by-step way to re-engage them, re-engagement email examples, and how to win back lost clients before it costs revenue."
@@ -100,7 +101,7 @@ This is exactly what a client intelligence platform is built to catch. When the 
 
 ## Getting started
 
-If you want a fast win, pull your list of clients who have gone quiet in the last quarter, segment that group before outreach, pick the ones you can least afford to lose, and send each a genuinely value-first message this week. Not a check-in. Something useful.
+If you want a fast win, pull your list of clients who have gone quiet in the last quarter, [segment that group](/blog/playbooks-and-templates/client-segmentation/) before outreach, pick the ones you can least afford to lose, and send each a genuinely value-first message this week. Not a check-in. Something useful.
 
 For example, start with a short email to inactive subscribers, then follow up with a tailored note for high-value accounts that still do not respond.
 
