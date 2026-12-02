@@ -177,6 +177,14 @@
             "@type": "Answer",
             "text": "Judge spend against revenue retention, not just seat count, because the cheaper option is not better if it weakens retainer renewals or limits scope expansion in existing accounts. Features like advanced analytics push the price up, but only justify the premium if your team will use the reporting to improve client experience and retention."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI."
+          }
         }
       ]
     },

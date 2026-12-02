@@ -1173,6 +1173,8 @@ def blog_schema_nodes(post: dict) -> list:
         if n.get('@type') == 'BlogPosting':
             n['datePublished'] = post['iso_date']
             n['author'] = dict(LD_AUTHOR)
+            if not n.get('image') and post.get('cover_asset'):
+                n['image'] = [f"https://kaizan.ai/assets/img/{post['cover_asset']}"]
         if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
             n['dateModified'] = post['date_modified']
         nodes.append(n)
@@ -1313,6 +1315,71 @@ def page_foot() -> str:
             '</body>\n</html>\n')
 
 
+# ── UK currency note ───────────────────────────────────────────────────
+# Vendor prices in these posts are quoted in USD. The UK build adds an approximate
+# sterling figure after each dollar amount; the US build is untouched. One rate and
+# one date for the whole site: update both here (ECB reference rate via frankfurter.dev).
+FX_USD_PER_GBP = 1.3019
+FX_RATE_DATE = '2 December 2026'
+FX_UK_POSTS = {'agencyanalytics-alternatives', 'best-client-success-software-for-agencies',
+               'build-your-own-client-intelligence-engine', 'client-collaboration-software-for-agencies',
+               'client-management-software-for-agencies'}
+
+
+def _gbp_label(amount: float) -> str:
+    if amount >= 1000:
+        from math import floor, log10
+        step = 10 ** (floor(log10(amount)) - 2)
+        amount = round(amount / step) * step
+    else:
+        amount = round(amount)
+    return f'{int(amount):,}'
+
+
+def uk_usd_to_gbp(html: str) -> str:
+    """Append '(about £Y)' after each $X in the article body of a UK post, plus one conversion note."""
+    start = html.find('<article class="kz-essay kz-post"')
+    end = html.find('</article>', start)
+    if start < 0 or end < 0:
+        return html
+    body = html[start:end]
+    pat = re.compile(r'\$(\d+(?:,\d{3})*(?:\.\d+)?)([kKM]?)(?![\w])(?! \(about £)')
+    count = [0]
+
+    def conv(m):
+        raw, suf = m.group(1), m.group(2)
+        usd = float(raw.replace(',', ''))
+        mult = {'k': 1e3, 'K': 1e3, 'M': 1e6, '': 1}[suf]
+        gbp = usd * mult / FX_USD_PER_GBP
+        if suf:
+            from math import floor, log10
+            val = gbp / mult
+            step = 10 ** (floor(log10(val)) - 1) if val >= 10 else 0.1
+            label = f'{round(val / step) * step:g}{suf}'
+        else:
+            label = _gbp_label(gbp)
+        count[0] += 1
+        return f'{m.group(0)} (about £{label})'
+
+    out, skip = [], 0
+    for part in re.split(r'(<[^>]+>)', body):
+        if part.startswith('<'):
+            tag = re.match(r'<(/?)(script|style|code|pre)\b', part, re.I)
+            if tag:
+                skip += -1 if tag.group(1) else 1
+            out.append(part)
+        else:
+            out.append(part if skip > 0 else pat.sub(conv, part))
+    if not count[0]:
+        return html
+    body = ''.join(out)
+    note = (f'<p class="kz-fx-note"><em>Prices are quoted in US dollars by the vendors. Sterling figures are approximate, '
+            f'converted at £1 = ${FX_USD_PER_GBP:.2f} on {FX_RATE_DATE}.</em></p>')
+    i = body.find('</p>')
+    body = body[:i + 4] + note + body[i + 4:] if i >= 0 else body
+    return html[:start] + body + html[end:]
+
+
 def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> str:
     p = relpath(depth)
     items_html = []
@@ -1326,8 +1393,8 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             items_html.append(
                 '<span class="kz-mega-wrap" data-mega-menu '
                 'style="position:relative;display:inline-block;">'
-                '<a class="kz-mega-trigger" aria-expanded="false">'
-                f'{E(label)} <span class="kz-mega-caret">▾</span></a>'
+                '<button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">'
+                f'{E(label)} <span class="kz-mega-caret">▾</span></button>'
                 '<div class="kz-mega-panel kz-mega-panel--simple" role="menu">'
                 f'{persona_links}'
                 '</div></span>'
@@ -1410,9 +1477,9 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             # No href: the trigger only opens the dropdown (matches By role).
             items_html.append(f'''
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
-                <a class="{trigger_cls}" aria-expanded="false" tabindex="0" role="button" aria-haspopup="true">
+                <button type="button" class="{trigger_cls}" aria-expanded="false" aria-haspopup="true">
                   Resources <span class="kz-mega-caret">▾</span>
-                </a>
+                </button>
                 <div class="kz-mega-panel kz-drop-panel" role="menu">
                   {links}
                 </div>
@@ -1422,8 +1489,8 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
 
     return f'''<header class="kz-nav" role="banner">
       <a class="kz-nav-logo" href="/">
-        <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="">
-        <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan">
+        <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="" width="44" height="44">
+        <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
       </a>
       <nav class="kz-nav-links" aria-label="Primary">
         {''.join(items_html)}
@@ -1479,7 +1546,7 @@ def footer_html(depth: int) -> str:
     newsletter = f'''<div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h4>Get the Kaizan <span class="kz-y">newsletter</span></h4>
+          <h3 class="kz-news-h">Get the Kaizan <span class="kz-y">newsletter</span></h3>
           <p><strong>What’s really happening inside client relationships.</strong><br>
           Benchmarks from real account data, playbooks from teams that keep clients longer, and practical AI for client service.</p>
         </div>
@@ -4103,7 +4170,7 @@ def render_blog_post(post: dict) -> str:
     hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
     hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
     hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
-            f'alt="{E(post.get("cover_alt") or post["title"])}" decoding="async">') if post.get('cover_asset') else ''
+            f'alt="{E(post.get("cover_alt") or post["title"])}" decoding="async" fetchpriority="high">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
         cover_name = post['cover_asset'].rsplit('/', 1)[-1]
@@ -4124,6 +4191,9 @@ def render_blog_post(post: dict) -> str:
     {_wp_popup_html()}
     '''
     extra = og_tags(post)
+    if post.get('cover_asset'):
+        # The cover is the LCP element: start fetching it before the body is parsed.
+        extra += f'\n        <link rel="preload" as="image" href="{cover_src(post, 3)}" fetchpriority="high">'
     if post.get('schema') and post.get('schema_nodes'):
         extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
@@ -6298,6 +6368,8 @@ FAQ_DATA = [
     ('About Kaizan', [
         ('What is Kaizan?',
          'Kaizan is an AI platform created for Client Service teams and their AI Agents. It unifies all client data, captures every client meeting, email, message, client interactions and communications, scores the health of each relationship, surfaces risks before they become issues, and drafts the follow-ups, actions, market intelligence updates and expansion plays that account managers spend most of their time doing. Kaizan is used by client-services teams globally obsessed with delivering elite client service.'),
+        ('Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?',
+         'Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.'),
         ('Who built Kaizan and where is the company based?',
          'Kaizan was founded by Glen Calvert and Pravin Paratey and is headquartered in London, UK.'),
         ('What does the name "Kaizan" mean?',
@@ -8126,6 +8198,9 @@ def build_us_locale():
         html = _inject_default_schema(_inject_seo_head(html, path), path)
         uk_html = _resolve_ld(html, path, 'uk')
         uk_html = uk_html.replace('Book time with Glen →', 'Book a call')
+        _m = re.match(r'/blog/client-software/([^/]+)/$', path)
+        if _m and _m.group(1) in FX_UK_POSTS:
+            uk_html = uk_usd_to_gbp(uk_html)
         uk_html = re.sub(r'href="(?:(?:\.\./)*demo/|/demo/|https://kaizan\.ai/demo/)"', 'href="mailto:hello@kaizan.ai" data-book-call', uk_html)
         uk_html = book_call_inject(uk_html, 'uk')
         # Static locale-switch target (site.js still swaps it on load), so the link has
@@ -8202,7 +8277,7 @@ def build_us_locale():
 
         # Every booking CTA opens the "Book a call" popup (book-call.js); the
         # href stays as a no-JS mailto fallback.
-        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/demo/)"',
+        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/(?:us/)?demo/)"',
                     'href="mailto:hello@kaizan.ai" data-book-call', us)
         us = book_call_inject(us, 'us')
         us = us.replace('/assets/playbook/client-health-playbook-uk.pdf', '/assets/playbook/client-health-playbook-us.pdf')

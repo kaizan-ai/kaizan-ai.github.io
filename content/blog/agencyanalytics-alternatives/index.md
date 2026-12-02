@@ -9,6 +9,7 @@ excerpt: Honest AgencyAnalytics alternatives with current pricing, plus the rela
 cover: reporting-layer-vs-client-health-layer.png
 draft: false
 tags: [agencyanalytics, reporting tools, client health, relationship intelligence, agencies]
+date_modified: 2026-12-02
 ---
 
 AgencyAnalytics is a client reporting dashboard, not a relationship health tool. If you are searching for an alternative to AgencyAnalytics because you simply want another reporting dashboard, Databox, Swydo, DashThis, Whatagraph and Looker Studio are real alternatives to AgencyAnalytics, compared below with current pricing. If you are here because a dashboard looked fine three weeks before a client gave notice, the dashboard was not broken. It was never built to see that. This guide covers both: honest reporting-tool alternatives, and the relationship intelligence layer that catches what reporting cannot.
@@ -57,7 +58,7 @@ A reporting dashboard answers "how did the campaign perform." It cannot answer "
 
 [RSW/US's 2024 agency new business research](https://www.adweek.com/agencies/rsw-us-new-agency-business-report-2024/) found that 45% of marketers now cite a lack of proactivity from their agency as the top reason they start a review. Proactivity is not a reporting problem. A client does not feel unheard because a dashboard loaded slowly. They feel unheard because nobody on the account team noticed what they were saying, or said something back before they had to raise it themselves.
 
-Kaizan's own analysis of over a million client calls and ten million emails, published in the Client Service Benchmark 2026, found something counterintuitive: top-performing accounts surface 2.21 times more risk phrases per year than the weakest accounts, not fewer. A quiet risk register on an active account is a warning sign, not a green light. The same research found that 69% of accounts that went on to struggle had already surfaced a warning sign in conversation at least once, and 38% surfaced the same warning sign repeatedly. Struggling accounts are rarely silent. They are usually telling someone, and nobody is capturing it anywhere a reporting dashboard would show.
+Kaizan's own analysis of over a million client calls and ten million emails, published in the Client Service Benchmark 2026, found something counterintuitive: top-performing accounts surface 2.21 times more risk phrases per year than the weakest accounts, not fewer. A quiet risk register on an active account is a warning sign, not a green light. In [Kaizan's 2026 benchmark](https://kaizan.ai/white-paper), 18 of 26 struggling accounts (about 69%) surfaced a warning sign in conversation at least once, and about 38% (10 of 26) surfaced it repeatedly. The sample is small and the finding is directional. Struggling accounts are rarely silent. They are usually telling someone, and nobody is capturing it anywhere a reporting dashboard would show.
 
 As one COO at a mid-sized agency put it, anonymised here as **COO, Agency Client A**:
 

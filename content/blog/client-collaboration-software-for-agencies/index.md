@@ -10,8 +10,8 @@ draft: false
 tags: [client collaboration software, client portal, client dashboard, client tracking, agencies, client success]
 meta_title: "Client Collaboration Software: 8 Client Portals Compared"
 meta_description: "Eight client collaboration and client portal tools for agencies compared on pricing and fit, plus what clients should see and what should stay internal."
-keywords: [client collaboration software, client portal software, client portals for agencies, client dashboard software, client tracking, SuiteDash, Clinked, Copilot, Moxo]
-date_modified: 2026-11-05
+keywords: [client collaboration software, client portal software, client portals for agencies, client dashboard software, client tracking, SuiteDash, Clinked, Assembly, Copilot (now Assembly), Moxo]
+date_modified: 2026-12-02
 meta_author: James Caples
 ---
 
@@ -20,7 +20,7 @@ Client collaboration software gives agencies and their clients one shared place 
 **Key takeaways**
 
 - Client collaboration software covers what clients see. It does not cover what your team needs to know.
-- We compare 8 tools in three groups: portal-first platforms (SuiteDash, Clinked, Copilot, Moxo), workspaces with client access (Notion, Google Drive and Docs, Teamwork) and an internal client success platform (Kaizan).
+- We compare 8 tools in three groups: portal-first platforms (SuiteDash, Clinked, Assembly (formerly Copilot), Moxo), workspaces with client access (Notion, Google Drive and Docs, Teamwork) and an internal client success platform (Kaizan).
 - Per-seat tools cost more as your team grows. Flat-rate portals do not. Kaizan prices per client.
 - A portal shows clients what you did. It cannot show you what you missed.
 - A five-question test below tells you whether you need a portal at all.
@@ -60,7 +60,7 @@ Put the outcomes the client grades you on in the client lane: performance report
 
 Four things stay in your lane: the health score, the risk register, who has and has not been spoken to, and what the account costs you to run. Show a client “sentiment declining” in a shared space and the client stops being candid. Ask your team to log risk where the client can read it and the team stops logging it.
 
-The data backs the split. Top accounts surface 2.21 times more risks than bottom accounts (15.3 against 6.9 risk phrases per account per year). A quiet risk register on an active account is a warning sign, not a green light. About 69% of struggling accounts (18 of 26 in the benchmark sample) surfaced their own warning signs in conversation at least once. Struggling clients are not silent. They are already telling you, in calls and emails, not in a portal.
+The data backs the split. Top accounts surface 2.21 times more risks than bottom accounts (15.3 against 6.9 risk phrases per account per year). A quiet risk register on an active account is a warning sign, not a green light. In [Kaizan's 2026 benchmark](https://kaizan.ai/white-paper), 18 of 26 struggling accounts (about 69%) surfaced a warning sign in conversation at least once, and about 38% (10 of 26) surfaced it repeatedly. The sample is small and the finding is directional. Struggling clients are not silent. They are already telling you, in calls and emails, not in a portal.
 
 Proactivity lives in this lane too. 45% of marketers cite agency lack of proactivity as the top trigger for an agency review (RSW/US, 2024 New Year Outlook Report). A portal shows what you delivered. It cannot show you the signal you missed.
 
@@ -76,8 +76,8 @@ We grouped the tools by the job each one does, because agencies often use these 
 | --- | --- | --- | --- | --- | --- |
 | SuiteDash | Portal-first, all-in-one | Small agencies wanting one flat price | Flat, unlimited staff and clients | $19 per month | Breadth over polish |
 | Clinked | Portal-first | Firms needing a secure, branded portal | Flat per workspace, 100 members included | $239 per month (Standard) | High entry price for small teams |
-| Copilot | Portal-first | Premium client experience | Per portal, client caps, per-internal-user fees | $39 per month annual (Starter) | Fees grow with team size |
-| Moxo | Portal-first, workflow-led | Structured approvals and onboarding | Plan tier and active users | $99 to $200 per month (sources conflict) | Built for workflows, not ongoing retainers |
+| Assembly (formerly Copilot) | Portal-first | Premium client experience | Per portal, client caps, per-internal-user fees | $29 per month annual (Starter) | Fees grow with team size |
+| Moxo | Portal-first, workflow-led | Structured approvals and onboarding | Plan tier and active users | Not published; third-party trackers report from about $200 per month | Built for workflows, not ongoing retainers |
 | Notion | Workspace with guest access | Teams who like to build | Per member, guests free | About $10 per member per month (Plus, annual) | You build and maintain it |
 | Google Drive and Docs | Shared files | Agencies with few clients | Included in Workspace, per user | Included with Workspace | No status, approvals or alerts |
 | Teamwork | Project management with client users | Delivery-led agencies | Per user, client users free | $9.99 per user per month billed yearly | Project view, not relationship view |
@@ -91,13 +91,13 @@ SuiteDash is an all in one platform that combines a CRM, white-labelled client p
 
 Clinked sells branded client portals as flat-rate workspaces, and its security features are a core reason firms choose it. The Standard plan costs $239 per month with 100 members and 1 TB of storage, with a custom domain, tasks, shared calendar and chat ([Clinked pricing](https://www.clinked.com/pricing?unit=1)). Annual billing saves 20% and a two-year term saves 35%. Guests are unlimited. Verdict: a strong fit for firms that need a secure portal, especially as a branded client portal for stricter security needs, and can carry the entry price. A small team will find $239 steep.
 
-### Copilot
+### Assembly (formerly Copilot)
 
-Copilot is a white-label portal built for professional services, with messaging, files, billing, contracts, and team and client collaboration. Starter costs $39 per month on annual billing ($59 monthly) and Professional costs $149 ($189 monthly), with an extra $39 per internal user beyond the plan's included seats ([Copilot plans](https://copilot.app/guide/plans)). Professional supports up to 500 clients ([Copilot guide](https://www.copilot.com/guide/plans)). Third-party reviews report the product has rebranded as Assembly ([Agiled](https://agiled.app/blog/copilot-review)). Verdict: the most polished client-side experience on this list, helped by strong collaborative features on the client side. Per-internal-user fees add up for larger teams.
+Assembly (formerly Copilot) is a white-label portal built for professional services, with messaging, files, billing, contracts, and team and client collaboration. Starter costs $29 per month on annual billing ($49 monthly) and Professional costs $99 ($139 monthly) and includes 3 internal users and 500 active contacts ([Assembly pricing](https://assembly.com/pricing)). Assembly's pricing page lists extra-user and add-on charges separately, so confirm the cost of internal users beyond the included seats with the vendor. Copilot rebranded to Assembly on 30 September 2025 ([Assembly](https://assembly.com/updates/copilot-is-now-assembly)). Verdict: the most polished client-side experience on this list, helped by strong collaborative features on the client side. Per-internal-user fees add up for larger teams.
 
 ### Moxo
 
-Moxo runs client portals around structured workflows: approvals, custom workflows, onboarding, file requests, e-signatures and audit trails. Pricing depends on plan tier and active users. Moxo's own blog lists Business at $99 per month ([Moxo](https://www.moxo.com/blog/moxo-pricing)), while other 2026 reviews report $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm the current figure with Moxo. Verdict: a good fit for onboarding and approval-heavy engagements, especially complex projects with structured client steps. It does not replace an always-on retainer workspace.
+Moxo runs client portals around structured workflows: approvals, custom workflows, onboarding, file requests, e-signatures and audit trails. Pricing depends on plan tier and active users. Moxo does not publish prices; third-party trackers report from about $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm with the vendor. Verdict: a good fit for onboarding and approval-heavy engagements, especially complex projects with structured client steps. It does not replace an always-on retainer workspace.
 
 ### Notion
 
@@ -193,7 +193,7 @@ Here is the annual list price for a team with 40 internal users, in USD:
 | Notion Plus | $4,800 | About $10 per member per month billed annually, guests free |
 | Notion Business | $9,600 | About $20 per member per month billed annually |
 | Teamwork Accelerate | $11,995 | $24.99 per user per month billed yearly |
-| Copilot Professional | About $19,100 | $149 per month plus about 37 extra internal users at $39, assuming 3 seats are included |
+| Assembly (formerly Copilot) Professional | At least $1,188 | $99 per month on annual billing, with 3 internal users included. The charge for the other 37 internal users could not be confirmed on the vendor's pricing page, so the real total is higher. Confirm with the vendor |
 
 Kaizan prices on a different axis. It is priced by number of clients, with unlimited users. Price on quote. Some tools also keep more advanced features for higher tiers or paid upgrades, and a free version may be available before those limits push you to a paid plan.
 
@@ -222,7 +222,7 @@ Client collaboration software gives agencies and their clients one shared place 
 
 ### What Is The Best Client Dashboard Software For Agencies?
 
-The best client dashboard software depends on the audience. For clients, a portal such as SuiteDash, Clinked or Copilot shows progress and deliverables. For your own team, an internal dashboard such as Kaizan combines reporting features with health, risk, and coverage scoring drawn from real conversations. Most agencies need one of each.
+The best client dashboard software depends on the audience. For clients, a portal such as SuiteDash, Clinked or Assembly shows progress and deliverables. For your own team, an internal dashboard such as Kaizan combines reporting features with health, risk, and coverage scoring drawn from real conversations. Most agencies need one of each.
 
 ### What Is Client Tracking?
 
