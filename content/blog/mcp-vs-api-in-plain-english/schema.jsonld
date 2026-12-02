@@ -25,6 +25,28 @@
       }
     },
     {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/mcp-vs-api-in-plain-english/cover.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-09-03",
+      "articleSection": "Client software"
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "@@PAGE@@#breadcrumb",
       "itemListElement": [

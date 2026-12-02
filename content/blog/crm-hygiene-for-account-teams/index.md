@@ -2,6 +2,7 @@
 title: "CRM Hygiene for Account Teams: What to Keep Clean and Why It Decays"
 meta_title: CRM Hygiene for Account Teams: Why It Decays
 date: 2026-11-10
+date_modified: 2026-12-02
 author: James Caples
 category: POV
 topic: client-software
@@ -16,10 +17,9 @@ CRM hygiene for account teams means keeping the fields that actually drive decis
 **Key takeaways**
 
 - CRM hygiene decays because it is a behaviour problem, not a data problem. Updating a field competes with an actual client conversation, and the conversation wins, every time, for good reason.
-- Outside estimates of how fast CRM data goes stale vary enormously, from roughly 20% to 70% a year depending on the field and who is measuring [ADD STAT: source needed]. Treat any single number in that range as directional, not precise.
-- In Kaizan's own benchmark data, 69% of struggling client accounts surface a warning sign in conversation at least once, and 38% do so repeatedly, long before anyone logs a risk in a CRM field.
+- Outside estimates of how fast CRM data goes stale vary enormously, from roughly 22% to 70% a year depending on the field and who is measuring (Landbase, B2B Data Decay, 9 April 2026; vendor estimates vary). Treat any single number in that range as directional, not precise.
+- In a sample of 26 struggling accounts in Kaizan's own benchmark data, 38% surfaced the same warning sign repeatedly in conversation, long before anyone logged a risk in a CRM field. Source: Kaizan, The Client Service Benchmark 2026 (Vol. 01, May 2026), kaizan.ai/white-paper.
 - A reminder email does not fix this. Cutting how much of the update depends on someone remembering to type it in does.
-- One agency's own commercial leadership put a number on the gap directly: by his account, about half of the updates and notes his team generates never reach the system of record at all.
 
 Some teams search for this as CRM data hygiene, hoping for a checklist. (For the wider case on what a CRM can and cannot hold, see [CRM for service businesses](https://kaizan.ai/blog/client-software/crm-for-service-businesses/).) There is one below. But a checklist alone will not hold, because the reason CRM records decay is rarely the fields themselves. It is what account managers are triaging against every time a field asks for two minutes they do not have.
 
@@ -35,39 +35,15 @@ It does not apply, or applies much less, if your CRM is purely a new-business pi
 
 ### The data decay curve, with a caveat
 
-Industry estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, claim decay as high as 60-70% a year [ADD STAT: source needed], with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
+Industry estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, put decay as high as 70% a year (Landbase, 9 April 2026), with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
 
 ![A decay curve showing how CRM data accuracy falls over time, with the range of published estimates from roughly 22% to 70% a year.](crm-hygiene-decay-curve.png)
 
 ### Why account managers don't update the CRM
 
-Treat this as the real diagnosis, not an excuse. Independent, non-Kaizan research on sales teams found reps spend an average of 5.5 hours a week on manual CRM data entry, and a separate survey of frequent CRM users found 52% cite keeping client data up to date as their single biggest CRM problem, with 48% pointing to data entry itself [ADD STAT: source needed]. Those figures come from sales-rep research, not account management specifically, but the mechanism is identical to what we hear from client service teams: admin and an actual client conversation are competing for the same few minutes, and whichever one has a human waiting on the other end of it wins. That is how dirty data and incomplete data build up in a busy CRM system.
+Treat this as the real diagnosis, not an excuse. Independent, non-Kaizan research on sales teams found reps spend an average of 5.5 hours a week on manual CRM data entry (Introhive survey, as [reported by HubSpot](https://blog.hubspot.com/sales/why-your-sales-reps-hate-crm-software)), and a separate 2018 survey of frequent CRM users found 52% cite keeping client data up to date as their single biggest CRM problem, with 48% pointing to data entry itself (ProsperWorks survey, May 2018). Those figures come from sales-rep research, not account management specifically, but the mechanism is identical to what we hear from client service teams: admin and an actual client conversation are competing for the same few minutes, and whichever one has a human waiting on the other end of it wins. That is how dirty data and incomplete data build up in a busy CRM system.
 
-We hear the same pattern directly from agencies we work with. A Head of Operations at one mid-size agency described the project management tool her team was supposed to be keeping current as the single biggest drag on her client service team that year, not because the tool was wrong, but because keeping it updated had become a second job nobody had time for:
-
-> "That's the thing that's really holding back our client services team. They're like, I'm not doing planning, I'm doing project management, and they shouldn't be anymore."
->
-> — Head of Operations, Agency Client A
-
-The same operations leader had already tried the obvious fix, asking the team to save client reports to a shared drive so new starters could find them, and watched it fail exactly where every manual hygiene initiative fails:
-
-> "Is there any way that we could save all our reports that we send over email in SharePoint? And I was like, I mean, technically, yes, but no one's going to..."
->
-> — Head of Operations, Agency Client A
-
-A Chief Operating Officer at another agency described the same gap from the budget side, where the cost of a tool that still requires manual logging shows up as unused seats rather than bad data:
-
-> "We are paying for a lot of licences and they are not [being] used."
->
-> — Chief Operating Officer, Agency Client B
-
-And a Group Commercial Director at a third agency, mid-sized and UK-based, put a number on the underlying gap: when his team sat down to assess their own CRM discipline, their honest estimate was that about half of the updates and notes an account manager generates in a normal week never make it into the system at all.
-
-> "About half of our updates and notes are never logged."
->
-> — Group Commercial Director, Agency Client C
-
-None of these are discipline problems. They are the predictable result of asking a busy person to manually transcribe something a system could capture on its own, when automated tools could remove much of that burden.
+None of this is a discipline problem. It is the predictable result of asking a busy person to manually transcribe something a system could capture on its own, when automated tools could remove much of that burden.
 
 ## The CRM data hygiene audit: what to actually keep clean
 
@@ -240,4 +216,4 @@ They are used interchangeably in most conversations, and for this guide you can 
 
 ---
 
-Want to see what automatic capture looks like against your own book of accounts? [Book a demo](https://www.kaizan.ai/).
+Want to see what automatic capture looks like against your own book of accounts? [Book a demo](https://kaizan.ai/pricing/).

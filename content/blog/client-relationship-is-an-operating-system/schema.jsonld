@@ -5,7 +5,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, 24 signals.",
+      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -30,6 +30,28 @@
           "@@PAGE@@"
         ]
       }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/client-relationship-is-an-operating-system/img-1.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-06-22",
+      "articleSection": "Client software"
     },
     {
       "@type": "BreadcrumbList",
@@ -106,7 +128,7 @@
           "name": "What is CARE?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale where 7 is average. The score is built from four lenses, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering twenty-four signals.",
+            "text": "CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale. The score is built from four lenses, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering more than twenty signals.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -124,7 +146,7 @@
           "name": "How is the CARE score built?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each of the 24 signals is scored independently against a clear, inspectable definition, using the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and project management movement. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.",
+            "text": "CARE reads the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and project management movement. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.",
             "inLanguage": "@@LANG@@"
           }
         },

@@ -1,11 +1,13 @@
 ---
 title: "Your Data Is Yours. That's Our Policy."
 date: 2026-07-14
+date_modified: 2026-12-02
 author: Glen Calvert
 category: POV
 topic: client-software
 meta_description: "Kaizan CEO Glen Calvert on why client data stays yours: no training of models on your data, customisable and portable, with security and DPA details linked."
 excerpt: Kaizan CEO Glen Calvert on why your client intelligence stays yours: customisable, portable and never used to train a foundation model.
+cover_alt: "Cover reading 'Your Data is Yours.' in white and yellow type beside a yellow Kaizan chevron on a black background"
 cover: cover.png
 draft: false
 tags: [data-privacy, artificial-intelligence, client-intelligence, enterprise, trust]
@@ -21,13 +23,13 @@ Here's how I think about it.
 
 ## Does Kaizan use client data to train AI models?
 
-No. Kaizan does not train models on your data. The intelligence built inside your walls, meaning your conversations, your CARE scores and your corrections, stays inside your walls. The architecture learns only from anonymous data sets: patterns, not identities. Your corrections make your Kaizan smarter, not someone else's product. <!-- VERIFY: claim that client data is never used to train a foundation model matches DPA and security page word for word -->
+No. Kaizan does not aggregate client data to train shared or foundation models. Its AI providers, OpenAI and Anthropic, run zero-retention API contracts. Kaizan may produce aggregated, anonymised statistics, such as benchmarks, as set out in our privacy FAQ. The intelligence built inside your walls, meaning your conversations, your CARE scores and your corrections, stays inside your walls. Your corrections make your Kaizan smarter, not someone else's product.
 
 The detail is on our [security page](https://kaizan.ai/security/) and in the [Data Processing Agreement](https://kaizan.ai/data-processing-agreement/). The rest of this post is the reasoning behind it.
 
 ## Enterprise trust means customisation and portability
 
-If you're going to build a harness for client super intelligence, and that's genuinely what we're doing, then you have to earn a specific kind of trust. Not just "we're secure" trust. Enterprise trust. Which means customisation and portability. Your Kaizan has to work the way your firm works: your client portfolio, your service standards, your definition of good. And if you ever walk, your intelligence walks with you. No lock-in via your own knowledge. That's the deal.
+If you're going to build a harness for client super intelligence, and that's genuinely what we're doing, then you have to earn a specific kind of trust. Not just "we're secure" trust. Enterprise trust. Which means customisation and portability. Your Kaizan has to work the way your firm works: your client portfolio, your service standards, your definition of good. And if you ever walk, you can download your transcripts as a ZIP. That's the deal.
 
 ## A system of models, not one model
 
@@ -39,9 +41,9 @@ We exist to provide the best outcomes for our clients and route data and models 
 
 ## What we do
 
-The blueprint for CARE, and the client memory that decides what you and your agents should do next on each client. The architecture learns from anonymous data sets. Patterns, not identities. For example, if one of your clients' satisfaction is dropping and average response time is increasing, CARE will pick up that this could be a universal signal applicable to all clients. That's what lets us ship a client memory that works on day one rather than making every company start from zero. But the intelligence built inside your walls, your conversations, your CARE scores, your corrections, stays inside your walls. We don't train models on your data. <!-- VERIFY: claim that client data is never used to train a foundation model matches DPA and security page word for word --> Your corrections make your Kaizan smarter, not someone else's product.
+The blueprint for CARE, and the client memory that decides what you and your agents should do next on each client. The intelligence built inside your walls, your conversations, your CARE scores, your corrections, stays inside your walls. Kaizan does not aggregate client data to train shared or foundation models. Your corrections make your Kaizan smarter, not someone else's product.
 
-> Unify it. Customise it. Trust us not to touch it. Delete it whenever you want.
+> Unify it. Customise it. Trust us not to touch it.
 
 The companies that win the next decade are the ones whose learning compounds privately. Who collect tacit knowledge about their clients, their domain and their workflows to compound their IP. Your client intelligence is your alpha. Our job is to sharpen it and hand you the edge.
 
@@ -51,7 +53,7 @@ To see how Kaizan connects to the systems you already use, read about our [integ
 
 ### Does Kaizan use client data to train AI models?
 
-No. Kaizan does not train models on your data. What is built inside your walls, your conversations, CARE scores and corrections, stays there. The architecture learns from anonymous data sets, patterns rather than identities, so the client memory works on day one. Your corrections make your Kaizan smarter, not someone else's product.
+No. Kaizan does not aggregate client data to train shared or foundation models. Its AI providers, OpenAI and Anthropic, run zero-retention API contracts. Kaizan may produce aggregated, anonymised statistics, such as benchmarks, as set out in our privacy FAQ. What is built inside your walls, your conversations, CARE scores and corrections, stays there. Your corrections make your Kaizan smarter, not someone else's product.
 
 ### Why does Kaizan not need your data to train a model of its own?
 
@@ -59,7 +61,7 @@ Kaizan is not a model builder. It is a system of models, with no foundation mode
 
 ### What happens to my client intelligence if I leave Kaizan?
 
-It leaves with you. Enterprise trust, as we see it, means customisation and portability, so your Kaizan works the way your firm works and there is no lock-in through your own knowledge. If you ever walk, your intelligence walks with you, and you can delete it whenever you want.
+Enterprise trust, as we see it, means customisation and portability, so your Kaizan works the way your firm works. If you ever walk, you can download your transcripts as a ZIP. Erasure is self-serve in the product and completes within 30 days, and retention is configurable.
 
 ### Where can I read the security and contract detail?
 

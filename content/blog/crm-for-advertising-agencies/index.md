@@ -1,6 +1,7 @@
 ---
 title: "CRM Advertising for Agencies: What to Track Beyond Deals"
 date: 2026-11-10
+date_modified: 2026-12-02
 author: James Caples
 category: POV
 topic: client-software
@@ -12,7 +13,7 @@ tags: [crm, advertising agencies, salesforce, hubspot, renewals, stakeholder map
 
 A standard CRM assumes one deal closes one account. An advertising agency account rarely works that way: one client can own several brands, each brand runs its own campaigns, and each campaign carries its own stakeholders and renewal date.
 
-This guide sets out the five objects an agency CRM needs beyond the standard account, contact and deal: client, brand, campaign, stakeholder and renewal. It covers the fields that belong to each, the fields that actually predict a renewal, how to build the model in Salesforce or HubSpot, and what still won't fit in a CRM no matter how it's configured. For the wider picture, start with [CRM for service businesses](https://kaizan.ai/blog/client-software/crm-for-service-businesses/).
+This guide sets out the five objects an agency CRM needs beyond the standard account, contact and deal: client, brand, campaign, stakeholder and renewal. It covers the fields that belong to each, the fields that matter most around a renewal, how to build the model in Salesforce or HubSpot, and what still won't fit in a CRM no matter how it's configured. For the wider picture, start with [CRM for service businesses](https://kaizan.ai/blog/client-software/crm-for-service-businesses/).
 
 ## Why the standard CRM data model breaks for advertising agencies
 
@@ -59,7 +60,7 @@ In practice, one client record unfolds like this:
     - **Renewal:** master contract, owner the Acme account director, due January 2027
     - **Renewal:** Acme Beverages statement of work, owner the Acme Beverages brand lead, due September 2026
 
-Kaizan's 2026 Client Service Benchmark, built from an anonymised dataset of real account activity, found the strongest-performing accounts actively engage an average of 242 client stakeholders, against 142 on the weakest accounts, while holding the same ratio of roughly nine client contacts for every person on the agency team ([Kaizan Client Service Benchmark 2026](https://www.kaizan.ai/resources/white-paper/)). Collapse 242 people into one flat Contacts list under a single Account record and nobody can tell which brand or campaign any of them belongs to. That's usually the point where stakeholder mapping in the CRM platform stops being trusted and starts living in someone's personal notes instead, which means lost client data and weaker client engagement.
+Kaizan's 2026 Client Service Benchmark, built from an anonymised dataset of real account activity, found the strongest-performing accounts actively engage an average of 242 client stakeholders, against 142 on the weakest accounts, while holding the same ratio of roughly nine client contacts for every person on the agency team (Kaizan, [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (Vol. 01, May 2026), kaizan.ai/white-paper). Collapse 242 people into one flat Contacts list under a single Account record and nobody can tell which brand or campaign any of them belongs to. That's usually the point where stakeholder mapping in the CRM platform stops being trusted and starts living in someone's personal notes instead, which means lost client data and weaker client engagement.
 
 ## What client data to track against each object
 
@@ -122,19 +123,21 @@ The detail behind each row follows.
 - Stage or probability within the sales pipeline
 - Key risks logged against it, including blockers in the sales process
 
-## The fields that actually predict a renewal in the client journey
+## The fields that matter most around a renewal in the client journey
 
-Of every field across the five objects above, three are the most useful key performance indicators for predicting whether a renewal actually happens.
+Of every field across the five objects above, three are the most useful to watch ahead of a renewal.
 
 The first is a named renewal owner. The most common gap we see in agency CRMs isn't a missing renewal date, it's a renewal with no single person accountable for it, a gap that usually only surfaces once the renewal is already at risk. Good pipeline management around renewal follow-up matters just as much as having the date in the first place.
 
-The second is decision-maker contact recency, not decision-maker count. Kaizan's [2026 Client Service Benchmark](https://kaizan.ai/resources/white-paper/) found that top- and bottom-performing accounts engage almost the same share of their defined decision-makers, roughly half either way [ADD STAT: source needed]. The gap isn't who gets contacted. It's how often: top accounts run decision-maker calls 1.8 times more often and decision-maker emails twice as often as the weakest accounts. That frequency of direct contact shapes renewal outcomes more than broad stakeholder coverage does. A CRM field for "decision-maker last contacted" predicts more than a field for "number of decision-makers mapped."
+The second is decision-maker contact recency, not decision-maker count. Kaizan's [2026 Client Service Benchmark](https://kaizan.ai/resources/white-paper/) found that top- and bottom-performing accounts engage almost the same share of their defined decision-makers, roughly half either way (52.7% vs 50.0%). The gap isn't who gets contacted. It's how often: top accounts run 1.8 times more decision-maker calls and twice as many decision-maker emails as the weakest accounts. Source: Kaizan, The Client Service Benchmark 2026 (Vol. 01, May 2026), kaizan.ai/white-paper. The difference sits in how often the direct contact happens, not in how many people are mapped. A CRM field for "decision-maker last contacted" is more useful to watch than a field for "number of decision-makers mapped."
 
 The third is tracking the renewal at the right object. A master contract renewal and a single brand's statement-of-work renewal are different events, with different notice periods and different people in the room. Attach both to the Client record and the brand-level one gets missed, because renewals move through a different client journey across brand and client touchpoints than the one everyone's watching.
 
+Kaizan's analysis of client accounts adds context, with associations rather than causes. In the 8 weeks before a cut, 42% of what clients said was risk, against 29% before growth. In the month before a renewal or upsell, accounts had more meetings already in the diary than usual, and Kaizan's read of positive client sentiment rose in the weeks before a renewal or upsell. Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026.
+
 > For me, it's a relationship builder. I've been doing this for 30 years. I'm a pick-up-the-phone, I'm-going-to-come-and-see-you kind of person, and we don't live in that world any more.
 >
-> — MD and Chief Client Officer, Agency Client C (full-service advertising agency)
+> — MD and Chief Client Officer, Agency Client B (full-service advertising agency)
 
 The fields in a CRM don't build that relationship. They just need to be structured so the team can see where it's thinning before a renewal date forces the conversation.
 
@@ -142,9 +145,9 @@ The fields in a CRM don't build that relationship. They just need to be structur
 
 Most agencies already have CRM software in place, usually Salesforce or HubSpot CRM, and if you are still comparing options, our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) sorts the tools by type. The fix here isn't new software. It's a different object structure inside the CRM already paid for.
 
-**In Salesforce.** Salesforce is a CRM platform with configurable crm features that suit this model well. Custom objects are available on every edition that supports them at all, not only Enterprise. Professional Edition supports up to 50 custom objects, Enterprise up to 200, and Unlimited up to 2,000, so the five-object model in this guide fits comfortably even on Professional. [ADD STAT: source needed] Build Brand as a custom object with a lookup to Account (Client). Build Campaign as a custom object related to Brand, or repurpose Salesforce's native Campaign object if the team already uses it for attribution and marketing automation workflows. Model Stakeholder as Contact records joined to Brand and Campaign through a junction object carrying a Role picklist, so one person can sit on several brands without duplicating their record. Track Renewal as an Opportunity record type attached to Brand or Account, with a required Owner field and its own Close Date, kept separate from any other renewal on the account.
+**In Salesforce.** Salesforce is a CRM platform with configurable crm features that suit this model well. Custom objects are available on Enterprise (up to 200) and Unlimited (up to 2,000) editions, so the five-object model in this guide fits comfortably. Build Brand as a custom object with a lookup to Account (Client). Build Campaign as a custom object related to Brand, or repurpose Salesforce's native Campaign object if the team already uses it for attribution and marketing automation workflows. Model Stakeholder as Contact records joined to Brand and Campaign through a junction object carrying a Role picklist, so one person can sit on several brands without duplicating their record. Track Renewal as an Opportunity record type attached to Brand or Account, with a required Owner field and its own Close Date, kept separate from any other renewal on the account.
 
-**In HubSpot.** For agencies using a marketing crm or marketing crm solution, the native Company, Contact and Deal objects won't stretch this far on their own. HubSpot's custom objects sit behind the Enterprise tier and are capped at 10 custom objects per portal [ADD STAT: source needed], so plan the object count carefully before committing to this model. Within that limit, build Brand as a custom object associated to Company. Campaign can reuse HubSpot's native Campaigns tool if brand-level reporting isn't required, or a custom object if it is. Model Stakeholder as Contacts with a custom Role property, associated to Brand through HubSpot's native object associations. Track Renewal as a Deal associated to Brand (or Company), with a mandatory Deal Owner property and a Renewal Date property kept separate from Close Date.
+**In HubSpot.** For agencies using a marketing crm or marketing crm solution, the native Company, Contact and Deal objects won't stretch this far on their own. HubSpot's custom objects sit behind the Enterprise tier and are capped at 10 by default (more can be purchased), per [HubSpot's custom objects documentation](https://developers.hubspot.com/custom-objects-schema-pilot) and its [knowledge-base page on creating custom objects](https://knowledge.hubspot.com/object-settings/create-custom-objects), so plan the object count carefully before committing to this model. Within that limit, build Brand as a custom object associated to Company. Campaign can reuse HubSpot's native Campaigns tool if brand-level reporting isn't required, or a custom object if it is. Model Stakeholder as Contacts with a custom Role property, associated to Brand through HubSpot's native object associations. Track Renewal as a Deal associated to Brand (or Company), with a mandatory Deal Owner property and a Renewal Date property kept separate from Close Date.
 
 Even an easy to use crm still needs the right custom structure for agency workflows.
 

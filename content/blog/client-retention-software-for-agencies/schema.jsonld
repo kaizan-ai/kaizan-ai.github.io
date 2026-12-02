@@ -81,7 +81,7 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "description": "Client intelligence platform; priced by number of clients."
+      "description": "Client success platform; priced per client under management."
     },
     {
       "@type": "FAQPage",
@@ -124,7 +124,7 @@
           "name": "How much does client retention software cost, and what does churn cost us?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan is priced by number of clients. Price on quote. Set either against the cost of client attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.",
+            "text": "Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan: priced per client under management, with unlimited users. Talk to us for a price built on your own figures. Set either against the cost of client attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -133,7 +133,7 @@
           "name": "Is there free client retention software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data with no card required, which is the closest equivalent to testing before committing.",
+            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data which is the closest equivalent to testing before committing.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -419,12 +419,6 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://forge.so/agency-benchmarks",
-          "name": "forge.so",
-          "description": "Agency Benchmarks Report 2026: Margin, Growth, Retention & More"
-        },
-        {
-          "@type": "CreativeWork",
           "url": "https://focus-digital.co/average-marketing-agency-churn/",
           "name": "focus-digital.co",
           "description": "Average Marketing Agency Churn: 2026 Report"
@@ -448,9 +442,9 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://oliv.ai/blog/gainsight-pricing-cost-per-user",
-          "name": "oliv.ai",
-          "description": "Gainsight pricing and cost per user 2026"
+          "url": "https://www.vendr.com/marketplace/gainsight",
+          "name": "vendr.com",
+          "description": "Gainsight pricing, Vendr transaction data (102 deals)"
         },
         {
           "@type": "CreativeWork",

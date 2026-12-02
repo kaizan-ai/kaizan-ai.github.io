@@ -456,6 +456,8 @@ def _lead_parts(head: str, rest: str, loose: bool):
     explanation then starts with a capital."""
     rest = rest.strip()
     if re.search(r'[.?!:]$', head):
+        if head.lower().startswith('video summary'):
+            return head, rest  # keep the colon on the video-summary label
         return head.rstrip(':.'), rest  # headings carry no full stop, like the run-on ones
     if not (loose or re.match(r'[,;—–]', rest)) or len(head.split()) < 2:
         return None

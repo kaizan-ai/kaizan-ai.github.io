@@ -7865,6 +7865,7 @@ US_SPELLING = {
     'centralise': 'centralize', 'centralised': 'centralized',
     'capitalise': 'capitalize', 'capitalised': 'capitalized',
     'colour': 'color', 'colours': 'colors', 'coloured': 'colored',
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'behaviour': 'behavior', 'behaviours': 'behaviors', 'behavioural': 'behavioral',
     'favour': 'favor', 'favourite': 'favorite', 'favourable': 'favorable', 'favoured': 'favored',
     'labour': 'labor', 'honour': 'honor', 'honoured': 'honored',
@@ -8072,7 +8073,6 @@ def write_llms_txt():
            '', '## Key pages', '', *pages, '', '## Blog', '', *posts, '']
     (ROOT / 'llms.txt').write_text('\n'.join(out), encoding='utf-8')
     print(f'  (llms.txt: {len(pages)} pages, {len(posts)} posts)')
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 
 
 # Page-specific US variants of a JSON-LD block (keyed by the script's data-kz-ld
