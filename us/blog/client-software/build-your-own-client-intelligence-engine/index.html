@@ -235,7 +235,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Nothing to the right of a box can be built well on a broken box to its left.</p></div></details>
 
-<p><em>Fig. 2: Dependency order. The pipeline is mostly serial, which is the part that resists being parallelised across a big team. You cannot buy your way to month twelve by adding engineers at month three. Stage one is every channel and tool, not just calls: transcripts, email threads, chat and the CRM, project and ticketing tools around them, resolved onto one client timeline. Transcripts alone is an LLM over recordings, which your people can already do today.</em></p>
+<p><em>Fig. 2: Dependency order. The pipeline is mostly serial, which is the part that resists being parallelized across a big team. You cannot buy your way to month twelve by adding engineers at month three. Stage one is every channel and tool, not just calls: transcripts, email threads, chat and the CRM, project and ticketing tools around them, resolved onto one client timeline. Transcripts alone is an LLM over recordings, which your people can already do today.</em></p>
 
 <p><strong>Phase I: Get the data</strong></p>
 
@@ -291,7 +291,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <h4>How to approach it</h4>
 
 <ul>
-<li class="kz-lead-li"><strong class="kz-lead-t">Calendar first</strong><span class="kz-lead-b">Subscribe to change notifications, such as Microsoft Graph subscriptions or Google Calendar push channels, rather than polling. Handle recurring series expansion, moved instances and external organisers as first-class cases, not edge cases.</span></li>
+<li class="kz-lead-li"><strong class="kz-lead-t">Calendar first</strong><span class="kz-lead-b">Subscribe to change notifications, such as Microsoft Graph subscriptions or Google Calendar push channels, rather than polling. Handle recurring series expansion, moved instances and external organizers as first-class cases, not edge cases.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Build a join-policy engine</strong><span class="kz-lead-b">Internal vs external attendees, client domain matching, per-client and per-user consent flags, opt-out lists. This is a rules service, not an if statement.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Treat tool integrations as capture, not a later add-on</strong><span class="kz-lead-b">Client context lives in CRM, project, ticketing and support tools as much as in calls. Every connector brings its own auth flow, token refresh, rate limits and schema quirks, and the long tail is where the time goes: a handful of connectors is a project, hundreds is a platform.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Design for team mode from day one</strong><span class="kz-lead-b">One meeting, one recording, shared to everyone with access. If three people from your firm attend, one bot joins, not three. Retrofitting this is a data migration.</span></li>
@@ -353,7 +353,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <ul>
 <li class="kz-lead-li"><strong class="kz-lead-t">Entity resolution is the core problem</strong><span class="kz-lead-b">Build a canonical person and organization model with a deterministic matching layer (domains, addresses, IDs) and a probabilistic layer (name variants, signatures, embedding similarity) behind it.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Handle the hard cases explicitly</strong><span class="kz-lead-b">Shared parent companies, contacts who move firms, your staff working from client email domains, shared inboxes and distribution lists. Each one is its own rule.</span></li>
-<li class="kz-lead-li"><strong class="kz-lead-t">Deduplicate at ingestion</strong><span class="kz-lead-b">Threads, forwards and CC sprawl mean the same content arrives many times. Hash on normalised content, not message IDs.</span></li>
+<li class="kz-lead-li"><strong class="kz-lead-t">Deduplicate at ingestion</strong><span class="kz-lead-b">Threads, forwards and CC sprawl mean the same content arrives many times. Hash on normalized content, not message IDs.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Build a coverage monitor</strong><span class="kz-lead-b">Which clients have no activity in the data for fourteen days, and is that because the relationship went quiet, or because ingestion did?</span></li>
 </ul>
 
@@ -537,7 +537,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <ul>
 <li class="kz-lead-li"><strong class="kz-lead-t">Define the signals</strong><span class="kz-lead-b">Retainer renewal risk is a sequence, not a single event. Encode patterns as detectors over the timeline with explicit thresholds you can tune.</span></li>
-<li class="kz-lead-li"><strong class="kz-lead-t">Know who each user is</strong><span class="kz-lead-b">Role, seniority, and the clients and service lines they own. Cross-company alerts go to the people who can act on them: an issue pattern on one service line routes to that line's leadership, not to everyone. Source roles from your directory or HR system and keep them in step with reorganisations, or the routing quietly rots.</span></li>
+<li class="kz-lead-li"><strong class="kz-lead-t">Know who each user is</strong><span class="kz-lead-b">Role, seniority, and the clients and service lines they own. Cross-company alerts go to the people who can act on them: an issue pattern on one service line routes to that line's leadership, not to everyone. Source roles from your directory or HR system and keep them in step with reorganizations, or the routing quietly rots.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Give each user a memory</strong><span class="kz-lead-b">What they have seen, what they acted on, what they ignore. Suppress what they have dismissed before.</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Build collective intelligence within your own data</strong><span class="kz-lead-b">What worked on one client informs the play on the next. This requires an action taxonomy and an outcome record (see §14).</span></li>
 <li class="kz-lead-li"><strong class="kz-lead-t">Deliver into existing tools</strong><span class="kz-lead-b">Slack, Teams, email, CRM. A dashboard people have to visit is a dashboard people don't visit.</span></li>
