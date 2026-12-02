@@ -48,9 +48,9 @@ A focus on the client experience draws attention to inbound marketing, how it ca
 
 ### Improve the client experience and touchpoints
 
-In Salesforce’s sixth State of the Connected Customer report, which surveyed 14,300 consumers and business buyers, [80% said](https://www.salesforce.com/news/stories/customer-engagement-research/) the experience a company provides matters as much as its products and services. Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
+In Salesforce’s sixth State of the Connected Customer report, which surveyed more than 14,000 consumers and business buyers, [80% said](https://www.salesforce.com/news/stories/customer-engagement-research-2023/) the experience a company provides matters as much as its products and services. Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
 
-Mapping a client journey is also useful for identifying and eliminating the specific touchpoints that lose your company clients. [32% of customers](https://www.getfeedback.com/resources/cx/40-stats-churn-customer-satisfaction/) (PwC, cited by GetFeedback) would walk away from a brand they love after a single bad experience, so identifying, understanding, and eliminating those negative experiences is invaluable.
+Mapping a client journey is also useful for identifying and eliminating the specific touchpoints that lose your company clients. [32% of customers](https://www.pwc.com.au/retail-consumer-markets/report-cis-future-customer-experience.html) (PwC, Future of Customer Experience survey 2017/18) would walk away from a brand they love after a single bad experience, so identifying, understanding, and eliminating those negative experiences is invaluable.
 
 ### Increase client satisfaction and client retention
 

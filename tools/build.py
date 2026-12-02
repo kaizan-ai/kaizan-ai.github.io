@@ -1119,7 +1119,7 @@ def ld_post_faq(post: dict):
         if lvl == 2:
             inside = bool(re.match(r'^(frequently asked questions|faqs?\b)', text, re.I))
         elif inside and lvl == 3:
-            pairs.append((text, _plain_text(content)))
+            pairs.append((text, _plain_text(re.sub(r'<span class="ic"[^>]*>.*?</span>', '', content, flags=re.S))))
     if not pairs:
         return None
     return {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'inLanguage': LD_LANG,
