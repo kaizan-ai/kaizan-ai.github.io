@@ -175,7 +175,7 @@ This helps standardise performance and improve consistency across the organisati
 
 Since implementing Kaizan, Tradedoubler has transformed how it manages client operations at scale.
 
-Instead of relying on manual processes and fragmented information, teams now have a consistent, data-driven approach to client management.
+Instead of relying on manual processes and fragmented information, teams now have a consistent approach to client management.
 
 This enables them to:
 
