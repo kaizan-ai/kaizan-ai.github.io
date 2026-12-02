@@ -15,7 +15,7 @@ A quarterly business review format only earns its place on the calendar if it su
 
 > **The quarterly business review format that works for most agency accounts runs 45 minutes:** a 4-minute headline, 14 minutes on value delivered against goals, 10 minutes on risks and stakeholder coverage, 8 minutes on next-quarter commitments, and a close that locks owners, dates and the next review date before anyone leaves the room.
 
-This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](https://www.kaizan.ai/us/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
+This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](https://kaizan.ai/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
 
 **Key takeaways**
 
@@ -179,7 +179,7 @@ Three numbers, tracked across the whole book, not just one account.
 
 **Time-in-room discipline.** The share of reviews that actually held to 45 minutes. *Worked example:* an account team runs 20 QBRs in a quarter on this format. 13 finish at or under 45 minutes. 13 ÷ 20 = 65%. A number below that is worth treating as a signal that Step 2 or Step 5 is running long, usually because the deck has more slides than the format has minutes.
 
-Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) scores every call continuously against the [Evidence-Based Client Health Standard](https://www.kaizan.ai/us/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
+Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://kaizan.ai/product/#ai-assistant) scores every call continuously against [CARE, the predictive model for client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
 
 ## What to automate, and what has to stay human
 
@@ -237,4 +237,4 @@ Automate the prep: pulling history, checking stakeholder contact recency, and su
 
 ---
 
-If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://www.kaizan.ai/us/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.
+If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://kaizan.ai/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.

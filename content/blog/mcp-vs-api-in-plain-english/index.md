@@ -1,5 +1,7 @@
 ---
 title: "MCP vs API, in Plain English"
+meta_title: "MCP vs API, in Plain English: What It Means for Client Data"
+meta_description: "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients."
 date: 2026-09-03
 category: POV
 topic: client-software
@@ -9,15 +11,15 @@ draft: false
 tags: [mcp, api, artificial-intelligence, client-intelligence, ai-for-cavemen]
 ---
 
-If you got here from the reel, good news: the caveman was basically right.
+MCP and an API both connect software, but they do different jobs. An API is a fixed set of requests that a developer builds for one specific pair of systems. MCP is a shared standard that lets an AI read what a system offers and combine several of those requests itself, which is what makes questions about [client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/) answerable.
 
-Here is the same thing in full sentences, with no technical background needed.
+If you got here from the reel, good news: the caveman was basically right. Here is the same thing in full sentences, with no technical background needed.
 
 ## The question everyone is actually asking
 
 You are being asked whether your AI "integrates" with your systems. Somewhere in the answer, someone says API. Someone else says MCP. Both sound like the same kind of thing. They are related, but they are not the same, and the difference is worth two minutes of your time, because it decides whether your AI is a shortcut or a second brain.
 
-## An API is a vending machine
+## An API is a vending machine: fixed buttons, built in advance
 
 An API is how two bits of software pass information to each other. It has been the standard way to do this for two decades, and it works.
 
@@ -45,13 +47,24 @@ So you do not stop being limited by what your systems can do. You stop being lim
 
 The comparison people use is a USB-C cable. One standard connector, so anything plugs into anything, instead of a drawer full of chargers that each only fit one device.
 
-## Where the caveman oversimplified
+### MCP vs API at a glance
+
+| | API | MCP |
+|---|---|---|
+| What it is | A way for two bits of software to pass information to each other | A shared standard for how AI connects to the systems where your work lives |
+| Who decides what is on offer | A developer, in advance | A developer, in advance: the list is still fixed |
+| How the AI finds out what it can do | A developer studies the manual and writes code for that one machine | The system describes itself in plain-language labels the AI reads when you ask |
+| Builds needed for four AI tools and five systems | Twenty | Nine |
+| What comes back | A format built for other software to process | A form the AI can reason about and act on |
+| Combining several requests | Only in sequences someone anticipated and built a report for | The AI works out the sequence in the moment |
+
+## Where the caveman oversimplified: what the analogy leaves out
 
 In the reel, the friend already knows the answer. Not quite.
 
 Your AI still has to go and look things up, using tools somebody built. What changes is that it works out which of those tools to use, and in what order, in the moment, rather than following a script written by someone who was guessing at your job.
 
-## What it looks like on a Tuesday morning
+## What it looks like on a Tuesday morning: asking across a whole client history
 
 Ninety minutes before a retainer renewal conversation.
 
@@ -63,9 +76,9 @@ One of our clients put it like this:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
 
-That is the real unlock. Not another report. The ability to go digging through a whole client history without knowing in advance what you are looking for.
+That is the real payoff. Not another report. The ability to go digging through a whole client history without knowing in advance what you are looking for.
 
-## Four things to keep in mind
+## Four things to keep in mind when you evaluate MCP
 
 **MCP does not replace APIs.** It mostly sits on top of them. The API still moves the data. MCP is what makes that data make sense to an AI, and what saves you a bespoke build for every tool you want to connect.
 
@@ -75,9 +88,9 @@ That is the real unlock. Not another report. The ability to go digging through a
 
 **It is only as good as what is underneath.** Connect an AI to a folder of raw meeting transcripts and you get a fast way to search transcripts. Connect it to a system that has already tracked every commitment, scored every relationship and flagged every risk, and you get something far more useful.
 
-## What this looks like with Kaizan
+## What this looks like with Kaizan: the MCP server
 
-Kaizan runs an MCP server, which means you can point Claude or any other AI tool that speaks the standard straight at your client portfolio. No export, no dashboard, no waiting on a build at your end.
+Kaizan runs an [MCP server](https://kaizan.ai/product/#integrations), which means you can point Claude or any other AI tool that speaks the standard straight at your client portfolio. No export, no dashboard, no waiting on a build at your end.
 
 What it can reach:
 
@@ -94,7 +107,7 @@ Which of my accounts are at risk right now. Has responsiveness on this client im
 
 None of those has a button. All of them are answerable.
 
-Two things are worth being clear about, because they are our engineering rather than gifts from the protocol. Searching meetings by meaning rather than keyword is something we built. So is the permission model: ask about your own meetings and actions and you get yours, ask about the portfolio and you only ever see the clients you have access to. The AI can reach a lot, but not more than you can. MCP hands you neither of those for free, so it is a fair question to put to any vendor.
+Two things are worth being clear about, because they are our engineering rather than gifts from the protocol. Searching meetings by meaning rather than keyword is something we built. So is the permission model: ask about your own meetings and actions and you get yours, ask about the portfolio and you only ever see the clients you have access to. The AI can reach a lot, but not more than you can. MCP hands you neither of those for free, so it is a fair question to put to any vendor. You can see how the CARE scores, meetings and action items fit together on the [Kaizan product page](https://kaizan.ai/product/#health-model).
 
 ## The short version
 
@@ -103,3 +116,21 @@ APIs are how software passes data around. MCP is a standard way to hand an AI a 
 The truth on every client relationship, and the AI Helpers to act on it.
 
 The caveman was close enough. MCP is the one that makes AI actually useful.
+
+## Frequently asked questions
+
+### Is MCP better than an API?
+
+Neither is better outright, because they do different jobs. An API moves data between two systems reliably. MCP sits on top and labels what a system can do so an AI can choose and combine those actions. For AI working across client history, MCP saves a bespoke build for every tool you connect.
+
+### Does MCP replace APIs?
+
+No. MCP mostly sits on top of APIs. The API still moves the data. MCP is what makes that data make sense to an AI, and what saves you a separate build for each AI tool and each system you want to connect, so the two work together rather than compete.
+
+### Is MCP safe to use with client data?
+
+It does not replace your security questions, and it adds one new one. Because the AI reads text to decide what to do next, a malicious line in a document or email can try to instruct it. Ask any vendor how they handle prompt injection, and exactly what the AI can and cannot reach, before you connect anything.
+
+### What can an AI reach through Kaizan's MCP server?
+
+Your client list and tiers, CARE scores and how they have moved over the last year, a ranking of your portfolio with the worst accounts first, meeting summaries and full transcripts, sentiment moments, and action items with whether they got done. You only ever see the clients you have access to, and we built that permission model ourselves.

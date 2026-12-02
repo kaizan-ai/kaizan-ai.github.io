@@ -43,7 +43,7 @@ Three places, with different strengths.
 - **As a module inside a SaaS-focused client success platform**, such as Gainsight, Totango, or Vitally. Strong on product usage and support ticket signals, weaker on agency-style relationships where there is no product telemetry to read.
 - **As a custom build**, usually a data science team working from CRM exports and call transcripts. Flexible, but it carries the full cost of ingestion, labelling, and maintenance that a platform already absorbs.
 
-A plain CRM is not on this list. A CRM stores what happened on a call if someone typed it in. It does not score anything from the conversation itself. For a wider look at the retention category this sits inside, see [client retention software for agencies and service firms](https://www.kaizan.ai/us/blog/client-software/client-retention-software-for-agencies/).
+A plain CRM is not on this list. A CRM stores what happened on a call if someone typed it in. It does not score anything from the conversation itself. For a wider look at the retention category this sits inside, see [client retention software for agencies and service firms](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 ## Why this matters in revenue terms
 
@@ -52,7 +52,7 @@ The average professional services firm retains 84% of its clients year over year
 Two findings from Kaizan's analysis of over 1 million calls and 10 million emails across client accounts change how that risk should be read.
 
 - **Accounts that go on to grow show more risk conversation, not less.** Top-performing accounts surface 2.21 times more risk phrases per year than bottom-performing ones, 15.3 versus 6.9. The healthiest relationships are not the quiet ones. A quiet risk register on an active account is a warning sign, not a green light.
-- **Struggling accounts almost always say something first.** About 69% of accounts that went on to struggle raised a warning sign in conversation at least once, and 38% raised the same concern repeatedly across multiple periods, which tracks with [what one agency found once it could see the warning](https://www.kaizan.ai/us/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://www.kaizan.ai/us/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
+- **Struggling accounts almost always say something first.** About 69% of accounts that went on to struggle raised a warning sign in conversation at least once, and 38% raised the same concern repeatedly across multiple periods, which tracks with [what one agency found once it could see the warning](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
 
 Firms that act on these signals early see it in the number that matters. Kaizan clients report an average 26%+ revenue increase per client, and protect an average 45% of revenue otherwise at risk, by acting on signals while there is still time rather than after the retainer renewal is already lost.
 
@@ -98,7 +98,7 @@ A risk score becomes useful the moment it reaches a person with the context to a
 
 These two get used interchangeably, and they are related but not the same thing. Client attrition prediction is a single output: a risk score, usually expressed as a probability or a band. Health scoring is a diagnostic: it breaks a relationship into the dimensions that make it strong or fragile, so a team sees which one needs attention, not just that something is wrong.
 
-In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [Kaizan's health model](https://www.kaizan.ai/us/product/#health-model), known externally as the Evidence-Based Client Health Standard and internally as CARE, scores every client relationship across four dimensions: how the client feels about the work, whether the right people are being engaged often enough, whether the relationship is deepening or going transactional, and whether the conditions are right to grow it. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
+In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [Kaizan's health model](https://kaizan.ai/product/#health-model), known as CARE, the predictive model for client relationships, scores every client relationship across four dimensions: how the client feels about the work, whether the right people are being engaged often enough, whether the relationship is deepening or going transactional, and whether the conditions are right to grow it. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
 
 If a tool only gives a risk score with no breakdown underneath it, a team can see that an account is in trouble but not what to do about it. That is the gap a pure client attrition-prediction tool leaves, and the gap health scoring closes.
 
@@ -157,7 +157,7 @@ Before any model produces a usable score, four things need to be in place.
 - **Integration with the systems that hold the conversation.** Email, calendar, call recording, and CRM, connected automatically rather than relying on manual logging, which is where most of the signal gets lost today.
 - **A defensible data handling posture.** Conversation data is sensitive client information. Any platform doing this work should be able to show SOC 2 Type II certification, encryption in transit and at rest, zero-retention commitments with any foundation model providers, and per-tenant data isolation, since none of it should be used to train a shared or public model.
 
-For a head of AI or technology taking this to a client security review, that last point is usually the one that decides the conversation. [Kaizan's security practices](https://www.kaizan.ai/us/security/) cover this in detail, including SOC 2 Type II certification, GDPR compliance, and zero-retention API contracts with OpenAI and Anthropic.
+For a head of AI or technology taking this to a client security review, that last point is usually the one that decides the conversation. [Kaizan's security practices](https://kaizan.ai/security/) cover this in detail, including SOC 2 Type II certification, GDPR compliance, and zero-retention API contracts with OpenAI and Anthropic.
 
 ## Common mistakes, and what they cost
 
@@ -205,4 +205,4 @@ No, and it should not try to. Surveys and QBRs are useful checkpoints. Client at
 
 ---
 
-To see how Kaizan scores attrition risk on your own conversation data, [book a demo](https://www.kaizan.ai/us/)
+To see how Kaizan scores attrition risk on your own conversation data, [book a demo](https://kaizan.ai/)

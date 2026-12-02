@@ -27,7 +27,7 @@ Software for consultancy firms covers five jobs: winning work, planning and staf
 
 ## What Software For Consultancy Firms Is, And What It Is Not
 
-Software for consultancy firms is consulting software, or management software for consultants, used to run the cycle from first meeting to retainer renewal. It is not one product. Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category.
+Software for consultancy firms is consulting software, or management software for consultants, used to run the cycle from first meeting to retainer renewal. It is not one product. Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category. For the wider picture across every kind of client-service team, see the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
 
 This guide sorts the market by the job each tool does, so you can match your problem to a type before you compare vendors. I wrote it for CEOs and CFOs who sign off the spend, and for COOs who carry the rollout.
 
@@ -35,7 +35,7 @@ This guide sorts the market by the job each tool does, so you can match your pro
 
 Professional services management software, often called professional services automation, runs the delivery and money side of a services business. It handles resource planning, resource management, resource allocation, time capture, project budgets, project accounting, financial management, financial forecasting, invoicing, profitability reporting, financial reporting and profitability by engagement. A PSA answers "are we staffed, are we billing, are we improving project profitability, and are project margins holding up." It does not answer "is this client happy, and will they renew."
 
-That second question sits outside most PSA data models. The signals live in client emails, calls and messages. That gap is the reason this guide treats keeping clients as its own job.
+That second question sits outside most PSA data models. The signals live in client emails, calls and messages. That gap is the reason this guide treats keeping clients as its own job. [What CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/) explains the same gap from the CRM side.
 
 ## The Five Jobs, And The Type Of Tool That Does Each
 
@@ -67,7 +67,7 @@ This is the largest group and the one most associated with software for consulta
 
 ### Keep: Client Success Platforms
 
-A client success platform captures client conversations, scores relationship health and tells your team what to do next. Planhat and Kaizan sit here. The category is newer in professional services, and it is the job most consultancies cover least.
+A client success platform captures client conversations, scores relationship health and tells your team what to do next. Planhat and Kaizan sit here. The category is newer in professional services, and it is the job most consultancies cover least. For a closer look at the retention tools in this job, read [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and for enterprise-platform alternatives see [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/).
 
 ### Which Type Do You Need? A 60-Second Decision Table
 
@@ -255,7 +255,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 
 Costs fall into three models. Per-seat tools charge per user per month, so cost grows with headcount. Quote-based suites price by modules and users, so implementation is part of the bill. Per-client platforms charge by portfolio size.
 
-Kaizan is priced by number of clients, with unlimited users. Price on quote. Every engagement starts with a free 14-day pilot on your own data.
+Kaizan is priced by number of clients, with unlimited users. Price on quote. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data.
 
 ### Cost At 25, 50 And 100 Clients
 
@@ -308,7 +308,7 @@ Three firms describe the shift in their own words.
 
 > "We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave."
 >
-> Brandon Smith, Managing Director, NP Digital ([read the story](https://kaizan.ai/blog/how-np-digital-uses-ai-to-strengthen-client-relationships-and-drive/))
+> Brandon Smith, Managing Director, NP Digital ([read the story](https://kaizan.ai/blog/client-health/np-digital-ai-client-retention/))
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
@@ -336,7 +336,7 @@ Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. F
 
 ### Do We Need It If We Already Have A CRM Or A PSA?
 
-Yes, if you cannot say which clients are at risk and why. A CRM records contacts and deals. A PSA records time, cost and margin. Neither captures the emails and calls where clients signal trouble. Keep both, and add a client success layer when the evidence sits outside your systems.
+Yes, if you cannot say which clients are at risk and why. A CRM records contacts and deals. A PSA records time, cost and margin. Neither captures the emails and calls where clients signal trouble ([why CRMs miss client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)). Keep both, and add a client success layer when the evidence sits outside your systems.
 
 ### How Long Does It Take To Roll Out?
 
@@ -350,4 +350,4 @@ Measure return in revenue protected and retainer growth won, not hours saved. In
 
 Uptake follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and pilot on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work.
 
-**Run the numbers, and** [**book a demo**](https://kaizan.ai/) **when you want to see your own clients scored.**
+**Run the numbers, and** [**book a demo**](https://kaizan.ai/demo/) **when you want to see your own clients scored.**

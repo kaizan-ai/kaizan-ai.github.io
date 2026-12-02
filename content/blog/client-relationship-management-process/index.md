@@ -99,7 +99,7 @@ Score every account against the same dimensions every time, satisfaction, stakeh
 
 ![Two columns comparing what a CRM or RAG spreadsheet captures with what the conversation layer holds.](crm-fields-vs-conversation-layer.png)
 
-A spreadsheet built on memory is backward-looking by design. It tells you what an account manager remembers feeling a few weeks ago, not what is actually happening in the account right now. Kaizan's own health model, [The Evidence-Based Client Health Standard](https://www.kaizan.ai/us/product/#health-model), runs this review continuously across four plain-language dimensions, with the underlying evidence attached to every score, which is the version of this step most teams are trying to reach when they outgrow the spreadsheet.
+A spreadsheet built on memory is backward-looking by design. It tells you what an account manager remembers feeling a few weeks ago, not what is actually happening in the account right now. Kaizan's own health model, [CARE, the predictive model for client relationships](https://kaizan.ai/product/#health-model), runs this review continuously across four plain-language dimensions, with the underlying evidence attached to every score, which is the version of this step most teams are trying to reach when they outgrow the spreadsheet.
 
 **Script to copy**, a 15-minute review agenda per account:
 
@@ -230,4 +230,4 @@ Yes. The standard five-step process (generate, convert, retain, upsell, support)
 
 ---
 
-If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](https://kaizan.ai/).

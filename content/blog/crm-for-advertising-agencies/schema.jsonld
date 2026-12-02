@@ -1,0 +1,195 @@
+{
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": "@@PAGE@@#faq",
+      "url": "@@PAGE@@#faq",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "inLanguage": "@@LANG@@",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should an advertising agency track in its CRM beyond deals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to. That structure also supports client segmentation when one agency serves multiple brands under the same client, making personalised marketing more relevant and helping teams send personalised messages based on the right account context. Purchase history only matters where the relationship includes commercial or campaign-spend context; otherwise, keep the focus on account structure, contacts, delivery signals, and renewals.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Salesforce or HubSpot handle a client-brand-marketing campaigns hierarchy out of the box?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with configuration. Salesforce can model parent-child relationships, multiple brands and shared stakeholders through custom objects, while HubSpot's default company, contact and deal model is usually too flat for agencies and needs custom objects or associations. In both, the harder question is whether the team will keep the structure consistent and owned. Salesforce is highly flexible and can model complex parent-child relationships, multiple brands, regional entities, and shared stakeholders. That makes it a strong fit if your agency structure is layered or unusual. HubSpot can also work, but its default company-contact-deal model is often too flat for agency environments with holding groups, multiple brands, and overlapping decision-makers. Even in HubSpot CRM, out-of-the-box objects are often insufficient, so agencies usually need custom associations or custom objects. The right platform should also support the sales process and give clear sales pipeline visibility without forcing unrelated brands into a single record. The best choice depends on your business objectives and the marketing features you actually need. In both systems, the issue usually is not whether the platform can technically store the structure. It is whether your team can use that structure consistently without creating messy data, duplicate accounts, or unclear ownership.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a CRM predict which advertising clients will leave?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A CRM can flag renewal risk, but only as far as it captures what is happening in the relationship. Static fields alone cannot predict who will leave, because they move only when someone updates them. Pairing structured records with signals from ongoing client communications lets teams act on account risk earlier. A better CRM strategy combines the two, which also helps marketing efforts indirectly.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should a renewal be tracked at the client level or the brand level?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Track the renewal at the level of the contract being renewed. If the master agreement is with the client, keep the renewal at client level; if the active contract sits with the brand, place it there. That choice decides who owns the follow-up, which notice period applies and when the renewal gets seen. This choice affects pipeline management, ownership, and follow-up for current and potential clients only when the agency is upselling or expanding the account.",
+            "inLanguage": "@@LANG@@"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "@@TITLE@@",
+      "description": "An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "primaryImageOfPage": {
+        "@id": "@@PAGE@@#img-1"
+      },
+      "dateModified": "2026-11-10",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": [
+          "@@PAGE@@"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/crm-for-advertising-agencies/crm-for-advertising-agencies-entity-diagram.png"
+      ],
+      "author": {
+        "@id": "https://kaizan.ai/#james-caples"
+      },
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "dateModified": "2026-11-10",
+      "articleSection": "Client software",
+      "keywords": [
+        "CRM for advertising agencies",
+        "agency CRM",
+        "CRM data model",
+        "renewal tracking",
+        "stakeholder mapping"
+      ],
+      "wordCount": 3092,
+      "inLanguage": "@@LANG@@",
+      "isAccessibleForFree": true,
+      "hasPart": [
+        {
+          "@id": "@@PAGE@@#faq"
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/crm-for-advertising-agencies/crm-for-advertising-agencies-entity-diagram.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/crm-for-advertising-agencies/crm-for-advertising-agencies-entity-diagram.png",
+      "caption": "Entity diagram showing how a Client holds many Brands, each Brand runs many Campaigns, Stakeholders are tagged across Brands and Campaigns, and Renewals attach to a Client or Brand contract.",
+      "description": "Entity diagram showing how a Client holds many Brands, each Brand runs many Campaigns, Stakeholders are tagged across Brands and Campaigns, and Renewals attach to a Client or Brand contract.",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}

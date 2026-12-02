@@ -28,7 +28,7 @@ Tiering only pays for itself once a book is large enough that treating every cli
 
 Below that line, tiering is premature. A firm with a handful of concurrent clients doesn't need three tracks; it needs one good track, applied consistently, which is the subject of our guide to the client onboarding process as a 30-60-90 day plan. Tiering is a refinement on top of a working process, not a substitute for having one.
 
-The other precondition is that service or pricing tiers already exist somewhere in the business: in the commercial model, the account team's own informal rules about who gets senior attention, or the CARE-based portfolio view most teams eventually build for ongoing account management (what we call The Evidence-Based Client Health Standard). If those distinctions exist for how you serve a client after onboarding, the honest move is to carry the same distinctions through the sales process handoff and into the first 90 days for a smoother transition, rather than starting every relationship identically and only diverging later.
+The other precondition is that service or pricing tiers already exist somewhere in the business: in the commercial model, the account team's own informal rules about who gets senior attention, or the CARE-based portfolio view most teams eventually build for ongoing account management (what we call CARE, the predictive model for client relationships). If those distinctions exist for how you serve a client after onboarding, the honest move is to carry the same distinctions through the sales process handoff and into the first 90 days for a smoother transition, rather than starting every relationship identically and only diverging later.
 
 ## The three onboarding tracks: client onboarding strategies that actually scale
 
@@ -130,7 +130,7 @@ This is a statement of a model, not an apology for one. Clear wording helps crea
 
 The honest metric for a tiered onboarding isn't "did the client go live," which almost every onboarding manages eventually. It's whether the depth of the relationship at day 90 matches the tier the account was supposed to get, so you can measure success against the experience you intended to deliver.
 
-A few measures worth tracking, with key performance indicators tied to a sub-element of what we call The Evidence-Based Client Health Standard (our name for the CARE methodology, which measures Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities):
+A few measures worth tracking, with key performance indicators tied to a sub-element of what we call CARE, the predictive model for client relationships, which measures Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities):
 
 - **Stakeholder coverage at day 90, by tier.** In Kaizan's 2026 Client Service Benchmark, the client-to-team headcount ratio held identical across top- and bottom-performing accounts, at 9.12 contacts per internal team member, but top accounts engaged 1.71x more client stakeholders overall (242 vs. 142) and ran 2.91x more client-initiated email threads. The lesson for onboarding: coverage should scale with the relationship from day one, not stay flat while headcount does.
 - **Decision-maker contact frequency, not just coverage.** The same benchmark found both top- and bottom-performing accounts engage roughly half of their defined decision-makers (around 52.7% vs. 50.0%), but top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails. If your Tier 1 stakeholder map isn't converting into more frequent contact with the people on it by day 60, the map was decorative.
@@ -184,6 +184,6 @@ Track stakeholder coverage, decision-maker contact frequency and how often satis
 
 Tiering the first 90 days only works if the tiers themselves are agreed before anyone builds a single email template. Start with a one-page tier definition worksheet, criteria, what each tier gets by day, and what's deliberately withheld below Tier 1, because that worksheet is the basis of a strong client onboarding process, before touching the onboarding plan itself.
 
-Once clients are onboarded, the harder question starts: after the first 90 days, does every account team actually have the visibility it needs across the full portfolio, by tier, to support client success without waiting for a client to raise it? That's the problem Kaizan is built to solve, scoring every relationship against The Evidence-Based Client Health Standard and surfacing the next action before a renewal conversation goes wrong, not after.
+Once clients are onboarded, the harder question starts: after the first 90 days, does every account team actually have the visibility it needs across the full portfolio, by tier, to support client success without waiting for a client to raise it? That's the problem Kaizan is built to solve, scoring every relationship with CARE, the predictive model for client relationships, and surfacing the next action before a renewal conversation goes wrong, not after.
 
-[Book a demo with Kaizan](https://www.kaizan.ai/us/) to see how client intelligence picks up where tiered onboarding leaves off.
+[Book a demo with Kaizan](https://kaizan.ai/) to see how client intelligence picks up where tiered onboarding leaves off.

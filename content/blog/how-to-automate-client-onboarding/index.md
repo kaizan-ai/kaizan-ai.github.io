@@ -97,7 +97,7 @@ Before the client ever sees a deliverable, the internal team needs a kickoff of 
 
 **Owner:** Account lead, with the Head of Client Service tracking the portfolio view. **Time:** Scheduled at kickoff, not after.
 
-As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this against an evidence-based client health standard rather than gut feel, because the first 90 days are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
+As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this with CARE, the predictive model for client relationships, rather than gut feel, because the first 90 days are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
 
 **Failure mode:** Health gets checked for the first time at the three-month renewal conversation, which is too late to do anything about what it finds.
 
@@ -113,7 +113,7 @@ Automation tools are usually what teams combine across these seven steps.
 | 4. Access | Provision logins, folders and channels | Zapier or Make for folder creation and document management, Slack or Teams channel templates |
 | 5. Scope | Confirm scope against the contract | PandaDoc, Ignition |
 | 6. Internal kickoff | Populate the project board from a template | Asana, ClickUp, Monday |
-| 7. Health check | Track relationship health from day one | [Kaizan](https://www.kaizan.ai/us/product/), calendar automation for the 30/60/90 review cadence |
+| 7. Health check | Track relationship health from day one | [Kaizan](https://kaizan.ai/product/), calendar automation for the 30/60/90 review cadence |
 
 No single tool does all seven. Most firms connect two or three Existing tools with Zapier or Make, and those handoffs often need to move data between the CRM and Other systems. That is usually faster than buying a dedicated onboarding stack, though a Dedicated tool can make sense when security, permissions, and compliance need tighter control. If onboarding is the only thing you're automating, start there before you shop for a dedicated onboarding platform.
 
@@ -204,4 +204,4 @@ Start with one repetitive task inside the onboarding flow rather than trying to 
 
 ---
 
-Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://www.kaizan.ai/us/) clients see an average 26%+ revenue increase per client and get 5.4 hours back per person every week, time that used to go on the admin this guide just showed you how to remove. [Book a demo](https://www.kaizan.ai/us/pricing/) to see what a day-one health check looks like on your own accounts.
+Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://kaizan.ai/) clients see an average 26%+ revenue increase per client and get 5.4 hours back per person every week, time that used to go on the admin this guide just showed you how to remove. [Book a demo](https://kaizan.ai/pricing/) to see what a day-one health check looks like on your own accounts.

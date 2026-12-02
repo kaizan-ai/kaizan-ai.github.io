@@ -48,7 +48,7 @@ The table above settles who's in the room and how often. This one settles what a
 | First useful output | A next-quarter plan with named owners and dates | A renewal or scope expansion decision | A fixed delivery issue |
 | Reports up to | Head of Client Service | The client's executive sponsor, and your own leadership | Delivery lead, internally |
 
-The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. The [Evidence-Based Client Health Standard](https://www.kaizan.ai/us/product/), Kaizan's name for the CARE-based relationship health model, exists to cut that reconstruction time by scoring Client Satisfaction, Activity, Relationship Strength and Expansion Opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
+The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. [CARE](https://kaizan.ai/product/), Kaizan's predictive model for client relationships, exists to cut that reconstruction time by scoring Client Satisfaction, Activity, Relationship Strength and Expansion Opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
 
 ## Where each one wins for the upcoming quarter, and where it breaks
 
@@ -154,4 +154,4 @@ A review is the wrong choice when it slips into defence or turns into a status m
 
 ---
 
-If you want to see what a QBR, an EBR or an MBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what a QBR, an EBR or an MBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://kaizan.ai/).
