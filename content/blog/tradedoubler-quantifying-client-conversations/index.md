@@ -1,13 +1,14 @@
 ---
-title: How Tradedoubler is Quantifying Client Conversations to Power AI and Product decisions
+title: How Tradedoubler is Quantifying Client Conversations to Power AI and Product Decisions
 date: 2026-05-20
 author: Lia Grant
 category: POV
 topic: ai-for-client-service
 excerpt: Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
-meta_title: How Tradedoubler Quantifies Client Conversations
+meta_title: How Tradedoubler is Quantifying Client Conversations
 meta_description: Corin Ward, Director of AI at Tradedoubler, on standardising client data across markets, quantifying feedback at scale and feeding it into product decisions.
 cover: img-1.png
+cover_alt: "Corin Ward, Director of AI at Tradedoubler, beside the headline 'Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations', with the Tradedoubler and Kaizan logos."
 draft: false
 tags: [affiliate-marketing, client-relationship, artificial-intelligence, ai-strategy, ai]
 schema: true
@@ -16,15 +17,15 @@ date_modified: 2026-10-09
 
 **Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.**
 
-## Watch the full conversation
+## Watch the Full Conversation
 
-Prefer to hear it in Corin's own words? Watch the full interview on YouTube.
+Prefer to hear it in Corin’s own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/KedIdGXyX80" target="_blank" rel="noopener">Watch the full video →</a>
 
 Tradedoubler operates across multiple markets, with local teams delivering tailored services to clients in each region.
 
-This decentralised model is a key strength. It enables strong local relationships. Many businesses face fragmented data sources across regions.
+This decentralised model is a key strength. It enables strong local relationships.
 
 But it also creates a challenge for AI leaders:
 
@@ -32,7 +33,7 @@ But it also creates a challenge for AI leaders:
 
 In this case study, Corin Ward explains how implementing Kaizan AI has enabled Tradedoubler to unify client conversation data, quantify insights at scale, and turn them into insight that supports business and product decisions.
 
-## **Key results**
+## **Key Results**
 
 Using Kaizan, Tradedoubler is now able to:
 
@@ -86,13 +87,9 @@ This allows AI and product leaders to:
 
 - prioritise based on scale, not opinion
 
-This kind of structured insight helps teams monitor performance and understand client behaviour.
-
 What was previously anecdotal becomes measurable and actionable.
 
-Structured data points also create deeper insights.
-
-## **From admin burden to a strategic data layer**
+## **From Admin Burden to a Strategic Data Layer**
 
 Before implementing Kaizan, transcripts and recordings already existed, but were time-consuming to use.
 
@@ -105,8 +102,6 @@ More importantly, it changes how this data is used.
 > “We can move beyond just recording to actually building business decisions and business cases off the data.”
 
 What was once documentation becomes a **strategic data layer for the business.**
-
-Data accuracy is what makes that layer useful.
 
 ## **Turning Conversations into Product Development Signals**
 
@@ -122,7 +117,7 @@ With access to a growing dataset of client interactions, Tradedoubler can now:
 
 This removes guesswork and enables faster, more confident decision-making.
 
-## **Scaling insight across time and teams**
+## **Scaling Insight Across Time and Teams**
 
 As adoption has grown, so has the dataset.
 
@@ -137,10 +132,6 @@ Insights can be structured at multiple levels, with performance metrics viewed a
 - country level
 
 - team or user level
-
-This historical view helps teams respond quickly when patterns change.
-
-This flexibility allows the organisation to scale insight generation across the entire business.
 
 ## Building for an Agentic Future
 
@@ -180,6 +171,6 @@ This enables them to:
 
 For AI leaders, the ability to turn unstructured communication into structured intelligence is becoming a key competitive advantage.
 
-That creates stronger strategies built from client evidence. Kaizan is designed for client service and account management teams and integrates with existing tools like CRMs and meeting platforms.
+That creates stronger strategies built from client evidence.
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
