@@ -9,6 +9,7 @@ meta_description: "A QBR is a structured client review of value against goals. S
 cover: qbr-cycle-diagram.png
 cover_alt: "Four-step QBR cycle: prepare, review, agree actions and follow up, looping back before the next review"
 draft: false
+date_modified: 2026-12-02
 tags: [qbr, quarterly business review, client success, agency, ebr]
 ---
 

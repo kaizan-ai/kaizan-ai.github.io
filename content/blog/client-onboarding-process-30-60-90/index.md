@@ -11,6 +11,7 @@ cover: client-onboarding-process-30-60-90-timeline.png
 cover_alt: "Four-column timeline of the 30-60-90 day client onboarding plan, from sales handover in week 0 to the first QBR by day 90"
 cover_alt: "Four-column timeline of the 30-60-90 day client onboarding plan, from sales handover in week 0 to the first QBR by day 90"
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, onboarding process, 30-60-90 plan, agencies, stakeholder mapping, client success]
 ---
 

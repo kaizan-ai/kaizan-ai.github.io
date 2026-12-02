@@ -9,6 +9,7 @@ excerpt: A 45-minute QBR format with a named owner, script and failure mode for 
 cover: qbr-agenda-45-minute-timeline.png
 cover_alt: "Minute-by-minute timeline of a 45-minute QBR in six steps, from the opening headline to confirming actions and closing"
 draft: false
+date_modified: 2026-12-02
 howto: "The 45-minute run of show, step by step"
 howto_section: "The 45-minute run of show, step by step"
 tags: [qbr, quarterly business review, qbr agenda, client reviews, account management, client service]

@@ -9,6 +9,7 @@ meta_description: "Run three onboarding tracks, not one, sized to account value:
 cover: client-onboarding-three-lane-timeline.png
 cover_alt: "Timeline of three onboarding tracks over 90 days: strategic with weekly check-ins, core bi-weekly, standard self-serve"
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, client tiers, onboarding strategy, account management, segmentation, client success]
 ---
 

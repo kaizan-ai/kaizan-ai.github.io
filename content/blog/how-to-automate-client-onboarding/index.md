@@ -8,6 +8,7 @@ excerpt: A seven-step client onboarding automation workflow for agencies and pro
 cover: how-to-automate-client-onboarding-flow.png
 cover_alt: "Seven-step client onboarding automation workflow, each step with an owner and a timing, starting at contract signature"
 draft: false
+date_modified: 2026-12-02
 howto: "The client onboarding automation workflow, step by step"
 howto_section: "The client onboarding automation workflow, step by step"
 tags: [client onboarding, automation, workflow, agencies, professional services, playbook]

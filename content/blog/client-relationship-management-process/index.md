@@ -10,6 +10,7 @@ meta_description: "A seven-step client relationship management process for retai
 cover: client-relationship-management-process-seven-steps.png
 cover_alt: "Diagram of the seven-step client relationship management process, with steps three to six repeating in a loop"
 draft: false
+date_modified: 2026-12-02
 howto: "The client relationship management process in seven steps"
 howto_section: "The client relationship management process in seven steps"
 tags: [client relationship management, crm process, client relationships, account management, renewals, playbook]

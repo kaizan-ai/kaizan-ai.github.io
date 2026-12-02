@@ -12,7 +12,7 @@ cover_alt: "Black and yellow title card for a practical client segmentation mode
 draft: false
 tags: [client-segmentation, how-to-segment-clients, client-segmentation-model, client-segmentation-strategy, client-success-segmentation]
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 ---
 
 Most client services teams treat every account the same way until something forces them not to. A big client threatens to leave, a small one quietly eats a month of the team's time, and suddenly the question is unavoidable: which clients actually deserve which level of attention?

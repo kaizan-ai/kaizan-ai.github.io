@@ -11,7 +11,7 @@ draft: false
 meta_title: "How to Re-Engage Inactive Clients Before You Lose Them"
 meta_description: "Why clients go quiet, a step-by-step way to re-engage them, re-engagement email examples, and how to win back lost clients before it costs revenue."
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 tags: [re-engage-inactive-clients, reengaging-lost-clients, how-to-re-engage-inactive-clients, how-to-email-inactive-clients, client-retention]
 ---
 
