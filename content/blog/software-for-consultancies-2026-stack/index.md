@@ -11,7 +11,7 @@ tags: [consultancy software, client success, psa, tech stack, client retention]
 meta_title: "Software for Consultancies 2026: 12 Tools by Job to Be Done"
 meta_description: "The 2026 consultancy software stack across five jobs: win, plan, deliver, bill, keep. 12 tools compared, with cost at 25, 50 and 100 clients."
 keywords: [software for consultancy, software for consultancy firms, consulting software, professional services management software, PSA software, consultancy tech stack, client success for consultancies]
-date_modified: 2026-11-05
+date_modified: 2026-12-02
 meta_author: James Caples
 ---
 
@@ -84,7 +84,7 @@ A client success platform captures client conversations, scores relationship hea
 
 ## Why Consultancies Outgrow Spreadsheets And Their CRM
 
-I see the same four failures in firms between 200 and 10,000 people. Each one has a data answer.
+I see the same four failures in firms of roughly 150 or more people. Each one has a data answer.
 
 ### The Monthly RAG Spreadsheet
 
@@ -92,19 +92,15 @@ Account teams rate every client red, amber or green once a month. The rating ref
 
 ![Before and after view of a monthly RAG spreadsheet replaced by an evidence-based client portfolio.](software-for-consultancies-spreadsheet-vs-portfolio.png)
 
-> "monthly rag reports... They rely often on people's memory."
->
-> Head of Client Services, Agency Client A
-
 A rating built on memory arrives late and skews optimistic. People do not volunteer bad news about their own accounts.
 
 ### The Relationship Lives In Inboxes And Calls, Not CRM Fields
 
-Our Client Service Benchmark 2026 analysed more than 1 million calls and 10 million emails, anonymised, over 12 months. About 69% of struggling accounts surfaced their own warning signs in conversation at least once. The clients were already telling their teams. The signal never reached a field in the CRM. ([Kaizan, The Client Service Benchmark 2026](https://kaizan.ai/white-paper/))
+In Kaizan's Client Service Benchmark 2026, about 69% of a sample of 26 struggling accounts surfaced their own warning signs in conversation at least once. The clients were already telling their teams. The signal never reached a field in the CRM. (Source: Kaizan, [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (Vol. 01, May 2026), kaizan.ai/white-paper)
 
 ### When A Partner Leaves, The Context Leaves
 
-The same dataset shows how uneven coverage is. The top quartile of account managers makes 66.2% of all client calls, and averages 64 calls a year against 3 for the bottom quartile, a gap of roughly 21 times. When one of the heavy hitters leaves, a large share of the relationship history walks out with them.
+The same dataset shows how uneven coverage is. The top quartile of account managers makes 66.2% of all client calls, and averages 64 calls a year against 3 for the bottom quartile, a gap of roughly 21 times (Source: Kaizan, The Client Service Benchmark 2026 (Vol. 01, May 2026), kaizan.ai/white-paper). When one of the heavy hitters leaves, a large share of the relationship history walks out with them.
 
 > "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship driven conversations."
 >
@@ -114,19 +110,11 @@ The same dataset shows how uneven coverage is. The top quartile of account manag
 
 Revenue in a consultancy concentrates. Leaders know it, and they cannot see it moving.
 
-> "We rely on about 20 global accounts really to drive most of our revenue."
->
-> Executive, Agency Client C
-
-> "600 clients, but there's only 50. Really, who I'm kind of really concerned about."
->
-> Managing Director, Agency Client D
-
 For a CFO, that is concentration risk with no early-warning system. For a CEO, it is the question that arrives from the board: which clients are at risk, and what is your evidence? Another leader we work with framed it as a revenue question:
 
 > "Client health is a very big indicator for hitting those revenue numbers. And that's what I need to know."
 >
-> Executive, Agency Client E
+> Executive, Agency Client C
 
 Industry data adds context. Secondary sources put average annual client retention in professional services near 84%, with business consulting around 85%. Treat those figures with a grain of salt: they are repeated across aggregator sites, and I could not trace one audited primary source ([Agiled's compilation](https://agiled.app/statistics/client-retention-statistics)). The direction is useful even if the decimals are soft. Roughly one client in six leaves each year.
 
@@ -140,7 +128,7 @@ If your people have to type it, it will be wrong or missing. Look for automatic 
 
 ### Scoring: An Evidence-Based Health Score
 
-A score should come from conversation evidence, not opinion. We call our approach CARE. It scores every relationship across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. It acts as a leading indicator, so it shows where a relationship is heading before the retainer renewal conversation. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
+A score should come from conversation evidence, not opinion. We call our approach CARE. It scores every relationship across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. CARE surfaces the signal early, when there's still time to act. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
 
 ### Alerting: Early Warnings With A Next Step
 
@@ -152,11 +140,11 @@ Leadership needs one page: revenue at risk, scope expansion in flight, which acc
 
 ### Integrations
 
-A new tool earns a place by connecting to the ones you run. Check HubSpot, Salesforce, Microsoft Teams, Slack, Zoom, Google Meet, Gmail and Outlook, plus your project tools. Kaizan connects to all of these and to monday, Asana, Jira, ClickUp and Wrike, so it adds a layer without replacing your stack ([integrations](https://kaizan.ai/integrations/)). Connected project and financial data also improves financial management across systems.
+A new tool earns a place by connecting to the ones you run. Check HubSpot, Salesforce, Microsoft Teams, Slack, Zoom, Google Meet, Gmail and Outlook, plus your project tools. Kaizan connects to monday.com, Asana and Notion, plus HubSpot and Salesforce, and offers an API and MCP for everything else, so it adds a layer without replacing your stack ([integrations](https://kaizan.ai/integrations/)). Connected project and financial data also improves financial management across systems.
 
 ### Permissions And Security: Engagement-Level Access
 
-Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any pilot which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, EU and US data residency, and SSO with SCIM. Kaizan provides all of these ([security](https://kaizan.ai/security/)).
+Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any pilot which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, data residency options, and SSO with SCIM. Kaizan has a SOC 2 Type II report (available under NDA) and supports SSO with SCIM on Growth and Enterprise plans. Kaizan does not aggregate client data to train shared or foundation models, and its AI providers, OpenAI and Anthropic, run zero-retention API contracts. Kaizan may produce aggregated, anonymised statistics such as benchmarks, per the privacy FAQ ([security](https://kaizan.ai/security/)).
 
 ### AI Features Worth Paying For, And The Gimmicks
 
@@ -179,7 +167,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 | Accelo | Bill | Client work and billing in one | Per user, confirm with vendor | Not built for risk detection |
 | Harvest | Bill | Time and invoices | Per seat | Light on planning and profitability |
 | Planhat | Keep | Retainer client success | Quote-based | Data model built for subscriptions |
-| Kaizan | Keep | Client health, risk and growth | Per client, unlimited users. Price on quote | Does not run delivery, time or billing |
+| Kaizan | Keep | Client health, risk and growth | Per client, unlimited users. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | Does not run delivery, time or billing |
 
 ### HubSpot
 
@@ -211,7 +199,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Deltek Vantagepoint
 
-**What it is:** project-based ERP and PSA. **Best for:** firms that want accounting, projects and CRM under one roof, especially consulting firms managing multiple service lines. **Pricing:** quote-based. **Limitation:** scope, implementation effort, and for larger teams, whether it supports multi entity reporting as they grow. **Verdict:** a heavyweight for the Bill job. Deltek's own work with SPI reports average billable utilisation fell to 68.9% in 2024, below the 75% optimal mark, which is why COOs invest here ([Deltek](https://www.deltek.com/en-gb/blog/professional-services-benchmarks)).
+**What it is:** project-based ERP and PSA. **Best for:** firms that want accounting, projects and CRM under one roof, especially consulting firms managing multiple service lines. **Pricing:** quote-based. **Limitation:** scope, implementation effort, and for larger teams, whether it supports multi entity reporting as they grow. **Verdict:** a heavyweight for the Bill job. Billable utilisation fell to 66.4% in 2025, down from 68.9% in 2024, below the 75% threshold SPI considers optimal (SPI Professional Services Maturity Benchmark 2026, via [Deltek](https://www.deltek.com/en-gb/blog/professional-services-benchmarks)), which is why COOs invest here.
 
 ### Accelo
 
@@ -227,13 +215,9 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Kaizan
 
-**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for stakeholders who go silent and for falling sentiment, a revenue-at-risk view across the portfolio, AI Helpers that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** per client, unlimited users, price on quote (see the cost section). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is the only one in this list built to answer "which clients are at risk and why."
+**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of roughly 150 or more people that run many high-touch client relationships. **Standout features:** early warnings for stakeholders who go silent and for falling sentiment, a revenue-at-risk view across the portfolio, AI Helpers that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** per client under management, unlimited users. Talk to us for a price built on your own figures (see the cost section). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is the only one in this list built to answer "which clients are at risk and why."
 
 Kaizan's calculator models the effect on your own numbers ([see the product page](https://kaizan.ai/product/)).
-
-> "We have a target of achieving 20% better efficiency across the business. 20% less time spent on administration. Kaizan has significantly helped us achieve that target."
->
-> Derek Grant, VP Operations & General Manager UK / US, Tradedoubler
 
 ## How We Assessed These Tools
 
@@ -255,7 +239,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 
 Costs fall into three models. Per-seat tools charge per user per month, so cost grows with headcount. Quote-based suites price by modules and users, so implementation is part of the bill. Per-client platforms charge by portfolio size.
 
-Kaizan is priced by number of clients, with unlimited users. Price on quote. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data.
+Kaizan is priced per client under management, with unlimited users. Talk to us for a price built on your own figures. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data.
 
 ### Cost At 25, 50 And 100 Clients
 
@@ -267,9 +251,9 @@ This table shows how a per-seat tool scales. It uses made-up inputs, so it illus
 | 50 | $24,000 |
 | 100 | $48,000 |
 
-*Illustrative per-seat inputs are made up. Per-client pricing is on quote.*
+*Illustrative per-seat inputs are made up. Talk to us for a per-client price built on your own figures.*
 
-![Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that per-client pricing is on quote.](software-for-consultancies-cost-25-50-100-clients.png)
+![Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that Kaizan is priced per client under management.](software-for-consultancies-cost-25-50-100-clients.png)
 
 Read the table this way. The two models measure different things. A per-seat tool costs less because it does a narrower job. The right test for a client success platform is what it protects.
 
@@ -277,16 +261,16 @@ Read the table this way. The two models measure different things. A per-seat too
 
 I rebuilt the ROI method from the calculator on our pricing page, using Expected mode. The inputs are assumptions, not client data: 200 employees, 100 client-facing staff, 60 clients, £250,000 average annual revenue per client, and 16% attrition. That attrition rate comes from the 84% retention average above, a soft benchmark. USD figures are converted at 1.3381 USD per GBP, a mid-market rate dated 22 July 2026; update it to today's rate before you budget.
 
-| Line | Method | Annual value (GBP) | Annual value (USD) |
+| Line | Method | Annual value (GBP) | Annual value (USD, at 1.3381 on 22 July 2026) |
 | --- | --- | --- | --- |
 | Portfolio value | 60 clients x £250,000 | £15,000,000 | about $20.1M |
 | Revenue at risk | 16% attrition | £2,400,000 | about $3.2M |
 | Revenue protected | 45% of revenue at risk | £1,080,000 | about $1.4M |
 | Upsell surfaced | 8% pool, 60% counted | £720,000 | about $1.0M |
 | Capacity recovered | 100 people x 9 admin hours, 60% returned, 46 weeks, £30 an hour | £745,200 | about $1.0M |
-| **Modelled benefit** |  | **£2,545,200** | **about $3.4M** |
+| **Modelled benefit (illustrative, not a forecast)** |  | **£2,545,200** | **about $3.4M** |
 
-Platform cost: price on quote. Subtract it to get net.
+Platform cost: not included. Talk to us for a price built on your own figures, then subtract it to get net.
 
 This is a model, not a forecast, and no one has published hard data on outcomes at your firm. Run the [live calculator](https://kaizan.ai/pricing/) with your own numbers.
 
@@ -300,15 +284,11 @@ This is a model, not a forecast, and no one has published hard data on outcomes 
 
 **At 50 people**, add resource planning and a PSA, because utilisation and margin start to leak as the firm takes on more projects. Relationships now span several partners. Spreadsheet RAG reports begin to fail, and a lighter client-health process is worth building.
 
-**At 200 people and above**, this is the point where a consulting business needs connected systems, not separate point tools, and all five jobs, with the fifth no longer optional. Concentration risk is visible in the board pack, and no single person knows every account. This is where the Keep layer earns its place, and where Kaizan fits best, from 200 to 10,000 employees.
+**At 200 people and above**, this is the point where a consulting business needs connected systems, not separate point tools, and all five jobs, with the fifth no longer optional. Concentration risk is visible in the board pack, and no single person knows every account. This is where the Keep layer earns its place, and where Kaizan fits best, at roughly 150 or more people.
 
 ## What Changed When Firms Added A Client Success Layer
 
-Three firms describe the shift in their own words.
-
-> "We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave."
->
-> Brandon Smith, Managing Director, NP Digital ([read the story](https://kaizan.ai/blog/client-health/np-digital-ai-client-retention/))
+Two firms describe the shift in their own words.
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
@@ -316,7 +296,7 @@ Three firms describe the shift in their own words.
 
 > "It is the one tool that whenever we have efficiency discussions or cost cutting discussions or budget discussions, it is never even on the table to discuss Kaizan."
 >
-> COO, Agency Client F
+> COO, Agency Client A
 
 One boundary example matters for consultancies. A global consultancy we work with keeps engagement calls restricted to named project teams. It started with client-relationship and CRM intelligence, set permissions first, and treats engagement-level pilots as a separate decision. That sequencing is the one I would copy.
 
@@ -328,11 +308,11 @@ Software for consultancy firms covers five core jobs as its key features: winnin
 
 ### How Much Does Software For A Consultancy Cost?
 
-Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan is priced by number of clients, with unlimited users. Price on quote.
+Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan is priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
 
 ### Is There Free Software For Consultancies?
 
-Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day pilot on your own client data, with no card and no commitment.
+Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day pilot on your own client data.
 
 ### Do We Need It If We Already Have A CRM Or A PSA?
 
@@ -340,14 +320,14 @@ Yes, if you cannot say which clients are at risk and why. A CRM records contacts
 
 ### How Long Does It Take To Roll Out?
 
-It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. Kaizan goes live the same day through OAuth, and its free 14-day pilot delivers client health scores and findings by day 14.
+It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day pilot delivers client health scores and findings by day 14.
 
 ### What Is The Return On This?
 
-Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method returns about $3.4 million in annual benefit before platform cost, which is priced on quote. Treat it as a model, not a forecast. Run the live calculator with your own numbers.
+Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method returns about $3.4 million in annual benefit before platform cost (modelled, illustrative, not a forecast; converted at 1.3381 USD per GBP, the mid-market rate on 22 July 2026). Treat it as a model, not a forecast. Run the live calculator with your own numbers.
 
 ### Will The Team Actually Use It?
 
 Uptake follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and pilot on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work.
 
-**Run the numbers, and** [**book a demo**](https://kaizan.ai/demo/) **when you want to see your own clients scored.**
+**Run the numbers, and** [**book a demo**](https://kaizan.ai/pricing/) **when you want to see your own clients scored.**

@@ -5,7 +5,7 @@
 - **Capacity recovered:** $1.0M (admin hours returned)
 - **Modeled benefit:** $3.4M (gross, before platform cost)
 
-**Platform cost:** Price on quote. Subtract it to get net.
+**Platform cost:** not included. Talk to us for a price built on your own figures.
 
 **Inputs**
 - 60 clients at £250,000 each
@@ -14,4 +14,4 @@
 - 8% upsell pool, 60% counted
 - 100 people × 9 admin hours, 60% returned, 46 weeks, £30 an hour
 
-Exact values in GBP: revenue protected £1,080,000 · upsell surfaced £720,000 · capacity recovered £745,200 · modeled benefit £2,545,200. USD rounded to $0.1M at 1.3381.
+Exact values in GBP: revenue protected £1,080,000 · upsell surfaced £720,000 · capacity recovered £745,200 · modeled benefit £2,545,200. USD rounded to $0.1M at 1.3381 USD per GBP, the mid-market rate on 22 July 2026.

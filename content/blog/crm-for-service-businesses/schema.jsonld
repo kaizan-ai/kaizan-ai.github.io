@@ -50,7 +50,7 @@
           "name": "Can we add client health scoring to Salesforce or HubSpot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Kaizan connects to both by OAuth with two-way sync, captures every call, email, and chat tied to a client automatically, scores the relationship against four plain-language health dimensions, and writes the score back into the CRM record your team already uses, directly to the Account object in Salesforce, or as a synced property in HubSpot, alongside other client records.",
+            "text": "Yes. Kaizan connects to both by OAuth with two-way sync, captures every call, email, and chat tied to a client automatically, scores the relationship against four plain-language health dimensions, and meetings and client activity sync to the Salesforce and HubSpot activity timeline.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -151,8 +151,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },

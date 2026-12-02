@@ -142,8 +142,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },

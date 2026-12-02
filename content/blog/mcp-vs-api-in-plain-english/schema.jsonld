@@ -25,6 +25,28 @@
       }
     },
     {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/mcp-vs-api-in-plain-english/cover.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-09-03",
+      "articleSection": "Client software"
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "@@PAGE@@#breadcrumb",
       "itemListElement": [
@@ -58,8 +80,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },

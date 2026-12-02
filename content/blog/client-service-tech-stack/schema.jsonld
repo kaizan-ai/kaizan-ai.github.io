@@ -326,7 +326,7 @@
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
       "applicationCategory": "Score and health",
-      "description": "Best for: Agencies, consultancies and professional services firms running many client relationships across dispersed teams. Client intelligence platform; priced by number of clients.",
+      "description": "Best for: Agencies, consultancies and professional services firms running many client relationships across dispersed teams. Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
       "url": "@@ROOT@@/product/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -462,7 +462,7 @@
           "name": "How much do client success tools cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced by number of clients with unlimited users, so the cost follows your client count rather than your headcount. Price on quote.",
+            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -622,8 +622,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },

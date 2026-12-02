@@ -2,20 +2,21 @@
 title: The client relationship has always been the asset. Today it has become an operating system.
 meta_title: The Client Relationship Is Now an Operating System
 date: 2026-06-22
-author: Lia
+date_modified: 2026-12-02
+author: James Caples
 category: POV
 topic: client-software
-meta_description: "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, 24 signals."
+meta_description: "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals."
 cover_alt: "Introducing CARE: the new standard for you and your AI Helpers to grow client relationships"
-excerpt: Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user today.
+excerpt: Introducing CARE, the standard for client relationship intelligence, live in Kaizan today.
 cover: img-1.png
 draft: false
 tags: [client-success, ai-agent, software-development, ai, account-management]
 ---
 
-*Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user today.*
+*Introducing CARE, the standard for client relationship intelligence, live in Kaizan today.*
 
-**What is CARE?** [CARE, the predictive model for client relationships](https://kaizan.ai/product/#health-model), is Kaizan's way of scoring how a client relationship is really tracking. It reads the calls, emails and interactions your team already has and resolves them into one score on a calibrated scale where 7 is average, built from four lenses (Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities) and twenty-four signals.
+**What is CARE?** [CARE, the predictive model for client relationships](https://kaizan.ai/product/#health-model), is Kaizan's way of scoring how a client relationship is really tracking. It reads the calls, emails and interactions your team already has and resolves them into one score on a calibrated scale, built from four lenses (Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities) and more than twenty signals.
 
 Every professional services company runs on a number it never sees.
 
@@ -23,9 +24,9 @@ Not revenue. Not utilisation. The health of the relationship behind the revenue.
 
 Everyone knows it’s the asset. Nobody could measure it. So we managed it the way they always have; a partner’s gut, a biannual NPS survey, a Friday “how are we feeling about this account” conversation, a RAG status someone typed into a slide an hour before the QBR. Lagging, subjective, and almost always too late.
 
-Today that changes. **CARE goes into production for every Kaizan user.**<!-- VERIFY: CARE in production for every Kaizan user --> One score, the four dimensions of client relationships, twenty-four sub signals, built from the calls, emails and interactions your team already has. Not whether a client is happy today. How the relationship is actually tracking.
+Today that changes. **CARE scores every client with AI switched on.** One score, the four dimensions of client relationships, more than twenty sub signals, built from the calls, emails and interactions your team already has. Not whether a client is happy today. How the relationship is actually tracking.
 
-This is the most advanced way to measure client relationship intelligence that exists, and we’re giving it to the whole market at once. Here’s why we built it, what it is, and what it unlocks.
+Here’s why we built it, what it is, and what it unlocks.
 
 ## Why now: the future of account management is people plus AI agents
 
@@ -45,9 +46,9 @@ CARE is that definition, made explicit and made shared. It gives humans and agen
 
 Software replacing relationship managers was never the future. **People plus agents, working from a shared definition of great, 24/7.** That’s the future, and CARE is the operating layer that makes it real.
 
-## What CARE is: one score, four dimensions, twenty-four signals
+## What CARE is: one score, four dimensions, more than twenty signals
 
-CARE is a proprietary relationship intelligence score built from analysing millions of interactions on thousands of clients. It runs continuously on the communication your team already has, and it resolves to a single number on a calibrated scale where **7 is average**, so “on track” and “at risk” mean the same thing across every account, every team, every office.
+CARE is a proprietary relationship intelligence score. It runs continuously on the communication your team already has, and it resolves to a single number on a calibrated scale, so “on track” and “at risk” mean the same thing across every account, every team, every office.
 
 That headline number decomposes into four lenses. Together they spell CARE. The table summarises each lens and the signals this post names for it; the sections below explain them.
 
@@ -58,7 +59,7 @@ That headline number decomposes into four lenses. Together they spell CARE. The 
 | **R: Relationship Strength** | Whether trust is building or eroding | Risk trajectory, active listening, advocacy signals, sentiment trend, conversational depth |
 | **E: Expansion Opportunities** | Where a client is ready to grow the account | Market signals, upsell coverage, objection handling, proactive insight delivery, readiness gate |
 
-Across the four lenses, CARE scores 24 signals in total.
+Across the four lenses, CARE scores more than 20 signals in total.
 
 ## C: Client Satisfaction
 
@@ -78,21 +79,19 @@ Where a client is ready to grow the account and support broader business growth;
 
 Four lenses, one view of relationship health. An operating system for real time client relationship health and the intelligence of what do to so your company grows. Pursuing the right expansion at the right time also supports profitability.
 
-## The methodology: how the score is actually built with Kaizan AI
+## The methodology: how the score is actually built
 
 We’re going to be open about how CARE works, because a relationship score you can’t interrogate is a relationship score nobody should trust. If your best account director disagrees with a number, they should be able to open it up and see exactly why it landed where it did, and tell us when we’re wrong.
 
 **1. It reads the data you already have.** Every sub-signal is defined by its inputs across your company communication; meetings, email threads, Slack and Teams messages, calendar data, CRM updates, Project Management board movement, deliverables and commitments made, and external signals like client company news and competitor activity. No surveys to chase, no forms to fill, and less manual admin to save time. CARE scores the work and conversations as they happen.
 
-**2. Each of the 24 signals is scored independently against a clear definition.** Response time is a rolling average benchmarked to account tier. Decision-maker recency is a last-touch clock with amber and red thresholds. Active listening checks whether a concern raised on Tuesday is acknowledged in Thursday’s follow-up. Advocacy looks for the client pulling you in, new contacts appearing in threads, client-initiated invites, “I’ve shared this with my team.” Each signal has a precise, inspectable definition with signal analysis you can review. None of it is a black box.
+**2. Each signal is scored against a clear definition.** Response time is a rolling average benchmarked to account tier. Decision-maker recency tracks time since the last touch. Active listening checks whether a concern raised on Tuesday is acknowledged in Thursday’s follow-up. Advocacy looks for the client pulling you in, new contacts appearing in threads, client-initiated invites, “I’ve shared this with my team.” Each signal has a precise, inspectable definition with signal analysis you can review. None of it is a black box.
 
 **3. It’s calibrated to be honest, not flattering.** This is where most sentiment tools fail, and where we’ve spent the most effort. CARE is built so that **constructive-but-critical content registers as negative**, so **no score rises without concrete positive evidence**, and so **smoothing is bypassed for high-severity events**, because one serious moment shouldn’t be averaged away by a quiet fortnight. We also detect *topic decay*. When a theme the client used to care about goes silent, that’s a signal, not an absence of one.
 
-**4. It weights what matters and tells you what’s moving.** A flat average across 24 signals would be useless; it would bury the one thing that matters this week under twenty-three that don’t. So CARE surfaces *trajectory* alongside level trends, flags the single sub-signal **most to improve**, and highlights what’s **improving fastest**. The score answers “how are we doing”; the structure answers “what do I do Monday morning.”
+**4. It’s a living platform capability.** Your CARE scores and benchmarks are updated in real time to deliver real time insights as your company evolves. The more context you provide your AI and surrounding technology the better the scores become. As you tag stakeholders, provide their SLAs, and load objectives, your scores sharpen. CARE gets more accurate the more your team uses it.
 
-**5. It’s a living platform capability.** Your CARE scores and benchmarks are updated in real time to deliver real time insights as your company evolves. The more context you provide your AI and surrounding technology the better the scores become. As you tag stakeholders, provide their SLAs, and load objectives, your scores sharpen. CARE gets more accurate the more your team uses it.
-
-We’re not claiming CARE is finished. We’re claiming it’s the most rigorous, most inspectable, most honestly-calibrated relationship score available, and that it improves every week.
+We’re not claiming CARE is finished. We’re claiming it improves every week.
 
 ## What CARE enables for client health scoring
 
@@ -114,24 +113,24 @@ CARE changes what flows through those pipes. If the difference between an API an
 
 Before, an API call returned data; transcripts, contacts, activity, raw signal. Useful, but it left the hardest part to you, *turning interaction data into a judgment about relationship health and feeding that into downstream processes.* Now the same endpoints return **client intelligence.** Your agents don’t query raw comms and try to reason about whether an account is at risk; they query CARE and get a calibrated, inspectable, continuously-updated answer, decomposed into the exact sub-signal driving it.
 
-We’ve done the hard part, extracting honest, weighted, trajectory-aware insight from your unified data, so that everything you build downstream starts from a relationship score instead of a pile of text. Every agent you connect through MCP, every workflow you wire to the API, inherits the full CARE model the moment it goes live today. The framework *is* the moat, and now it’s yours to build custom integrations on.
+We’ve done the hard part, extracting insight from your unified data, so that everything you build downstream starts from a relationship score instead of a pile of text. Every agent you connect through MCP, every workflow you wire to the API, inherits the full CARE model the moment it goes live today. The framework *is* the moat, and now it’s yours to build custom integrations on.
 
 ## Your clients CARE about the relationship. Now you have the data to prove you do too.
 
 The teams that win the next decade won’t be the ones with the most accounts or the cheapest rates. They’ll be the ones led by leaders who turn institutional knowledge and client relationships, the asset everyone always knew mattered and nobody could measure, into something their people and agents can see, use, benchmark, and work from around the clock as part of a wider transformation in how client teams operate.
 
-CARE is live in the app today, for every Kaizan user.<!-- VERIFY: CARE in production for every Kaizan user --> Open your Kaizan and see how it helps your team move forward.
+CARE is live in the app today and scores every client with AI switched on. Open your Kaizan and see how it helps your team move forward.
 
 ## Frequently asked questions
 
 **What is CARE?**
-CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale where 7 is average. The score is built from four lenses, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering twenty-four signals.
+CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale. The score is built from four lenses, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering more than twenty signals.
 
 **What are the four lenses of CARE?**
 The four lenses spell CARE. Client Satisfaction reads how the client feels about the work. Activity with Stakeholders checks you are reaching the people who sign off the budget. Relationship Strength tracks whether trust is building or eroding. Expansion Opportunities shows where a client is ready to grow, gated behind the other three.
 
 **How is the CARE score built?**
-Each of the 24 signals is scored independently against a clear, inspectable definition, using the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and project management movement. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.
+CARE reads the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and project management movement. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.
 
 **What does CARE enable for client teams?**
 CARE drives four things: humans and AI Helpers working on accounts around the clock, coaching grounded in real interactions, like-for-like benchmarking of quality across every client, and portfolio reporting that assembles itself for leadership. Together they aim to mean fewer surprise client losses and stronger retention and expansion outcomes.

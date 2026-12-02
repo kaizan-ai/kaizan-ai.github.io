@@ -25,6 +25,28 @@
       }
     },
     {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Kaizan CEO Glen Calvert on why client data stays yours: no training of models on your data, customisable and portable, with security and DPA details linked.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/your-data-is-yours/cover.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-07-14",
+      "articleSection": "Client software"
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "@@PAGE@@#breadcrumb",
       "itemListElement": [
@@ -58,8 +80,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -99,7 +120,7 @@
           "name": "Does Kaizan use client data to train AI models?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Kaizan does not train models on your data. What is built inside your walls, your conversations, CARE scores and corrections, stays there. The architecture learns from anonymous data sets, patterns rather than identities, so the client memory works on day one. Your corrections make your Kaizan smarter, not someone else's product.",
+            "text": "No. Kaizan does not aggregate client data to train shared or foundation models. Its AI providers, OpenAI and Anthropic, run zero-retention API contracts. Kaizan may produce aggregated, anonymised statistics, such as benchmarks, as set out in our privacy FAQ. What is built inside your walls, your conversations, CARE scores and corrections, stays there. Your corrections make your Kaizan smarter, not someone else's product.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -117,7 +138,7 @@
           "name": "What happens to my client intelligence if I leave Kaizan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It leaves with you. Enterprise trust, as we see it, means customisation and portability, so your Kaizan works the way your firm works and there is no lock-in through your own knowledge. If you ever walk, your intelligence walks with you, and you can delete it whenever you want.",
+            "text": "Enterprise trust, as we see it, means customisation and portability, so your Kaizan works the way your firm works. If you ever walk, you can download your transcripts as a ZIP. Erasure is self-serve in the product and completes within 30 days, and retention is configurable.",
             "inLanguage": "@@LANG@@"
           }
         },

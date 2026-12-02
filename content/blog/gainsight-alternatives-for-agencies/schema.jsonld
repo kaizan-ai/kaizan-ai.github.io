@@ -32,6 +32,28 @@
       }
     },
     {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Gainsight is built for product usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/gainsight-alternatives-for-agencies/gainsight-alternatives-side-by-side.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-11-10",
+      "articleSection": "Client software"
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "@@PAGE@@#breadcrumb",
       "itemListElement": [
@@ -65,8 +87,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -193,7 +214,7 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "description": "Client intelligence platform; priced by number of clients."
+      "description": "Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures."
     },
     {
       "@type": "HowTo",

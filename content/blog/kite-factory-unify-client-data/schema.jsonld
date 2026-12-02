@@ -5,7 +5,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "How The Kite Factory Uses AI to Unify Client Data and Improve Operational Visibility",
-      "description": "Gabriella Krite of The Kite Factory on using Kaizan AI to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -26,6 +26,28 @@
       "video": {
         "@id": "@@PAGE@@#video"
       }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-05-18",
+      "articleSection": "Client software"
     },
     {
       "@type": "BreadcrumbList",
@@ -61,8 +83,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -92,10 +113,9 @@
       "@type": "VideoObject",
       "@id": "@@PAGE@@#video",
       "name": "Gabriella Krite on unifying client data at The Kite Factory",
-      "description": "Gabriella Krite, Managing Partner of Operations at The Kite Factory, explains how client data became fragmented across teams, tools and individuals as the agency grew, and how Kaizan AI gave her team one view of every client.",
+      "description": "Gabriella Krite, Managing Partner of Operations at The Kite Factory, explains how client data became fragmented across teams, tools and individuals as the agency grew, and how Kaizan gave her team one view of every client.",
       "thumbnailUrl": "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png",
       "uploadDate": "2026-05-18",
-      "contentUrl": "https://youtu.be/z0F95dq25o4",
       "embedUrl": "https://www.youtube.com/embed/z0F95dq25o4",
       "isPartOf": {
         "@id": "@@PAGE@@#webpage"

@@ -1062,11 +1062,10 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
-# Blog author, in metadata and JSON-LD only (no visible byline). jobTitle is his actual title.
+# Blog author, in metadata and JSON-LD only. No jobTitle (the old "Client Success Manager" was wrong).
 # No `url`: the old https://kaizan.ai/#james-caples pointed at an id that exists nowhere. Add one back
 # when an author page exists (decision pending, see PR).
-LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples',
-             'jobTitle': 'Client Success Manager'}
+LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples'}
 
 
 def _plain_text(html_fragment: str) -> str:
@@ -7867,7 +7866,6 @@ US_SPELLING = {
     'centralise': 'centralize', 'centralised': 'centralized',
     'capitalise': 'capitalize', 'capitalised': 'capitalized',
     'colour': 'color', 'colours': 'colors', 'coloured': 'colored',
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'behaviour': 'behavior', 'behaviours': 'behaviors', 'behavioural': 'behavioral',
     'favour': 'favor', 'favourite': 'favorite', 'favourable': 'favorable', 'favoured': 'favored',
     'labour': 'labor', 'honour': 'honor', 'honoured': 'honored',

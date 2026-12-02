@@ -11,7 +11,7 @@ tags: [client service, tech stack, client success tools, client success software
 meta_title: "Client Service Tech Stack: 25 Client Success Tools by Job"
 meta_description: "The client service tech stack in four jobs (capture, record, score, act): 25 client success tools compared, with what to use at 10, 50 and 200 clients."
 keywords: [client service tech stack, client success tools, client success management tools, account management software for agencies, client success CRM, client success automation, client health score]
-date_modified: 2026-11-05
+date_modified: 2026-12-02
 meta_author: James Caples
 ---
 
@@ -78,7 +78,7 @@ A spreadsheet is free, familiar, and fine for a handful of clients. It breaks fo
 
 **Nobody can answer "is this account at risk?" with evidence.** Not a feeling. Not a hunch from the last QBR. Evidence: who went quiet, what they said, when it changed.
 
-This isn't a hypothetical. In Kaizan's 2026 benchmark of 1 million-plus calls and 10 million-plus emails across real client service teams, the accounts that later lost weren't silent. Close to 69% of struggling accounts raised a warning sign in conversation at least once, and in about 38% of cases the same risk theme recurred across more than one period. The signal was almost always there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: top-performing accounts actually surface *more* risk mentions than bottom-performing ones, 2.21 times as many. A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix.
+This isn't a hypothetical. In Kaizan's Client Service Benchmark 2026, the accounts that later lost weren't silent. In a sample of 26 struggling accounts, 38% surfaced the same risk theme repeatedly, across more than one period. The signal was almost always there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: the top-performing client cohort surfaced 2.2x more risk phrases per account per year than the bottom cohort (15.3 vs 6.9). A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix. Source: Kaizan, The Client Service Benchmark 2026 (Vol. 01, May 2026), kaizan.ai/white-paper.
 
 ## The Features That Actually Matter
 
@@ -124,7 +124,7 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 | **Vitally** | Mid-market software teams | Starts around $600/month for small teams, scales up | Software-first design; conversation capture for agencies is not the core use case |
 | **ClientSuccess** | Straightforward CS management for smaller teams | Quote-based; pricing may vary by seats and by **client account** | Lighter feature set than Gainsight-tier platforms |
 | **Custify** | SMB to mid-market CS teams | Quote-based | Smaller ecosystem of integrations than the category leaders |
-| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Kaizan is priced by number of clients. Price on quote. [Full pricing](https://kaizan.ai/pricing/) | Priced per client, not per seat, which suits firms where many people touch one account but is a different model to budget for than a per-seat tool |
+| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. [Full pricing](https://kaizan.ai/pricing/) | Priced per client, not per seat, which suits firms where many people touch one account but is a different model to budget for than a per-seat tool |
 
 ### Act And Automate: Turning A Score Into A Task
 
@@ -161,7 +161,7 @@ Pricing and feature claims above were checked against each vendor's own publishe
 1. **Call and email capture.** This should be fully automatic from day one. If a human has to remember to log something, it won't happen consistently enough to build a health score on top of it.
 2. **Internal summaries and recaps.** Low risk, because nothing client-facing goes out unreviewed. This is where most teams should start.
 3. **Risk and opportunity flagging.** Surfacing a quiet stakeholder or a mentioned budget concern to a human, who decides what to do next. This is also where teams can identify scope expansion opportunities before they are missed. Still no client-facing output yet.
-4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed. Kaizan's own quality bar for this, confirmed internally, requires at least 80% of drafted outputs to be accepted without edits before a capability ships to every account.
+4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed.
 5. **QBR and account brief prep.** Compiling the deck or the brief from real conversation history, reviewed before the meeting, not generated live in it.
 
 What should stay human, at every stage: the decision to escalate a relationship, the judgement call in a difficult conversation, and anything going to a client that hasn't been read by a person first. Automation should clear the admin around those moments and help teams anticipate client needs sooner, not replace the moments themselves.
@@ -197,11 +197,11 @@ Pricing in this category runs across three models (the [best client success soft
 | Free to low-cost capture tools | $0 to $20 per seat/month | Fireflies, Otter, Fathom free tiers |
 | Mid-market CS platforms | Quote-based, often $600 to a few thousand dollars a month for smaller teams | Vitally, Custify, ClientSuccess |
 | Enterprise CS platforms | Quote-based, typically five figures a year and up | Gainsight, Totango |
-| Per-client platforms for services firms | Priced by number of clients, unlimited users. Price on quote. | Kaizan |
+| Per-client platforms for services firms | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | Kaizan |
 
 ![Monthly cost of a per-seat tool rising with headcount beside a flat per-client price.](client-service-tech-stack-per-seat-vs-per-client.png)
 
-Kaizan is priced by number of clients, with no additional cost as the team using it grows. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
+Kaizan is priced per client under management, with unlimited users, so the cost does not rise as the team using it grows. Talk to us for a price built on your own figures. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
 
 ## Which Software Fits Which Size Of Firm
 
@@ -244,7 +244,7 @@ A fair counter-example, if you're building the case for change internally: this 
 
 **Do we need a client success CRM, a spreadsheet or a platform?** At around 10 clients, a CRM and careful habits are usually enough. At around 50, most firms need a dedicated client success CRM or health-scoring layer because the spreadsheet can't keep pace. At around 200, a full platform with automatic capture and a portfolio view becomes close to essential, because no individual can track that many relationships manually, and it can support metrics like net revenue retention and gross revenue retention.
 
-**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced by number of clients with unlimited users, so the cost follows your client count rather than your headcount. Price on quote.
+**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.
 
 **Are there free client success tools?** Yes, for the capture lane specifically: Fireflies, Otter and Fathom all offer free tiers for call recording and transcription, and Looker Studio is free for building your own dashboards. None of these free tiers includes a health score, risk alerting or automated action on what they capture; that layer is where the paid tiers and dedicated platforms earn their cost.
 
@@ -254,4 +254,4 @@ A fair counter-example, if you're building the case for change internally: this 
 
 **Will this replace our RAG spreadsheet?** It should, for the accounts it covers, but trust has to be earned first. Run the platform in parallel with the spreadsheet for the first two to three weeks, confirm the health scores match what the team already knows is true, then retire the spreadsheet account by account rather than all at once.
 
-See how Kaizan fits into the score-and-health lane of your own stack. [Book a demo](https://kaizan.ai/demo/).
+See how Kaizan fits into the score-and-health lane of your own stack. [Book a demo](https://kaizan.ai/pricing/).

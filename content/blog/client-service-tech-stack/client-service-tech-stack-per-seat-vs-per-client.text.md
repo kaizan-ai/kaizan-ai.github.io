@@ -8,7 +8,7 @@ Illustrative. Monthly cost by people who need access (0 to 100):
 | 30 | $600 | $1,200 |
 | 60 | $1,200 | $2,400 |
 
-- **Per client, price on quote:** per-client pricing is set by your number of clients, not your headcount. Price on quote. Position illustrative. The level depends on your client count.
+- **Per client:** Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. Position illustrative. The level depends on your client count.
 
 **Read it this way:** Per-seat cost grows with headcount. Per-client cost follows your client count.
 
