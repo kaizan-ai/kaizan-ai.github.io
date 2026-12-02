@@ -30,9 +30,9 @@ But it also creates a challenge for AI leaders:
 
 **How do you standardise data and decision-making across a global organisation while maintaining a holistic view without losing local nuance?**
 
-In this case study, Corin Ward explains how implementing Kaizan AI has enabled Tradedoubler to unify client conversation data, quantify insights at scale, and turn them into actionable insights that support data driven decision making and AI-driven decisions.
+In this case study, Corin Ward explains how implementing Kaizan AI has enabled Tradedoubler to unify client conversation data, quantify insights at scale, and turn them into insight that supports business and product decisions.
 
-## **Key Results: Actionable Insights**
+## **Key results**
 
 Using Kaizan, Tradedoubler is now able to:
 
@@ -82,7 +82,7 @@ This allows AI and product leaders to:
 
 - validate insights with real data
 
-- track key metrics to support data driven decisions
+- track key metrics to support decisions
 
 - prioritise based on scale, not opinion
 
@@ -92,7 +92,7 @@ What was previously anecdotal becomes measurable and actionable.
 
 Structured data points also create deeper insights.
 
-## **From Admin Burden to Strategic Data Driven Decision Making Layer**
+## **From admin burden to a strategic data layer**
 
 Before implementing Kaizan, transcripts and recordings already existed, but were time-consuming to use.
 
@@ -110,7 +110,7 @@ Data accuracy is what makes that layer useful.
 
 ## **Turning Conversations into Product Development Signals**
 
-One of the most powerful outcomes has been the ability to use conversation data to directly inform product development and shape data driven strategies.
+One of the clearest outcomes has been the ability to use conversation data to directly inform product development and shape strategy.
 
 With access to a growing dataset of client interactions, Tradedoubler can now:
 
@@ -122,7 +122,7 @@ With access to a growing dataset of client interactions, Tradedoubler can now:
 
 This removes guesswork and enables faster, more confident decision-making.
 
-## **Scaling Actionable Insights Across Time and Teams**
+## **Scaling insight across time and teams**
 
 As adoption has grown, so has the dataset.
 
@@ -158,7 +158,7 @@ This opens up new possibilities for:
 
 - more advanced internal AI workflows
 
-For AI leaders, this represents a shift from isolated tools to **connected, data-driven systems.**
+For AI leaders, this represents a shift from isolated tools to **connected systems built on client data.**
 
 ## **The Impact**
 
@@ -168,9 +168,9 @@ Instead of relying on fragmented, anecdotal insight, the organisation now has ac
 
 This enables them to:
 
-- standardise insight across global teams and support a data driven culture
+- standardise insight across global teams and support a shared view of client data
 
-- quantify client feedback at scale with a data driven approach
+- quantify client feedback at scale
 
 - make more informed product and business decisions
 
@@ -180,6 +180,6 @@ This enables them to:
 
 For AI leaders, the ability to turn unstructured communication into structured intelligence is becoming a key competitive advantage.
 
-That creates stronger strategies built from actionable insights. Kaizan is designed for client service and account management teams and integrates with existing tools like CRMs and meeting platforms.
+That creates stronger strategies built from client evidence. Kaizan is designed for client service and account management teams and integrates with existing tools like CRMs and meeting platforms.
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
