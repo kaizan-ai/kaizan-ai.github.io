@@ -4,7 +4,7 @@
   "d": "2026-11-25"
  },
  "/blog/": {
-  "h": "b527899a544f",
+  "h": "027f2bfb6f22",
   "d": "2026-12-02"
  },
  "/blog/agency-profitability/": {
@@ -20,7 +20,19 @@
   "d": "2026-11-25"
  },
  "/blog/client-software/": {
-  "h": "8833c30da935",
+  "h": "adea4a7546dd",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/kite-factory-unify-client-data/": {
+  "h": "b82578b80321",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/mcp-vs-api-in-plain-english/": {
+  "h": "8dbd0899fcce",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/your-data-is-yours/": {
+  "h": "f167864e1cc1",
   "d": "2026-12-02"
  },
  "/blog/playbooks-and-templates/": {
@@ -120,7 +132,7 @@
   "d": "2026-11-25"
  },
  "/us/blog/": {
-  "h": "849f6ff5cf2d",
+  "h": "875e176900bb",
   "d": "2026-12-02"
  },
  "/us/blog/agency-profitability/": {
@@ -136,7 +148,19 @@
   "d": "2026-11-25"
  },
  "/us/blog/client-software/": {
-  "h": "9b23c604f7e7",
+  "h": "fb7d65051535",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/kite-factory-unify-client-data/": {
+  "h": "1b118f79d882",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/mcp-vs-api-in-plain-english/": {
+  "h": "413fe190bce8",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/your-data-is-yours/": {
+  "h": "a5c03a57630d",
   "d": "2026-12-02"
  },
  "/us/blog/playbooks-and-templates/": {
