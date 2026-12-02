@@ -683,6 +683,7 @@ def load_posts(include_drafts: bool = False) -> list:
             meta_author=str(meta.get('meta_author', '')),
             howto=str(meta.get('howto', '')),
             howto_section=str(meta.get('howto_section', '')),
+            cover_alt=str(meta.get('cover_alt', '')),
             schema_nodes=_load_schema_nodes(md_path.parent),
             author=meta.get('author', 'Kaizan'),
             category=category,
