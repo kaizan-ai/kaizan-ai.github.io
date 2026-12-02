@@ -1,5 +1,8 @@
 ---
-title: "Client Attrition Prediction Software: How Attrition Prediction Works on Conversation Data"
+title: "Client Attrition Prediction Software: How It Works on Conversation Data"
+meta_title: "Client Attrition Prediction Software: How It Works"
+meta_description: "Client attrition prediction software reads calls, emails and chat to flag at-risk retainers early. See how it works, how to measure it and how to start."
+cover_alt: "Four-stage diagram of client attrition prediction: signal capture, feature extraction, the model, and alerting with a next action."
 date: 2026-11-10
 author: James Caples
 category: POV
@@ -18,10 +21,14 @@ Client attrition prediction software scores the likelihood that a client relatio
 
 - Client attrition prediction software for conversation-heavy businesses reads sentiment, risk mentions, response times, and stakeholder coverage, instead of product usage logs.
 - It is not the same thing as health scoring, though the two are related. Client attrition prediction answers "will this account leave." Health scoring answers "what is happening, and why."
-- Professional services firms retain 84% of clients on average, so roughly one client in six is at risk of leaving every year.
+- Industry benchmarks put average client retention in professional services at about 84%, which implies roughly one client in six leaves each year.
 - An attrition model is only as good as the labels it trains on: retained, grown, and lost accounts, not just the accounts that left.
 
+<!-- VERIFY: the 84% figure is credited to "Bain & Company and other industry sources" with no link. Link the primary source or check it against the claims register. -->
+
 ## What is client attrition prediction software?
+
+Client attrition prediction software gives each client relationship a risk score, based on the patterns that came before past departures and retainer renewals. For agencies and consultancies it reads calls, emails and chat, because there are no product logins to measure. A useful tool also routes the score to an owner with a next step.
 
 Client attrition prediction software is a system that assigns a risk score to each client relationship, based on patterns that preceded past departures and past retainer renewals. It is a specific application of predictive analytics, applied to the question agencies and consultancies actually lose sleep over: which client leaves next, and is there still time to act.
 
@@ -49,12 +56,16 @@ A plain CRM is not on this list. A CRM stores what happened on a call if someone
 
 The average professional services firm retains 84% of its clients year over year, according to retention benchmarks compiled from Bain & Company and other industry sources. That means roughly one client in six is at risk of leaving every year, in a typical firm, whether or not anyone is watching for it.
 
+<!-- VERIFY: 84% is unsourced on the page (see key takeaways). -->
+
 Two findings from Kaizan's analysis of over 1 million calls and 10 million emails across client accounts change how that risk should be read.
 
 - **Accounts that go on to grow show more risk conversation, not less.** Top-performing accounts surface 2.21 times more risk phrases per year than bottom-performing ones, 15.3 versus 6.9. The healthiest relationships are not the quiet ones. A quiet risk register on an active account is a warning sign, not a green light.
 - **Struggling accounts almost always say something first.** About 69% of accounts that went on to struggle raised a warning sign in conversation at least once, and 38% raised the same concern repeatedly across multiple periods, which tracks with [what one agency found once it could see the warning](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
 
 Firms that act on these signals early see it in the number that matters. Kaizan clients report an average 26%+ revenue increase per client, and protect an average 45% of revenue otherwise at risk, by acting on signals while there is still time rather than after the retainer renewal is already lost.
+
+<!-- VERIFY: neither 26%+ nor 45% is in Project Proof, and the pricing calculator models 21%+. Blocked until Project Proof confirms. Also check 2.21 times above: 15.3 / 6.9 is 2.22, so it may be rounded from unrounded data. -->
 
 ## The components of an attrition prediction pipeline
 
@@ -73,7 +84,8 @@ Raw conversation does not predict anything on its own. It has to be turned into 
 - **Sentiment trend** over 30, 60, and 90 days, not a single sentiment snapshot. A client who was warm and has gone neutral is a stronger signal than one who has always been blunt.
 - **Risk mention frequency and trajectory.** A risk raised once is not alarming. The same concern raised across four consecutive weeks is.
 - **Response time and communication recency.** Days since the last meaningful contact, excluding automated emails. Three weeks of silence on an active account is a signal worth reading.
-- **Decision-maker recency and stakeholder coverage.** When did the budget holder last engage, and is the relationship running through one person or several. Single-threaded accounts, where one contact on each side carries the whole relationship, are one of the strongest predictors of loss.
+- **Decision-maker recency and stakeholder coverage.** When did the budget holder last engage, and is the relationship running through one person or several. Single-threaded accounts, where one contact on each side carries the relationship, are a structural risk to check alongside the score.
+  <!-- VERIFY: Project Proof did not find single-threading, reply times or cadence breaks to be warning signs before a cut, so the page must not call them predictors. Owner to approve softening the reply-time and recency bullet above too. -->
 
 ### The model
 
@@ -154,10 +166,12 @@ Before any model produces a usable score, four things need to be in place.
 
 - **Enough conversation history to establish a baseline.** A handful of calls tells a model very little. Three to six months of consistent capture across calls, emails, and chat gives the signal extraction something to work with.
 - **Labelled outcomes to train against.** The model needs examples of accounts that were retained, accounts that grew, and accounts that were lost, not just the lost ones. Training on losses alone teaches a model what failure looks like, not what success looks like, and the two are not simply opposites.
-- **Integration with the systems that hold the conversation.** Email, calendar, call recording, and CRM, connected automatically rather than relying on manual logging, which is where most of the signal gets lost today.
+- **Integration with the systems that hold the conversation.** Email, calendar, call recording, and CRM, connected automatically rather than relying on manual logging, which is where most of the signal gets lost today. A CRM adds account metadata and deal history, but it is not a substitute for reading the conversations themselves.
 - **A defensible data handling posture.** Conversation data is sensitive client information. Any platform doing this work should be able to show SOC 2 Type II certification, encryption in transit and at rest, zero-retention commitments with any foundation model providers, and per-tenant data isolation, since none of it should be used to train a shared or public model.
 
 For a head of AI or technology taking this to a client security review, that last point is usually the one that decides the conversation. [Kaizan's security practices](https://kaizan.ai/security/) cover this in detail, including SOC 2 Type II certification, GDPR compliance, and zero-retention API contracts with OpenAI and Anthropic.
+
+<!-- VERIFY: SOC 2 Type II, GDPR and zero-retention API contract claims against the Security page. -->
 
 ## Common mistakes, and what they cost
 
@@ -173,6 +187,8 @@ For a head of AI or technology taking this to a client security review, that las
 2. **Week 2: let a baseline build.** Resist the urge to act on day-one scores. A model needs a few weeks of live conversation to separate signal from noise on a new account base.
 3. **Week 3: calibrate against known outcomes.** Flag the accounts everyone already knows are shaky, and the ones everyone is confident about. Check whether the scores agree with what the team already knows. Disagreement here is useful information, not a failure.
 4. **Week 4: pilot the action loop on five accounts.** Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the pilot is to prove the loop from signal to action works before rolling it across the whole portfolio.
+
+**Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/) and the [2026 Client Service Report](https://kaizan.ai/resources/white-paper/).
 
 ## Frequently asked questions
 
@@ -196,9 +212,6 @@ Typically the head of client service owns acting on the signal, while a head of 
 
 **Can attrition prediction work without much historical data?**
 It can start working within the first baseline period, three to six months of consistent conversation capture, but accuracy improves as the model sees more complete outcomes, meaning full retainer renewal cycles rather than a handful of calls.
-
-**Does attrition prediction need a CRM integration?**
-It benefits from one, but conversation data, meaning calls, emails, and chat, is the primary input on relationships that do not generate product usage logs. A CRM adds account metadata and deal history. It is not a substitute for reading the conversations themselves.
 
 **Will this replace a quarterly QBR or satisfaction survey?**
 No, and it should not try to. Surveys and QBRs are useful checkpoints. Client attrition prediction on conversation data fills the gap between them: the weeks where a relationship can shift before the next scheduled check-in arrives.

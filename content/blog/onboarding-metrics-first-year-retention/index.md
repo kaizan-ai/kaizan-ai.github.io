@@ -9,6 +9,7 @@ excerpt: Kaizan's benchmark data shows the early cadence and coverage numbers th
 cover: client-onboarding-metrics-top-vs-bottom-cohort.png
 draft: false
 tags: [onboarding metrics, client retention, benchmark, client health, account management, client attrition]
+cover_alt: "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts."
 ---
 
 Client onboarding metrics are the handful of early cadence and coverage numbers, contact frequency with decision-makers, account-level call volume, how often risk gets surfaced, how often sentiment gets measured, that separate accounts heading toward growth from accounts heading toward client loss. In Kaizan's own data, the gap between the two groups opens in the first months of a relationship and rarely closes on its own.
@@ -111,10 +112,14 @@ A COO at one agency client, describing why this kind of signal-watching matters 
 
 If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE model](https://kaizan.ai/product/) scores exactly these behaviours, decision-maker recency, contact cadence, risk-mention trend, measurement frequency, automatically from call and email data, rather than asking an account team to log them by hand.
 
+<!-- VERIFY: FAQ Q1 now matches the benchmark table (41 vs 14 sentiment checks a year); the old "3-4 times a quarter" wording contradicted it. Confirm the table figure with the data owner. The report name here ("The 2026 Client Service Report") differs from the NP Digital alerts post; do not harmonise yet. -->
+
+**Related reading:** [how NP Digital caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/), [client attrition signals in conversation](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) and the [30-day client health plan](https://kaizan.ai/resources/client-health-playbook/).
+
 ## Frequently asked questions
 
 **What's a good number for these client onboarding metrics?**
-Roughly 5-6 calls per account per month, 1.5-2 decision-maker calls a month, 15+ risk phrases logged a year, and sentiment checked 3-4 times a quarter puts an account in top-cohort territory on Kaizan's benchmark. Below half those levels is worth a closer look.
+Based on Kaizan's analysis, accounts that grow average about 5.8 calls per account per month, against 2.3 for accounts at risk, and 15.3 risk phrases surfaced per year against 6.9. Sentiment is measured about 41 times per year against 14. These are associated with, not proven to cause, retention.
 
 **How was this measured?**
 Across 1M+ anonymised client-service calls, 10M+ emails and thousands of chat messages over a 12-month period, comparing the accounts with the highest CSAT and revenue growth against those with the lowest. Full method above.
@@ -127,3 +132,6 @@ Frequency, not breadth: the same decision-makers contacted more often, the same 
 
 **Can I cite this?**
 Yes. Cite it as Kaizan, *The 2026 Client Service Report* (2026), with a link to [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
+
+**Is onboarding cadence the same as client health?**
+No. Onboarding metrics are early cadence and coverage measures, such as call volume, decision-maker contact and how often sentiment is checked. Client health is the wider view of the relationship. The two are related, but the benchmark describes patterns across accounts, not a verdict on any single client.

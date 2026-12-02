@@ -12,15 +12,22 @@ draft: false
 tags: [client-relationship, artificial-intelligence, advertising, client-retention, account-management]
 schema: true
 date_modified: 2026-10-09
+cover_alt: "Ada Cavalmoretti, Group Account Director at Gravity Global, on an interview card titled How Gravity Global Uses AI to See a Client Relationship Slipping."
 ---
 
 **Ada Cavalmoretti, Group Account Director at Gravity Global, says tools like Kaizan help client teams spot the quiet signals of a slipping relationship early, back up instinct with data, cut manual admin, and protect the time for the human work that keeps clients close.**
 
-When a client relationship goes quiet, you rarely see it coming.
+When a client relationship [goes quiet](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), you rarely see it coming.
 
 We recently sat down with Ada Cavalmoretti, Group Account Director at Gravity Global, to talk about what running client relationships actually looks like right now for account directors, account managers, and other client services professionals managing multiple accounts: the pressure, the risks, and where the right tools genuinely help.
 
 The conversation covers the client relationship challenges that tend to stay hidden until they affect retention, how AI can surface early signs of disengagement, what client health scoring and post-call recaps add to onboarding and team alignment, and why the best systems support human relationships rather than replace them. If you only take one idea away, make it this one: the relationships that hurt you most are usually the ones you stopped noticing.
+
+**Key takeaways**
+
+- Client relationships rarely break in one moment; they erode through lower engagement and vaguer feedback.
+- Data confirms the instinct of experienced account directors and reminds them what to do next.
+- Post-call recaps let a colleague who missed the meeting step straight into action.
 
 ## Watch the full conversation
 
@@ -70,15 +77,15 @@ They are useful after a meeting, yes. But Ada said their real power shows up whe
 
 > "I can go into the recap and get myself up to speed with everything that's been said, the actions, the next steps. I don't have to set up yet another call for my colleagues to download all the information. I can step into action immediately."
 
-Because the platform captures and unifies every client interaction to create structured memory, with integrations across CRMs and other tools, that context runs broader than a single meeting. It gives teams more structure without limiting creativity, and supports the wider systems they rely on, so they can also tap into other APIs as needs grow. It covers the account, the market, and the competitors. Ada found that especially valuable for onboarding, whether it is a new recruit finding their feet or someone already in the agency moving from one client to another and needing to get up to speed fast on the wider company context and the specific project context.
+Kaizan keeps every client interaction in one [structured memory](https://kaizan.ai/product/), so the context reaches beyond a single meeting. It covers the account, the market and the competitors. Ada found that especially valuable for onboarding, whether it is a new recruit finding their feet or someone already in the agency moving from one client to another and needing to get up to speed fast on the wider company context and the specific project context.
 
 ## The scoring she cannot stop checking
 
-If there was one thing Ada returned to most, it was the client health scoring using the CARE framework. She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
+If there was one thing Ada returned to most, it was the [client health scoring using the CARE framework](https://kaizan.ai/blog/the-client-relationship-has-always-been-the-asset-today-it-has-become/). She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
 
 > "I've got to be honest, I'm quite obsessed with the scoring. How are we doing? Has anything changed? What can I do to make it better?"
 
-That last question is the whole point. A score only earns its place if it prompts an action and, in addition, helps AI Assistants surface scope expansion opportunities for clients. Being able to look at a dashboard and understand at a glance the number behind how a client is doing gives you clearer visibility and a better shot at client success, so you can spot what might matter sooner and catch risk earlier rather than after the drift sets in. In one way, that is what the platform is for: proactive upsell and risk detection to maximise the potential of every client.
+That last question is the whole point. A score only earns its place if it prompts an action. Ada uses the CARE score to see at a glance how a client is doing, [catch risk earlier](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) and spot where a client could grow.
 
 ## Like having a knowledgeable colleague
 
@@ -86,6 +93,32 @@ We asked Ada to describe Kaizan in three words. She could not quite stop at thre
 
 > "Knowledgeable, helpful, and like a friend, like a colleague. It's almost like somebody else that I can ask a question to."
 
-That is the version of AI worth building toward for client services teams in the industry: something that supports a more dynamic client team while keeping a consistent team from start to finish, not something that quietly replaces the human relationship, but something that protects it. It catches the signals you would have missed, confirms the instincts you already trust, and gives you back the time and clarity to do the strategic, human work that protects room for growth and innovation and keeps clients close.
+That is the version of AI worth building. It supports the client team, keeps the relationship human, and gives people back the time for strategic work. It catches the signals you would have missed and confirms the instincts you already trust.
 
 In a world of more with less, that is what stops a relationship from going quiet before you ever see it coming.
+
+<!-- VERIFY: (1) "AI Helpers" in "Never walk into a call cold" is unconfirmed as live (Brand Voice: live or within about 12 weeks). (2) The API claim was removed from the structured memory paragraph; reinstate only if live. (3) The CARE-framework link URL comes from the live audit; confirm it returns 200. (4) date_modified 2026-10-09 is unchanged: owner to say what changed, then show "Updated" or reset it to the published date. -->
+
+**Related reading:** [how another agency caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and the [client health playbook](https://kaizan.ai/resources/client-health-playbook/).
+
+## Frequently asked questions
+
+### What is client drift?
+
+Client drift is the gradual erosion of a client relationship. Ada Cavalmoretti of Gravity Global describes engagement dipping, feedback turning vague and the partnership becoming more transactional, so slowly that teams often notice only once it is well advanced and they are already on the back foot.
+
+### How can account teams spot a client relationship slipping early?
+
+Ada looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's view of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
+
+### Why use data when account directors already have good instincts?
+
+Experienced account directors can usually feel when something is off, but a full book of clients is hard to hold in your head. Ada finds data sharpens and confirms instinct, and reminds her what needs doing next. Sometimes, she says, having it confirmed is as useful as knowing it.
+
+### How do post-call recaps help when you miss a meeting?
+
+When a diary clash means Ada cannot attend, she opens the recap to get up to speed on what was said, the actions and the next steps, then steps straight into action. She does not need to set up another call for a colleague to brief her.
+
+### How does client health scoring with CARE help account teams?
+
+Ada checks the CARE score to see how a client is doing, whether anything has changed and what she can do to improve it. A score only earns its place if it prompts an action, and she says it also helps surface both risk and growth opportunities.

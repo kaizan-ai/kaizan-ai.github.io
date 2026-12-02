@@ -1,0 +1,74 @@
+{
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "@@PAGE@@"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Gravity Global’s Ada Cavalmoretti on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://kaizan.ai/blog/"
+      },
+      "datePublished": "2026-07-01",
+      "dateModified": "2026-10-09",
+      "articleSection": "Client health",
+      "inLanguage": "@@LANG@@",
+      "keywords": "client-relationship, artificial-intelligence, advertising, client-retention, account-management",
+      "about": [
+        {
+          "@id": "@@PAGE@@#a"
+        },
+        {
+          "@id": "@@PAGE@@#gravity-global"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "@@PAGE@@#a"
+        },
+        {
+          "@id": "@@PAGE@@#gravity-global"
+        }
+      ],
+      "associatedMedia": [
+        {
+          "@id": "@@PAGE@@#img-1"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "@@PAGE@@#a",
+      "name": "Ada Cavalmoretti",
+      "jobTitle": "Group Account Director",
+      "worksFor": {
+        "@id": "@@PAGE@@#gravity-global"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "@@PAGE@@#gravity-global",
+      "name": "Gravity Global"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png",
+      "caption": "Ada Cavalmoretti, Group Account Director at Gravity Global, on an interview card titled How Gravity Global Uses AI to See a Client Relationship Slipping.",
+      "description": "Ada Cavalmoretti, Group Account Director at Gravity Global, on an interview card titled How Gravity Global Uses AI to See a Client Relationship Slipping.",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}
