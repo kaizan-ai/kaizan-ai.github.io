@@ -113,7 +113,7 @@ Here is what that looks like in practice, based on [Kaizan's published integrati
 
 1. **Connect the CRM by OAuth.** Both the HubSpot and Salesforce integrations run on two-way sync, so the connection reads existing records, writes back to them, and fits alongside your existing tools.
 2. **Kaizan ingests the conversation layer.** Every call, email, and chat thread tied to that client gets captured and attributed to the account automatically, no manual tagging required.
-3. **The health score gets calculated continuously**, scored against [The Evidence-Based Client Health Standard](https://kaizan.ai/product/#health-model) (Kaizan's name for its CARE methodology), covering four plain-language dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities.
+3. **The health score gets calculated continuously**, scored against [CARE](https://kaizan.ai/product/#health-model) (CARE, Kaizan's predictive model for client relationships), covering four plain-language dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities.
 4. **The score writes back into the record you already use alongside other client data.** In Salesforce, the health score writes back to the Account object directly. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties, so the score and any flagged risk can live as a property on the record your team already opens.
 5. **The evidence stays attached, not buried.** A risk flag on the CRM record links back to the specific call or email that triggered it, so a Head of Client Service checking an account in Salesforce or HubSpot can see not just a score, but why.
 
@@ -144,14 +144,13 @@ Kaizan's own benchmark data backs up how common the first two points are. Across
 
 For a Head of Ops or COO, the CRM-gap problem is not an abstract visibility issue. It shows up as cost to serve, as time, and as revenue that was recoverable and was not recovered because nobody saw it coming, all of which holds back broader business growth.
 
-Kaizan's [client portfolio](https://kaizan.ai/pricing/) sees, on average, and leadership also gets dashboards that make client trends across the portfolio easier to spot:
+Kaizan's [pricing page](https://kaizan.ai/pricing/) has a calculator that models the effect on your own numbers, and leadership also gets dashboards that make client trends across the portfolio easier to spot. The gains come from three places:
 
-- **26%+ average revenue growth per client**, driven by catching growth signals and risk earlier than a CRM-only workflow would.
-- **45% of at-risk revenue protected** through early signals surfaced before a retainer renewal conversation goes wrong.
-- **33% lower cost to serve** each client, from automating the admin a CRM update used to require by hand.
-- **5.4 hours of admin saved per person, per week**, time that a CRM update, meeting note, or status report used to take out of an account manager's day.
+- **Catching growth signals and risk earlier** than a CRM-only workflow would.
+- **Surfacing risk through early signals** before a retainer renewal conversation goes wrong.
+- **Automating the admin** a CRM update, meeting note or status report used to take out of an account manager's day.
 
-These are platform averages across Kaizan's client portfolio, not a guarantee for any single agency, and the size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
+The size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
 
 Kaizan is priced by number of clients. Price on quote.
 

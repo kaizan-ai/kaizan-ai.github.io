@@ -140,7 +140,7 @@ If your people have to type it, it will be wrong or missing. Look for automatic 
 
 ### Scoring: An Evidence-Based Health Score
 
-A score should come from conversation evidence, not opinion. We call our approach The Evidence-Based Client Health Standard. Its method, CARE, scores every relationship across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. It acts as a leading indicator, so it shows where a relationship is heading before the retainer renewal conversation. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
+A score should come from conversation evidence, not opinion. We call our approach CARE. It scores every relationship across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. It acts as a leading indicator, so it shows where a relationship is heading before the retainer renewal conversation. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
 
 ### Alerting: Early Warnings With A Next Step
 
@@ -227,9 +227,9 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Kaizan
 
-**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with The Evidence-Based Client Health Standard, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for stakeholders who go silent and for falling sentiment, a revenue-at-risk view across the portfolio, AI Helpers that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** per client, unlimited users, price on quote (see the cost section). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is the only one in this list built to answer "which clients are at risk and why."
+**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for stakeholders who go silent and for falling sentiment, a revenue-at-risk view across the portfolio, AI Helpers that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** per client, unlimited users, price on quote (see the cost section). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is the only one in this list built to answer "which clients are at risk and why."
 
-Kaizan clients see an average 26%+ revenue increase per client, 5.4 hours of admin saved per person each week, 23% lower cost to serve each client, and 45% of revenue at risk protected through early signals ([see the product page](https://kaizan.ai/product/)).
+Kaizan's calculator models the effect on your own numbers ([see the product page](https://kaizan.ai/product/)).
 
 > "We have a target of achieving 20% better efficiency across the business. 20% less time spent on administration. Kaizan has significantly helped us achieve that target."
 >
