@@ -303,6 +303,8 @@ _LOGOS = {
     'Dock': 'dock.svg', 'ChatGPT': 'chatgpt.svg', 'Claude': 'claude.svg', 'Gemini': 'gemini.png',
     'Microsoft Teams': 'microsoft-teams.svg', 'Zoom': 'zoom.svg', 'Gmail': 'gmail.svg',
     'Outlook': 'outlook.svg', 'Google Drive': 'google-drive.svg', 'SharePoint': 'sharepoint.svg',
+    'Microsoft Copilot': 'microsoft-copilot.svg',
+    'Custify': 'custify.png', 'Survicate': 'survicate.png',
 }
 
 
@@ -679,6 +681,8 @@ def load_posts(include_drafts: bool = False) -> list:
             date_modified=str(meta.get('date_modified', '')),
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
+            howto=str(meta.get('howto', '')),
+            howto_section=str(meta.get('howto_section', '')),
             schema_nodes=_load_schema_nodes(md_path.parent),
             author=meta.get('author', 'Kaizan'),
             category=category,
@@ -694,6 +698,7 @@ def load_posts(include_drafts: bool = False) -> list:
             hero=str(meta.get('hero', '')),
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
+            cover_alt=str(meta.get('cover_alt', '')),
             signoff=str(meta.get('signoff', '')),
             signoff_photo=str(meta.get('signoff_photo', '')),
             words=len(re.findall(r'\w+', body_md)),
