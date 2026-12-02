@@ -3828,7 +3828,7 @@ def og_tags(post: dict) -> str:
         t += [f'<meta property="article:tag" content="{E(str(k))}">' for k in post['keywords'][:6]]
     t.append(f'<meta property="article:section" content="{E(blog.TOPICS.get(post["topic"], ("",))[0])}">')
     if img:
-        alt = E(post['title'])
+        alt = E(post['title'] if post.get('cover_alt') is None else post['cover_alt'])
         t += [f'<meta property="og:image:alt" content="{alt}">', f'<meta name="twitter:image:alt" content="{alt}">']
     return '\n        '.join(t)
 
@@ -4009,7 +4009,7 @@ def render_blog_post(post: dict) -> str:
     hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
     hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
     hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
-            f'alt="{E(post["title"])}" decoding="async">') if post.get('cover_asset') else ''
+            f'alt="{E(post["title"] if post.get("cover_alt") is None else post["cover_alt"])}" decoding="async">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
         cover_name = post['cover_asset'].rsplit('/', 1)[-1]
@@ -7309,6 +7309,8 @@ US_LD_BUILDERS['pricing'] = lambda: ld_script(
     [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC, offers=pricing_offers(PRICING_TIERS_US, 'USD'))],
     ident='pricing')
 _LD_RE = re.compile(r'<script type="application/ld\+json"(?: data-kz-ld="(\w+)")?>(.*?)</script>', re.S)
+    'analysable': 'analyzable', 'internalise': 'internalize', 'internalised': 'internalized',
+    'internalising': 'internalizing',
 
 
 def _indexable(html: str, path: str) -> bool:

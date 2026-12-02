@@ -5,6 +5,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: Why AI writing comes out generic, and how connecting it to your files, emails and client history via MCP makes it sound like your business.
 cover: cover.png
+cover_alt: "Illustration of a caveman swinging a club marked MCP at a pile of notes labelled generic answers, confidently wrong, copy-paste content and AI slop, with the headline 'How MCP kills AI slop' and an 'AI for Cavemen 02' tag."
 draft: false
 tags: [mcp, artificial-intelligence, ai-slop, client-intelligence, ai-for-cavemen]
 ---
@@ -21,7 +22,7 @@ It has not read your positioning. It does not know how your team writes, what yo
 
 When a model has no specific information, it falls back on general information. That is why the writing feels average. It is an average, drawn from everything published on the subject rather than anything true about your business.
 
-This is not a limitation of the model's writing ability. It is a limitation of what the model can see.
+This is not a limitation of the model’s writing ability. It is a limitation of what the model can see.
 
 ## What MCP does
 
@@ -53,7 +54,7 @@ This is the context that is genuinely impossible to hold in your head, particula
 
 One of our clients put it simply:
 
-> "I can't know the 20 different conversations that are happening on one client before I go and meet with that client. That's the thing that's impossible to stay on top of."
+> “I can’t know the 20 different conversations that are happening on one client before I go and meet with that client. That’s the thing that’s impossible to stay on top of.”
 
 Connecting Kaizan gives the model the full history of the relationship: every call, every commitment made, and how sentiment has moved over time. When you ask for a retainer renewal email, it can work from what the client actually said in June rather than from what retainer renewal emails usually say.
 
@@ -67,7 +68,7 @@ Give it real material and the output changes in a way you can see immediately. I
 
 A few habits keep the quality high.
 
-**Tell it what to read.** "Use the positioning doc and the last two calls with this client" works better than "write this in our voice."
+**Tell it what to read.** “Use the positioning doc and the last two calls with this client” works better than “write this in our voice.”
 
 **Check the source when output looks wrong.** Nine times out of ten the model read an old document rather than the current one. That is a quick fix rather than a rewrite.
 
@@ -81,7 +82,7 @@ A few habits keep the quality high.
 
 MCP is not a complete answer, and it helps to know the limits.
 
-An out of date document produces confidently out of date output, so connecting a messy source will not clean it up. Connecting too many tools makes it harder for the model to find the right one. And it cannot use standards that were never written down, so if your team has never defined what good looks like, that work still needs doing.
+An out-of-date document produces confidently out-of-date output, so connecting a messy source will not clean it up. Connecting too many tools makes it harder for the model to find the right one. And it cannot use standards that were never written down, so if your team has never defined what good looks like, that work still needs doing.
 
 The final judgement stays with you. Connected properly, AI gets you an accurate first draft. Deciding what matters in it is still the job.
 

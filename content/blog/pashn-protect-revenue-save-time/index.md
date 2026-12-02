@@ -11,13 +11,13 @@ draft: false
 tags: [client-success, artificial-intelligence, marketing, productivity, revenue-management]
 ---
 
-Adam Hopkinson is the founder and managing director of PASHN Limited, a specialist media agency serving fashion, leisure and entertainment brands. We spoke to him about where the industry is heading, what most agencies get wrong about client relationships, and what’s changed since bringing Kaizan into the business.
+Adam Hopkinson is the founder and managing director of PASHN, a specialist media agency serving fashion, leisure and entertainment brands. We spoke to him about where the industry is heading, what most agencies get wrong about client relationships, and what’s changed since bringing Kaizan into the business.
 
 Here’s what he had to say.
 
 ## Watch the full conversation
 
-Prefer to hear it in Adam's own words? Watch the full interview on YouTube.
+Prefer to hear it in Adam’s own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/wPO2Skl_k-8" target="_blank" rel="noopener">Watch the full video →</a>
 
@@ -74,4 +74,4 @@ Presence in meetings. Follow-through after them. Those are the two things that d
 
 Adam’s final word on Kaizan is characteristically direct. He’d recommend it to anyone in a broad agency. Just not to his immediate competitors.
 
-The agencies that stay closer to their clients, catch problems earlier, and give their teams the visibility they need to act will be the ones that last. That’s not a prediction. For PASHN Limited, it’s already happening.
+The agencies that stay closer to their clients, catch problems earlier, and give their teams the visibility they need to act will be the ones that last. That’s not a prediction. For PASHN, it’s already happening.
