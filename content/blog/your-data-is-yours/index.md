@@ -10,7 +10,7 @@ draft: false
 tags: [data-privacy, artificial-intelligence, client-intelligence, enterprise, trust]
 ---
 
-Quick thoughts after reading [Satya Nadella's post](https://x.com/satyanadella/status/2076323181154230284) this weekend on what he calls the Reverse Information Paradox. Worth a read. The short version: you pay for AI twice. Once with money. Again with the knowledge you feed it to make it useful. Your conversations, your corrections, your context. The stuff that makes your company yours.
+Quick thoughts after reading [Satya Nadella's post](https://x.com/satyanadella/status/2076323181154230284) on what he calls the Reverse Information Paradox. Worth a read. The short version: you pay for AI twice. Once with money. Again with the knowledge you feed it to make it useful. Your conversations, your corrections, your context. The stuff that makes your company yours.
 
 It's a topic worth debating. And it's exactly why we have a clear stance on this at Kaizan. Your data is yours. And you should be safe in the knowledge we're here to level up your organisation's IP, not dilute it.
 
@@ -18,13 +18,13 @@ We're a client service excellence company selling to client service companies. S
 
 Here's how I think about it.
 
-## Enterprise trust means customisation and portability
+## Trust means customisation and portability
 
-If you're going to build a harness for client super intelligence, and that's genuinely what we're doing, then you have to earn a specific kind of trust. Not just "we're secure" trust. Enterprise trust. Which means customisation and portability. Your Kaizan has to work the way your firm works: your client portfolio, your service standards, your definition of good. And if you ever walk, your intelligence walks with you. No lock-in via your own knowledge. That's the deal.
+If you're going to build a harness for client superintelligence, and that's genuinely what we're doing, then you have to earn a specific kind of trust. Not just "we're secure" trust. The kind a professional services firm needs. Which means customisation and portability. Your Kaizan has to work the way your firm works: your client portfolio, your service standards, your definition of good. And if you ever walk, your intelligence walks with you. No lock-in via your own knowledge. That's the deal.
 
 ## A system of models, not one model
 
-There's a structural point here too that I don't think gets talked about enough with the app layer of AI. Kaizan isn't one model. It's a system of models. Different models handle different outputs and analytics, and our agents often draw on several to produce a single result. Which means no single model owner ever sees the whole picture of a client. Each one gets a fragment. The full client intelligence only exists inside Kaizan, inside your tenant. Fragmentation as protection. So even though the model providers can't train on your data, the fact the app layer can split workflows and tasks across multiple models creates further comfort for our clients.
+There's a structural point here too that I don't think gets talked about enough with the app layer of AI. Kaizan isn't one model. It's a system of models. Different models handle different outputs and analytics, and our agents often draw on several to produce a single result. Which means no single model owner ever sees the whole picture of a client. Each one gets a fragment. The full client intelligence only exists inside Kaizan, inside your firm's own Kaizan account. Fragmentation as protection. So even though the model providers can't train on your data, the fact the app layer can split workflows and tasks across multiple models creates further comfort for our clients.
 
 ## We're not a model builder
 

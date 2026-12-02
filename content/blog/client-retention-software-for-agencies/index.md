@@ -6,6 +6,7 @@ category: POV
 topic: client-software
 excerpt: Client retention software for agencies and service firms: five tools compared, what each costs, and what client attrition costs you if you do nothing.
 cover: client-retention-software-four-types.png
+cover_alt: "Four cards comparing types of client retention software: enterprise CS and retention platforms, conversation-based client intelligence, survey or NPS tools and CRM health-score add-ons."
 draft: false
 tags: [client retention, retention software, client success, client attrition, agencies]
 meta_title: "Client Retention Software for Agencies: 5 Tools Compared"
@@ -19,7 +20,7 @@ Client retention software is any platform built to keep the clients a business a
 
 **What you need to know before you buy:**
 
-- Five kinds of tool compete for the phrase "client retention software," and most were built for B2B SaaS, not for firms that sell people's time.
+- Four types of tool compete for the phrase "client retention software," and most were built for B2B SaaS, not for firms that sell people's time.
 - Gainsight, ChurnZero, Totango and Planhat price per user seat and read product usage data. If your clients don't log into a product, there's little for them to read.
 - Kaizan prices per client rather than per seat, and reads the relationship itself: emails, calls, meetings, Slack, automatically.
 - Quiet accounts are not safe accounts. Kaizan's own benchmark data found that accounts which go on to grow actually surface 2.2x more risk signals than accounts that quietly leave.
@@ -81,7 +82,7 @@ A scoring field bolted onto HubSpot or Salesforce. Cheap, because it's a feature
 
 ### The Monthly RAG Spreadsheet Problem
 
-Most support teams still run health as a red-amber-green spreadsheet, filled in once a month by the account lead for day-to-day account monitoring. It's backward-looking by design: it reports how an account felt a few weeks ago, filtered through whoever filled it in that day, and it's usually optimistic, because nobody wants to be the one marking their own account red in front of leadership.
+Most account teams still run health as a red-amber-green spreadsheet, filled in once a month by the account lead for day-to-day account monitoring. It's backward-looking by design: it reports how an account felt a few weeks ago, filtered through whoever filled it in that day, and it's usually optimistic, because nobody wants to be the one marking their own account red in front of leadership.
 
 ### The Relationship Lives In Inboxes And Calls, Not In Fields
 
@@ -162,7 +163,7 @@ Kaizan publishes this guide and is one of the five tools scored. Pricing for Gai
 ## How To Choose Client Retention Software In Seven Steps
 
 1. **Start from the actual problem, not the feature list.** Write down, in one sentence, what you don't know today. For most Heads of Client Service it's some version of: we only find out a client is unhappy when they tell us.
-2. **Map what you already have.** CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-reference. Also check how **client retention software integrate** with the systems already in place and whether data can flow across them.
+2. **Map what you already have.** CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-references. Also check how **client retention software integrate** with the systems already in place and whether data can flow across them.
 3. **Count clients, not seats.** A per-seat tool can look cheap for a five-person team running 300 self-serve accounts and expensive for a 40-person team running 25 retainer clients. Model the number that actually matters for your pricing structure before comparing sticker prices.
 4. **Separate automatic capture from manual logging.** A tool that depends on an account manager typing in a health score is reporting opinion dressed up as data, and automated capture usually gives a clearer view of **client experience** than manual logging alone. One agency found that roughly half of its account updates never made it into the system of record at all. Ask every vendor, directly, what share of the data behind their score is captured automatically versus typed in by hand.
 5. **Pilot on five real accounts for 14 days before buying anything.** Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it.
@@ -188,9 +189,9 @@ Retainer-based agencies run roughly 18% annual client attrition on average, agai
 
 ### A Worked Example, Using Kaizan's Own Published ROI Model
 
-Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting upsell, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
+Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
 
-| Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via upsell | Capacity recovered |
+| Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via scope expansion | Capacity recovered |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 employees | 20 | 40 | £426,240/yr | £162,000 | £115,200 | £149,040 (+2.9 FTE) |
 | 1,000 employees | 133 | 267 | £2,841,426/yr | £1,081,350 | £768,960 | £991,116 (+19.2 FTE) |

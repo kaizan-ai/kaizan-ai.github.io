@@ -32,7 +32,7 @@
           "name": "What does a CRM not capture?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a decision-maker who has gone quiet, a passing comment that signals an upsell opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.",
+            "text": "A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a decision-maker who has gone quiet, a passing comment that signals a scope-expansion opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.",
             "inLanguage": "@@LANG@@"
           }
         },

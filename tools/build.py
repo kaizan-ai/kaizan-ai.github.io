@@ -4009,7 +4009,7 @@ def render_blog_post(post: dict) -> str:
     hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
     hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
     hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
-            f'alt="{E(post["title"])}" decoding="async">') if post.get('cover_asset') else ''
+            f'alt="{E(post["title"] if post.get("cover_alt") is None else post["cover_alt"])}" decoding="async">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
         cover_name = post['cover_asset'].rsplit('/', 1)[-1]
@@ -7122,6 +7122,7 @@ US_SPELLING = {
     'revolutionised': 'revolutionized', 'revolutionise': 'revolutionize', 'familiarise': 'familiarize',
     'annualise': 'annualize', 'annualised': 'annualized', 'penalise': 'penalize', 'penalised': 'penalized',
     'towards': 'toward', 'customisable': 'customizable',
+    'enquiries': 'inquiries', 'enquiry': 'inquiry', 'hoover up': 'vacuum up',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 

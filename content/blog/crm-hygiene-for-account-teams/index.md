@@ -7,6 +7,7 @@ category: POV
 topic: client-software
 excerpt: CRM hygiene decays because updating a field competes with a client conversation. Learn which fields to keep clean and a six-step process that holds.
 cover: crm-hygiene-decay-curve.png
+cover_alt: "Illustrative chart of the share of a CRM field still accurate over twelve months, shown as a shaded range between a slow and a fast decay line rather than one confident line."
 draft: false
 tags: [crm hygiene, crm data quality, account management, client health, salesforce, hubspot]
 ---
@@ -16,7 +17,7 @@ CRM hygiene for account teams means keeping the fields that actually drive decis
 **Key takeaways**
 
 - CRM hygiene decays because it is a behaviour problem, not a data problem. Updating a field competes with an actual client conversation, and the conversation wins, every time, for good reason.
-- Outside estimates of how fast CRM data goes stale vary enormously, from roughly 20% to 70% a year depending on the field and who is measuring. Treat any single number in that range as directional, not precise.
+- Outside estimates of how fast CRM data goes stale vary enormously, from roughly 22% to 70% a year depending on the field and who is measuring. Treat any single number in that range as directional, not precise.
 - In Kaizan's own benchmark data, 69% of struggling client accounts surface a warning sign in conversation at least once, and 38% do so repeatedly, long before anyone logs a risk in a CRM field.
 - A reminder email does not fix this. Cutting how much of the update depends on someone remembering to type it in does.
 - One agency's own commercial leadership put a number on the gap directly: by his account, about half of the updates and notes his team generates never reach the system of record at all.
@@ -31,7 +32,7 @@ It does not apply, or applies much less, if your CRM is purely a new-business pi
 
 ## Why CRM hygiene decays: a behaviour problem, not a data problem
 
-**Written for the Head of Ops / COO.** The instinct when a CRM goes stale is to blame the data: duplicate contacts, dead fields, a migration nobody finished. That is rarely the real cause. The real cause is a resourcing decision account managers make dozens of times a day, usually without noticing they're making it.
+The instinct when a CRM goes stale is to blame the data: duplicate contacts, dead fields, a migration nobody finished. That is rarely the real cause. The real cause is a resourcing decision account managers make dozens of times a day, usually without noticing they're making it.
 
 ### The data decay curve, with a caveat
 
@@ -203,7 +204,7 @@ A full cleanup can take anywhere from a few weeks to a few months if you're stan
 The fastest way to make progress is to prioritise high-impact fixes first — the records, fields, and workflows that affect reporting, handovers, and day-to-day execution most.
 
 **Who should own CRM hygiene?**
-CRM hygiene should be owned by someone with the authority to enforce process, not just fix records after the fact. In most firms, that means a RevOps, Sales Ops, or client service operations lead.
+CRM hygiene should be owned by someone with the authority to enforce process, not just fix records after the fact. In most firms, that means a client service operations lead.
 
 That owner should set clear data entry standards so teams capture information the same way from the start.
 
@@ -215,18 +216,16 @@ That happens. A score or alert is not there to force a reaction. It is there to 
 Over time, that matters. Patterns become easier to see, handovers get smoother, and you are less reliant on memory or scattered notes.
 
 **How do you prove CRM hygiene is working?**
-Track a small scorecard over time: duplicate rate, bounce rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures. If those numbers are improving, your hygiene efforts are probably having a real effect. Improved data accuracy often shows up later in conversion rates and client satisfaction, not just cleaner fields.
+Track a small scorecard over time: duplicate rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures. If those numbers are improving, your hygiene efforts are probably having a real effect.
 
-For teams that want a practical framework, this guide to measuring CRM data quality is useful.
+For a practical framework, the scorecard in step 6 is a good place to start.
 
 **What tasks should I automate to improve CRM hygiene?**
 Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual.
 
-Automation should also support data enrichment for missing account and stakeholder details.
-
 It should flag incomplete records before they affect reporting or follow-up.
 
-You can also automate ownership rules, lifecycle updates, and prompts to close out inactive opportunities so records stay usable without relying on memory.
+You can also automate ownership rules and prompts to close out inactive opportunities so records stay usable without relying on memory.
 
 **How do you increase CRM adoption across the team?**
 Adoption usually improves when the CRM helps people do their job faster, not when it feels like extra admin. That means keeping the system simple, making ownership clear, and showing teams how better records lead to better handovers, reporting, and client work.

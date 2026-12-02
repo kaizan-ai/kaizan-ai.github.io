@@ -6,6 +6,7 @@ category: POV
 topic: client-software
 excerpt: Software for consultancy firms covers five jobs: win, plan, deliver, bill and keep. Match your problem to a tool type before you compare vendors.
 cover: software-for-consultancies-five-job-stack-map.png
+cover_alt: "Five cards showing the five jobs of a consultancy software stack: win work, plan, deliver, bill and keep, with example tools for each job."
 draft: false
 tags: [consultancy software, client success, psa, tech stack, client retention]
 meta_title: "Software for Consultancies 2026: 12 Tools by Job to Be Done"
@@ -160,7 +161,7 @@ Consultancies handle commercially sensitive material. Proposals, negotiation pos
 
 ### AI Features Worth Paying For, And The Gimmicks
 
-Worth paying for: cited answers about any client across calls, emails and chat; drafted follow-ups that sound like your people; next actions grounded in your account data. Gimmicks: summaries that restate the transcript, generic upsell suggestions and chatbots with no source links. The test is simple. Can you click through from an answer to the evidence? AI can streamline admin around client engagement and the project lifecycle, but it does not replace either.
+Worth paying for: cited answers about any client across calls, emails and chat; drafted follow-ups that sound like your people; next actions grounded in your account data. Gimmicks: summaries that restate the transcript, generic scope-expansion suggestions and chatbots with no source links. The test is simple. Can you click through from an answer to the evidence? AI can streamline admin around client engagement and the project lifecycle, but it does not replace either.
 
 ## The 12 Tools Compared
 
@@ -282,7 +283,7 @@ I rebuilt the ROI method from the calculator on our pricing page, using Expected
 | Portfolio value | 60 clients x £250,000 | £15,000,000 | about $20.1M |
 | Revenue at risk | 16% attrition | £2,400,000 | about $3.2M |
 | Revenue protected | 45% of revenue at risk | £1,080,000 | about $1.4M |
-| Upsell surfaced | 8% pool, 60% counted | £720,000 | about $1.0M |
+| Scope expansion surfaced | 8% pool, 60% counted | £720,000 | about $1.0M |
 | Capacity recovered | 100 people x 9 admin hours, 60% returned, 46 weeks, £30 an hour | £745,200 | about $1.0M |
 | **Modelled benefit** |  | **£2,545,200** | **about $3.4M** |
 

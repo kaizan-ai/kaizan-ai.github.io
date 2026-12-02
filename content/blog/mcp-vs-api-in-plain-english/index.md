@@ -90,7 +90,7 @@ What it can reach:
 
 That is a fixed list, and we decided what is on it. The point is what happens when an AI can combine them. The questions stop being "what does the report show" and start being:
 
-Which of my accounts are at risk right now. Has responsiveness on this client improved since we changed the team. What did they say about the budget in the spring. What did we promise on the last three calls, and did any of it happen.
+Which of my accounts are at risk right now? Has responsiveness on this client improved since we changed the team? What did they say about the budget in the spring? What did we promise on the last three calls, and did any of it happen?
 
 None of those has a button. All of them are answerable.
 

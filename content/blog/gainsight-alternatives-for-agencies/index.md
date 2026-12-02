@@ -7,6 +7,7 @@ category: POV
 topic: client-software
 excerpt: Gainsight is built for SaaS usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.
 cover: gainsight-alternatives-side-by-side.png
+cover_alt: "Table comparing Gainsight, Totango, ChurnZero, Vitally, Planhat and Kaizan on the data each captures, who maintains it and time to value."
 draft: false
 tags: [gainsight alternatives, client success platform, client success, agencies, professional services, totango]
 ---
@@ -17,7 +18,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 
 **Key takeaways**
 
-- Gainsight, Totango/Odie, ChurnZero and Vitally are all built around product usage telemetry: logins, feature adoption, in-app events. Agencies and professional services firms rarely have that data — the health signal lives in conversations instead.
+- Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are all built around product usage telemetry: logins, feature adoption, in-app events. Planhat is the closest to agency-friendly, but still assumes a data warehouse behind it. Agencies and professional services firms rarely have that data — the health signal lives in conversations instead.
 - Totango rebranded to Odie in September 2026, replacing a three-product, contact-sales-only lineup with two products and published starting prices.
 - None of these five platforms publish full list pricing. Buyer-reported figures below come from third-party cost trackers, not vendor list prices, range widely, and should be re-verified with each vendor before they go into a business case.
 - Kaizan prices per client covered rather than per seat, from £99 per client per month with a 10-client minimum, and unlimited users on every tier.
@@ -77,14 +78,14 @@ The practical consequence shows up in the research. [RSW/US's 2024 Agency New Bu
 | Criterion | Gainsight | Totango (Odie) | ChurnZero | Vitally | Planhat | Kaizan |
 | --- | --- | --- | --- | --- | --- | --- |
 | Data captured | Product usage, CRM fields, support tickets | Product usage, engagement history | Product usage, in-app behaviour, billing | Product usage, support, CRM | Usage, CRM, finance and services data | Calls, emails, meetings and messages |
-| Who maintains it | A dedicated CS Ops admin (part-time to 1 FTE) | CS Ops, lighter than Gainsight | CS Ops or RevOps | client success team, lighter admin load | RevOps or CS Ops | No dedicated admin required; captured automatically |
+| Who maintains it | A dedicated CS Ops admin (part-time to 1 FTE) | CS Ops, lighter than Gainsight | CS Ops or RevOps | Client success team, lighter admin load | RevOps or CS Ops | No dedicated admin required; captured automatically |
 | What it predicts | Renewal risk and expansion from usage trends | Client attrition and expansion via the Unison AI engine | Client attrition, via engagement and billing signals | Account health and renewal risk | Account health, commercial and services risk together | Relationship health across satisfaction, stakeholder activity, relationship strength and upsell readiness |
 | Reporting | Deep, configurable dashboards; steep learning curve | Pre-built SuccessBLOCs dashboards | In-app and CS dashboards | Clean, modern dashboards | Combined commercial and CS dashboards | Portfolio view plus per-client dashboards, built for account teams, not CS Ops |
 | Integrations | Salesforce, SAP, product analytics, broad marketplace | Salesforce, HubSpot, Slack, Zendesk, Intercom | CRM, billing, in-app messaging | Salesforce, HubSpot, Stripe, Segment, Snowflake | CRM, finance systems, data warehouses | Google and Microsoft calendar and email, Slack, Teams, Zoom, Salesforce, HubSpot, [MCP](https://www.kaizan.ai/us/integrations/) |
 | Price model | Per seat | Per seat / flat platform fee since the Odie rebrand | Per seat | Custom, typically per seat | Platform fee plus per-client rate | Per client covered, unlimited users |
 | Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Live the same day via OAuth; a 14-day free pilot on your own data |
 
-The pattern across every row: four of the five enterprise options need a working data pipeline before they tell you anything. Kaizan needs a calendar and an inbox.
+The pattern across every row: all five enterprise options need a working data pipeline before they tell you anything, though Planhat comes closest to agency-friendly. Kaizan needs a calendar and an inbox.
 
 ## Where each one wins, and where each one breaks
 

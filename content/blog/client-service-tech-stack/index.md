@@ -6,6 +6,7 @@ category: POV
 topic: client-software
 excerpt: A guide to the client service tech stack, sorted into four jobs, with 25 client success tools compared and a way to choose that starts with your problem.
 cover: client-service-tech-stack-lanes.png
+cover_alt: "Four lanes of a client service tech stack, left to right: capture, system of record, score and health, and act and automate, with example tools in each lane."
 draft: false
 tags: [client service, tech stack, client success tools, client success software, client health]
 meta_title: "Client Service Tech Stack: 25 Client Success Tools by Job"
@@ -181,7 +182,7 @@ Kaizan is built for firms with somewhere between 150 and 10,000 employees, where
 1. **Start with the problem, not the feature list.** Use the decision table above. "We don't know a client is unhappy until they tell us" needs a different tool than "calls get summarised and then lost."
 2. **Map your current stack before adding to it.** List every tool that touches a client relationship today, what job each one actually does, and whether client data is split across **multiple systems**. Most firms find overlap they didn't know they had.
 3. **Count clients, not seats, when you price it out.** A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: Kaizan is priced by number of clients, so unlimited users don't add to the bill. Per-client cost follows your client count, not your headcount. Run your own numbers.
-4. **Weigh manual entry against automatic capture honestly.** A tool that depends on someone remembering to log a call will see the uptake numbers above within a quarter: roughly half of it simply won't happen.
+4. **Weigh manual entry against automatic capture honestly.** A tool that depends on someone remembering to log a call will see logging slip within a quarter: some of it simply won't happen.
 5. **Pilot on a small number of real accounts for two weeks**, not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether **data quality** is good enough to trust the output, and whether the team actually opens the thing.
 6. **Know what each person in the buying committee needs to see.** A Head of Client Service wants evidence they can take upward and proof it replaces the spreadsheet rather than adding to it. A Head of Ops or COO wants to know the team will actually use it without extra admin, what it costs against the current stack, and whether it works for **client success managers** handling day-to-day portfolios.
 7. **Score the shortlist against your own criteria**, not a vendor comparison page.

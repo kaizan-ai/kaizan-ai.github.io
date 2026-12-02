@@ -332,7 +332,7 @@
       "@type": "Report",
       "@id": "@@ROOT@@/white-paper#benchmark-2026",
       "name": "The Client Service Benchmark 2026",
-      "url": "@@ROOT@@/white-paper",
+      "url": "@@ROOT@@/resources/white-paper",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
