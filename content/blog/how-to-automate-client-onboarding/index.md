@@ -97,7 +97,7 @@ Before the client ever sees a deliverable, the internal team needs a kickoff of 
 
 **Owner:** Account lead, with the Head of Client Service tracking the portfolio view. **Time:** Scheduled at kickoff, not after.
 
-As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this against an evidence-based client health standard rather than gut feel, because the first 90 days are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
+As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this with CARE, the predictive model for client relationships, rather than gut feel, because the first 90 days are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
 
 **Failure mode:** Health gets checked for the first time at the three-month renewal conversation, which is too late to do anything about what it finds.
 
