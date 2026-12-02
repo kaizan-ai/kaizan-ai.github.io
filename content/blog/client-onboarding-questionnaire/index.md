@@ -10,6 +10,7 @@ meta_description: "A 40-question client onboarding questionnaire for agencies: a
 cover: onboarding-stakeholder-map.png
 cover_alt: "Questionnaire answers 13 to 18 feeding a stakeholder map of sponsor, decision-maker, approver and day-to-day contact"
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, onboarding questionnaire, new client onboarding, stakeholder map, agencies, account management]
 ---
 

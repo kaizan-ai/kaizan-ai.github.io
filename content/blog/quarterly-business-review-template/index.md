@@ -7,6 +7,7 @@ topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
 meta_description: "How to structure and fill in a quarterly business review template for agencies: the eight-part agenda, what a good answer looks like, and common mistakes."
 draft: false
+date_modified: 2026-12-02
 howto: "How to use the QBR template, step by step"
 howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]

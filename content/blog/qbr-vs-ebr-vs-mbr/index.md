@@ -8,6 +8,7 @@ excerpt: A QBR, an EBR and an MBR answer three different questions for three dif
 cover: qbr-vs-ebr-vs-mbr-hero.png
 cover_alt: "Three cards defining the quarterly, executive and monthly business review, and the audience each one serves"
 draft: false
+date_modified: 2026-12-02
 tags: [qbr, ebr, mbr, business reviews, client tiers, client success]
 ---
 

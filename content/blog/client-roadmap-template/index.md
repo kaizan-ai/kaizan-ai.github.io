@@ -9,6 +9,7 @@ excerpt: What belongs in a client roadmap for an agency account, how it differs 
 cover: client-roadmap-core-account-example.png
 cover_alt: "Example client roadmap for a core account: stakeholder map, the client's stated goals and an open competitor risk"
 draft: false
+date_modified: 2026-12-02
 howto: "How to write a client roadmap template: section by section"
 howto_section: "How to write a client roadmap template: section by section"
 tags: [client roadmap, client roadmap template, account management, client health, stakeholder map, agencies]
