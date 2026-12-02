@@ -1147,7 +1147,7 @@ def ld_blogposting(post: dict) -> dict:
             'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
             'dateModified': post.get('date_modified') or post['iso_date'],
             'author': dict(LD_AUTHOR),
-            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': 'https://kaizan.ai/blog/'}}
+            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
         node['image'] = f"https://kaizan.ai/assets/img/{post['cover_asset']}"
     if post.get('tags'):
@@ -7805,6 +7805,7 @@ US_SPELLING = {
     'revolutionised': 'revolutionized', 'revolutionise': 'revolutionize', 'familiarise': 'familiarize',
     'annualise': 'annualize', 'annualised': 'annualized', 'penalise': 'penalize', 'penalised': 'penalized',
     'towards': 'toward', 'customisable': 'customizable',
+    '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 

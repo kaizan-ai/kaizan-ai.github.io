@@ -80,7 +80,7 @@ One way to overcome this challenge is to create a daily or weekly schedule and s
 
 Another option is to use a prioritisation grid to differentiate important tasks from urgent ones, then focus on important over urgent whenever you can.
 
-There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/product/) is a client intelligence tool created for client service teams, which helps to increase their productivity by reducing time spent on administrative tasks. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients, saving significant time. See how Kaizan supports [account managers](https://kaizan.ai/for/account-manager/).
+There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/product/) is client success software powered by AI, created for client service teams. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients. See how Kaizan supports [account managers](https://kaizan.ai/for/account-manager/).
 
 ### Client expectations
 
@@ -134,7 +134,7 @@ What and how to read will depend upon what works for you. Some people like hefty
 
 What we mean by reading around a topic has also expanded. If your brow furrows and the words start to dance when you look at the page, then you could try audiobooks, also a useful option for learning while you’re exercising, commuting, or cooking the dinner. Documentaries provide another format for learning, as do TED talks, and there are a growing number of insightful video essayists and providers of professional advice working on sites like YouTube.
 
-As well as using different formats, try different content options. Sometimes, the most useful book is one that directly tackles a topic, like reading Robert Kelsey’s ***Get Things Done*** to help you with organisation, or Chris Voss and Tahl Raz’s *Never Split the Difference* to sharpen your negotiating skills and build expertise through client success and account-focused reading. But sometimes it’s useful to read more widely, to provide context for what you’re learning about and seeing in others, like reading Richard Firth-Godbehere’s *A Human History of Emotion* to contextualise advice on emotional intelligence.
+As well as using different formats, try different content options. Sometimes, the most useful book is one that directly tackles a topic, like reading Robert Kelsey’s ***Get Things Done*** to help you with organisation, or Chris Voss and Tahl Raz’s *Never Split the Difference* to sharpen your negotiating skills, or books on client success and account management to build expertise in the role. But sometimes it’s useful to read more widely, to provide context for what you’re learning about and seeing in others, like reading Richard Firth-Godbehere’s *A Human History of Emotion* to contextualise advice on emotional intelligence.
 
 Whatever you read, watch, or listen to, make an effort to actively apply your learning. If all you do is make a few notes, then the knowledge will quickly fade away. If you try out that new organisational system or negotiating method, even for something small, then you’ll make the learning more real and reinforce it in your mind.
 
