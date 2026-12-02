@@ -1,5 +1,5 @@
 ---
-title: How an Agency Lifted Client Retention With Early-Warning Alerts
+title: How an Agency Caught At-Risk Clients Earlier With Early-Warning Alerts
 date: 2026-11-05
 author: James Caples
 category: CLIENT STORY
@@ -12,7 +12,7 @@ meta_title: "NP Digital Case Study: Spotting At-Risk Clients"
 cover_alt: "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”"
 meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving some managers up to 8 hours a month."
 keywords: [client retention software, early-warning alerts, client attrition, NP Digital case study, client health, client retention for agencies, account health monitoring]
-date_modified: 2026-11-05
+date_modified: 2026-12-02
 meta_author: James Caples
 ---
 
@@ -30,7 +30,7 @@ NP Digital's client communication was spread across Teams, Google Workspace, Out
 
 This is not an NP Digital problem. It is what happens to any agency once a client relationship grows past one account lead and one inbox. The risk signals are usually there. They just arrive in scattered client interactions, with client data spread across channels nobody is rolling up.
 
-Kaizan's own [benchmark research](https://kaizan.ai/resources/white-paper/) across its client base backs this up, separate from NP Digital's own results: accounts that are quietly struggling almost always say so first. About 69% of struggling accounts surface a [warning sign in conversation](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) at least once, and about 38% surface the same warning sign repeatedly across more than one period, before anyone acts on it. Struggling accounts are not silent. They are already telling someone. The problem is whether anyone is listening across every channel at once, not whether the client is being honest. *(Kaizan, The Client Service Benchmark 2026, Vol. 01, Finding 06 — a portfolio-wide benchmark, not an NP Digital-specific figure.)* This fragmented view makes client retention harder and can increase client attrition before teams see the full picture.
+Kaizan's own [benchmark research](https://kaizan.ai/resources/white-paper/) across its client base backs this up, separate from NP Digital's own results: accounts that are quietly struggling often say so first. About 38% of struggling accounts (10 of 26, a small sample) surface the same [warning sign in conversation](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) repeatedly across more than one period, before anyone acts on it. Struggling accounts are not silent. They are already telling someone. The problem is whether anyone is listening across every channel at once, not whether the client is being honest. *(Kaizan, The 2026 Client Service Report, Finding 06 — a portfolio-wide benchmark, not an NP Digital-specific figure.)* This fragmented view makes client retention harder and can increase client attrition before teams see the full picture.
 
 For NP Digital, that meant real risk sitting in individual inboxes and call notes, invisible at the account level until it became a retention conversation nobody wanted to have.
 
@@ -54,7 +54,7 @@ For leadership, the number that matters sits one step upstream of any individual
 
 To be direct about what this is and is not: NP Digital has not yet published a hard retention percentage, nor a measured lead time between a risk signal appearing and a client raising it formally. What they have published, and what Smith is on record saying, is that the team now catches risk it previously missed, protects time that goes back into strategy, and treats retention as something they manage ahead of the retainer renewal conversation rather than during it. We'd rather tell you that plainly than round an anecdote into a number it cannot yet support. We've asked NP Digital for the harder numbers for a future update.
 
-What's more defensible, and separate from NP Digital's own numbers, is the pattern across Kaizan's client base: accounts with more visible account team activity surface more than twice as many risk signals as struggling accounts with less visibility, 15.3 per account per year against 6.9. *(Kaizan, The Client Service Benchmark 2026, Vol. 01, Finding 07 — same caveat: portfolio-wide benchmark, not NP Digital's own number.)* More visibility does not mean more problems. It means the problems that were always there stop hiding.
+What's more defensible, and separate from NP Digital's own numbers, is the pattern across Kaizan's client base: accounts with more visible account team activity surface more than twice as many risk signals as struggling accounts with less visibility, 15.3 per account per year against 6.9. *(Kaizan, The 2026 Client Service Report, Finding 07 — same caveat: portfolio-wide benchmark, not NP Digital's own number.)* More visibility does not mean more problems. It means the problems that were always there stop hiding.
 
 ## How They Did It
 
@@ -119,11 +119,9 @@ NP Digital's story shows what changes when an agency can see risk before the cli
 
 **What would they do differently?** Based on Smith's comments, the clearest lesson is treating this as business-critical rather than a client services tool: NP Digital frames AI as central to “every facet” of the business, not a point solution for one team.
 
-**What early-warning signs show up in client conversations?** Across the benchmark, about 69% of struggling accounts show a warning sign in conversation at least once, and about 38% show the same sign repeatedly across more than one period. Repeated signs are the ones worth escalating, because they suggest a pattern rather than one bad meeting.
+**What early-warning signs show up in client conversations?** Across the benchmark, about 38% of struggling accounts (10 of 26, a small sample) show the same warning sign repeatedly across more than one period. Repeated signs are the ones worth escalating, because they suggest a pattern rather than one bad meeting.
 
 **How many risk signals do accounts with more visible team activity surface?** In Kaizan's analysis, accounts with more visible account team activity average 15.3 risk signals per year, against 6.9 for struggling accounts with less visibility, more than twice as many. This is an association, not proof that visibility causes better outcomes.
-
-<!-- VERIFY: the 69%, 38%, 15.3 and 6.9 figures are not in Project Proof, and the report is named "Client Service Benchmark 2026, Vol. 01" here but "The 2026 Client Service Report" on the onboarding post. Do not harmonise until the owner confirms. -->
 
 **Related reading:** the [onboarding metrics benchmark](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/).
 

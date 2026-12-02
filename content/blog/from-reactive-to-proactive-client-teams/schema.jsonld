@@ -20,7 +20,7 @@
         "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-05-21",
-      "dateModified": "2026-05-21",
+      "dateModified": "2026-12-02",
       "articleSection": "Client health",
       "inLanguage": "@@LANG@@",
       "keywords": "agency, client relationship, client services, content marketing, AI",
@@ -44,7 +44,10 @@
         {
           "@id": "@@PAGE@@#img-1"
         }
-      ]
+      ],
+      "video": {
+        "@id": "@@PAGE@@#video"
+      }
     },
     {
       "@type": "Person",
@@ -82,7 +85,7 @@
       "mainEntity": {
         "@id": "@@PAGE@@#article"
       },
-      "dateModified": "2026-05-21"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "Blog",
@@ -92,6 +95,21 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "From Reactive to Proactive: How Great Client Teams Stay Ahead | Collective Content",
+      "description": "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LuiHoKH4M2w/hqdefault.jpg",
+      "uploadDate": "2026-07-06",
+      "duration": "PT3M11S",
+      "embedUrl": "https://www.youtube.com/embed/LuiHoKH4M2w",
+      "contentUrl": "https://www.youtube.com/watch?v=LuiHoKH4M2w",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "inLanguage": "@@LANG@@"
     }
   ]
 }

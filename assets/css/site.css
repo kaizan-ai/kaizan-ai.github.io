@@ -2134,6 +2134,12 @@ button { font-family: inherit; }
 .kz-post-body .kz-post-video .kz-video-link { color: #fff; }
 .kz-post-body .kz-post-video .kz-video-link:hover { color: #fff; background: none; border-bottom-color: #fff; }
 .kz-post-body .kz-post-video .kz-video-link { text-decoration: none; }
+.kz-post-body .kz-yt-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 18px 0 8px; background: #0A0A0A; border-radius: 8px; overflow: hidden; }
+.kz-post-body .kz-yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.kz-post-body .kz-yt-link { margin: 0 0 20px; font-size: 0.95em; }
+.kz-post-body .kz-video-summary { margin: 18px 0 0; padding: 14px 0 0; border-top: 1px solid #2a2a2a; color: #e6e6e6; font-size: 0.95em; line-height: 1.55; }
+.kz-post-body .kz-video-summary p { margin: 0 0 8px; color: #e6e6e6; }
+.kz-post-body .kz-video-summary strong { color: #fff; }
 .kz-post-body .kz-video-head { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin: 0 0 14px; text-align: left; }
 .kz-post-body .kz-video-kicker {
   align-self: flex-start; display: inline-flex; align-items: center; gap: 7px;
