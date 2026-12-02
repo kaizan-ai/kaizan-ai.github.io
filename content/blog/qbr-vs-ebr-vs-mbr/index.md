@@ -129,7 +129,7 @@ In practice, many teams use both: regular check-ins to manage the work, and a qu
 Yes, and on your top-tier accounts you usually should. Run the QBR quarterly or monthly for the working-level detail, and the EBR once or twice a year for the strategic, executive-level conversation. They cover different ground, so running both isn't duplication.
 
 **What is a QBR in business?**
-In business, a QBR usually means a Quarterly Business Review: a structured meeting held every quarter to review performance, outcomes, priorities, risks, and next steps with a client or client. Some teams also use QBR to mean Quarterly Relationship Review, especially when the focus is more on trust, communication, stakeholder alignment, and the overall health of the partnership.
+In business, a QBR usually means a Quarterly Business Review: a structured meeting held every quarter to review performance, outcomes, priorities, risks, and next steps with a client. Some teams also use QBR to mean Quarterly Relationship Review, especially when the focus is more on trust, communication, stakeholder alignment, and the overall health of the partnership.
 
 **What is the difference between a QBR and an EBR?**
 A QBR typically focuses on operational performance, recent results, delivery, priorities, and actions for the next quarter. An EBR, or Executive Business Review, is aimed at senior stakeholders and usually focuses more on strategic outcomes, business goals, long-term value, and executive alignment. Using both formats can help grow the relationship when the QBR handles working priorities and the EBR covers future executive goals.

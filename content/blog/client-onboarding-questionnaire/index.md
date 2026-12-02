@@ -101,7 +101,7 @@ This is the marketing and advertising agency default. See the variants below for
 31. What reporting does the client already receive from other providers or internal teams? *Stops you from duplicating a report that already exists, or contradicting one that does.*
 32. What access or data do we need from the client to report accurately: analytics, CRM, or a previous agency handover? *The most common cause of a reporting delay in month one is access that nobody requested until it was needed.*
 33. Which numbers does the client's leadership actually look at, versus the ones we think matter? *These are not always the same list, and the gap between them is worth surfacing early.*
-34. Has the client been burned by inflated or confusing reporting before? *Explains a surprising amount of early client skepticism that otherwise looks like it's about the work.*
+34. Has the client been burned by inflated or confusing reporting before? *Explains a surprising amount of early client scepticism that otherwise looks like it's about the work.*
 35. What is the agreed definition of each core metric, so the team isn't debating definitions in month three? *A disagreement over what "engagement" or "qualified lead" means is a scope argument wearing a measurement costume.*
 36. How will the two sides jointly review performance, and how often? *Puts a cadence in place before the first review becomes an ambush.*
 
