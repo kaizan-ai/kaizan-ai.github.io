@@ -38,7 +38,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=8b4221ca">
         <link rel="mask-icon" href="/assets/img/safari-pinned-tab.svg" color="#FFB900">
         <link rel="stylesheet" href="/assets/dist/css/tokens.css?v=87f318d4">
-        <link rel="stylesheet" href="/assets/dist/css/site.css?v=b9725c47">
+        <link rel="stylesheet" href="/assets/dist/css/site.css?v=436fbcc6">
         <script defer src="/assets/dist/js/site.js?v=50142cb4"></script>
         <link rel="canonical" href="https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/">
         <meta property="og:type" content="article">
@@ -58,6 +58,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta property="article:section" content="Client software">
         <meta property="og:image:alt" content="MCP vs API, in Plain English">
         <meta name="twitter:image:alt" content="MCP vs API, in Plain English">
+        <link rel="preload" as="image" href="/assets/img/blog/mcp-vs-api-in-plain-english/cover.png?v=b13997a8" fetchpriority="high">
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2021", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-US", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#webpage", "url": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/", "name": "MCP vs API, in Plain English: What It Means for Client Data", "description": "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients.", "inLanguage": "en-US", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "breadcrumb": {"@id": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#breadcrumb"}, "author": {"@id": "https://kaizan.ai/#james-caples"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h1 ~ p:first-of-type"]}}, {"@type": "BreadcrumbList", "@id": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kaizan", "item": "https://kaizan.ai/us/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kaizan.ai/us/blog/"}, {"@type": "ListItem", "position": 3, "name": "Client software", "item": "https://kaizan.ai/us/blog/client-software/"}, {"@type": "ListItem", "position": 4, "name": "MCP vs API, in Plain English", "item": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/"}]}, {"@type": "Person", "@id": "https://kaizan.ai/#james-caples", "name": "James Caples", "jobTitle": "Client Success Manager", "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.", "worksFor": {"@id": "https://kaizan.ai/#organization"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Nottingham"}, "workLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "knowsAbout": ["Client success", "Client health scoring", "Client management", "Account management"], "sameAs": ["https://www.linkedin.com/in/james-caples/"]}, {"@type": "FAQPage", "@id": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#faq", "url": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#faq", "isPartOf": {"@id": "https://kaizan.ai/us/blog/client-software/mcp-vs-api-in-plain-english/#webpage"}, "inLanguage": "en-US", "mainEntity": [{"@type": "Question", "name": "Is MCP better than an API?", "acceptedAnswer": {"@type": "Answer", "text": "Neither is better outright, because they do different jobs. An API moves data between two systems reliably. MCP sits on top and labels what a system can do so an AI can choose and combine those actions. For AI working across client history, MCP saves a bespoke build for every tool you connect.", "inLanguage": "en-US"}}, {"@type": "Question", "name": "Does MCP replace APIs?", "acceptedAnswer": {"@type": "Answer", "text": "No. MCP mostly sits on top of APIs. The API still moves the data. MCP is what makes that data make sense to an AI, and what saves you a separate build for each AI tool and each system you want to connect, so the two work together rather than compete.", "inLanguage": "en-US"}}, {"@type": "Question", "name": "Is MCP safe to use with client data?", "acceptedAnswer": {"@type": "Answer", "text": "It does not replace your security questions, and it adds one new one. Because the AI reads text to decide what to do next, a malicious line in a document or email can try to instruct it. Ask any vendor how they handle prompt injection, and exactly what the AI can and cannot reach, before you connect anything.", "inLanguage": "en-US"}}, {"@type": "Question", "name": "What can an AI reach through Kaizan's MCP server?", "acceptedAnswer": {"@type": "Answer", "text": "Your client list and tiers, CARE scores and how they have moved over the last year, a ranking of your portfolio with the worst accounts first, meeting summaries and full transcripts, sentiment moments, and action items with whether they got done. You only ever see the clients you have access to, and we built that permission model ourselves.", "inLanguage": "en-US"}}]}]}</script>
         <link rel="stylesheet" href="/assets/dist/css/resources.css?v=ec8afe9e">
         <!-- HubSpot's own direct tracking script loads only after cookie
@@ -71,8 +72,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <header class="kz-nav" role="banner">
       <a class="kz-nav-logo" href="/us/">
-        <img class="icon" src="/assets/img/kaizan-icon.png?v=36c55982" alt="">
-        <img class="word" src="/assets/img/kaizan-logo.png" alt="Kaizan">
+        <img class="icon" src="/assets/img/kaizan-icon.png?v=36c55982" alt="" width="44" height="44">
+        <img class="word" src="/assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
       </a>
       <nav class="kz-nav-links" aria-label="Primary">
         
@@ -84,7 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                   <a class="kz-drop-link" href="../../../product/">Overview</a>
 <a class="kz-drop-link" href="../../../integrations/">Integrations</a>
                 </div>
-              </span><span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;"><a class="kz-mega-trigger" aria-expanded="false">Product Guides <span class="kz-mega-caret">▾</span></a><div class="kz-mega-panel kz-mega-panel--simple" role="menu"><a class="kz-mega-link" href="/us/for/account-manager/">Client Service / Account Manager</a>
+              </span><span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;"><button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">Product Guides <span class="kz-mega-caret">▾</span></button><div class="kz-mega-panel kz-mega-panel--simple" role="menu"><a class="kz-mega-link" href="/us/for/account-manager/">Client Service / Account Manager</a>
 <a class="kz-mega-link" href="/us/for/client-service-director/">Head of Client Services</a>
 <a class="kz-mega-link" href="/us/for/leadership/">Senior Leadership</a>
 <a class="kz-mega-link" href="/us/for/head-of-ai/">Head of AI / CTO</a>
@@ -93,9 +94,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="kz-mega-link" href="/us/for/performance/">Performance / Operations</a>
 <a class="kz-mega-link" href="/us/for/strategy-creative-marketing/">Strategy, Creative, Marketing</a></div></span><a href="../../../pricing/">Pricing</a>
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
-                <a class="kz-mega-trigger" aria-expanded="false" tabindex="0" role="button" aria-haspopup="true">
+                <button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">
                   Resources <span class="kz-mega-caret">▾</span>
-                </a>
+                </button>
                 <div class="kz-mega-panel kz-drop-panel" role="menu">
                   <a class="kz-drop-link" href="../../../resources/">All resources</a>
 <a class="kz-drop-link" href="../../../blog/">Blog</a>
@@ -119,7 +120,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
         <h1 class="kz-post-title">MCP vs API, in Plain English</h1>
-        <img class="kz-post-hero" src="/assets/img/blog/mcp-vs-api-in-plain-english/cover.png?v=b13997a8" width="1671" height="941" alt="MCP vs API, in Plain English" decoding="async"><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>MCP VS API.</strong></p>
+        <img class="kz-post-hero" src="/assets/img/blog/mcp-vs-api-in-plain-english/cover.png?v=b13997a8" width="1671" height="941" alt="MCP vs API, in Plain English" decoding="async" fetchpriority="high"><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>MCP VS API.</strong></p>
 
 <p>Explained without the tech jargon.</p>
 
@@ -170,9 +171,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="kz-table"><table>
 <thead>
 <tr>
-  <th></th>
-  <th>API</th>
-  <th>MCP</th>
+  <th scope="col"><span class="kz-sr-only">Item</span></th>
+  <th scope="col">API</th>
+  <th scope="col">MCP</th>
 </tr>
 </thead>
 <tbody>
@@ -279,7 +280,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h4>Get the Kaizan <span class="kz-y">newsletter</span></h4>
+          <h3 class="kz-news-h">Get the Kaizan <span class="kz-y">newsletter</span></h3>
           <p><strong>What’s really happening inside client relationships.</strong><br>
           Benchmarks from real account data, playbooks from teams that keep clients longer, and practical AI for client service.</p>
         </div>
