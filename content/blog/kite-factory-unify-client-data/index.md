@@ -3,7 +3,7 @@ title: How The Kite Factory Uses AI to Unify Client Data and Improve Operational
 meta_title: The Kite Factory: Unifying Client Data with AI
 date: 2026-05-18
 date_modified: 2026-12-02
-author: Lia
+author: James Caples
 category: POV
 topic: client-software
 meta_description: "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability."

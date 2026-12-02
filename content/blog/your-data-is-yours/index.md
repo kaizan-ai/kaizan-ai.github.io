@@ -2,7 +2,7 @@
 title: "Your Data Is Yours. That's Our Policy."
 date: 2026-07-14
 date_modified: 2026-12-02
-author: Glen Calvert
+author: James Caples
 category: POV
 topic: client-software
 meta_description: "Kaizan CEO Glen Calvert on why client data stays yours: no training of models on your data, customisable and portable, with security and DPA details linked."

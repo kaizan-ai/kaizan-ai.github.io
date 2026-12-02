@@ -3,7 +3,7 @@ title: The client relationship has always been the asset. Today it has become an
 meta_title: The Client Relationship Is Now an Operating System
 date: 2026-06-22
 date_modified: 2026-12-02
-author: Lia
+author: James Caples
 category: POV
 topic: client-software
 meta_description: "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals."

@@ -4,6 +4,7 @@ meta_title: "MCP vs API, in Plain English: What It Means for Client Data"
 meta_description: "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients."
 date: 2026-09-03
 date_modified: 2026-12-02
+author: James Caples
 category: POV
 topic: client-software
 excerpt: MCP vs API, explained without the tech jargon: why the difference decides whether your AI is a shortcut or a second brain for your client relationships.

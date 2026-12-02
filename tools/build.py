@@ -1062,9 +1062,8 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
-# Blog author, in metadata and JSON-LD only (no visible byline). jobTitle is his actual title.
-LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples', 'url': 'https://kaizan.ai/#james-caples',
-             'jobTitle': 'Client Success Manager'}
+# Blog author, in metadata and JSON-LD only (no visible byline).
+LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples', 'url': 'https://kaizan.ai/#james-caples'}
 
 
 def _plain_text(html_fragment: str) -> str:
