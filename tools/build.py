@@ -1063,7 +1063,9 @@ def ld_faq_entities(qa_pairs) -> list:
 
 
 # Blog author, in metadata and JSON-LD only (no visible byline). jobTitle is his actual title.
-LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples', 'url': 'https://kaizan.ai/#james-caples',
+# No `url`: the old https://kaizan.ai/#james-caples pointed at an id that exists nowhere. Add one back
+# when an author page exists (decision pending, see PR).
+LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples',
              'jobTitle': 'Client Success Manager'}
 
 
@@ -4114,7 +4116,7 @@ def render_blog_feature(post: dict) -> str:
     body = ''.join(secs)
     film = re.search(r'<figure class="kz-post-video kz-film" id="([^"]+)"', body)
     minutes = max(1, round(post.get('words', 0) / 230))
-    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a 2-minute film'] if film else [])
+    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
     watch = (f'<a class="kz-feat-watch" href="#{film.group(1)}"><span class="kz-feat-watch-ic" aria-hidden="true"></span>'
              'Watch the film</a>') if film else ''
     label = blog.TOPICS.get(post['topic'], ('',))[0]
@@ -4134,7 +4136,7 @@ def render_blog_feature(post: dict) -> str:
     {nav_html(3, active='Blog')}
     <article class="kz-post kz-feature">
       <header class="kz-feat-hero">
-        <img class="kz-feat-hero-img" src="{p}{hero_rel}{asset_v(hero_rel)}" alt="" fetchpriority="high" decoding="async">
+        <img class="kz-feat-hero-img" src="{p}{hero_rel}{asset_v(hero_rel)}" alt="{E(post.get('hero_alt', ''))}" fetchpriority="high" decoding="async">
         <div class="kz-feat-hero-in">
           <h1 class="kz-feat-title">{E(post['title'])}</h1>
           {watch}
@@ -7865,6 +7867,7 @@ US_SPELLING = {
     'centralise': 'centralize', 'centralised': 'centralized',
     'capitalise': 'capitalize', 'capitalised': 'capitalized',
     'colour': 'color', 'colours': 'colors', 'coloured': 'colored',
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'behaviour': 'behavior', 'behaviours': 'behaviors', 'behavioural': 'behavioral',
     'favour': 'favor', 'favourite': 'favorite', 'favourable': 'favorable', 'favoured': 'favored',
     'labour': 'labor', 'honour': 'honor', 'honoured': 'honored',
@@ -8072,7 +8075,6 @@ def write_llms_txt():
            '', '## Key pages', '', *pages, '', '## Blog', '', *posts, '']
     (ROOT / 'llms.txt').write_text('\n'.join(out), encoding='utf-8')
     print(f'  (llms.txt: {len(pages)} pages, {len(posts)} posts)')
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 
 
 # Page-specific US variants of a JSON-LD block (keyed by the script's data-kz-ld
