@@ -6,8 +6,12 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk and renew.
+meta_description: "A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk, renew."
 cover: client-relationship-management-process-seven-steps.png
+cover_alt: "Diagram of the seven-step client relationship management process, with steps three to six repeating in a loop"
 draft: false
+howto: "The client relationship management process in seven steps"
+howto_section: "The client relationship management process in seven steps"
 tags: [client relationship management, crm process, client relationships, account management, renewals, playbook]
 ---
 
@@ -17,8 +21,8 @@ A client relationship management process is the sequence a client-facing team fo
 
 - The five-step client relationship management process most blogs describe is a sales funnel. It was built to turn a lead into a client, and it stops there. An agency, consultancy, or professional services firm managing retainer accounts needs a process that keeps running for years, not one that ends at conversion.
 - Every step below names an owner and a time estimate, so it can be assigned, not just read.
-- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints.
-- Struggling accounts usually warn you first. In Kaizan's own benchmark data, roughly 69% of accounts later flagged as at risk had already surfaced a warning sign in conversation at least once, and 38% did so repeatedly. The signal is rarely missing. It is rarely noticed.
+- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints. <!-- ADD STAT: source needed -->
+- Struggling accounts usually warn you first. In Kaizan's own benchmark data, roughly 69% of accounts later flagged as at risk had already surfaced a warning sign in conversation at least once, and 38% did so repeatedly. <!-- ADD STAT: source needed --> The signal is rarely missing. It is rarely noticed.
 - None of this requires replacing your CRM. It requires deciding who owns each step, and which parts get logged automatically instead of left to memory.
 
 ## When this process applies, and when it does not
@@ -47,7 +51,7 @@ Every account needs exactly one CRM record, not one per deal, one per project, a
 
 **Owner:** Account Director with the Account Manager · **Time:** 30 to 45 minutes to build, 15 minutes to revisit each quarter
 
-List every stakeholder on the client side by role and influence, and name the actual budget holder or final decision-maker explicitly, not just whoever is most responsive. Against each name, set a minimum contact cadence: a decision-maker going quiet for six weeks is a different problem than a project coordinator going quiet for six weeks, and the record should say so.
+List every stakeholder on the client side by role and influence, and name the actual budget holder or final decision-maker explicitly, not just whoever is most responsive. Against each name, set a minimum contact cadence: a decision-maker [going quiet for six weeks](/blog/playbooks-and-templates/re-engage-inactive-clients/) is a different problem than a project coordinator going quiet for six weeks, and the record should say so.
 
 **Script to copy**, as an internal note field, not an email:
 
@@ -85,7 +89,7 @@ Every "I'll get back to you on that" needs an owner and a due date the same day 
 
 > "Quick recap from today: [1 to 2 lines on what we covered]. Actions: [owner] to [action] by [date]; [owner] to [action] by [date]. Let me know if I've missed anything."
 
-**Failure mode:** the client has to chase you. This is the single biggest driver of a client deciding to look elsewhere. 45% of marketers cite a lack of proactivity, ahead of any complaint about the actual work, as their top reason for reviewing a new agency.
+**Failure mode:** the client has to chase you. This is the single biggest driver of a client deciding to look elsewhere. 45% of marketers cite a lack of proactivity, ahead of any complaint about the actual work, as their top reason for reviewing a new agency. <!-- ADD STAT: source needed -->
 
 ### Step 5: Review relationship health on a fixed cadence, not a feeling
 
@@ -117,7 +121,7 @@ Define what counts as a risk signal in advance, so nobody has to decide in the m
 >
 > — Chief Operating Officer, Agency Client D
 
-The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. The gap usually isn't a missing signal. It's a signal nobody was watching for.
+The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. <!-- ADD STAT: source needed --> The gap usually isn't a missing signal. It's a signal nobody was watching for.
 
 **Script to copy**, the client-facing message that gets ahead of a problem rather than reacting to it:
 
@@ -168,7 +172,7 @@ Review these four numbers at the same monthly cadence as Step 5, so the process 
 >
 > — MD and Chief Client Officer, Agency Client E
 
-**Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for more seamless data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
+**Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for smoother data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
 
 **Keep human:** deciding whether and how to escalate a risk, approving anything before it reaches the client, how to open a difficult renewal conversation, and when to push back on scope. These decisions depend on context a system can surface but shouldn't make unsupervised.
 

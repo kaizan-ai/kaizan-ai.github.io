@@ -5,7 +5,10 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
+meta_description: "How to structure and fill in a quarterly business review template for agencies: the eight-part agenda, what a good answer looks like, and common mistakes."
 draft: false
+howto: "How to use the QBR template, step by step"
+howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
 ---
 
@@ -42,7 +45,7 @@ Use charts only where they make changes in trend easier to read.
 
 ### Wins and challenges
 
-Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. Kaizan's own research across more than a million agency client calls found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once before anyone treated it as a risk on paper, and about 38% raised the same concern more than once. The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
+Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. Kaizan's own research across more than a million agency client calls found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once before anyone treated it as a risk on paper, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
 
 ### Stakeholder coverage
 
@@ -62,7 +65,7 @@ Every action needs an owner and a date, not a general sense of direction. Leave 
 
 ## Common mistakes when filling in a QBR template
 
-**Treating it as a status read-out.** The moment a quarterly business review becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
+**Treating it as a status read-out.** The moment a [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/) becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
 
 **Filling it in from memory the night before.** This is how a stakeholder map ends up optimistic, a risk register ends up empty, and a number ends up three weeks stale. If prep starts the evening before the meeting, it started too late; preparation starts earlier so the review can focus on the right evidence.
 
