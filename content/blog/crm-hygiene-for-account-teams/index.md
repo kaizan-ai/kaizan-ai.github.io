@@ -200,7 +200,7 @@ For most teams, a baseline CRM hygiene audit can be done in a few days to a coup
 
 A full cleanup can take anywhere from a few weeks to a few months if you're standardising fields, merging duplicates, archiving old records, and retraining teams. In practice, that baseline audit is usually followed by regular data cleansing rather than a single cleanup sprint. A proper CRM clean is ongoing, not a one-time project.
 
-The fastest way to make progress is to prioritise high-impact fixes first — the records, fields, and workflows that affect reporting, handovers, and day-to-day execution most.
+The fastest way to make progress is to prioritise high-impact fixes first: the records, fields, and workflows that affect reporting, handovers, and day-to-day execution most.
 
 **Who should own CRM hygiene?**
 CRM hygiene should be owned by someone with the authority to enforce process, not just fix records after the fact. In most firms, that means a RevOps, Sales Ops, or client service operations lead.
