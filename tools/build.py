@@ -7894,6 +7894,7 @@ US_SPELLING = {
     'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
     'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
     '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 
@@ -8072,7 +8073,6 @@ def write_llms_txt():
            '', '## Key pages', '', *pages, '', '## Blog', '', *posts, '']
     (ROOT / 'llms.txt').write_text('\n'.join(out), encoding='utf-8')
     print(f'  (llms.txt: {len(pages)} pages, {len(posts)} posts)')
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 
 
 # Page-specific US variants of a JSON-LD block (keyed by the script's data-kz-ld

@@ -15,14 +15,14 @@ tags: [client onboarding, client tiers, onboarding strategy, account management,
 
 *A client onboarding strategy by tier runs three onboarding tracks instead of one, sized to what each account is worth: a high-touch track for strategic accounts, a guided track for the core book, and a light, templated track for the rest. The tier decides who owns onboarding, how long it runs, and what's automated versus handled by a person.*
 
-Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In RSW/US's 2024 Agency New Business Outlook survey of agency new-business and marketing decision-makers, 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review, a roughly 50% jump on the year before. <!-- ADD STAT: source needed --> Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
+Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In RSW/US's 2024 New Year Outlook Report, 45% of marketers cited an agency's lack of proactivity as their number one reason for reviewing new agencies. <!-- ADD STAT: source needed --> Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
 
 **Key takeaways**
 
 - Three tracks, not one: a strategic track, a core track, and a light-touch track, each with its own owner, timeline and cost to deliver.
 - Tier the client first, then build onboarding around the tier. Reversing the order is the most common failure mode.
 - What you withhold below Tier 1 should be a stated design choice, not an unspoken gap a client discovers on their own.
-- Professional services firms retain roughly 83-85% of clients a year on average across recent benchmark studies, which means losing something close to 1 in 6 accounts annually before any intervention. <!-- ADD STAT: source needed -->
+- Client-retention benchmarks for professional services vary widely by source, but a typical firm still loses a meaningful share of its accounts every year before any intervention. <!-- ADD STAT: source needed -->
 - Catching risk and growth signals early is the argument for spending differently across tiers rather than equally.
 
 ## When to tier onboarding, and when not to
@@ -67,7 +67,7 @@ The tier-by-stage matrix below is the artefact to agree before anything else get
 | --- | --- | --- | --- |
 | Days 1-30 | Senior kickoff, full stakeholder map built, weekly check-ins begin | Templated kickoff call, stakeholder list drafted, bi-weekly check-ins begin | Automated welcome sequence, shared plan document, one check-in scheduled |
 | Days 31-60 | Weekly check-ins continue, mid-point risk review with the account director | Bi-weekly check-ins continue, stakeholder list reviewed once | Day-30 check-in happens; account moves to standard cadence |
-| Days 61-90 | Fortnightly check-ins, 90-day business review presented live by the account director | Day-90 review sent as a written summary | Day-90 milestone folds into the first regular account catch-up, no separate review |
+| Days 61-90 | Check-ins every two weeks, 90-day business review presented live by the account director | Day-90 review sent as a written summary | Day-90 milestone folds into the first regular account catch-up, no separate review |
 
 ![A matrix of the three onboarding tiers by stage: Tier 1 strategic, Tier 2 core and Tier 3 standard across days 1-30, 31-60 and 61-90.](client-onboarding-strategy-by-tier-matrix.png)
 
@@ -75,7 +75,7 @@ The tier-by-stage matrix below is the artefact to agree before anything else get
 
 ## Client onboarding best practices: size the stakes before you tier
 
-The best-practice argument for tiering is a numbers argument, not a service-design preference. Professional services firms retain somewhere in the region of 83-85% of clients a year on average, with First Page Sage's 2026 analysis of over 10,000 firms putting the figure at 84%, and several other 2025-2026 studies converging in the same range. <!-- ADD STAT: source needed --> Figures like this vary by source and methodology, so treat the range as directional rather than a single agreed number, but the direction is consistent: a typical firm loses something close to 1 in 6 accounts annually, even before a bad year.
+The best-practice argument for tiering is a numbers argument, not a service-design preference. Published client-retention benchmarks for professional services vary widely by source and methodology, so treat any single figure as directional. <!-- ADD STAT: source needed --> The direction is consistent, though: a typical firm loses a meaningful share of its accounts every year, even before a bad year.
 
 That revenue isn't lost evenly. It concentrates in accounts that were never given a chance to form a real relationship in the first 90 days, which is exactly the population a generic, one-size onboarding produces, weakening client retention as well as increasing revenue risk.
 
