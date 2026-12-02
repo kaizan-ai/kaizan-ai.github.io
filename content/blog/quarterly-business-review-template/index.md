@@ -32,7 +32,7 @@ A quarterly business review template is only as good as what goes into it. Here'
 
 Rate each of the four boxes green, amber or red, and write one line explaining why. Not "amber because things are a bit quiet," but the specific thing that's true: *decision-maker hasn't been on a call in six weeks*, or *client flagged budget pressure twice this quarter*. The reason is the useful part because it helps identify the issue clearly. The colour is just a flag to the reader that a reason exists.
 
-If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto what we call The Evidence-Based Client Health Standard (the CARE methodology), which scores every account on client satisfaction, engagement activity, relationship strength and expansion readiness continuously from the real conversation history, not a monthly guess.
+If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto what we call CARE, the predictive model for client relationships, which scores every account on client satisfaction, engagement activity, relationship strength and expansion readiness continuously from the real conversation history, not a monthly guess.
 
 ### The quarter in numbers
 
@@ -78,7 +78,7 @@ The honest version of most QBR prep is an account lead scrolling back through th
 
 ![Your quarterly business review presentation and QBR slides, compiled from client conversations automatically](video.mp4)
 
-That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
+That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://kaizan.ai/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
 
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 
@@ -98,4 +98,4 @@ Keep the account plan updated between reviews so the next QBR starts from curren
 
 ---
 
-If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://www.kaizan.ai/us/).
+If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://kaizan.ai/).

@@ -49,7 +49,7 @@ The first 30 days are the core of an effective onboarding process: turn a signed
 
 Agree communication channels early too, so the client knows where updates, approvals, and requests will happen.
 
-The stakeholder map deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://www.kaizan.ai/us/white-paper/), drawn from over 1 million calls and 10 million emails across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet for six weeks is worth escalating on its own, even when the rest of the account looks healthy.
+The stakeholder map deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/white-paper/), drawn from over 1 million calls and 10 million emails across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet for six weeks is worth escalating on its own, even when the rest of the account looks healthy.
 
 ![An example client stakeholder map showing each contact, their role, a decision-maker flag and a target contact frequency.](client-onboarding-stakeholder-map-example.png)
 
@@ -175,7 +175,7 @@ On the first measure, the research backs up a pattern worth knowing before you p
 
 Use automation tools to automate the capture, not the relationship.
 
-**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://www.kaizan.ai/us/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
+**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://kaizan.ai/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
 
 **Keep human:** the kickoff call itself, the judgement call on whether a client's silence is fine or a risk, and the actual QBR conversation.
 
@@ -233,4 +233,4 @@ Yes—teams can automate reminders, document collection, and project management 
 
 ---
 
-If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://kaizan.ai/).

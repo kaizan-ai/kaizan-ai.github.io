@@ -191,7 +191,7 @@ Retainer-based agencies run roughly 18% annual client attrition on average, agai
 
 ### A worked example, using Kaizan's own published ROI model
 
-Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting upsell, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
+Kaizan publishes a live ROI calculator at [kaizan.ai/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting upsell, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
 
 | Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via upsell | Capacity recovered |
 | --- | --- | --- | --- | --- | --- | --- |

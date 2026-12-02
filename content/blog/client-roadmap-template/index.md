@@ -170,7 +170,7 @@ A plan that exists is not the same as a plan that's working. Three things are wo
 
 The honest objection to all of this: who actually has the tools to keep a stakeholder map, a risk log and a goals section current across an entire book of accounts, on top of doing the work? For most teams, the answer is nobody does, which is why the plan quietly reverts to a kickoff document that nobody reopens.
 
-Kaizan built its Client Health Model to solve exactly that gap. Every account is scored continuously against what we call the Evidence-Based Client Health Standard, four dimensions of relationship health, known internally as CARE, covering client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, scored from the actual calls, emails and meetings the account team is already having rather than from a form someone fills in once a month. In plain terms, that means the stakeholder map updates itself when a decision-maker goes quiet, the risk log picks up a concern the moment it's mentioned on a call, and the goals section can be checked against what the client is actually saying in conversation, not just what was written down at onboarding. Making that progress visible across the whole company also supports continuous improvement, because everyone is working from the same live picture instead of separate notes.
+Kaizan built its Client Health Model to solve exactly that gap. Every account is scored continuously against CARE, the predictive model for client relationships, which has four dimensions of relationship health, covering client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, scored from the actual calls, emails and meetings the account team is already having rather than from a form someone fills in once a month. In plain terms, that means the stakeholder map updates itself when a decision-maker goes quiet, the risk log picks up a concern the moment it's mentioned on a call, and the goals section can be checked against what the client is actually saying in conversation, not just what was written down at onboarding. Making that progress visible across the whole company also supports continuous improvement, because everyone is working from the same live picture instead of separate notes.
 
 That matters because measurement frequency, not the underlying sentiment, is usually the real gap. Kaizan's benchmark found that where client satisfaction is actually measured, the strongest and weakest accounts score almost identically, at 7.1 out of 10 either way. The real difference is how often anyone checks: the strongest accounts get measured roughly 2.9 times more often (41 times a year, against 14). A roadmap reviewed once a quarter is working from the same gap. The marketing team and sales team can add useful handoff context, and client inquiries can add signals that sharpen the plan as the relationship develops. Senior Client Partner Joe Etchells, at Agency Client A, described what changes when that picture stops depending on memory:
 
@@ -184,7 +184,7 @@ And Mark Raymond, Co-founder of Anything Is Possible, summed up what continuous 
 >
 > — Mark Raymond, Co-founder, Anything Is Possible
 
-Teams using Kaizan this way save an average of 5.4 hours of admin per person, every week, and protect an average of 45% of revenue that would otherwise have been at risk, because the plan is being kept current by the conversations the team is already having, not by someone blocking out an afternoon to update a document. You can see how the [Client Health Model](https://www.kaizan.ai/us/product/#health-model) and [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) do this automatically on your own accounts.
+Teams using Kaizan this way save an average of 5.4 hours of admin per person, every week, and protect an average of 45% of revenue that would otherwise have been at risk, because the plan is being kept current by the conversations the team is already having, not by someone blocking out an afternoon to update a document. You can see how the [Client Health Model](https://kaizan.ai/product/#health-model) and [AI Assistant](https://kaizan.ai/product/#ai-assistant) do this automatically on your own accounts.
 
 ## Frequently asked questions
 
@@ -214,4 +214,4 @@ Not the internal version, which carries risk flags and account economics the cli
 
 ---
 
-If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](https://kaizan.ai/).
