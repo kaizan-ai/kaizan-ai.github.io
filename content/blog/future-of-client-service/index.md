@@ -6,6 +6,7 @@ category: POV
 topic: ai-for-client-service
 layout: feature
 hero: hero.jpg
+hero_alt: "A person at a meeting-room table looks at a wall screen showing the Kaizan workspace, which reads 'Good to see you, Marcus' with suggested next actions for client accounts."
 dek: What if AI agents helped you achieve more for every client?
 signoff: Glen Calvert | CEO
 signoff_photo: glen.jpg
@@ -26,7 +27,7 @@ Agents can. They just need to know the next best action for each client.
 
 Send the follow-up. Re-engage the decision-maker who’s gone quiet. Bill for the work that crept beyond the fee. Pitch the next idea.
 
-![The future of client service, in two minutes](film.mp4)
+![The future of client service, in just over two minutes](film.mp4)
 
 Knowing the next best action takes an AI platform purpose-built for the job. That’s what we’ve built at Kaizan, for companies that manage valuable, high-touch client relationships.
 
