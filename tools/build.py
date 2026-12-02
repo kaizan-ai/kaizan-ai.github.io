@@ -7897,6 +7897,7 @@ US_SPELLING = {
     'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
     'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
     '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 
