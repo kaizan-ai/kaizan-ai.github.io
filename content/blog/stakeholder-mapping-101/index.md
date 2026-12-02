@@ -11,7 +11,7 @@ draft: false
 meta_title: "Stakeholder Mapping 101 for Client Relationships"
 meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring your client stakeholders."
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 howto: "How to create a stakeholder map"
 ---
 
@@ -35,7 +35,7 @@ The mapping exercise provides a stakeholder analysis of the key players, their i
 
 Clients are important stakeholders for any business, so a stakeholder mapping exercise can be very useful for account managers and their teams. By carrying out a stakeholder analysis, key messages can be developed and refined, potential problem areas identified, key projects on clients prioritised, and project outcomes improved for client-facing initiatives.
 
-The process of stakeholder mapping includes:
+The process of stakeholder mapping includes, in outline:
 
 1. Identifying key stakeholders.
 
@@ -73,21 +73,21 @@ The first step is to identify who your stakeholders are. This step involves cond
 
 In a project context, it helps to separate internal and external stakeholders so you can assess their influence and involvement clearly.
 
-A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. You can extract a list directly from your CRM or client engagement software like Kaizan. A [client workshop](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another way to identify the key stakeholders involved.
+A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. You can extract a list directly from your CRM or client success software like Kaizan. A [client workshop](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another way to identify the key stakeholders involved.
 
 ### 2. Identify Your Stakeholders’ Interests
 
-Once you’ve identified your stakeholders, you need to identify their stakeholder needs and interests. What are they hoping to get out of the work that you’re doing? When doing this for clients, a lot of the information will come from focusing on one area: what do they get out of using your services? Focussing on the benefits clients get from your services are key, because it helps surface stakeholder expectations early and anticipate potential obstacles. What are they using them for? Why are these tools useful? What role do you play in the clients’ own businesses?
+Once you’ve identified your stakeholders, you need to identify their stakeholder needs and interests. What are they hoping to get out of the work that you’re doing? When doing this for clients, a lot of the information will come from focusing on one area: what do they get out of using your services? Focusing on the benefits clients get from your services is key, because it helps surface stakeholder expectations early and anticipate potential obstacles. What are they using them for? Why are these tools useful? What role do you play in the clients’ own businesses?
 
 Take time to think about what else your clients get from working with you and their other interests, including opportunities for relationship building and ways to foster stronger relationships. Are you a key strategic partner? Are they keen on environmental and social projects? Do they have big ambitions to expand in a field related to your industry?
 
 ### 3. Categorise Your Stakeholders
 
-Once you’ve identified your stakeholders and their interests, the next step is categorising stakeholders.
+Once you’ve identified your stakeholders and their interests, the next step is categorising stakeholders. MEDDIC comes from sales qualification, so here it is a way of seeing who holds influence and what matters to them in an existing client, rather than who might buy.
 
 One common method for categorising stakeholders is to use the MEDDIC sales qualification process. This is a framework used by businesses to categorise prospects and potential clients. Let’s explore each category in more detail:
 
-- **Metrics Questions.** Metrics are the quantifiable measures of the value that your service provides to your clients. They clearly demonstrate the value of your solution in a simple and easy-to-understand manner.
+- **Metrics.** Metrics are the quantifiable measures of the value that your service provides to your clients. They clearly demonstrate the value of your solution in a simple and easy-to-understand manner.
 
 - **Economic Buyer.** The person who is the overall decision maker; they have the knowledge, perspective, and energy to commit to a meaningful purchase.
 
@@ -103,7 +103,7 @@ If you’re looking at clients rather than a project, then categorisation is lik
 
 - By the services they use.
 
-- A Tiering system based on commercial value or revenue.
+- A tiering system based on commercial value or revenue.
 
 - Contract term or status (Active, One-off, Repeat, Lapsed).
 
@@ -111,7 +111,7 @@ If you’re looking at clients rather than a project, then categorisation is lik
 
 Any of these approaches can be useful as a stakeholder mapping framework. For more on dividing clients into groups, see our guide to [client segmentation](https://kaizan.ai/blog/playbooks-and-templates/client-segmentation/). What matters is to divide them on criteria that are meaningful for you, and to group stakeholders based on shared characteristics that will be useful in deciding how to work with them.
 
-### 4. Identify Your Stakeholders’ Level of Influence
+### 4. Identify Your Stakeholders’ Level of Influence and Interest
 
 Once you’ve categorised your stakeholders, you need to identify their influence and interest levels. This will help you determine how much weight to give their interests when making decisions.
 
@@ -165,7 +165,7 @@ Like any plan, it shouldn’t become a shackle that stops you adapting to circum
 
 ### 8. Monitor Your Stakeholder Relationships
 
-Once you’ve implemented your stakeholder management strategy, you need to monitor your stakeholder relationships. Client Engagement platforms, such as [Kaizan](https://kaizan.ai/product/), can provide valuable insights on stakeholder coverage, engagement time, sentiment analysis and date of last contact based on communication data collected from emails and calls with clients, helping teams gain valuable insights for stakeholder relationship management. This data is valuable in understanding the depth of key stakeholder relationships and how you might need to improve them.
+Once you’ve implemented your stakeholder management strategy, you need to monitor your stakeholder relationships. Client success software, such as [Kaizan](https://kaizan.ai/product/), can provide valuable insights on stakeholder coverage, engagement time, sentiment analysis and date of last contact based on communication data collected from emails and calls with clients, helping teams gain valuable insights for stakeholder relationship management. This data is valuable in understanding the depth of key stakeholder relationships and how you might need to improve them.
 
 You can also create a feedback loop to collect feedback from your stakeholders on a regular basis and use it to improve your stakeholder management strategy. Set regular time aside to assess feedback from clients or other stakeholders and see what it tells you about the effectiveness of your strategy, while also helping uncover reputational risks. Are there important communications that are missing or misguided?
 

@@ -22,15 +22,15 @@ A B2B client journey map is a visual representation of the stages a client goes 
 
 ## Why Is Client Journey Mapping Important?
 
-According to the Aberdeen Group’s 2016 survey of 211 organisations, companies with a formal client journey management programme saw their return on marketing investment [grow by 24.9% year on year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [service costs improved by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf), against 16.2% and -2.2% for the comparison group. Client journey mapping is an important tool as it allows businesses to see the experience from the clients’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
+According to the Aberdeen Group’s 2016 survey of 211 organisations, companies with a formal client journey management programme saw their return on marketing investment [grow by 24.9% year on year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [service costs improved by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf), against 16.2% and -2.2% for the comparison group. Client journey mapping is an important tool as it allows businesses to see the experience from the client’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
 
 The question of perspective is a critical one. People working inside a business often have a strong grasp on what their processes look like *from the inside*. They understand why processes work the way they do, which ones look efficient to them, and how it feels to work with the process.
 
-Client journey mapping flips this perspective, forcing businesses and their teams to consider the experience from a client’s point of view. This leads to a clearer grasp of the client journey, understanding their needs and wants. The map goes to the outer boundaries of the process, from a client hearing about the company to the point where they complete a purchase, instead of only considering the time where they are in contact with your team.
+Client journey mapping flips this perspective, forcing businesses and their teams to consider the experience from a client’s point of view. This leads to a clearer grasp of the client journey, understanding their needs and wants. The map goes to the outer boundaries of the process, from a client hearing about the company to the point where they complete a purchase and receive post-purchase support, instead of only considering the time where they are in contact with your team.
 
 As well as providing a change of perspective, client journey mapping can create a valuable tool for your teams. The maps themselves become a visual reference that employees can use as a reminder of the client experience. Concerned about why fewer clients are calling about the latest service upgrade? Then look at the client journey map to see where they might be giving up.
 
-By understanding the clients’s journey, businesses can find ways to improve their processes, as well as develop targeted marketing and sales strategies that are more likely to succeed.
+By understanding the client’s journey, businesses can find ways to improve their processes, as well as develop targeted marketing and sales strategies that are more likely to succeed.
 
 ## What Are the Benefits of Client Journey Mapping?
 
@@ -56,7 +56,7 @@ Mapping a client journey is also useful for identifying and eliminating the spec
 
 Client journey mapping isn’t just about bringing new clients on board, it’s about keeping your current clients happy. A mapped [client onboarding process](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-process-30-60-90/) is a good place to start.
 
-A better client experience means greater client satisfaction, which increases client retention. Mapping out the journey for clients with different experiences lets you shape the journey to their needs. A more personalised range of client journeys will leave your clients feeling like they are prioritised and working with a client focussed partner.
+A better client experience means greater client satisfaction, which increases client retention. Mapping out the journey for clients with different experiences lets you shape the journey to their needs. A more personalised range of client journeys will leave your clients feeling like they are prioritised and working with a client-focused partner.
 
 The more effective process you can build from client mapping will improve client experiences, satisfaction, and retention. So how do you go about creating this map?
 
@@ -80,7 +80,7 @@ A B2B client journey map is built in nine steps, from recruiting the right parti
 
 8. Identify the teams and resources involved.
 
-9. Repeat for different marketing channels.
+9. Repeat for other clients and channels.
 
 Let’s look at those steps in more detail:
 
@@ -98,9 +98,9 @@ Once you have your mapping group, you can define the client whose experience you
 
 Different clients have different experiences of your company, depending upon their background, business needs, and a host of other factors. If you try to map a process that applies to everyone, you’ll instead map a process that applies to no one.
 
-This means you need to identify a client persona to map for. They could be a first-time client, someone coming through a specific sales channel, a strategic client, an SMB client…
+This means you need to identify a client persona to map for. They could be a first-time client, someone coming through a specific sales channel, a strategic client, a smaller client…
 
-Use the criteria which are most useful for dividing up your clients and pick an example that represents a large part of your business, so that you can get the most benefit from the exercise. Don’t worry about the remaining clients which are not included -there will be a chance to come back to them later.
+Use the criteria which are most useful for dividing up your clients and pick an example that represents a large part of your business, so that you can get the most benefit from the exercise. Don’t worry about the remaining clients which are not included - there will be a chance to come back to them later.
 
 ### 3. Gather data
 
@@ -124,13 +124,13 @@ There are a number of potential sources you could use, including:
 
 - analytics data from advertising campaigns
 
-- user testing results.
+- client testing results.
 
 For client health data, see how to [measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
 
 ### 4. Identify touchpoints
 
-Four steps in, and it’s finally time to start the mapping itself.
+Three steps in, and it’s finally time to start the mapping itself.
 
 The first thing that you and your mapping group should do is to identify your client touchpoints. These are all the interactions your theoretical client has with your brand or services, any point where they might form an opinion of your business. This includes seeing ads, reading reviews, talking with your employees, using your website…
 
@@ -144,7 +144,7 @@ You now have the bare bones of your map, but there’s a lot to flesh out.
 
 ### 5. Identify client actions
 
-Once you’ve listed the touchpoints, it’s useful to mark which of them involve user actions, whether by your client or your team. This will allow you to consider whether the actions are really needed, or whether there’s space for improvement.
+Once you’ve listed the touchpoints, it’s useful to mark which of them involve client actions, whether by your client or your team. This will allow you to consider whether the actions are really needed, or whether there’s space for improvement.
 
 The case for reducing actions by your team is fairly self-explanatory: less work means more efficiency. But it’s also useful to minimise the steps a client needs to take to buy your services. The more they have to do, the less likely they are to complete the process, and the less likely it is that you’ll get their business. Right now, you’re only mapping those actions, but knowing they’re there means you can change them later.
 
@@ -180,11 +180,11 @@ By this point, you should have a good grasp of what the journey looks like for t
 
 Most of the time, this is straightforward: you can look at a step in the process, identify which team deals with it, and ask them what resources they use. If this is ever unclear, then you’ve found an area of ambiguity which may need to be improved. Get the relevant colleagues to make a decision now about who has ownership of the process at that point, to make sure that no part of the client journey is neglected.
 
-To make the map more user-friendly colour code or mark out which parts of the journey sit with each team. This helps relevant teams easily identify the part of the client journey that they impact and have responsibility for.
+To make the map more user-friendly, colour-code or mark out which parts of the journey sit with each team. This helps relevant teams easily identify the part of the client journey that they impact and have responsibility for.
 
 ### 9. Rinse and repeat…
 
-Having mapped the client journey across one experience or marketing channel, it’s worth repeating the exercise for other clients.
+Having mapped the client journey across one experience or marketing channel, it’s worth repeating the exercise for other clients and channels.
 
 Fortunately, the work you’ve already done will help. A lot of client journeys will be variations on the same theme, and you can use the touchpoints from one map as the basis for analysing multiple client journeys. Even where there are variations, you’ll be able to save time by taking a lot of the data and analysis from one map to another.
 
