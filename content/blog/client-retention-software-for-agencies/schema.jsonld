@@ -121,7 +121,7 @@
         },
         {
           "@type": "Question",
-          "name": "How much does client retention software cost, and what does churn cost us?",
+          "name": "How much does client retention software cost, and what does client attrition cost us?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan is priced by number of clients. Price on quote. Set either against the cost of client attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.",
@@ -169,7 +169,7 @@
           "name": "What is the return on this?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Measure it in revenue protected and expansion won, not hours saved. One Managing Director at a Kaizan client agency put it this way: \"Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes.\" — MD and Chief Client Officer, Agency Client B. Across the Kaizan portfolio, clients see 26%+ average revenue growth per client.",
+            "text": "Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: \"Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes.\" — MD and Chief Client Officer, Agency Client B. Across the Kaizan portfolio, clients see 26%+ average revenue growth per client.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -191,7 +191,7 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Map what you already have",
-          "text": "CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-reference. Also check how client retention software integrate with the systems already in place and whether data can flow across them."
+          "text": "CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-references. Also check how client retention software integrate with the systems already in place and whether data can flow across them."
         },
         {
           "@type": "HowToStep",
@@ -229,7 +229,7 @@
       "@type": "Report",
       "@id": "@@ROOT@@/white-paper#benchmark-2026",
       "name": "The Client Service Benchmark 2026",
-      "url": "@@ROOT@@/white-paper",
+      "url": "@@ROOT@@/resources/white-paper",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -243,7 +243,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Client Retention Software for Agencies: 5 Tools Compared",
-      "description": "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and churn cost.",
+      "description": "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and client attrition cost.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -342,7 +342,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and churn cost.",
+      "description": "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and client attrition cost.",
       "abstract": "Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a renewal is in danger. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.",
       "image": [
         "https://kaizan.ai/assets/img/blog/client-retention-software-for-agencies/client-retention-software-four-types.png"
@@ -363,7 +363,7 @@
         "client retention software for agencies",
         "client retention management software",
         "client retention software",
-        "churn prediction",
+        "attrition prediction",
         "Gainsight alternatives",
         "ChurnZero",
         "Totango",

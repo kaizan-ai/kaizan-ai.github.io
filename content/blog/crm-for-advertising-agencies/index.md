@@ -6,6 +6,7 @@ category: POV
 topic: client-software
 excerpt: An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.
 cover: crm-for-advertising-agencies-entity-diagram.png
+cover_alt: "Hierarchy diagram of a client, its brands and their campaigns, with stakeholders and renewals shown cutting across the hierarchy."
 draft: false
 tags: [crm, advertising agencies, salesforce, hubspot, renewals, stakeholder mapping]
 ---
@@ -57,7 +58,7 @@ In practice, one client record unfolds like this:
     - **Brand:** Acme Beverages
         - **Campaign:** Always-on social
     - **Renewal:** master contract, owner the Acme account director, due January 2027
-    - **Renewal:** Acme Beverages statement of work, owner the Acme Beverages brand lead, due September 2026
+    - **Renewal:** Acme Beverages statement of work, owner the Acme Beverages brand lead, due September 2027
 
 Kaizan's 2026 Client Service Benchmark, built from an anonymised dataset of real account activity, found the strongest-performing accounts actively engage an average of 242 client stakeholders, against 142 on the weakest accounts, while holding the same ratio of roughly nine client contacts for every person on the agency team ([Kaizan Client Service Benchmark 2026](https://www.kaizan.ai/us/resources/white-paper/)). Collapse 242 people into one flat Contacts list under a single Account record and nobody can tell which brand or campaign any of them belongs to. That's usually the point where stakeholder mapping in the CRM platform stops being trusted and starts living in someone's personal notes instead, which means lost client data and weaker client engagement.
 
@@ -85,7 +86,6 @@ Once the five objects exist, each one needs its own short field list. This isn't
 - Agency-side brand lead
 
 - Client-side marketing lead, where record ownership or support sits with the client's marketing team
-- Client-side marketing lead
 
 **Campaign fields**
 
@@ -134,9 +134,8 @@ Most agencies already have crm software and crm tools in place, usually Salesfor
 
 **In Salesforce.** Salesforce is a CRM platform with configurable crm features that suit this model well. Custom objects are available on every edition that supports them at all, not only Enterprise. Professional Edition supports up to 50 custom objects, Enterprise up to 200, and Unlimited up to 2,000, so the five-object model in this guide fits comfortably even on Professional. Build Brand as a custom object with a lookup to Account (Client). Build Campaign as a custom object related to Brand, or repurpose Salesforce's native Campaign object if the team already uses it for attribution and marketing automation workflows. Model Stakeholder as Contact records joined to Brand and Campaign through a junction object carrying a Role picklist, so one person can sit on several brands without duplicating their record. Track Renewal as an Opportunity record type attached to Brand or Account, with a required Owner field and its own Close Date, kept separate from any other renewal on the account.
 
-**In HubSpot.** For agencies using a marketing crm or marketing crm solution, the native Company, Contact and Deal objects won't stretch this far on their own. HubSpot's custom objects sit behind the Enterprise tier and are capped at 10 custom objects per portal, so plan the object count carefully before committing to this model. Within that limit, build Brand as a custom object associated to Company. Campaign can reuse HubSpot's native Campaigns tool if brand-level reporting isn't required, or a custom object if it is. Model Stakeholder as Contacts with a custom Role property, associated to Brand through HubSpot's native object associations. Track Renewal as a Deal associated to Brand (or Company), with a mandatory Deal Owner property and a Renewal Date property kept separate from Close Date.
+**In HubSpot.** The native Company, Contact and Deal objects won't stretch this far on their own. HubSpot's custom objects sit behind the Enterprise tier and are capped at 10 custom objects per portal, so plan the object count carefully before committing to this model. Within that limit, build Brand as a custom object associated to Company. Campaign can reuse HubSpot's native Campaigns tool if brand-level reporting isn't required, or a custom object if it is. Model Stakeholder as Contacts with a custom Role property, associated to Brand through HubSpot's native object associations. Track Renewal as a Deal associated to Brand (or Company), with a mandatory Deal Owner property and a Renewal Date property kept separate from Close Date.
 
-Even an easy to use crm still needs the right custom structure for agency workflows.
 
 Whichever platform the agency runs, one decision matters more than any field name: which object level owns the renewal, client or brand. A master contract renewal and a single brand's statement-of-work renewal are different events with different notice periods, and this is usually where a renewal gets missed. Confirm the exact object and property limits against the agency's own Salesforce or HubSpot edition before committing to a rollout timeline, since both platforms revise these limits from time to time. Kaizan connects natively to both platforms, reading the CRM records this guide describes and turning them into client insights rather than asking a team to maintain a second copy of them ([see integrations](https://www.kaizan.ai/us/integrations/)).
 
@@ -155,11 +154,9 @@ An agency doesn't need to rip out Salesforce or HubSpot to get this. It needs th
 **What should an advertising agency track in its CRM beyond deals?**
 A good agency CRM should track client data at the client, brand, campaign, stakeholder, and renewal levels, not just deals.
 
-That structure also supports client segmentation when one agency serves multiple brands under the same client, making personalised marketing more relevant and helping teams send personalised messages based on the right account context.
 
-Purchase history only matters where the relationship includes commercial or campaign-spend context; otherwise, keep the focus on account structure, contacts, delivery signals, and renewals.
 
-**Can Salesforce or HubSpot handle a client-brand-marketing campaigns hierarchy out of the box?**
+**Can Salesforce or HubSpot handle a client, brand and campaign hierarchy out of the box?**
 Yes, but usually not perfectly out of the box.
 
 Salesforce is highly flexible and can model complex parent-child relationships, multiple brands, regional entities, and shared stakeholders. That makes it a strong fit if your agency structure is layered or unusual.
@@ -171,7 +168,7 @@ The right platform should also support the sales process and give clear sales pi
 In both systems, the issue usually is not whether the platform can technically store the structure. It is whether your team can use that structure consistently without creating messy data, duplicate accounts, or unclear ownership.
 
 **Can a CRM predict which advertising clients will leave?**
-A CRM can help flag risk, but only to the extent that it captures what is actually happening in the relationship. A CRM system alone cannot fully predict renewals unless it captures client behaviour and communication context, not just static fields. A better crm strategy combines structured records with signals from ongoing client communications. That helps teams act earlier on account risk, which can improve marketing efforts indirectly.
+A CRM can help flag risk, but only to the extent that it captures what is actually happening in the relationship. A CRM system alone cannot fully predict renewals unless it captures client behaviour and communication context, not just static fields. A better crm strategy combines structured records with signals from ongoing client communications. That helps teams act earlier on account risk.
 
 **Should a renewal be tracked at the client level or the brand level?**
-For agency renewals, put the opportunity on the record that matches the contract being renewed. If the master agreement is with the client, keep the renewal at the client level; if the active contract sits with the brand, place the renewal there. This choice affects pipeline management, ownership, and follow-up for current and potential clients only when the agency is upselling or expanding the account.
+For agency renewals, put the opportunity on the record that matches the contract being renewed. If the master agreement is with the client, keep the renewal at the client level; if the active contract sits with the brand, place the renewal there. This choice affects pipeline management, ownership, and follow-up for current and potential clients only when the agency is expanding the scope of the account.

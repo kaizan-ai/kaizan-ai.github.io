@@ -6,6 +6,7 @@ category: POV
 topic: client-software
 excerpt: A CRM was built to run a sales pipeline, not hold a client relationship. See what it misses and how to add client health scoring without replacing it.
 cover: crm-vs-client-success-platform-ownership.png
+cover_alt: "Comparison table of what a CRM owns versus what a client success platform owns: the data each holds, where it comes from, what it answers, how often it updates and who it is built for."
 draft: false
 tags: [crm, client relationships, client health, salesforce, hubspot, service businesses]
 meta_title: "CRM for Service Businesses: What a CRM Misses About Clients"
@@ -39,7 +40,7 @@ None of that is the complaint here. The complaint is what gets asked of a CRM on
 
 ### Where The Relationship Actually Happens
 
-[A client relationship does not happen inside a CRM](https://kaizan.ai/blog/client-software/client-relationship-bigger-than-your-inbox/). It happens on a call where a decision-maker goes quiet for the first time in six weeks. It happens in an email thread where a client raises the same concern twice in a month. It happens in a Slack message, a passing comment on a QBR call, a "by the way" at the end of a meeting, or in client inquiries that never make it into the notes.
+[A client relationship does not happen inside a CRM](https://kaizan.ai/blog/client-software/client-relationship-bigger-than-your-inbox/). It happens on a call where a decision-maker goes quiet for the first time in six weeks. It happens in an email thread where a client raises the same concern twice in a month. It happens in a Slack message, a passing comment on a QBR call, a "by the way" at the end of a meeting, or in client enquiries that never make it into the notes.
 
 None of that has a field. A CRM has a stage, an amount, a close date, and a free-text notes box that most people skip, while much of the real client communications still sit outside structured fields. The actual texture of the relationship, tone, hesitation, what was said and what was left unsaid, has nowhere to go.
 
@@ -95,7 +96,7 @@ This is the question every buyer of a CRM for a service business ends up asking 
 | Update frequency | Whenever someone remembers to log something | Continuously, from the conversation itself |
 | Who it's built for | Finance, new business, deal reporting | Account teams and leadership managing relationship health and service operations |
 
-A COO at one agency we work with made the ownership question concrete in a single line: Kaizan does not compete with the CRM record, it fills in what the record was never built to hold.
+A COO at one agency we work with described where the value sits for them: not in the notes themselves, but in what the platform does with them.
 
 > "The note taker is great, and it's better than a lot of the other ones. But all of the additional stuff is the value for us. It's what it does with the notes, but it's not the notes themselves."
 >
@@ -172,7 +173,7 @@ Closing this gap on an existing CRM for a service business takes six steps, in t
 
 **What is client relation management, and how is it different from CRM?** Client relation management is the ongoing discipline of understanding, serving, and growing a client relationship. CRM, client relationship management software, is one tool that supports part of that discipline: the administrative record of contacts, deals, contact management, and contract terms. A business can run strong client relation management with a basic CRM, or a clean CRM while being genuinely blind to client sentiment. The two are not interchangeable.
 
-**What does a CRM not capture?** A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a decision-maker who has gone quiet, a passing comment that signals an upsell opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.
+**What does a CRM not capture?** A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a decision-maker who has gone quiet, a passing comment that signals a scope-expansion opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.
 
 **Which system should own the client: the CRM or the client success platform?** Both, for different things. The CRM stays the system of record for contacts, deals, and billing. A client success platform becomes the system of truth for relationship health: risk signals, stakeholder coverage, and expansion readiness, continuously updated from actual conversations rather than manual entry.
 

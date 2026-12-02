@@ -5,13 +5,13 @@ date: 2026-06-22
 author: Lia
 category: POV
 topic: client-software
-excerpt: Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user today.
+excerpt: Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user.
 cover: img-1.png
 draft: false
 tags: [client-success, ai-agent, software-development, ai, account-management]
 ---
 
-*Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user today.*
+*Introducing CARE, the standard for client relationship intelligence, live for every Kaizan user.*
 
 Every professional services company runs on a number it never sees.
 
@@ -49,7 +49,7 @@ That headline number decomposes into four lenses. Together they spell CARE.
 
 ## C: Client Satisfaction
 
-How the client actually feels about you and the work, read from the sentiment behind every interaction, not the formal review. Sentiment, your teams market & sector awareness, client goal-to-activity alignment, and how proactively the team manages expectations. It also covers every commitment made: the client memory remembers what was promised, so you never miss a commitment and the client never has to chase. The reality of the relationship, not the version that surfaces in a status call.
+How the client actually feels about you and the work, read from the sentiment behind every interaction, not the formal review. Sentiment, your team’s market & sector awareness, client goal-to-activity alignment, and how proactively the team manages expectations. It also covers every commitment made: the client memory remembers what was promised, so you never miss a commitment and the client never has to chase. The reality of the relationship, not the version that surfaces in a status call.
 
 ## A: Activity with Stakeholders for Client Success Teams
 
@@ -61,9 +61,9 @@ The foundation; follow-through, responsiveness, advocacy. Risk trajectory, activ
 
 ## E: Expansion Opportunities
 
-Where a client is ready to grow the account and support broader business growth; market signals, upsell coverage, objection handling, proactive insight delivery, and a readiness gate. Crucially, **E won’t tell you to push growth into a stressed relationship unless it is expansion that creates real value.** Expansion readiness is gated behind satisfaction, relationship strength, and decision-maker access. White space you have permission to pursue, not white space that exists on paper.
+Where a client is ready to grow the account and support broader business growth; market signals, scope-expansion coverage, objection handling, proactive insight delivery, and a readiness gate. Crucially, **E won’t tell you to push growth into a stressed relationship unless it is expansion that creates real value.** Expansion readiness is gated behind satisfaction, relationship strength, and decision-maker access. White space you have permission to pursue, not white space that exists on paper.
 
-Four lenses, one view of relationship health. An operating system for real time client relationship health and the intelligence of what do to so your company grows. Pursuing the right expansion at the right time also supports profitability.
+Four lenses, one view of relationship health. An operating system for real time client relationship health and the intelligence of what to do so your company grows. Pursuing the right expansion at the right time also supports profitability.
 
 ## The methodology: how the score is actually built with Kaizan AI
 
@@ -101,12 +101,12 @@ CARE changes what flows through those pipes.
 
 Before, an API call returned data; transcripts, contacts, activity, raw signal. Useful, but it left the hardest part to you, *turning interaction data into a judgment about relationship health and feeding that into downstream processes.* Now the same endpoints return **client intelligence.** Your agents don’t query raw comms and try to reason about whether an account is at risk; they query CARE and get a calibrated, inspectable, continuously-updated answer, decomposed into the exact sub-signal driving it.
 
-We’ve done the hard part, extracting honest, weighted, trajectory-aware insight from your unified data, so that everything you build downstream starts from a relationship score instead of a pile of text. Every agent you connect through MCP, every workflow you wire to the API, inherits the full CARE model the moment it goes live today. The framework *is* the moat, and now it’s yours to build custom integrations on.
+We’ve done the hard part, extracting honest, weighted, trajectory-aware insight from your unified data, so that everything you build downstream starts from a relationship score instead of a pile of text. Every agent you connect through MCP, every workflow you wire to the API, inherits the full CARE model the moment it goes live. The framework *is* the moat, and now it’s yours to build custom integrations on.
 
 ## Your clients CARE about the relationship. Now you have the data to prove you do too.
 
 The teams that win the next decade won’t be the ones with the most accounts or the cheapest rates. They’ll be the ones led by leaders who turn institutional knowledge and client relationships, the asset everyone always knew mattered and nobody could measure, into something their people and agents can see, use, benchmark, and work from around the clock as part of a wider transformation in how client teams operate.
 
-CARE is live in the app today, for every Kaizan user. Open your Kaizan and see how it helps your team move forward.
+CARE is live in the app for every Kaizan user. Open your Kaizan and see how it helps your team move forward.
 
 **See CARE in your portfolio →**

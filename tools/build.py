@@ -7805,6 +7805,7 @@ US_SPELLING = {
     'revolutionised': 'revolutionized', 'revolutionise': 'revolutionize', 'familiarise': 'familiarize',
     'annualise': 'annualize', 'annualised': 'annualized', 'penalise': 'penalize', 'penalised': 'penalized',
     'towards': 'toward', 'customisable': 'customizable',
+    'enquiries': 'inquiries', 'enquiry': 'inquiry', 'hoover up': 'vacuum up',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 
