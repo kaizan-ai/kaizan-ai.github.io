@@ -73,7 +73,7 @@ Generative AI offers a number of techniques that businesses can use to measure c
 
 Start with client engagement, sentiment, decision-maker sentiment and coverage, account manager response time, stakeholder coverage, time on client and a red, amber or green status that works as a simple client health score. Treat them as your client success KPIs: together they show how healthy each relationship is and which clients need attention first.
 
-Measuring client health metrics is crucial for businesses to assess the overall satisfaction and success of their clients. These metrics provide valuable insights into the relationship between the business and its clients, helping identify areas of improvement and potential risks. While the specific metrics to measure may vary depending on the nature of the business and its services, here are some essential client health metrics that businesses should consider:
+Measuring client health metrics is crucial for businesses to assess the overall satisfaction and success of their clients. These metrics provide valuable insights into the relationship between the business and its clients, helping identify areas of improvement and potential risks. Some teams call these customer success metrics, and the same measures double as customer success KPIs for the account team. While the specific metrics to measure may vary depending on the nature of the business and its services, here are some essential client health metrics that businesses should consider:
 
 - **Client Engagement:** Frequency of contact between the client service team and client team.
 
