@@ -8,7 +8,7 @@ excerpt: Client collaboration software shows clients your work, but not how they
 cover: client-collaboration-software-8-tools-by-type.png
 draft: false
 tags: [client collaboration software, client portal, client dashboard, client tracking, agencies, client success]
-meta_title: "Client Collaboration Software and Portals for Agencies (2026)"
+meta_title: "Client Collaboration Software: 8 Client Portals Compared"
 meta_description: "Eight client collaboration and client portal tools for agencies compared on pricing and fit, plus what clients should see and what should stay internal."
 keywords: [client collaboration software, client portal software, client portals for agencies, client dashboard software, client tracking, SuiteDash, Clinked, Copilot, Moxo]
 date_modified: 2026-11-05
@@ -89,7 +89,7 @@ SuiteDash is an all in one platform that combines a CRM, white-labelled client p
 
 ### Clinked
 
-Clinked sells branded client portals as flat-rate workspaces, and its security features are a core reason firms choose it. The Standard plan costs $239 per month with 100 members and 1 TB of storage, with a custom domain, tasks, shared calendar and chat ([Clinked pricing](https://www.clinked.com/pricing?unit=1)). Annual billing saves 20% and a two-year term saves 35%. Guests are unlimited ([Fitgap](https://us.fitgap.com/products/clinked)). Verdict: a strong fit for firms that need a secure portal, especially as a branded client portal for stricter security needs, and can carry the entry price. A small team will find $239 steep.
+Clinked sells branded client portals as flat-rate workspaces, and its security features are a core reason firms choose it. The Standard plan costs $239 per month with 100 members and 1 TB of storage, with a custom domain, tasks, shared calendar and chat ([Clinked pricing](https://www.clinked.com/pricing?unit=1)). Annual billing saves 20% and a two-year term saves 35%. Guests are unlimited. Verdict: a strong fit for firms that need a secure portal, especially as a branded client portal for stricter security needs, and can carry the entry price. A small team will find $239 steep.
 
 ### Copilot
 
@@ -161,7 +161,7 @@ The relationship also lives in email, not in the portal. Top-cohort accounts see
 >
 > Senior Client Partner, Agency Client D
 
-We cover the gap between inbox and relationship in [the client relationship is bigger than your inbox](https://kaizan.ai/blog/the-client-relationship-is-bigger-than-your-inbox/), and the stakeholder side in [stakeholder mapping 101](https://kaizan.ai/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/).
+We cover the gap between inbox and relationship in [the client relationship is bigger than your inbox](https://kaizan.ai/blog/client-software/client-relationship-bigger-than-your-inbox/), and the stakeholder side in [stakeholder mapping 101](https://kaizan.ai/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/).
 
 ## Do You Need A Portal, Or Better Internal Visibility?
 
@@ -181,7 +181,7 @@ Yes to questions 1 to 3 means you need a portal. Yes to question 4, or no to que
 
 ![Annual cost of client collaboration software for a 40-person team.](client-collaboration-software-cost-40-users.png)
 
-Pricing models matter because basic plans cover the essentials while **advanced features** often sit in higher tiers. Per-seat tools charge for your team. Flat-rate portals charge for the workspace. Kaizan charges for the number of clients, with unlimited users. Count clients and seats before you shortlist.
+Pricing models matter because basic plans cover the essentials while advanced features often sit in higher tiers. Per-seat tools charge for your team. Flat-rate portals charge for the workspace. Kaizan charges for the number of clients, with unlimited users. Count clients and seats before you shortlist. Our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) shows how portals fit with the other four tool types.
 
 Here is the annual list price for a team with 40 internal users, in USD:
 
@@ -195,7 +195,7 @@ Here is the annual list price for a team with 40 internal users, in USD:
 | Teamwork Accelerate | $11,995 | $24.99 per user per month billed yearly |
 | Copilot Professional | About $19,100 | $149 per month plus about 37 extra internal users at $39, assuming 3 seats are included |
 
-Kaizan prices on a different axis. It is priced by number of clients, with unlimited users. Price on quote. Some tools also keep **more advanced features** for higher tiers or paid upgrades, and a **free version** may be available before those limits push you to a paid plan.
+Kaizan prices on a different axis. It is priced by number of clients, with unlimited users. Price on quote. Some tools also keep more advanced features for higher tiers or paid upgrades, and a free version may be available before those limits push you to a paid plan.
 
 For the return side, take an illustrative 200-person firm with 100 people on client delivery, 80 clients averaging £250,000 in annual revenue and a 16% annual client attrition rate. The 16% reflects the commonly cited 84% average client retention for professional services ([First Page Sage via Agiled](https://agiled.app/statistics/client-retention-statistics)). Kaizan's calculator methodology credits 45% of at-risk revenue as protected, 4.8% of portfolio value as upsell and 5.4 recovered admin hours per client-facing person per week. On those inputs the model returns about £1.44M in protected revenue, £0.96M in upsell revenue and £0.75M in recovered capacity. These are modelled figures built on stated assumptions, with no guaranteed outcome. Treat them with a grain of salt, because no public data confirms results at this scale. Kaizan portfolio data shows 21%+ average revenue growth per client. Run your own numbers in the [ROI calculator](https://kaizan.ai/pricing/).
 
@@ -218,7 +218,7 @@ Script for the client call: “From Monday you will have one place for files, ap
 
 ### What Is A Client Portal, And How Is It Different From Client Collaboration Software?
 
-Client collaboration software gives agencies and their clients one shared place to work together: files, approvals, messages and progress updates. A client portal is the branded front door to that space, and the shared system behind it is often described as a client collaboration platform. Neither tells your team how the client feels. That internal view of health, risk and stakeholder coverage needs a second layer behind the portal.
+Client collaboration software gives agencies and their clients one shared place to work together: files, approvals, messages and progress updates. A client portal is the branded front door to that space. Neither tells your team how the client feels. That internal view of health, risk and stakeholder coverage needs a second layer behind the portal.
 
 ### What Is The Best Client Dashboard Software For Agencies?
 
@@ -234,7 +234,7 @@ Clients should see progress, deliverables awaiting approval, reporting and agree
 
 ### Do Agencies Actually Need A Client Portal?
 
-Not always. Agencies need a portal when clients chase files, approvals or status in email every week, and some clients may also need a user friendly interface to adopt it quickly. Agencies with a handful of clients and a shared drive can skip it. If the real problem is losing clients without warning, a portal with a steep learning curve does not fix it either. Internal visibility does.
+Not always. Agencies need a portal when clients chase files, approvals or status in email every week. Agencies with a handful of clients and a shared drive can skip it. If the real problem is losing clients without warning, a portal does not fix it either. Internal visibility does.
 
 ### How Do We Stop The Portal Going Stale?
 
@@ -253,5 +253,7 @@ Adoption follows effort. The entire team will only use the portal if it removes 
 See the internal lane working on your own accounts with a [free 14-day Kaizan pilot](https://kaizan.ai/pricing/).
 
 Pick the lane first. Then pick the tool.
+
+Related: [account management software for agencies](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/) and [client onboarding software for agencies](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/).
 
 [← More in Client software](https://kaizan.ai/blog/client-software/) · [All posts](https://kaizan.ai/blog/)

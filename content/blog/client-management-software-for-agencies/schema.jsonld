@@ -321,7 +321,7 @@
           "name": "How long does it take to roll out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A CRM or portal can run within days. Agency operations platforms take weeks because budgets and rates must be loaded. Kaizan's standard onboarding takes two weeks, with 90 days of history imported, and most clients reach full team adoption within 30 days of kickoff. Account manager habits slow every rollout.",
+            "text": "A CRM or portal can run within days. Agency operations platforms take weeks because budgets and rates must be loaded. Kaizan's standard onboarding takes two weeks (for your own clients, see client onboarding software), with 90 days of history imported, and most clients reach full team adoption within 30 days of kickoff. Account manager habits slow every rollout.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -339,7 +339,7 @@
           "name": "What is client dashboard software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Client dashboard software shows the state of a client on one screen. An internal dashboard shows your team health, risk and activity. A client-facing dashboard shows the client deliverables and results. Choose by audience, because the two solve different problems.",
+            "text": "Client dashboard software shows the state of a client on one screen, for your team or for the client. Choose by audience. The client collaboration guide covers client-facing dashboards.",
             "inLanguage": "@@LANG@@"
           }
         }

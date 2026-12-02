@@ -1,0 +1,344 @@
+{
+  "@graph": [
+    {
+      "@type": "ItemList",
+      "@id": "@@PAGE@@#tools",
+      "name": "AgencyAnalytics and the reporting alternatives compared, with Kaizan",
+      "numberOfItems": 7,
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AgencyAnalytics",
+          "item": {
+            "@id": "@@PAGE@@#tool-agencyanalytics"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Databox",
+          "item": {
+            "@id": "@@PAGE@@#tool-databox"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Swydo",
+          "item": {
+            "@id": "@@PAGE@@#tool-swydo"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "DashThis",
+          "item": {
+            "@id": "@@PAGE@@#tool-dashthis"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Whatagraph",
+          "item": {
+            "@id": "@@PAGE@@#tool-whatagraph"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Looker Studio",
+          "item": {
+            "@id": "@@PAGE@@#tool-looker-studio"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Kaizan",
+          "item": {
+            "@id": "@@ROOT@@/#kaizan-product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-agencyanalytics",
+      "name": "AgencyAnalytics",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: branded client reports across 85+ data sources"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-databox",
+      "name": "Databox",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: real-time KPI dashboards across tools"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-swydo",
+      "name": "Swydo",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: per-data-source pricing and lean reporting"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-dashthis",
+      "name": "DashThis",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: fast, simple automated reports"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-whatagraph",
+      "name": "Whatagraph",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: visual, cross-channel storytelling reports"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-looker-studio",
+      "name": "Looker Studio",
+      "applicationCategory": "Marketing reporting dashboard",
+      "description": "Best for: free, DIY dashboards"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@ROOT@@/#kaizan-product",
+      "name": "Kaizan",
+      "applicationCategory": "Client success / relationship intelligence platform",
+      "description": "Best for: client health, risk and stakeholder visibility across the relationship rather than the campaign",
+      "url": "@@ROOT@@/product/",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "@@PAGE@@#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the best alternative to AgencyAnalytics if I only need a reporting dashboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The best alternatives are reporting tools built for marketing reports: Databox, Swydo, DashThis and Looker Studio. The right choice depends on how many customisable reporting features you need and what each costs at your size, so compare the pricing table above. If you need early warning on client health, none of them is built for that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Kaizan a reporting tool like AgencyAnalytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kaizan is not a business intelligence or advanced reporting platform in the usual dashboard sense. Instead, it complements a reporting layer built for client-facing analytics by focusing on relationship health, client signals, and the next best action for account teams."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which should we choose, AgencyAnalytics or Kaizan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decide whether your team needs campaign-level performance visibility or relationship-risk visibility. Reporting tools suit marketing teams who need channel, campaign and dashboard views. Kaizan suits account and client service teams who need early warning on client health, stakeholder changes and retainer renewal risk. When choosing an alternative to Agency Analytics, start with that question."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you use Kaizan alongside AgencyAnalytics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Many agencies use AgencyAnalytics for automated reporting and Kaizan for relationship insight, so each tool covers a different layer of client work. The reporting side keeps its data visualisation options for different client needs, while Kaizan helps teams understand relationship health, risks and next best actions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does switching from AgencyAnalytics involve, if we decide to add a relationship layer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing about your reporting tool has to change, and your client reports keep running as they are. Adding a relationship-intelligence layer is a read-only connection to calendars, inboxes and meeting tools, typically piloted on a slice of the book over 14 days before any wider rollout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is each one the wrong choice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AgencyAnalytics is the wrong choice if what you actually need is early warning on attrition risk; it was not built to score relationship health. Kaizan is the wrong choice if all you need is a branded client report with no interest in internal risk or upsell visibility; a reporting tool alone covers that."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "Alternative to Agency Analytics: Relationship Intelligence",
+      "description": "Honest AgencyAnalytics alternatives with current pricing, plus the relationship intelligence layer that catches what reporting dashboards cannot.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-11-10",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": [
+          "@@PAGE@@"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@id": "@@PAGE@@#img-1"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Honest AgencyAnalytics alternatives with current pricing, plus the relationship intelligence layer that catches what reporting dashboards cannot.",
+      "abstract": "AgencyAnalytics is a client reporting dashboard, not a relationship health tool. If you are searching for an alternative to AgencyAnalytics because you simply want another reporting dashboard, Databox, Swydo, DashThis, Whatagraph and Looker Studio are real alternatives to AgencyAnalytics, compared below with current pricing. If you are here because a dashboard looked fine three weeks before a client gave notice, the dashboard was not broken. It was never built to see that. This guide covers both: honest reporting-tool alternatives, and the relationship intelligence layer that catches what reporting cannot.",
+      "author": {
+        "@id": "https://kaizan.ai/#james-caples"
+      },
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "dateModified": "2026-11-10",
+      "articleSection": "Client software",
+      "keywords": [
+        "agencyanalytics",
+        "reporting tools",
+        "client health",
+        "relationship intelligence",
+        "agencies"
+      ],
+      "wordCount": 3268,
+      "inLanguage": "@@LANG@@",
+      "isAccessibleForFree": true,
+      "image": [
+        "https://kaizan.ai/assets/img/blog/agencyanalytics-alternatives/reporting-layer-vs-client-health-layer.png"
+      ],
+      "hasPart": [
+        {
+          "@id": "@@PAGE@@#faq"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "@@PAGE@@#tool-agencyanalytics"
+        },
+        {
+          "@id": "@@PAGE@@#tool-databox"
+        },
+        {
+          "@id": "@@PAGE@@#tool-swydo"
+        },
+        {
+          "@id": "@@PAGE@@#tool-dashthis"
+        },
+        {
+          "@id": "@@PAGE@@#tool-whatagraph"
+        },
+        {
+          "@id": "@@PAGE@@#tool-looker-studio"
+        },
+        {
+          "@id": "@@ROOT@@/#kaizan-product"
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/agencyanalytics-alternatives/reporting-layer-vs-client-health-layer.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/agencyanalytics-alternatives/reporting-layer-vs-client-health-layer.png",
+      "caption": "@@TITLE@@",
+      "description": "@@TITLE@@",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}

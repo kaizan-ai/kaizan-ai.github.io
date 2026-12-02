@@ -154,7 +154,7 @@
           "name": "What is a client portal, and how is it different from client collaboration software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Client collaboration software gives agencies and their clients one shared place to work together: files, approvals, messages and progress updates. A client portal is the branded front door to that space, and the shared system behind it is often described as a client collaboration platform. Neither tells your team how the client feels. That internal view of health, risk and stakeholder coverage needs a second layer behind the portal.",
+            "text": "Client collaboration software gives agencies and their clients one shared place to work together: files, approvals, messages and progress updates. A client portal is the branded front door to that space. Neither tells your team how the client feels. That internal view of health, risk and stakeholder coverage needs a second layer behind the portal.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -181,7 +181,7 @@
           "name": "What should clients see, and what should stay internal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Clients should see progress, deliverables awaiting approval, reporting and agreed next steps. Keep client health scores, risk flags, stakeholder coverage, margin and renewal signals internal. The client lane builds trust. The internal lane protects the account. Mixing them hands clients your working notes and hides your warning signs.",
+            "text": "Clients should see progress, deliverables awaiting approval, reporting and agreed next steps. Keep client health scores, risk flags, stakeholder coverage, margin and retainer renewal signals internal. The client lane builds trust. The internal lane protects the account. Mixing them hands clients your working notes and hides your warning signs.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -190,7 +190,7 @@
           "name": "Do agencies actually need a client portal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not always. Agencies need a portal when clients chase files, approvals or status in email every week, and some clients may also need a user friendly interface to adopt it quickly. Agencies with a handful of clients and a shared drive can skip it. If the real problem is losing clients without warning, a portal with a steep learning curve does not fix it either. Internal visibility does.",
+            "text": "Not always. Agencies need a portal when clients chase files, approvals or status in email every week. Agencies with a handful of clients and a shared drive can skip it. If the real problem is losing clients without warning, a portal does not fix it either. Internal visibility does.",
             "inLanguage": "@@LANG@@"
           }
         },

@@ -514,3 +514,5 @@ All fourteen, running today, with an app and an API. Your data stays yours, the 
 Reach out if you want help thinking about any of this, or just plug Kaizan in and use our app and API. Both are a fine outcome from our side.
 
 *Tools named in this guide are a starting list, not a recommendation.*
+
+Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), the [CARE framework](https://kaizan.ai/care-framework/), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).

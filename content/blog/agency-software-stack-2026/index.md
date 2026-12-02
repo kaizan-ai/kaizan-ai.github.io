@@ -8,7 +8,7 @@ excerpt: A guide to agency software sorted by the eight jobs a stack has to cove
 cover: agency-software-stack-eight-jobs.png
 draft: false
 tags: [agency software, software stack, client management, psa, client intelligence, client retention]
-meta_title: "Agency Software Stack 2026: Tools by Job, Pitch to Retention"
+meta_title: "Agency Tools Stack 2026: Software by Job, Pitch to Retention"
 meta_description: "The 2026 agency tools stack across eight jobs, from new business to retention: all-in-one vs best-of-breed, cost at 20, 80 and 200 people, and tools compared."
 keywords: [agency software stack, agency tools, digital agency software, software for creative agencies, all-in-one agency software, agency tech stack, marketing agency tools, PSA software]
 date_modified: 2026-11-05
@@ -51,7 +51,7 @@ Every agency, regardless of discipline, runs client work through the same five s
 | Report | Time, budgets, client-facing reporting | Time and resourcing, finance and invoicing, client reporting |
 | Renew | Relationship health, risk, scope expansion, the retainer renewal conversation | Client intelligence and retention |
 
-Two more categories run underneath all five stages rather than owning a single one of them: **internal and client communications** (Slack, Teams, email, video calls) and, increasingly, an **AI and integration layer** that connects everything else together. We cover both further down.
+Two more categories run underneath all five stages rather than owning a single one of them: internal and client communications (Slack, Teams, email, video calls) and, increasingly, an AI and integration layer that connects everything else together. We cover both further down.
 
 Most stack audits stop at "deliver" and "report," because that's where agencies feel the most daily pain. The stage that gets skipped almost every time is "renew," and it's the one with the most revenue sitting behind it: a retainer lost with no warning costs more than any admin inefficiency the rest of the stack was bought to fix.
 
@@ -83,7 +83,7 @@ What matters: a pipeline view built around retainers and project-based deals rat
 
 The job: move a signed client from contract to live engagement, with both sides able to see what's left to do.
 
-For most agencies, this doesn't need a dedicated tool. A cloned template inside the project management system you already run, with a client-visible view and a trigger from the CRM, covers it below roughly 10 concurrent onboardings. Above that, with multiple internal teams touching each one and to avoid back-and-forth once several teams are involved, a dedicated onboarding layer starts earning its cost by keeping clients informed during setup.
+For most agencies, this doesn't need a dedicated tool. A cloned template inside the project management system you already run, with a client-visible view and a trigger from the CRM, covers it below roughly 10 concurrent onboardings. Above that, with multiple internal teams touching each one and to avoid back-and-forth once several teams are involved, a dedicated onboarding layer starts earning its cost by keeping clients informed during setup. See [client onboarding software for agencies](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/) for the tools compared.
 
 ### 3. Project And Delivery Management
 
@@ -129,7 +129,7 @@ This is the job every other category in this list leaves open. A CRM records dea
 
 **Internal and client communications** (Slack, Microsoft Teams, Zoom, Google Meet, email) sit underneath every stage rather than owning one of them. The practical question isn't which tool to buy, most agencies already have one, it's whether anything captures what gets said and agreed on these channels and actually gets it into the systems that need it; even Slack's workflow builder is really just a lightweight way to send reminders or route simple updates inside the same conversation layer.
 
-**The AI and integration layer** is the newest addition to the stack, and the fastest-moving. Most teams now have ai powered assistants and ai tools open all day (ChatGPT, Claude, Microsoft Copilot), separate from whatever tools run delivery. The gap that creates: an assistant with no connection to actual client data can draft a plausible-sounding email, but it can't tell you what was actually discussed on last week's call. Tools built on MCP (Model Context Protocol) close that gap by letting your existing AI assistant query your own client data directly, with sources, rather than replacing the assistant with yet another login, while workflow automation can automate repetitive tasks between systems without extra manual work.
+**The AI and integration layer** is the newest addition to the stack, and the fastest-moving. Most teams now have AI assistants open all day (ChatGPT, Claude, Microsoft Copilot), separate from whatever tools run delivery. The gap that creates: an assistant with no connection to actual client data can draft a plausible-sounding email, but it can't tell you what was actually discussed on last week's call. Tools built on MCP (Model Context Protocol) close that gap by letting your existing AI assistant query your own client data directly, with sources, rather than replacing the assistant with yet another login, while workflow automation can automate repetitive tasks between systems without extra manual work.
 
 ### The Key Features That Matter, Whichever Job You're Buying For
 
@@ -214,7 +214,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 ### CRM And New Business: HubSpot, Salesforce, Pipedrive
 
-**HubSpot** is the default for marketing-focused agencies, largely because its CRM is genuinely free and good at the basics: contacts, deals, email tracking, though agencies that want lead nurturing may also care about its marketing automation features. The trap most buyers' guides flag is HubSpot's upsell into its Marketing Hub for email marketing and landing pages, which most agencies don't need since they're usually running campaigns for clients, not for themselves.
+**HubSpot** is the default for marketing-focused agencies, largely because its CRM is genuinely free and good at the basics: contacts, deals, email tracking, though agencies that want lead nurturing may also care about its marketing automation features. The trap most buyers' guides flag is HubSpot's upsell into its Marketing Hub for email marketing and landing pages, which most agencies don't need since they're usually running campaigns for clients, not for themselves. For what a CRM does not cover after the deal closes, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/).
 
 **Salesforce** shows up at the larger end of the market, 500-plus-person firms and holding-company agencies, where its depth of customisation and existing enterprise relationships outweigh its steeper setup cost and learning curve.
 
@@ -248,7 +248,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 ### Client Reporting: AgencyAnalytics, Databox, Google Looker Studio
 
-**AgencyAnalytics** is purpose-built for agency client reporting specifically: an **agency analytics** reporting platform agencies use to turn data into client-ready reports, with automated data pulls from the ad platforms and analytics tools agencies actually run, plus white-labelled client-facing dashboards that save time by automating recurring views across **multiple clients**.
+**AgencyAnalytics** is purpose-built for agency client reporting specifically: a reporting platform agencies use to turn data into client-ready reports, with automated data pulls from the ad platforms and analytics tools agencies actually run, plus white-labelled client-facing dashboards that save time by automating recurring views across clients. If you are weighing it up, read our [AgencyAnalytics alternatives](https://kaizan.ai/blog/client-software/agencyanalytics-alternatives/) guide, and see [client collaboration software](https://kaizan.ai/blog/client-software/client-collaboration-software-for-agencies/) for the portal side of client reporting.
 
 **Databox and Google Looker Studio** offer more general-purpose dashboarding, pulling from multiple marketing platforms and ad sources to centralise reporting—Looker Studio free, Databox with a wider range of pre-built integrations—at the cost of more setup work to get an agency-specific report looking client-ready.
 
@@ -264,7 +264,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 ### Client Intelligence And Retention: Where Kaizan Fits
 
-Every category above runs the business of doing the work. None of them is built to answer the question that decides whether an account renews: is this relationship actually healthy, and would anyone know before the client said something?
+Every category above runs the business of doing the work. None of them is built to answer the question that decides whether an account renews: is this relationship actually healthy, and would anyone know before the client said something? We compare the options in [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
 
 Kaizan is a [client success platform](https://kaizan.ai/) built specifically for marketing, advertising and professional services firms with 150 to 10,000 employees (it can work for smaller firms in the right situation, but that's the range it's built for). Rather than running delivery or holding the sales pipeline, it reads from the tools that already do: it connects to [HubSpot, Salesforce, Microsoft Teams, Slack, Gmail, Outlook, Google Drive, SharePoint, Zoom, Google Meet, Jira, Asana, ClickUp, monday.com, Wrike and Notion](https://kaizan.ai/integrations/), turning every call, email and message into a single, permissioned, always-current memory for each client that helps keep clients informed and protects client relationships.
 
@@ -329,21 +329,21 @@ Most agencies have never actually audited their own stack; tools get added proje
 
 **What tools does a digital agency need?** A digital agency needs software across eight jobs: new business and CRM, onboarding, project and delivery management, creative production and review, time and resourcing, finance and invoicing, client reporting, and client intelligence for retention. Most agencies run six to ten tools covering these jobs, not one platform that does everything.
 
-**What is the best all-in-one agency software?** Scoro is the most genuinely all-in-one platform, with CRM, projects, quoting, invoicing and time tracking natively connected, starting around $17/user/month with a 5-seat minimum. Productive trades some of Scoro's CRM depth for cleaner resource planning and is usually the first recommendation for a 20 to 150-person digital or creative agency. Neither replaces dedicated depth in every category; see the all-in-one vs. best-of-breed section above for the headcount-based trade-off.
+**What is the best all-in-one agency software?** Scoro is the most genuinely all-in-one platform, with CRM, projects, quoting, invoicing and time tracking natively connected, starting around $17/user/month with a 5-seat minimum. Productive trades some CRM depth for cleaner resource planning and suits a 20 to 150-person digital or creative agency. Neither replaces dedicated depth in every category.
 
-**What software do creative agencies need specifically?** Creative agencies need a dedicated review and approval layer (Ziflow for documents, Krock.io for video) that generic file storage can't handle, plus production tools like Adobe Creative Cloud or Figma that the rest of the stack has to integrate around rather than replace. A project management tool built for linear task lists tends to fight creative, iterative, approval-gated work rather than help it.
+**What software do creative agencies need specifically?** Creative agencies need a dedicated review and approval layer (Ziflow for documents, Krock.io for video) that generic file storage can't handle, plus production tools like Adobe Creative Cloud or Figma that the rest of the stack integrates around. A project tool built for linear task lists tends to fight iterative, approval-gated creative work.
 
 **Where should client data live when three tools all claim it?** The CRM should own deal and contract data. The project tool should own tasks and delivery. Neither should also carry the unstructured layer, calls, emails, chat, that actually shows relationship health; that needs its own system that reads from both rather than competing with them. See "Digital agency client management" above for the full breakdown.
 
 **All-in-one or best-of-breed?** It depends on headcount more than preference. Around 20 people, best-of-breed kept deliberately lean usually wins on cost and simplicity. Around 80 people, an all-in-one PSA starts paying for itself by removing integration overhead. Around 200 people, most firms run a hybrid: an all-in-one operational core plus dedicated depth in CRM, creative and client intelligence.
 
-**What does an agency stack cost per head?** It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with dedicated creative tools added can run into the thousands. See the cost table above for the 20, 80 and 200-person breakdown, and note that client-intelligence tools priced per client rather than per seat scale differently from the rest of the stack.
+**What does an agency stack cost per head?** It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools priced per client, not per seat, scale differently.
 
 **Which tools can we drop?** Start with any tool fewer than a handful of people log into monthly, and any pair of tools quietly competing to be the "client record" for the same accounts, usually a CRM and a project tool each holding a partial picture. The tech stack audit section above has the four questions worth running against every line on your software bill.
 
-**Will the team actually use it?** This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated exactly like the spreadsheet they replaced, and usage quietly drops within a quarter. Test this directly in a 14-day pilot on real accounts before signing an annual contract, and ask every vendor what updates itself versus what a person has to type.
+**Will the team actually use it?** This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Pilot on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.
 
-**What is the return on consolidating?** The return shows up in two places: the direct cost of redundant licences, and the admin hours an account team spends reconciling two or three partial systems instead of working from one. Kaizan clients, for the client-intelligence layer specifically, see an average 33% lower cost to serve each client and 5.4 hours of admin saved per person every week, which is a reasonable proxy for what consolidating any duplicated job in the stack is worth chasing.
+**What is the return on consolidating?** The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. Kaizan clients, for the client-intelligence layer specifically, see an average 33% lower cost to serve each client and 5.4 hours of admin saved per person every week, a reasonable proxy for what consolidating a duplicated job is worth.
 
 ## Where To Go From Here
 

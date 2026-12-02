@@ -1,0 +1,123 @@
+{
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "How to build your own client intelligence engine",
+      "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-10-06",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": [
+          "@@PAGE@@"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@id": "@@PAGE@@#img-1"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#pravin-paratey",
+      "name": "Pravin Paratey",
+      "jobTitle": "CTO",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "url": "https://kaizan.ai/author/pravin/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?",
+      "abstract": "We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: good. Go and build it. Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.",
+      "author": {
+        "@id": "https://kaizan.ai/#pravin-paratey"
+      },
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "dateModified": "2026-10-06",
+      "articleSection": "Client software",
+      "keywords": [
+        "client intelligence",
+        "build vs buy",
+        "ai engineering",
+        "evaluation",
+        "open spec"
+      ],
+      "wordCount": 6218,
+      "inLanguage": "@@LANG@@",
+      "isAccessibleForFree": true,
+      "image": [
+        "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png",
+      "caption": "@@TITLE@@",
+      "description": "@@TITLE@@",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}
