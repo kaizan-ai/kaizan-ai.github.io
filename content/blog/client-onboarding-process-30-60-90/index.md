@@ -6,8 +6,12 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A client onboarding process maps a new account from signed contract to steady-state delivery across 30, 60 and 90 days. Steps, owners, scripts and a worked example.
+meta_description: "A client onboarding process maps a new account from signed contract to steady-state delivery in 30, 60 and 90 days. Owners, scripts and a worked example."
 cover: client-onboarding-process-30-60-90-timeline.png
+cover_alt: "Four-column timeline of the 30-60-90 day client onboarding plan, from sales handover in week 0 to the first QBR by day 90"
+cover_alt: "Four-column timeline of the 30-60-90 day client onboarding plan, from sales handover in week 0 to the first QBR by day 90"
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, onboarding process, 30-60-90 plan, agencies, stakeholder mapping, client success]
 ---
 
@@ -17,7 +21,7 @@ A client onboarding process, also called a client onboarding process, is the str
 
 Run the full version below for new clients when a new client signs, when an existing client moves to a materially different scope (a new service line, a new region, a new budget tier), or when the account lead on a live relationship changes and the client notices the gap. Compress it to a one-week version for a small project-based engagement with a single stakeholder and a fixed end date. The plan still holds: lock scope, name the decision-maker, agree how you'll report, and schedule the first proactive check-in, so everyone stays on the same page. You're just running all four in week one instead of spreading them across 90 days.
 
-Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, up roughly 50% year-on-year, according to RSW/US's 2024 Agency New Business Outlook Report (drawn from a database of over 7,000 agencies and 30,000 marketing contacts). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
+Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, up roughly 50% year-on-year, according to RSW/US's 2024 Agency New Business Outlook Report (drawn from a database of over 7,000 agencies and 30,000 marketing contacts). <!-- ADD STAT: source needed --> Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
 
 ## Before day 1: the handover from sales and the kickoff call (Week 0)
 
@@ -93,13 +97,13 @@ The following is an illustrative composite, built from the pattern above rather 
 
 **Day 6.** The stakeholder map goes out: 4 contacts, 2 flagged as decision-makers, contact frequency targets set at every 2 weeks for the budget holder and monthly for the rest.
 
-**Day 18.** The Account Manager spots a competitor's product launch relevant to the client's category and raises it unprompted on the next call, two weeks ahead of the 60-day target for proactive market intelligence.
+**Day 18.** [The Account Manager](/for/account-manager/) spots a competitor's product launch relevant to the client's category and raises it unprompted on the next call, two weeks ahead of the 60-day target for proactive market intelligence.
 
 **Day 28.** The 30-day check-in confirms scope is holding. One success criterion (reporting cadence) is behind; the client agrees a revised date rather than being surprised by it later.
 
 **Day 52.** The finance stakeholder, added on day 1, goes quiet for five weeks. The gap gets flagged and closed with a direct email before it reaches the six-week threshold the benchmark data treats as a warning sign.
 
-**Day 70.** The first QBR runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
+**Day 70.** [The first QBR](/blog/playbooks-and-templates/qbr-agenda-and-format/) runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
 
 **Day 90.** The account moves to steady-state with a named owner, a confirmed cadence, and a written note on what nearly went wrong (the undocumented in-person review promise) for the next onboarding to support continuous improvement.
 
@@ -169,15 +173,15 @@ Track three things from day 1, not day 90, or there's no baseline for continuous
 
 - **Feedback at key moments.** Use short check-ins at milestones like week one and day 30 for gathering feedback, then collect feedback to spot friction and refine the process.
 
-On the first measure, the research backs up a pattern worth knowing before you panic at an early risk log: across a sample of struggling accounts, about 69% had surfaced a warning sign in conversation at least once before things went wrong, and about 38% surfaced the same warning sign repeatedly across multiple periods. Struggling accounts are rarely silent. A Search Lab COO put the operating version of this plainly: "We're trying to be proactive in predicting which clients might be a churn risk" (COO, Agency Client D). A risk log with nothing in it after 60 days is usually a sign nobody's listening closely enough yet, not a sign the account is fine.
+On the first measure, the research backs up a pattern worth knowing before you panic at an early risk log: across a sample of struggling accounts, about 69% had surfaced a warning sign in conversation at least once before things went wrong, and about 38% surfaced the same warning sign repeatedly across multiple periods. <!-- ADD STAT: source needed --> Struggling accounts are rarely silent. A Search Lab COO put the operating version of this plainly: "We're trying to be proactive in predicting which clients might be a churn risk" (COO, Agency Client D). A risk log with nothing in it after 60 days is usually a sign nobody's listening closely enough yet, not a sign the account is fine.
 
 ## What to automate, and what must stay human
 
 Use automation tools to automate the capture, not the relationship.
 
-**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://www.kaizan.ai/us/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
+**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://kaizan.ai/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
 
-**Keep human:** the kickoff call itself, the judgement call on whether a client's silence is fine or a risk, and the actual QBR conversation.
+**Keep human:** the kickoff call itself, the judgement call on whether a client's silence is fine or a risk, and the [actual QBR conversation](/blog/playbooks-and-templates/what-is-a-qbr/).
 
 The case for automating capture specifically, rather than leaving it to whoever remembers, comes through clearly in how practitioners describe the alternative. A Senior Client Partner at one agency client described the shift: "I immediately found it incredibly useful, initially because I was so used to frantically scribbling notes in meetings. So the fact that that part was taken away from me was really useful" (Senior Client Partner, Agency Client B). And on handing off an account mid-relationship, a Managing Partner at another agency client pointed to the time saved when a senior person doesn't have to sit through a whole call to get what they need: "Senior team time that's saved by not having to be on every call. You just jump in and watch that 30-second clip rather than have to be on the whole thing to still get the same outcome" (Managing Partner, Agency Client A). That's the test worth applying to any part of this plan: if a human has to remember to do it, it will eventually get skipped; if a system captures it automatically and a human decides what to do about it, it holds up.
 
@@ -209,7 +213,7 @@ Client onboarding is the part of the client onboarding process that helps client
 The steps in a client onboarding process should move new clients from kickoff through setup, alignment, proactive updates, and review. A smooth onboarding experience depends on doing those steps in order so clients stay informed and confident from the start.
 
 **What are the client onboarding process steps a team should document?**
-Document the essentials: goals and success criteria, scope, timeline and milestones, stakeholders and owners, communication cadence, required inputs and approvals, risks and dependencies, key decisions, and next steps. Also include any onboarding materials clients should access, plus the training materials they may need, so shared documentation supports a seamless onboarding experience.
+Document the essentials: goals and success criteria, scope, timeline and milestones, stakeholders and owners, communication cadence, required inputs and approvals, risks and dependencies, key decisions, and next steps. Also include any onboarding materials clients should access, plus the training materials they may need, so shared documentation supports a smooth onboarding experience.
 
 **What is a client onboarding process, specifically for agencies?**
 Client onboarding is important for agencies because it aligns goals, approval paths, boundaries, and ways of working early, which reduces miscommunication and scope creep. A solid onboarding process helps foster trust and creates the foundation for a successful relationship.
@@ -229,8 +233,8 @@ Treat that as a signal to align, not to force a yes. Use clear communication ear
 Evaluate success against the metrics agreed at the start, how consistently your team stays in touch with decision-makers, and the client feedback you collect. That gives you a clear view of whether onboarding is meeting expectations, while valuable feedback also helps refine the process over time.
 
 **Can parts of the client onboarding process be automated?**
-Yes—teams can automate reminders, document collection, and project management updates to keep work moving, but judgement-heavy moments should stay human. Used well, project management and automation support the relationship rather than replace it.
+Yes, teams can automate reminders, document collection, and project management updates to keep work moving, but judgement-heavy moments should stay human. Used well, project management and automation support the relationship rather than replace it.
 
 ---
 
-If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://kaizan.ai/).

@@ -9,6 +9,7 @@ excerpt: Kaizan's benchmark data shows the early cadence and coverage numbers th
 cover: client-onboarding-metrics-top-vs-bottom-cohort.png
 draft: false
 tags: [onboarding metrics, client retention, benchmark, client health, account management, client attrition]
+cover_alt: "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts."
 ---
 
 Client onboarding metrics are the handful of early cadence and coverage numbers, contact frequency with decision-makers, account-level call volume, how often risk gets surfaced, how often sentiment gets measured, that separate accounts heading toward growth from accounts heading toward client loss. In Kaizan's own data, the gap between the two groups opens in the first months of a relationship and rarely closes on its own.
@@ -23,7 +24,7 @@ Client onboarding metrics are the handful of early cadence and coverage numbers,
 
 ## Method
 
-The figures below come from [Kaizan's 2026 Client Service Report](https://www.kaizan.ai/us/resources/white-paper/), drawn from over 1 million anonymised client-service calls, 10 million emails and thousands of chat messages, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
+The figures below come from [Kaizan's 2026 Client Service Report](https://kaizan.ai/resources/white-paper/), drawn from over 1 million anonymised client-service calls, 10 million emails and thousands of chat messages, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
 
 **Cohort definition.** "Top cohort" and "bottom cohort" are the accounts with the highest and lowest CSAT and revenue growth in the sample, not a fixed day-90 cut of new clients. We don't yet have a published breakout that isolates behaviour in the first 90 days specifically from behaviour later in a mature relationship, so what follows should be read as: these are the client onboarding metrics that separate growing, satisfied relationships from shrinking, dissatisfied ones, and the pattern is visible, and actionable, from the first weeks of a new account onward.
 
@@ -107,14 +108,18 @@ A COO at one agency client, describing why this kind of signal-watching matters 
 >
 > — COO, Agency Client B
 
-**Citation:** Kaizan, *The 2026 Client Service Report* (2026), drawn from 1M+ anonymised client-service calls, 10M+ emails and thousands of chat messages across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://www.kaizan.ai/us/resources/white-paper/).
+**Citation:** Kaizan, *The 2026 Client Service Report* (2026), drawn from 1M+ anonymised client-service calls, 10M+ emails and thousands of chat messages across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
-If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE model](https://www.kaizan.ai/us/product/) scores exactly these behaviours, decision-maker recency, contact cadence, risk-mention trend, measurement frequency, automatically from call and email data, rather than asking an account team to log them by hand.
+If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE model](https://kaizan.ai/product/) scores exactly these behaviours, decision-maker recency, contact cadence, risk-mention trend, measurement frequency, automatically from call and email data, rather than asking an account team to log them by hand.
+
+<!-- VERIFY: FAQ Q1 now matches the benchmark table (41 vs 14 sentiment checks a year); the old "3-4 times a quarter" wording contradicted it. Confirm the table figure with the data owner. The report name here ("The 2026 Client Service Report") differs from the NP Digital alerts post; do not harmonise yet. -->
+
+**Related reading:** [how NP Digital caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/), [client attrition signals in conversation](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) and the [30-day client health plan](https://kaizan.ai/resources/client-health-playbook/).
 
 ## Frequently asked questions
 
 **What's a good number for these client onboarding metrics?**
-Roughly 5-6 calls per account per month, 1.5-2 decision-maker calls a month, 15+ risk phrases logged a year, and sentiment checked 3-4 times a quarter puts an account in top-cohort territory on Kaizan's benchmark. Below half those levels is worth a closer look.
+Based on Kaizan's analysis, accounts that grow average about 5.8 calls per account per month, against 2.3 for accounts at risk, and 15.3 risk phrases surfaced per year against 6.9. Sentiment is measured about 41 times per year against 14. These are associated with, not proven to cause, retention.
 
 **How was this measured?**
 Across 1M+ anonymised client-service calls, 10M+ emails and thousands of chat messages over a 12-month period, comparing the accounts with the highest CSAT and revenue growth against those with the lowest. Full method above.
@@ -126,4 +131,7 @@ Pull 90 days of call and email records for a sample of accounts, calculate decis
 Frequency, not breadth: the same decision-makers contacted more often, the same account managers calling and emailing more consistently, risk raised openly rather than left unlogged, and sentiment measured on a schedule rather than only when something feels wrong.
 
 **Can I cite this?**
-Yes. Cite it as Kaizan, *The 2026 Client Service Report* (2026), with a link to [kaizan.ai/resources/white-paper](https://www.kaizan.ai/us/resources/white-paper/).
+Yes. Cite it as Kaizan, *The 2026 Client Service Report* (2026), with a link to [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
+
+**Is onboarding cadence the same as client health?**
+No. Onboarding metrics are early cadence and coverage measures, such as call volume, decision-maker contact and how often sentiment is checked. Client health is the wider view of the relationship. The two are related, but the benchmark describes patterns across accounts, not a verdict on any single client.

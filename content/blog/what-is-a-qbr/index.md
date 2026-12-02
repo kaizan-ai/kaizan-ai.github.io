@@ -5,14 +5,17 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A QBR is a structured client review of value against goals. Learn what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show.
+meta_description: "A QBR is a structured client review of value against goals. See what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
 cover: qbr-cycle-diagram.png
+cover_alt: "Four-step QBR cycle: prepare, review, agree actions and follow up, looping back before the next review"
 draft: false
+date_modified: 2026-12-02
 tags: [qbr, quarterly business review, client success, agency, ebr]
 ---
 
 A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
 
-That covers the dictionary answer. The rest of this guide covers what actually makes a QBR worth running: what belongs on the agenda, how it differs from an EBR or an MBR, what one looks like when it works on a real account, how to measure whether yours are working, and a 30-minute run of show you can use this quarter.
+That covers the dictionary answer. The rest of this guide covers what actually makes a QBR worth running: what belongs on the agenda, how it differs from [an EBR or an MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/), what one looks like when it works on a real account, how to measure whether yours are working, and a [30-minute run of show](/blog/playbooks-and-templates/qbr-agenda-and-format/) you can use this quarter.
 
 This is written for Heads of Client Service running a book of retained accounts, not for SaaS teams running product-adoption reviews. The shape of a QBR, the stakes behind it, and the questions worth asking change when the relationship is a service, not a licence.
 
@@ -32,17 +35,17 @@ Most people searching "what is a QBR" already run something they call a business
 
 A QBR is not an admin task you owe a client. It is one of the few guaranteed moments each quarter where someone senior on the client side sits across from someone senior on yours, with time set aside to talk about the relationship rather than the task list, keeping both parties on the same page about business goals as well as relationship status. That makes it one of the most consequential meetings an account team runs, and one of the easiest to let slide into a status read-out.
 
-The stakes are real. Agency client retention is commonly cited in the 80 to 90% range annually, which means even a well-run book is losing one client in ten most years. Executive engagement is widely linked to that number: McKinsey research, cited widely across client success literature, found B2B clients with strong executive engagement are around 2.5 times more likely to renew. Treat that figure as directional rather than exact, since it comes from outside Kaizan's own dataset, but the direction matches what shows up in agency client conversations too: the accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build trust and improve client satisfaction before problems escalate.
+The stakes are real. Agency client retention is commonly cited in the 80 to 90% range annually, which means even a well-run book is losing one client in ten most years. <!-- ADD STAT: source needed --> Executive engagement is widely linked to that number: McKinsey research, cited widely across client success literature, found B2B clients with strong executive engagement are around 2.5 times more likely to renew. Treat that figure as directional rather than exact, since it comes from outside Kaizan's own dataset, but the direction matches what shows up in agency client conversations too: the accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build trust and improve client satisfaction before problems escalate.
 
 Kaizan's own benchmark data, drawn from over a million client service calls and ten million emails across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
 
-The same dataset found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. Roughly 69% had raised a concern in conversation at least once before anyone treated it as a risk, and about 38% raised the same concern more than once. A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
+The same dataset found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. Roughly 69% had raised a concern in conversation at least once before anyone treated it as a risk, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
 
 ## The components of the QBR process
 
 ![The QBR cycle: five components that every quarterly business review needs, from goals and value delivered to risks, stakeholders and next-period priorities.](qbr-cycle-diagram.png)
 
-A QBR built from a slide template rarely survives contact with a real agenda. Build it from what the meeting actually has to accomplish instead, and the slides take care of themselves. Five things belong in every QBR, whatever you call the sections on the deck.
+A QBR built from a [slide template](/blog/playbooks-and-templates/quarterly-business-review-template/) rarely survives contact with a real agenda. Build it from what the meeting actually has to accomplish instead, and the slides take care of themselves. Five things belong in every QBR, whatever you call the sections on the deck.
 
 ### Progress against the client's stated goals, not your activity log
 
@@ -134,7 +137,7 @@ Three numbers tell you more than a satisfaction score after the fact, giving a c
 
 **Signal-to-agenda lag.** How long a risk or opportunity sits in ordinary conversation before it reaches a QBR agenda item.
 
-This one is harder to calculate by hand, because it requires going back through calls and emails to find when a concern first surfaced, not just when it was finally written down. It's the single most useful number for a Head of Client Service to track, because it's the clearest proxy for whether the team is working from the real relationship or from whatever happened to make it into someone's notes. Teams that automate the first step with digital tools or a platform, using automated reminders and follow ups alongside captured calls and emails, tend to see this lag shrink from months to days, simply because nothing has to wait for someone to remember it before the next review. Kaizan's own [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) builds the QBR prep this way by default: every call and email captured and scored continuously, so the agenda reflects what the relationship has actually been saying, not just what made it into last month's status report.
+This one is harder to calculate by hand, because it requires going back through calls and emails to find when a concern first surfaced, not just when it was finally written down. It's the single most useful number for a Head of Client Service to track, because it's the clearest proxy for whether the team is working from the real relationship or from whatever happened to make it into someone's notes. Teams that automate the first step with digital tools or a platform, using automated reminders and follow ups alongside captured calls and emails, tend to see this lag shrink from months to days, simply because nothing has to wait for someone to remember it before the next review. Kaizan's own [AI Assistant](https://kaizan.ai/product/#ai-assistant) builds the QBR prep this way by default: every call and email captured and scored continuously, so the agenda reflects what the relationship has actually been saying, not just what made it into last month's status report.
 
 These same three numbers double as what you take upstairs. A decision-maker attendance rate, an action closure rate and a shrinking signal-to-agenda lag are evidence a leadership team can act on, creating meaningful insights rather than just a sense that the account team has things under control.
 
@@ -240,4 +243,4 @@ It drifts into whichever format is easiest to build that week, usually a deliver
 
 ---
 
-If you want to see what a QBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what a QBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://kaizan.ai/).

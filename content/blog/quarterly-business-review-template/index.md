@@ -5,7 +5,11 @@ author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
+meta_description: "How to structure and fill in a quarterly business review template for agencies: the eight-part agenda, what a good answer looks like, and common mistakes."
 draft: false
+date_modified: 2026-12-02
+howto: "How to use the QBR template, step by step"
+howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
 ---
 
@@ -32,7 +36,7 @@ A quarterly business review template is only as good as what goes into it. Here'
 
 Rate each of the four boxes green, amber or red, and write one line explaining why. Not "amber because things are a bit quiet," but the specific thing that's true: *decision-maker hasn't been on a call in six weeks*, or *client flagged budget pressure twice this quarter*. The reason is the useful part because it helps identify the issue clearly. The colour is just a flag to the reader that a reason exists.
 
-If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto what we call The Evidence-Based Client Health Standard (the CARE methodology), which scores every account on client satisfaction, engagement activity, relationship strength and expansion readiness continuously from the real conversation history, not a monthly guess.
+If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto what we call CARE, the predictive model for client relationships, which scores every account on client satisfaction, engagement activity, relationship strength and expansion readiness continuously from the real conversation history, not a monthly guess.
 
 ### The quarter in numbers
 
@@ -42,7 +46,7 @@ Use charts only where they make changes in trend easier to read.
 
 ### Wins and challenges
 
-Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. Kaizan's own research across more than a million agency client calls found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once before anyone treated it as a risk on paper, and about 38% raised the same concern more than once. The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
+Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. Kaizan's own research across more than a million agency client calls found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once before anyone treated it as a risk on paper, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
 
 ### Stakeholder coverage
 
@@ -62,7 +66,7 @@ Every action needs an owner and a date, not a general sense of direction. Leave 
 
 ## Common mistakes when filling in a QBR template
 
-**Treating it as a status read-out.** The moment a quarterly business review becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
+**Treating it as a status read-out.** The moment a [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/) becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
 
 **Filling it in from memory the night before.** This is how a stakeholder map ends up optimistic, a risk register ends up empty, and a number ends up three weeks stale. If prep starts the evening before the meeting, it started too late; preparation starts earlier so the review can focus on the right evidence.
 
@@ -78,7 +82,7 @@ The honest version of most QBR prep is an account lead scrolling back through th
 
 ![Your quarterly business review presentation and QBR slides, compiled from client conversations automatically](video.mp4)
 
-That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
+That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://kaizan.ai/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
 
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 
@@ -98,4 +102,4 @@ Keep the account plan updated between reviews so the next QBR starts from curren
 
 ---
 
-If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://www.kaizan.ai/us/).
+If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://kaizan.ai/).

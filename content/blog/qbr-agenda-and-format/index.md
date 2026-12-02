@@ -7,7 +7,11 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A 45-minute QBR format with a named owner, script and failure mode for every step, built for Heads of Client Service running a full tier of accounts.
 cover: qbr-agenda-45-minute-timeline.png
+cover_alt: "Minute-by-minute timeline of a 45-minute QBR in six steps, from the opening headline to confirming actions and closing"
 draft: false
+date_modified: 2026-12-02
+howto: "The 45-minute run of show, step by step"
+howto_section: "The 45-minute run of show, step by step"
 tags: [qbr, quarterly business review, qbr agenda, client reviews, account management, client service]
 ---
 
@@ -15,7 +19,7 @@ A quarterly business review format only earns its place on the calendar if it su
 
 > **The quarterly business review format that works for most agency accounts runs 45 minutes:** a 4-minute headline, 14 minutes on value delivered against goals, 10 minutes on risks and stakeholder coverage, 8 minutes on next-quarter commitments, and a close that locks owners, dates and the next review date before anyone leaves the room.
 
-This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](https://www.kaizan.ai/us/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
+This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](/blog/playbooks-and-templates/what-is-a-qbr/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
 
 **Key takeaways**
 
@@ -26,7 +30,7 @@ This builds on the five components of a QBR and the 30-minute version covered in
 
 ## When the 45-minute format fits, and when it doesn't
 
-Not every account needs this exact shape. Use the 45-minute quarterly business review format when an account has grown past one deliverables list but hasn't yet earned the executive-level time of a full Executive Business Review. In practice, that's most mid-tier retained accounts: big enough that a status email isn't enough, not yet big enough to justify 60 to 90 minutes of a client's VP's calendar every quarter.
+Not every account needs this exact shape. Use the 45-minute quarterly business review format when an account has grown past one deliverables list but hasn't yet earned the executive-level time of a full [Executive Business Review](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/). In practice, that's most mid-tier retained accounts: big enough that a status email isn't enough, not yet big enough to justify 60 to 90 minutes of a client's VP's calendar every quarter.
 
 Stretch to 60 minutes for your top-tier accounts, where the stakes and the stakeholder count both justify the extra time. Compress to 20 minutes for your smallest retained accounts, where a 45-minute format would be over-serving the relationship relative to its size. The mistake isn't picking the wrong number of minutes. It's running one format for every account out of habit, rather than matching the format to the account's business goals and client needs for the quarter.
 
@@ -179,7 +183,7 @@ Three numbers, tracked across the whole book, not just one account.
 
 **Time-in-room discipline.** The share of reviews that actually held to 45 minutes. *Worked example:* an account team runs 20 QBRs in a quarter on this format. 13 finish at or under 45 minutes. 13 ÷ 20 = 65%. A number below that is worth treating as a signal that Step 2 or Step 5 is running long, usually because the deck has more slides than the format has minutes.
 
-Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) scores every call continuously against the [Evidence-Based Client Health Standard](https://www.kaizan.ai/us/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
+Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://kaizan.ai/product/#ai-assistant) scores every call continuously against [CARE, the predictive model for client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
 
 ## What to automate, and what has to stay human
 
@@ -197,7 +201,7 @@ What has to stay human is everything inside the room: naming the risk in Step 3,
 >
 > — Chief Operating Officer, Agency Client C
 
-The impartial read is the input. The decision on what to do with it in the room is still the account lead's call, especially because once a relationship goes single-threaded you can lose visibility with senior leadership and other decision-makers. Teams running on this kind of automated prep report saving meaningfully on the admin side, Kaizan's own client base averages 5.4 hours of admin saved per person every week, with an average 26%+ revenue growth per client across the portfolio once that time goes back into the relationship rather than the paperwork around it.
+The impartial read is the input. The decision on what to do with it in the room is still the account lead's call, especially because once a relationship goes single-threaded you can lose visibility with senior leadership and other decision-makers. Teams running on this kind of automated prep report saving meaningfully on the admin side, Kaizan's own client base averages 5.4 hours of admin saved per person every week, with an average 26%+ revenue growth per client across the portfolio once that time goes back into the relationship rather than the paperwork around it. <!-- ADD STAT: source needed -->
 
 ## Common pitfalls, and what they cost
 
@@ -237,4 +241,4 @@ Automate the prep: pulling history, checking stakeholder contact recency, and su
 
 ---
 
-If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://www.kaizan.ai/us/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.
+If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://kaizan.ai/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.

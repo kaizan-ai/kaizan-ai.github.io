@@ -6,13 +6,15 @@ category: POV
 topic: ai-for-client-service
 excerpt: We asked clients what they foresee for AI in 2025 and how it will help them deliver exceptional service. Here is SearchLab's view.
 cover: img-1.png
+cover_alt: "Greg Gifford, Chief Operating Officer of SearchLab, smiling with a thumbs up beside the quote “AI leads to better results, which leads to happier clients!”"
 draft: false
 tags: [productivity, 2025-predictions, ai, clients, client-services]
+date_modified: 2026-12-02
 ---
 
 As we look ahead to a big year for AI, we sat down with some of our clients over the Christmas period to ask them what they foresee for AI in 2025 to help them deliver exceptional services to clients.
 
-First up, Greg Gifford; COO at SearchLab!
+First up, Greg Gifford, COO at SearchLab!
 
 ## AI won’t take our jobs
 
@@ -28,8 +30,8 @@ AI lets us redirect our time away from routine, low impact tasks so we can spend
 
 I think the most exciting aspect of AI is how it excels at pattern detection.
 
-Kaizan is a great example of this. It would be incredibly labor-heavy and time-consuming to try keep track of every single client interaction, including reading all emails and listening to all calls… not to mention the effort of scoring client sentiment and coming up with suggestions for communication and touch points.
+Kaizan is a great example of this. It would be incredibly labour-heavy and time-consuming to try to keep track of every single client interaction, including reading all emails and listening to all calls… not to mention the effort of scoring client sentiment and coming up with suggestions for communication and touch points.
 
 Kaizan does all that and more, and it’s REALLY good at it. It was immediately our team’s favourite tool, and one that after less than a week, we absolutely could not live without.
 
-Now that we have an AI system like Kaizan which track sentiment and contact points, our team doesn’t have to spend their time monitoring or measuring client minutiae. Instead, we can spend more time on strategic and impactful activities that will benefit our clients. It’s a win win.
+Now that we have an AI system like Kaizan which tracks sentiment and contact points, our team doesn’t have to spend their time monitoring or measuring client minutiae. Instead, we can spend more time on strategic and impactful activities that will benefit our clients. It’s a win win.

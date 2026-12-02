@@ -1,218 +1,258 @@
 {
  "/": {
-  "h": "6e9732436ebe",
-  "d": "2026-11-23"
+  "h": "26c2be49ccba",
+  "d": "2026-12-02"
  },
  "/blog/": {
-  "h": "79470d44d214",
-  "d": "2026-11-23"
+  "h": "4c4e7e89df42",
+  "d": "2026-12-02"
  },
  "/blog/agency-profitability/": {
-  "h": "f9496bdaec1f",
-  "d": "2026-11-23"
+  "h": "4d52c2d60334",
+  "d": "2026-12-02"
  },
  "/blog/ai-for-client-service/": {
-  "h": "42addbb65577",
-  "d": "2026-11-23"
+  "h": "520c8ba64cc2",
+  "d": "2026-12-02"
  },
  "/blog/client-health/": {
-  "h": "993608bdfdb6",
-  "d": "2026-11-23"
+  "h": "791b33469f85",
+  "d": "2026-12-02"
  },
  "/blog/client-software/": {
-  "h": "ee778e7f6391",
-  "d": "2026-11-23"
+  "h": "87aa9d2b1102",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/kite-factory-unify-client-data/": {
+  "h": "70e7e5b23186",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/mcp-vs-api-in-plain-english/": {
+  "h": "6220d2e45699",
+  "d": "2026-12-02"
+ },
+ "/blog/client-software/your-data-is-yours/": {
+  "h": "bf2a4867142b",
+  "d": "2026-12-02"
  },
  "/blog/playbooks-and-templates/": {
-  "h": "29268c5810bd",
-  "d": "2026-11-23"
+  "h": "bcb3f7312ff4",
+  "d": "2026-12-02"
  },
  "/blog/qa/": {
-  "h": "aed18e34ab73",
-  "d": "2026-11-23"
+  "h": "c52fdfee0604",
+  "d": "2026-12-02"
  },
  "/case-studies/": {
-  "h": "cc4c624e6923",
-  "d": "2026-11-23"
+  "h": "f8c606875ecf",
+  "d": "2026-12-02"
  },
  "/case-studies/jellyfish/": {
-  "h": "fe4bc765e30d",
-  "d": "2026-11-23"
+  "h": "1f5ff223e2f1",
+  "d": "2026-12-02"
  },
  "/case-studies/scale/": {
-  "h": "13d422d86959",
-  "d": "2026-11-23"
+  "h": "5aa24d63bbbe",
+  "d": "2026-12-02"
  },
  "/case-studies/the-kite-factory/": {
-  "h": "d2471017a808",
-  "d": "2026-11-23"
+  "h": "f9172d02543c",
+  "d": "2026-12-02"
  },
  "/case-studies/verkeer/": {
-  "h": "d0b14fbcb194",
-  "d": "2026-11-23"
+  "h": "89330ab81d77",
+  "d": "2026-12-02"
+ },
+ "/daruma/": {
+  "h": "358c2ce33912",
+  "d": "2026-12-02"
  },
  "/for/account-manager/": {
-  "h": "c41c8265ce0e",
-  "d": "2026-11-23"
+  "h": "0d269b52dcc7",
+  "d": "2026-12-02"
  },
  "/for/head-of-ai/": {
-  "h": "96da0c1f12b5",
-  "d": "2026-11-23"
+  "h": "58fa2b38e667",
+  "d": "2026-12-02"
  },
  "/for/strategy-creative-marketing/": {
-  "h": "80396d070e69",
-  "d": "2026-11-23"
+  "h": "a75920bb556b",
+  "d": "2026-12-02"
  },
  "/hall-of-fame/": {
-  "h": "d5b340e4119d",
-  "d": "2026-11-23"
+  "h": "89f91115452d",
+  "d": "2026-12-02"
  },
  "/hall-of-fame/dayna-nichols/": {
-  "h": "6cb0860b4ee1",
-  "d": "2026-11-23"
+  "h": "0b6694b338df",
+  "d": "2026-12-02"
  },
  "/hall-of-fame/gaetan-staples/": {
-  "h": "7566644f463c",
-  "d": "2026-11-23"
+  "h": "5ca0569ecad3",
+  "d": "2026-12-02"
  },
  "/hall-of-fame/leo-berggren/": {
-  "h": "719ed3879382",
-  "d": "2026-11-23"
+  "h": "a3a1e598204b",
+  "d": "2026-12-02"
  },
  "/hall-of-fame/stephanie-pereira/": {
-  "h": "c1b7d04531e5",
-  "d": "2026-11-23"
+  "h": "080adb0db3e7",
+  "d": "2026-12-02"
  },
  "/knowledge-hub/": {
-  "h": "5afdfc9394db",
-  "d": "2026-11-23"
+  "h": "c99b5228fb79",
+  "d": "2026-12-02"
  },
  "/product/": {
-  "h": "4362af90397d",
-  "d": "2026-11-23"
+  "h": "7d9d27e5a53e",
+  "d": "2026-12-02"
  },
  "/referral-partners/": {
   "h": "8951ed34574d",
   "d": "2026-11-03"
  },
  "/resources/": {
-  "h": "af35fb0608f4",
-  "d": "2026-11-23"
+  "h": "c78d46f0a8e2",
+  "d": "2026-12-02"
+ },
+ "/resources/client-health-playbook/": {
+  "h": "bb11ddd54131",
+  "d": "2026-12-02"
  },
  "/resources/white-paper/": {
-  "h": "051c717af668",
-  "d": "2026-11-23"
+  "h": "2ae2f2c39b74",
+  "d": "2026-11-25"
  },
  "/security/": {
-  "h": "fa85bd6a26fe",
-  "d": "2026-11-23"
+  "h": "c56e9aa8bc15",
+  "d": "2026-12-02"
  },
  "/us/": {
-  "h": "9b4a1f407800",
-  "d": "2026-11-23"
+  "h": "88c226704f94",
+  "d": "2026-12-02"
  },
  "/us/blog/": {
-  "h": "bb4d0e240b66",
-  "d": "2026-11-23"
+  "h": "b57e0c3b40fc",
+  "d": "2026-12-02"
  },
  "/us/blog/agency-profitability/": {
-  "h": "da27aa336b80",
-  "d": "2026-11-23"
+  "h": "1bd199aaacad",
+  "d": "2026-12-02"
  },
  "/us/blog/ai-for-client-service/": {
-  "h": "2a2e5f90ad5e",
-  "d": "2026-11-23"
+  "h": "14711c01f3f0",
+  "d": "2026-12-02"
  },
  "/us/blog/client-health/": {
-  "h": "45efc131d46e",
-  "d": "2026-11-23"
+  "h": "8a56d79dc0a0",
+  "d": "2026-12-02"
  },
  "/us/blog/client-software/": {
-  "h": "336b2cbc1ee8",
-  "d": "2026-11-23"
+  "h": "e3ba889cfe37",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/kite-factory-unify-client-data/": {
+  "h": "631541630e2d",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/mcp-vs-api-in-plain-english/": {
+  "h": "c227b9af6940",
+  "d": "2026-12-02"
+ },
+ "/us/blog/client-software/your-data-is-yours/": {
+  "h": "1bca1de07b7a",
+  "d": "2026-12-02"
  },
  "/us/blog/playbooks-and-templates/": {
-  "h": "c6791a477de0",
-  "d": "2026-11-23"
+  "h": "4e746d32fc9c",
+  "d": "2026-12-02"
  },
  "/us/blog/qa/": {
-  "h": "84bdbca42eaf",
-  "d": "2026-11-23"
+  "h": "f9aecd0d6e5d",
+  "d": "2026-12-02"
  },
  "/us/case-studies/": {
-  "h": "a93309b8fe20",
-  "d": "2026-11-23"
+  "h": "5a8627ad9a3e",
+  "d": "2026-12-02"
  },
  "/us/case-studies/jellyfish/": {
-  "h": "154c5844574d",
-  "d": "2026-11-23"
+  "h": "cddc901f1987",
+  "d": "2026-12-02"
  },
  "/us/case-studies/scale/": {
-  "h": "fa8e3075eff3",
-  "d": "2026-11-23"
+  "h": "61a659bb0048",
+  "d": "2026-12-02"
  },
  "/us/case-studies/the-kite-factory/": {
-  "h": "0b077e026453",
-  "d": "2026-11-23"
+  "h": "bdfaf863d48e",
+  "d": "2026-12-02"
  },
  "/us/case-studies/verkeer/": {
-  "h": "5e0a170a6419",
-  "d": "2026-11-23"
+  "h": "e86c2ef954be",
+  "d": "2026-12-02"
+ },
+ "/us/daruma/": {
+  "h": "4e18d1074dea",
+  "d": "2026-12-02"
  },
  "/us/for/account-manager/": {
-  "h": "b8090dfc438b",
-  "d": "2026-11-23"
+  "h": "843e367c4776",
+  "d": "2026-12-02"
  },
  "/us/for/head-of-ai/": {
-  "h": "1440d059759c",
-  "d": "2026-11-23"
+  "h": "1afc226e698b",
+  "d": "2026-12-02"
  },
  "/us/for/strategy-creative-marketing/": {
-  "h": "374566c65560",
-  "d": "2026-11-23"
+  "h": "836658c52467",
+  "d": "2026-12-02"
  },
  "/us/hall-of-fame/": {
-  "h": "2d03e0c439f7",
-  "d": "2026-11-23"
+  "h": "73b775eda7e6",
+  "d": "2026-12-02"
  },
  "/us/hall-of-fame/dayna-nichols/": {
-  "h": "299341ab8c56",
-  "d": "2026-11-23"
+  "h": "7e4c7695ec9b",
+  "d": "2026-12-02"
  },
  "/us/hall-of-fame/gaetan-staples/": {
-  "h": "d7d1a49c03a2",
-  "d": "2026-11-23"
+  "h": "5ef96ca1ec6c",
+  "d": "2026-12-02"
  },
  "/us/hall-of-fame/leo-berggren/": {
-  "h": "606b1163f0db",
-  "d": "2026-11-23"
+  "h": "03ca8599a914",
+  "d": "2026-12-02"
  },
  "/us/hall-of-fame/stephanie-pereira/": {
-  "h": "067f4965f03a",
-  "d": "2026-11-23"
+  "h": "eefb22486d46",
+  "d": "2026-12-02"
  },
  "/us/knowledge-hub/": {
-  "h": "016524bb886c",
-  "d": "2026-11-23"
+  "h": "3855313dee8b",
+  "d": "2026-12-02"
  },
  "/us/product/": {
-  "h": "20e2ee256800",
-  "d": "2026-11-23"
+  "h": "0fa801d401d2",
+  "d": "2026-12-02"
  },
  "/us/referral-partners/": {
   "h": "ad0f773bc13c",
   "d": "2026-11-03"
  },
  "/us/resources/": {
-  "h": "37201203080b",
-  "d": "2026-11-23"
+  "h": "fd968d4aa4d3",
+  "d": "2026-12-02"
+ },
+ "/us/resources/client-health-playbook/": {
+  "h": "f6b099829f98",
+  "d": "2026-12-02"
  },
  "/us/resources/white-paper/": {
-  "h": "6024fd635323",
-  "d": "2026-11-23"
+  "h": "9c75f7bac343",
+  "d": "2026-11-25"
  },
  "/us/security/": {
-  "h": "6b9a48a65bf8",
-  "d": "2026-11-23"
+  "h": "7f09fd094f93",
+  "d": "2026-12-02"
  }
 }

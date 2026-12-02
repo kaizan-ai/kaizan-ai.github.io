@@ -1,53 +1,6 @@
 {
   "@graph": [
     {
-      "@type": "FAQPage",
-      "@id": "@@PAGE@@#faq",
-      "url": "@@PAGE@@#faq",
-      "isPartOf": {
-        "@id": "@@PAGE@@#webpage"
-      },
-      "inLanguage": "@@LANG@@",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What changed for NP Digital, in numbers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "NP Digital has published qualitative results: client service managers save up to eight hours a month on manual admin, and the team has repeatedly identified high-risk clients before they left. NP Digital has not yet published a specific retention percentage or a measured lead time between a risk signal appearing and a client raising it formally. A future update may also show the harder number many readers expect: client retention rate.",
-            "inLanguage": "@@LANG@@"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long did it take to see this?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "NP Digital describes this as an ongoing shift in how the team works day to day, not a one-time project with a fixed end date. The time savings and earlier risk identification were reported as results of normal use, not a pilot period, and with client retention software those early signs often appear in operations before full retention metrics are published.",
-            "inLanguage": "@@LANG@@"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What did the team have to change?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The biggest change was moving away from individual account managers holding the relationship in memory and towards a shared, always-current view that the whole team, and new people joining an account, could use from day one. That shared visibility also helps protect client experience and maintain client support continuity when new people join an account.",
-            "inLanguage": "@@LANG@@"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What would they do differently?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Based on Smith's comments, the clearest lesson is treating this as business-critical rather than a client services tool: NP Digital frames AI as central to “every facet” of the business, not a point solution for one team, which helps explain why client retention software matters beyond one team. All NP Digital quotes are reused, with attribution, from the published case study How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention on kaizan.ai.",
-            "inLanguage": "@@LANG@@"
-          }
-        }
-      ]
-    },
-    {
       "@type": "Organization",
       "@id": "@@PAGE@@#np-digital",
       "name": "NP Digital",
@@ -149,9 +102,9 @@
     },
     {
       "@type": "Report",
-      "@id": "@@ROOT@@/white-paper#benchmark-2026",
+      "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026",
       "name": "The Client Service Benchmark 2026",
-      "url": "@@ROOT@@/white-paper",
+      "url": "@@ROOT@@/resources/white-paper/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -164,7 +117,7 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "NP Digital Case Study: Spotting At-Risk Clients Early",
+      "name": "NP Digital Case Study: Spotting At-Risk Clients",
       "description": "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving some managers up to 8 hours a month.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
@@ -229,13 +182,9 @@
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
       "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
-      },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Nottingham"
       },
       "workLocation": {
         "@type": "Place",
@@ -283,7 +232,7 @@
       "keywords": [
         "client retention software",
         "early-warning alerts",
-        "client churn",
+        "client attrition",
         "NP Digital case study",
         "client health",
         "client retention for agencies",
@@ -304,16 +253,6 @@
           "@type": "Thing",
           "name": "Client retention",
           "sameAs": "https://en.wikipedia.org/wiki/Customer_retention"
-        },
-        {
-          "@type": "Thing",
-          "name": "Churn rate",
-          "sameAs": "https://en.wikipedia.org/wiki/Churn_rate"
-        },
-        {
-          "@type": "Thing",
-          "name": "Customer success",
-          "sameAs": "https://en.wikipedia.org/wiki/Customer_success"
         }
       ],
       "hasPart": [
@@ -323,7 +262,7 @@
       ],
       "citation": [
         {
-          "@id": "@@ROOT@@/white-paper#benchmark-2026"
+          "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026"
         }
       ],
       "relatedLink": [
@@ -354,8 +293,8 @@
       "@id": "@@PAGE@@#img-1",
       "url": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card-social.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card-social.png",
-      "caption": "@@TITLE@@",
-      "description": "@@TITLE@@",
+      "caption": "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
+      "description": "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
       "inLanguage": "@@LANG@@"
     },
     {

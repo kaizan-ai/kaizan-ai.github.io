@@ -34,6 +34,7 @@ Client loss does not arrive as a surprise. It arrives as a series of small signa
 
 A stakeholder goes quiet. Sentiment cools on one workstream while the headline numbers stay green. The person who championed you internally moves on and the new contact never gets briefed. Each of those sits in a different inbox, a different call recording, a different head. Better analysis of relationship data can close that gap before the risk is obvious.
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 By the time it reaches a QBR, the decision has usually already been made. Ricky Abbott, CEO at Transmission, reduced it to one question:
 
 > "I just want to know, is my revenue at risk?"
@@ -42,7 +43,7 @@ You cannot answer that from a transcript summary alone; it does not provide the 
 
 ## Kaizan starts with everything
 
-Kaizan AI is technology built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down. That helps save time on manual admin tasks.
+Kaizan AI is technology built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down.
 
 In line with the Kaizan philosophy of continuous improvement, our CEO Glen Calvert describes it as a living memory:
 
@@ -61,11 +62,12 @@ CARE is a leading indicator, not a report card written after the fact. It tells 
 
 ## Memory you can interrogate with AI agents
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 Institutional memory earns its keep the moment someone needs faster access to what matters under pressure. Joe Etchells at AIP/SearchLab uses it daily:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
 
-Call prep is where it shows up most, helping teams create a clearer story from past meetings and calls. Pulling up what a client pitched three months ago takes seconds instead of research that would otherwise take hours of asking around. The same searchable memory helps teams focus on the right next conversation.
+Call prep is where it shows up most, helping teams create a clearer story from past meetings and calls. Pulling up what a client pitched three months ago no longer means asking around the team. The same searchable memory helps teams focus on the right next conversation.
 
 That is the difference between an assistant that answers from what you gave it and an engine that answers from everything your client has ever told your team.
 

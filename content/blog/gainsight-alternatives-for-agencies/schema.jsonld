@@ -1,0 +1,314 @@
+{
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "@@TITLE@@",
+      "description": "Compare Gainsight alternatives for agencies: Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan, for firms whose client health signal lives in conversations.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-11-10",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": [
+          "@@PAGE@@"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "@@PAGE@@#tools",
+      "name": "Gainsight alternatives compared",
+      "numberOfItems": 6,
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Gainsight",
+          "item": {
+            "@id": "@@PAGE@@#tool-gainsight"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Totango (now Odie)",
+          "item": {
+            "@id": "@@PAGE@@#tool-totango-odie"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ChurnZero",
+          "item": {
+            "@id": "@@PAGE@@#tool-churnzero"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Vitally",
+          "item": {
+            "@id": "@@PAGE@@#tool-vitally"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Planhat",
+          "item": {
+            "@id": "@@PAGE@@#tool-planhat"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Kaizan",
+          "item": {
+            "@id": "@@ROOT@@/#kaizan-product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-gainsight",
+      "name": "Gainsight",
+      "url": "https://www.gainsight.com/",
+      "applicationCategory": "BusinessApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-totango-odie",
+      "name": "Totango (now Odie)",
+      "url": "https://www.totango.com/",
+      "applicationCategory": "BusinessApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-churnzero",
+      "name": "ChurnZero",
+      "url": "https://churnzero.com/",
+      "applicationCategory": "BusinessApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-vitally",
+      "name": "Vitally",
+      "url": "https://www.vitally.io/",
+      "applicationCategory": "BusinessApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@PAGE@@#tool-planhat",
+      "name": "Planhat",
+      "url": "https://www.planhat.com/",
+      "applicationCategory": "BusinessApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "@@ROOT@@/#kaizan-product",
+      "name": "Kaizan",
+      "url": "@@ROOT@@/product/",
+      "applicationCategory": "BusinessApplication",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "description": "Client intelligence platform; priced by number of clients."
+    },
+    {
+      "@type": "HowTo",
+      "@id": "@@PAGE@@#howto",
+      "name": "How to switch from an enterprise client success platform, or add a conversation-based one",
+      "inLanguage": "@@LANG@@",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Export what the old platform actually has",
+          "text": "Export what the old platform actually has. Health score history, retainer renewal dates and any logged risk notes. Usage data generally isn't portable in any useful sense, so don't plan around migrating it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Decide what counts as historic context versus a clean slate",
+          "text": "Decide what counts as historic context versus a clean slate. A new conversation-based platform starts scoring from the calls and emails it can see going forward; agree with the team whether to backfill recent history (if the vendor supports it) or start the health score fresh from go-live."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Connect calendars and inboxes before anything else",
+          "text": "Connect calendars and inboxes before anything else. This is the one step that has to happen first, because everything downstream (meeting capture, email context, stakeholder mapping) depends on it."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Run a pilot on a small, representative slice of the book",
+          "text": "Run a pilot on a small, representative slice of the book, not the easiest five accounts. A 14-day pilot on real, messy accounts is a far better test than a clean demo account."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Set the risk phrases and product and service tags before go-live",
+          "text": "Set the risk phrases and product and service tags before go-live, not after, so the first health scores are calibrated to the firm's own language rather than generic defaults."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Retire the spreadsheet on a fixed date",
+          "text": "Retire the spreadsheet on a fixed date. Running both in parallel indefinitely guarantees neither gets fully trusted."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Review the first month's scores with the team",
+          "text": "Review the first month's scores with the team, flag anything that reads wrong, and correct it early while trust is still being built."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "@@PAGE@@#faq",
+      "url": "@@PAGE@@#faq",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "inLanguage": "@@LANG@@",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the best Gainsight alternatives for agencies and professional services firms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main alternatives are Totango (now Odie), ChurnZero, Vitally, Planhat and Kaizan. The first four are built around product usage data that agencies rarely have. Kaizan is built around the calls, emails and meetings where an agency's client health signal actually lives, so it is the closest fit for relationship-led accounts.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Gainsight training involve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gainsight implementations typically take four to eight weeks and need part-time to full-time admin resource to configure and maintain, on top of training the client success team using it. Gainsight provides live training, webinars and documentation to support that, which is standard for software at this level of configuration.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which should we choose, Gainsight or Kaizan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose Gainsight, Totango, ChurnZero, Vitally or Planhat when the business has meaningful product usage data, a CS Ops function to run playbook automation, and hundreds or more seat-based accounts. Choose Kaizan when the health signal lives in calls, emails and meetings rather than product usage, which is the normal case for agencies and professional services firms.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we use both?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only where a firm runs a genuine product business alongside its services business and needs separate health scores for each. For most agencies, running both means paying twice to answer the same question twice, in two places, with two scores that can disagree about the same client.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does switching from an enterprise platform involve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, piloting on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Kaizan the wrong choice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a software company with real product telemetry, an existing CS Ops team, and a large seat-based account base where usage data genuinely predicts renewal risk, one of the enterprise platforms above is the better fit. Kaizan does not ingest product event streams or run in-app engagement campaigns.",
+            "inLanguage": "@@LANG@@"
+          }
+        }
+      ]
+    }
+  ]
+}

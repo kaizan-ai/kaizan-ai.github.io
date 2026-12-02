@@ -1,0 +1,97 @@
+{
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/from-reactive-to-proactive-client-teams/img-1.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@ROOT@@/blog/#blog"
+      },
+      "datePublished": "2026-05-21",
+      "dateModified": "2026-05-21",
+      "articleSection": "Client health",
+      "inLanguage": "@@LANG@@",
+      "keywords": "agency, client relationship, client services, content marketing, AI",
+      "about": [
+        {
+          "@id": "@@PAGE@@#f"
+        },
+        {
+          "@id": "@@PAGE@@#collective-content"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "@@PAGE@@#f"
+        },
+        {
+          "@id": "@@PAGE@@#collective-content"
+        }
+      ],
+      "associatedMedia": [
+        {
+          "@id": "@@PAGE@@#img-1"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "@@PAGE@@#f",
+      "name": "Fiona Skilton",
+      "jobTitle": "Client Services Director",
+      "worksFor": {
+        "@id": "@@PAGE@@#collective-content"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "@@PAGE@@#collective-content",
+      "name": "Collective Content"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/from-reactive-to-proactive-client-teams/img-1.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/from-reactive-to-proactive-client-teams/img-1.png",
+      "caption": "Title card with a portrait of Fiona Skilton, Client Services Director, and the Collective Content logo, beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead.",
+      "description": "Title card with a portrait of Fiona Skilton, Client Services Director, and the Collective Content logo, beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead.",
+      "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "@@TITLE@@",
+      "description": "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-05-21"
+    },
+    {
+      "@type": "Blog",
+      "@id": "@@ROOT@@/blog/#blog",
+      "name": "Kaizan blog",
+      "url": "@@ROOT@@/blog/",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      }
+    }
+  ]
+}

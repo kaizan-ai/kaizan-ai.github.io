@@ -459,7 +459,7 @@
           "name": "What is the return on consolidating?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. Kaizan clients, for the client-intelligence layer specifically, see an average 33% lower cost to serve each client and 5.4 hours of admin saved per person every week, a reasonable proxy for what consolidating a duplicated job is worth.",
+            "text": "The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. The pilot is the cleanest way to size it: run it on your own data and measure the admin your team no longer spends on this duplicated job.",
             "inLanguage": "@@LANG@@"
           }
         }

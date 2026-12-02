@@ -71,7 +71,13 @@ button { font-family: inherit; }
   font-weight: 500;
   position: relative;
 }
-.kz-nav-links a:hover, .kz-nav-links a.is-active { opacity: 1; }
+.kz-nav-links button.kz-mega-trigger {
+  background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit;
+  opacity: .55; font-weight: 500; position: relative; text-align: left;
+}
+.kz-nav-links a:hover, .kz-nav-links a.is-active,
+.kz-nav-links button.kz-mega-trigger:hover, .kz-nav-links button.kz-mega-trigger.is-active,
+.kz-nav-links button.kz-mega-trigger[aria-expanded="true"] { opacity: 1; }
 .kz-nav-links a.is-active { font-weight: 600; }
 .kz-nav-cta { display: flex; gap: 10px; align-items: center; }
 .kz-nav-cta .kz-btn { white-space: nowrap; }
@@ -1161,7 +1167,7 @@ button { font-family: inherit; }
 .kz-footer-bot {
   border-top: 1px solid rgba(255,255,255,.1); padding-top: 20px;
   display: flex; justify-content: space-between; font-size: 12px;
-  color: rgba(245,245,239,.4);
+  color: rgba(245,245,239,.65);
 }
 .kz-footer-bot a {
   color: inherit; text-decoration: none;
@@ -2090,7 +2096,7 @@ button { font-family: inherit; }
 .kz-post-body .kz-table-wide td:first-child { min-width: 0; }
 .kz-post-body .kz-table-wide .kz-tl { padding: 4px 8px; gap: 6px; }
 .kz-post-body .kz-table-wide .kz-tl-wm { height: 15px; max-width: 84px; }
-.kz-post-body .kz-table-wide .kz-tl img[src*="vitally"] { height: 26px; max-width: 92px; }
+.kz-post-body .kz-table-wide .kz-tl img[src*="vitally"] { height: 21px; max-width: 80px; }
 @media (max-width: 1200px) {
   .kz-post-body .kz-table-wide th, .kz-post-body .kz-table-wide td { padding: 10px 7px; font-size: 13.5px; }
   .kz-post-body .kz-table-wide .kz-tl { padding: 3px 6px; gap: 4px; font-size: 12px; }
@@ -2309,7 +2315,7 @@ button { font-family: inherit; }
 .kz-post-body .kz-table tbody tr.kz-row-kaizan td:first-child { box-shadow: inset 5px 0 0 var(--kz-yellow); }
 .kz-post-body .kz-table tbody td.kz-col-kaizan { background: #FFF3C4; font-weight: 600; }
 /* The Vitally file has wide padding around the wordmark. */
-.kz-post-body .kz-tl img[src*="vitally"] { height: 30px; max-width: 120px; margin: -6px -8px -6px 0; }
+.kz-post-body .kz-tl img[src*="vitally"] { height: 24px; max-width: 96px; }  /* no negative margins: they pushed the logo out of its pill */
 /* Tool logos in table cells. */
 .kz-tl {
   display: inline-flex; align-items: center; gap: 8px; background: #fff;
@@ -2317,10 +2323,13 @@ button { font-family: inherit; }
   font-weight: 700; white-space: nowrap; box-shadow: 2px 2px 0 var(--kz-ink);
 }
 .kz-post-body .kz-tl img { margin: 0; border: 0; border-radius: 0; box-shadow: none; width: auto; }
-.kz-post-body .kz-tl-icon { height: 20px; width: auto; }
+.kz-post-body .kz-tl-icon { height: 20px; width: auto; max-width: none; flex-shrink: 0; }
+/* max-width: none matters: the site-wide img max-width: 100% makes the browser leave the icon
+   out when sizing the table column, so the name spilled out of its pill. */
 .kz-post-body .kz-tl-wm { height: 18px; width: auto; max-width: 112px; object-fit: contain; }
 /* The ChurnZero logo file is white; show it in ink. */
 .kz-post-body .kz-tl img[src*="churnzero"] { filter: brightness(0); }
+.kz-post-body .kz-tl img[src*="survicate"] { mix-blend-mode: multiply; }  /* logo file has a white background */
 .kz-tl-note { display: block; font-size: 13px; font-weight: 600; color: var(--kz-mute); margin-top: 6px; }
 /* Pale gold pills so logos stand off white and cream rows; white on the gold Kaizan row and black header. */
 .kz-post-body td .kz-tl { background: #FFF3C4; }
@@ -2437,6 +2446,7 @@ th .kz-tl-note { color: rgba(255,251,240,.75); }
     max-height: calc(100dvh - 100%);
     overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
   }
+  .kz-nav.is-mobile-open .kz-nav-links button.kz-mega-trigger { padding: 12px 0; opacity: 1; width: 100%; border-bottom: 1px solid var(--kz-line); }
   .kz-nav.is-mobile-open .kz-nav-links a { padding: 12px 0; opacity: 1; border-bottom: 1px solid var(--kz-line); text-align: left; }
   .kz-nav.is-mobile-open .kz-nav-links a:last-child { border-bottom: none; }
   .kz-mega-panel { display: none !important; }
@@ -3976,8 +3986,8 @@ body.kz-bc-open { overflow: hidden; }
   display: flex; align-items: center; justify-content: space-between; gap: 32px 56px; flex-wrap: wrap;
   padding: 0 0 40px; margin-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,.1);
 }
-.kz-footer-news-copy h4 { margin: 0 0 12px; font-size: clamp(30px, 3vw, 40px); line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; color: #F5F5EF; }
-.kz-footer-news-copy h4 .kz-y { color: var(--kz-yellow); }
+.kz-footer-news-copy h3 { margin: 0 0 12px; font-size: clamp(30px, 3vw, 40px); line-height: 1.05; font-weight: 800; letter-spacing: -0.025em; color: #F5F5EF; }
+.kz-footer-news-copy h3 .kz-y { color: var(--kz-yellow); }
 /* Speech-bubble badge above the heading; site.js flies it in on scroll like
    the product page's section bubbles. */
 .kz-footer-news-icon {
@@ -4020,7 +4030,7 @@ body.kz-bc-open { overflow: hidden; }
 .kz-footer-news .kz-consent { margin-top: 10px; }
 @media (max-width: 560px) {
   .kz-footer-news { gap: 18px; padding-bottom: 32px; margin-bottom: 32px; }
-  .kz-footer-news-copy h4 { font-size: 28px; }
+  .kz-footer-news-copy h3 { font-size: 28px; }
   .kz-footer-news-icon { width: 44px; height: 40px; margin-bottom: 12px; }
   .kz-footer-news-copy p { font-size: 14px; }
   .kz-footer-news-form { flex-basis: 100%; }

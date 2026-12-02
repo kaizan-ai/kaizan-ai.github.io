@@ -1,0 +1,136 @@
+{
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "Your Data Is Yours. That's Our Policy.",
+      "description": "Why client data stays yours: no training of models on your data, customisable and portable.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "author": {
+        "@id": "https://kaizan.ai/#james-caples"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "@@PAGE@@#faq",
+      "url": "@@PAGE@@#faq",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "inLanguage": "@@LANG@@",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Kaizan use client data to train AI models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Kaizan does not train models on your data. What is built inside your walls, your conversations, CARE scores and corrections, stays there. The architecture learns from anonymous data sets, patterns rather than identities, so the client memory works on day one. Your corrections make your Kaizan smarter, not someone else's product.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Kaizan not need your data to train a model of its own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kaizan is not a model builder. It is a system of models, with no foundation model of its own to feed and no incentive to collect your data to improve one. The incentive runs the other way: keeping your intelligence yours is the product, so your data is structurally protected, not just contractually.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my client intelligence if I leave Kaizan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It leaves with you. Enterprise trust, as we see it, means customisation and portability, so your Kaizan works the way your firm works and there is no lock-in through your own knowledge. If you ever walk, your intelligence walks with you, and you can delete it whenever you want.",
+            "inLanguage": "@@LANG@@"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I read the security and contract detail?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our security page covers how Kaizan handles client data, and the Data Processing Agreement sets out the contract terms in plain English. If you are weighing what Kaizan connects to, our integrations page lists the systems it works with, from calendars and email to meeting recorders and CRMs.",
+            "inLanguage": "@@LANG@@"
+          }
+        }
+      ]
+    }
+  ]
+}

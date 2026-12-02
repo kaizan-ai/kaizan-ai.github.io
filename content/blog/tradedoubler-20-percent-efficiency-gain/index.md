@@ -15,7 +15,7 @@ tags: [ai, client-relationship, affiliate-marketing, operations-management, arti
 
 ## Watch the full conversation
 
-Prefer to hear it in Derek's own words? Watch the full interview on YouTube.
+Prefer to hear it in Derek’s own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/QbX3FSgDnf4" target="_blank" rel="noopener">Watch the full video →</a>
 
@@ -175,7 +175,7 @@ This helps standardise performance and improve consistency across the organisati
 
 Since implementing Kaizan, Tradedoubler has transformed how it manages client operations at scale.
 
-Instead of relying on manual processes and fragmented information, teams now have a consistent, data-driven approach to client management.
+Instead of relying on manual processes and fragmented information, teams now have a consistent approach to client management.
 
 This enables them to:
 

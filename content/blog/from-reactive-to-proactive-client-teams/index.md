@@ -9,11 +9,21 @@ excerpt: With full inboxes and always-on expectations, here is how great client 
 cover: img-1.png
 draft: false
 tags: [agency, client-relationship, client-services, content-marketing, ai]
+meta_description: "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive."
+cover_alt: "Title card with a portrait of Fiona Skilton, Client Services Director, and the Collective Content logo, beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead."
 ---
 
 Managing client relationships has never been more demanding. With inboxes overflowing, calendars packed, and the expectation to always be “on,” staying meaningfully connected with clients takes more than good intentions. It takes the right habits, the right mindset, and increasingly, the right tools.
 
 We sat down with **Fiona Skilton**, Client Services Director at *Collective Content*, to hear how their team is navigating the modern challenges of client management, and what’s made the biggest difference.
+
+The short version: a quiet client is a warning sign, in-person time still builds trust, and automatic transcripts let a client lead stay present in the meeting.
+
+**Key takeaways**
+
+- Silence from a busy client can mean a problem, so keep the conversation going.
+- Video calls are efficient, but face-to-face time still builds the relationship.
+- Great client teams learn the client's organisation and sector, then bring ideas before the brief arrives.
 
 ## Watch the full conversation
 
@@ -30,7 +40,7 @@ One of the most underappreciated signals in client management isn’t a complain
 
 > “If a client goes quiet, it can often indicate that there’s a problem, that maybe they’re talking to other agencies,” Fiona explains. “Try and keep that conversation going and show them some love.”
 
-In a world where everything is digital and emails are flying constantly, it’s easy to mistake a lack of friction for satisfaction. But disengagement often precedes client attrition, and the teams that catch it early are the ones that stay proactive rather than scrambling to recover lost ground.
+In a world where everything is digital and emails are flying constantly, it’s easy to mistake a lack of friction for satisfaction. But [disengagement often precedes client attrition](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/), and the teams that [catch it early](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/) are the ones that stay proactive rather than scrambling to recover lost ground.
 
 ## The Case for Getting Off the Screen
 
@@ -46,7 +56,7 @@ Here’s a scenario every client-facing professional knows well: you’re leadin
 
 > “One of the biggest challenges I had was actually taking notes during meetings while I was leading the meeting. It’s very difficult to be thinking on your feet, presenting, discussing stuff with clients, whilst taking notes that I know are going to be meaningful when I look back at them.”
 
-The cognitive load is real, and something always suffers. Either the quality of the conversation or the quality of the notes. That tension used to be unavoidable. Now, with Kaizan handling transcripts and call recordings automatically, the team can be fully present in every meeting, confident that nothing important will slip through the cracks.
+The cognitive load is real, and something always suffers. Either the quality of the conversation or the quality of the notes. That tension used to be unavoidable. Now, with Kaizan adding every call to the team’s client memory automatically, the team can be fully present in every meeting, confident that nothing important will slip through the cracks.
 
 ## **From Desk Research to Instant Insight**
 
@@ -54,11 +64,9 @@ Knowing your client, their business, their sector, their challenges, is the foun
 
 > “Previously we were having to do lots of desk research and that took an awfully long time. We don’t have to spend that time doing that anymore.”
 
-Kaizan’s Client 360 gives the team an at-a-glance view of what’s happening in each client’s world, freeing them up to spend less time gathering information and more time acting on it. Ideas come faster. Conversations go deeper. And the client feels it.
+Kaizan’s [Client 360](https://kaizan.ai/product/) gives the team a client memory of what’s happening in each client’s world, freeing them up to spend less time gathering information and more time acting on it. Ideas come faster. Conversations go deeper. And the client feels it.
 
-The same efficiency extends to collaboration. Transcripts and call recordings can be shared instantly with the wider team, including freelance writers, so everyone delivering work is working from the sa
-
-me, accurate picture.
+The same efficiency extends to collaboration. What Kaizan captures from each call can be shared instantly with the wider team, including freelance writers, so everyone delivering work is working from the same, accurate picture.
 
 ## **Knowledge as a Competitive Edge**
 
@@ -70,7 +78,7 @@ Proactivity isn’t just a nice-to-have. In competitive markets where clients ha
 
 ## **Measuring What Matters**
 
-Great client teams don’t just operate on instinct. They track, measure, and course-correct. With the whole team now on Kaizan, CSAT scoring has become a central part of how Fiona monitors relationship health across the portfolio.
+Great client teams don’t just operate on instinct. They track, measure, and course-correct. With the whole team now on Kaizan, [CSAT scoring](https://kaizan.ai/knowledge-hub/) has become a central part of how Fiona monitors relationship health across the portfolio.
 
 > “I can see if the CSAT score is dropping. Obviously we want it to be high and we want it to continue to increase and that’s been a really useful part of using Kaizan for us.”
 
@@ -81,3 +89,29 @@ Having that visibility at a leadership level means problems can be spotted and a
 The best client teams aren’t just responsive. They’re knowledgeable, present, and proactive. They show up in person when it matters. They notice when something feels off. And they use the right tools to free themselves from the administrative overhead that used to get in the way of doing their best work.
 
 That’s the standard worth building towards.
+
+<!-- VERIFY: "Client 360" and automatic call capture are live capabilities (Brand Voice: describe only what is live). -->
+
+**Related reading:** [how Gravity Global spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/) and [how NP Digital caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/).
+
+## Frequently asked questions
+
+### What does it mean when a client goes quiet?
+
+According to Fiona Skilton of Collective Content, a quiet client can signal a problem, including that they are talking to other agencies. Silence is easy to mistake for satisfaction when inboxes are full, so she advises keeping the conversation going and showing the client some attention before disengagement turns into client attrition.
+
+### Why do in-person meetings still matter for client teams?
+
+Fiona Skilton argues that relying only on digital communication is one of the biggest mistakes client teams make today. Video calls are efficient, but visiting clients in person builds the relationship in a way a calendar invite cannot, and she says it makes a noticeable difference.
+
+### How can a client lead stay present in a meeting and still keep notes?
+
+Leading a meeting while taking notes strains both the conversation and the notes. Collective Content now uses Kaizan to add every call to its client memory automatically, so the team can stay present and trust that nothing important is lost. What Kaizan captures can also be shared with the wider team, including freelance writers.
+
+### What separates good client teams from great ones?
+
+Fiona Skilton points to hunger for knowledge about the client: their organisation, sector and people. Great teams use that knowledge to bring ideas proactively instead of waiting for briefs, which she sees as a clear differentiator in markets where clients have plenty of options.
+
+### How does Collective Content monitor client relationship health?
+
+With the whole team on Kaizan, Fiona Skilton uses CSAT scoring to watch relationship health across the portfolio. She can see when a score is dropping, which lets leaders spot and address problems early instead of discovering them too late.

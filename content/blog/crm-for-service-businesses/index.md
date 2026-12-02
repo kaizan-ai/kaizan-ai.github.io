@@ -1,5 +1,5 @@
 ---
-title: "CRM For Service Business: What CRMs Miss About Client Relationships"
+title: "CRM for Service Businesses: What CRMs Miss About Client Relationships"
 date: 2026-11-05
 author: James Caples
 category: POV
@@ -9,7 +9,7 @@ cover: crm-vs-client-success-platform-ownership.png
 draft: false
 tags: [crm, client relationships, client health, salesforce, hubspot, service businesses]
 meta_title: "CRM for Service Businesses: What a CRM Misses About Clients"
-meta_description: "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it."
+meta_description: "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring."
 keywords: [CRM for service business, CRM for service businesses, CRM account management, client relation management, client health scoring, Salesforce client health, HubSpot client health]
 date_modified: 2026-11-05
 meta_author: James Caples
@@ -25,7 +25,7 @@ A CRM for a service business stores contacts, deals, and activity logs. It was b
 - You do not need to replace Salesforce or HubSpot to fix this. Client health scoring can write back into the CRM you already run, so leadership still has one place to look.
 - Account managers are not the problem. About 35 to 40% of an account handler's job is now admin, by one agency's own chief client officer's estimate, which leaves little time to fill in everything a CRM field expects.
 
-Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why.
+Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why. If you are choosing between tools, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/); if you run an agency, the [CRM for advertising agencies](https://kaizan.ai/blog/client-software/crm-for-advertising-agencies/) guide covers the objects that matter there.
 
 ## What Client Relationship Management (CRM) For A Service Business Is Actually Built To Do
 
@@ -109,11 +109,13 @@ If you already run a CRM for a service business, the fix for many small business
 
 ![Client health scores, written straight back into your CRM](video.mp4)
 
+**Video summary:** the clip shows a client health score written back onto a CRM record, with the risk flag linking to the call or email behind it, as described in the steps below.
+
 Here is what that looks like in practice, based on [Kaizan's published integration behaviour](https://kaizan.ai/integrations/) with the two CRMs most service businesses run:
 
 1. **Connect the CRM by OAuth.** Both the HubSpot and Salesforce integrations run on two-way sync, so the connection reads existing records, writes back to them, and fits alongside your existing tools.
 2. **Kaizan ingests the conversation layer.** Every call, email, and chat thread tied to that client gets captured and attributed to the account automatically, no manual tagging required.
-3. **The health score gets calculated continuously**, scored against [The Evidence-Based Client Health Standard](https://kaizan.ai/product/#health-model) (Kaizan's name for its CARE methodology), covering four plain-language dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities.
+3. **The health score gets calculated continuously**, scored against [CARE](https://kaizan.ai/product/#health-model) (CARE, Kaizan's predictive model for client relationships), covering four plain-language dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities.
 4. **The score writes back into the record you already use alongside other client data.** In Salesforce, the health score writes back to the Account object directly. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties, so the score and any flagged risk can live as a property on the record your team already opens.
 5. **The evidence stays attached, not buried.** A risk flag on the CRM record links back to the specific call or email that triggered it, so a Head of Client Service checking an account in Salesforce or HubSpot can see not just a score, but why.
 
@@ -121,7 +123,7 @@ What this does not require is choosing between tools. The CRM keeps its job as t
 
 ## Why Account Managers Don't Update The CRM
 
-It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages. The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
+It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages (see [CRM hygiene for account teams](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/) for the routine that fixes it). The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
 
 The pattern shows up directly in how account managers describe their own week. One commercial leader building an internal CRM for his team told us account managers were not consistently maintaining the data his project depended on, not from a lack of will but because nothing about the system made that update feel necessary at the time it mattered. Another agency's chief client officer put a number on the same pressure: with 35 to 40% of an account handler's time already gone to admin, a non-essential CRM update is one of the first things to slip.
 
@@ -144,14 +146,13 @@ Kaizan's own benchmark data backs up how common the first two points are. Across
 
 For a Head of Ops or COO, the CRM-gap problem is not an abstract visibility issue. It shows up as cost to serve, as time, and as revenue that was recoverable and was not recovered because nobody saw it coming, all of which holds back broader business growth.
 
-Kaizan's [client portfolio](https://kaizan.ai/pricing/) sees, on average, and leadership also gets dashboards that make client trends across the portfolio easier to spot:
+Kaizan's [pricing page](https://kaizan.ai/pricing/) has a calculator that models the effect on your own numbers, and leadership also gets dashboards that make client trends across the portfolio easier to spot. The gains come from three places:
 
-- **26%+ average revenue growth per client**, driven by catching growth signals and risk earlier than a CRM-only workflow would.
-- **45% of at-risk revenue protected** through early signals surfaced before a retainer renewal conversation goes wrong.
-- **33% lower cost to serve** each client, from automating the admin a CRM update used to require by hand.
-- **5.4 hours of admin saved per person, per week**, time that a CRM update, meeting note, or status report used to take out of an account manager's day.
+- **Catching growth signals and risk earlier** than a CRM-only workflow would.
+- **Surfacing risk through early signals** before a retainer renewal conversation goes wrong.
+- **Automating the admin** a CRM update, meeting note or status report used to take out of an account manager's day.
 
-These are platform averages across Kaizan's client portfolio, not a guarantee for any single agency, and the size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
+The size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
 
 Kaizan is priced by number of clients. Price on quote.
 

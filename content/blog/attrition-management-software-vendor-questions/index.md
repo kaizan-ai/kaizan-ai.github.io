@@ -6,6 +6,7 @@ author: James Caples
 category: POV
 topic: client-software
 excerpt: Attrition management software splits into usage-data and conversation-data models. See which fits your firm and the twelve questions to ask every vendor.
+cover: attrition-management-vendor-questions-twelve.png
 draft: false
 tags: [attrition prediction, attrition management software, vendor evaluation, conversation data, data security, client health]
 ---
@@ -14,14 +15,15 @@ Attrition management software scores the risk that a client leaves, but two diff
 
 ## The two kinds of attrition prediction software, hiding under one label
 
-Almost half of marketers, 45%, name a lack of proactivity as the top reason they put an agency or service firm under review ([RSW/US, 2024 Agency New Business Outlook Report](https://www.rswus.com/)). Client attrition prediction software exists to close that gap: score the relationship before the client decides to leave, not after, so teams can predict client attrition and reduce client attrition. But "attrition prediction" describes two genuinely different products, built for two genuinely different businesses.
+Almost half of marketers, 45%, name a lack of proactivity as the top reason they put an agency or service firm under review ([RSW/US, 2024 New Year Outlook Report](https://www.rswus.com/)). Client attrition prediction software exists to close that gap: score the relationship before the client decides to leave, not after, so teams can predict client attrition and reduce client attrition. But "attrition prediction" describes two genuinely different products, built for two genuinely different businesses.
 
 **Usage-data models** were built for product-led SaaS. They score risk from what a client does inside a piece of software: logins, feature adoption, seat utilisation, support ticket volume, NPS surveys, using client behaviour and client data as the basis for the score. Gainsight, ChurnZero, Totango and similar tools sit in this category. The model works because the product generates a constant stream of behavioural exhaust, and that exhaust is a reasonable proxy for how the relationship is going.
 
-**Conversation-data models** were built for relationship-led services: agencies, consultancies, managed service providers, anyone whose "product" is a team of people, not software a client logs into. There is no login data to score, because the client never logs into anything. These models instead score risk from the calls, emails, chat threads and meeting notes that make up the relationship itself, treating them as client feedback and relationship-level attrition signals. Kaizan's CARE model is one example: it scores client satisfaction, activity with stakeholders, relationship strength and expansion signals from the team's own conversations, re-tuned weekly against what has actually predicted a kept client, a lost client or a won pitch at that firm ([kaizan.ai/product](https://kaizan.ai/us/product/#health-model)).
+**Conversation-data models** were built for relationship-led services: agencies, consultancies, managed service providers, anyone whose "product" is a team of people, not software a client logs into. There is no login data to score, because the client never logs into anything. These models instead score risk from the calls, emails, chat threads and meeting notes that make up the relationship itself, treating them as client feedback and relationship-level attrition signals. Kaizan's CARE model is one example: it scores client satisfaction, activity with stakeholders, relationship strength and expansion signals from the team's own conversations, re-tuned weekly against what has actually predicted a kept client, a lost client or a won pitch at that firm ([kaizan.ai/product](https://kaizan.ai/product/#health-model)).
 
 A Chief Operating Officer at one agency client described the shift this way:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "We're trying to be proactive in predicting which clients might be a churn risk. And Kaizan is a huge part of helping to identify that."
 >
 > — COO, Agency Client A
@@ -49,12 +51,13 @@ Where they break: a services business has no usage layer to watch. An agency, a 
 
 ### Choose a conversation-data model when the relationship is the product
 
-Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of over a million calls and ten million emails across its client portfolio, struggling accounts were rarely silent about it. Close to four in ten of the weakest accounts raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/us/resources/white-paper/)). The signal was there. Nobody was scoring it.
+Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of over a million calls and ten million emails across its client portfolio, struggling accounts were rarely silent about it. Close to four in ten of the weakest accounts raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/resources/white-paper/)). The signal was there. Nobody was scoring it.
 
 Where conversation-data models break, including Kaizan's own: they need a reasonable volume of calls, emails and messages to work from. A client relationship run almost entirely through a third party, or one with very little recorded communication, gives the model thin material. And no conversation-data model replaces judgement entirely. The output is a score and the evidence behind it, which supports client health monitoring rather than replacing team judgement, not a verdict; a team still has to read the risk and decide what to do about it.
 
 A second agency leader described the practical effect of moving from gut feel to a conversation-scored view:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 >
 > — MD and Chief Client Officer, Agency Client B
@@ -77,11 +80,12 @@ These are the questions worth asking every vendor on a shortlist, including attr
 2. **Does the model need the client to do anything?** Usage-data tools need the client logging in. Conversation-data tools need the team's own calls and emails to be captured, which usually means a meeting bot or email integration, not client participation.
 3. **Is the signal observed or self-reported?** A survey score is an opinion a client chose to give you, often when they were already unhappy enough to say so, or too polite to. A conversation signal is something the team actually said or heard. One client, reflecting on the shift, put it plainly:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
 > — Head of International Client Team, Agency Client C
 
-4. **Does a quiet account score as safe, or as a blind spot?** This is the single best question to separate a well-built model from a naive one. Kaizan's own portfolio data shows the opposite of what intuition suggests: the strongest accounts surface roughly twice as many risk mentions as the weakest ones, 15.3 against 6.9 per account per year ([The Client Service Benchmark 2026, Finding 07, the Risk Paradox](https://kaizan.ai/us/resources/white-paper/)). A healthy, well-covered relationship generates more conversation for risk to show up in. A model that reads silence as a green light has the logic backward; ask the vendor directly how their model treats it.
+4. **Does a quiet account score as safe, or as a blind spot?** This is the single best question to separate a well-built model from a naive one. Kaizan's own portfolio data shows the opposite of what intuition suggests: the strongest accounts surface roughly twice as many risk mentions as the weakest ones, 15.3 against 6.9 per account per year ([The Client Service Benchmark 2026, Finding 07, the Risk Paradox](https://kaizan.ai/resources/white-paper/)). A healthy, well-covered relationship generates more conversation for risk to show up in. A model that reads silence as a green light has the logic backward; ask the vendor directly how their model treats it.
 
 ### On the model
 
@@ -96,7 +100,7 @@ These are the questions worth asking every vendor on a shortlist, including attr
 
 This is the section a Head of AI or Technology lead will not let a vendor skip, and the one a client attrition-prediction vendor page is least likely to answer unprompted.
 
-9. **Is our data ever used to train someone else's model?** The answer you want is a flat no, with per-tenant isolation and a zero-retention agreement with any underlying foundation model provider. Kaizan, for example, runs zero-retention contracts with its model providers and never aggregates client data into a shared or foundation model ([kaizan.ai/security](https://kaizan.ai/us/security/)).
+9. **Is our data ever used to train someone else's model?** The answer you want is a flat no, with per-tenant isolation and a zero-retention agreement with any underlying foundation model provider. Kaizan, for example, runs zero-retention contracts with its model providers and never aggregates client data into a shared or foundation model ([kaizan.ai/security](https://kaizan.ai/security/)).
 10. **What certifications and audits back that up?** SOC 2 Type II, ISO 27001, GDPR and CCPA compliance, and a quarterly third-party penetration test are the baseline for any vendor handling client communications at scale. Ask for the report, not just the logo.
 11. **Is every model version-controlled and risk-rated, with evals for bias and prompt-injection resistance?** A mature vendor can show you a model registry: what is in production, what it is rated, and what it was tested against before shipping. Most cannot.
 12. **What are our options on data residency and encryption keys?** Per-tenant encryption keys and a choice of EU or US data residency matter once a client contract requires it, and procurement will ask regardless. Customer-managed keys (BYOK) at higher tiers is a reasonable marker of a vendor built for enterprise review, not bolted on afterward.
@@ -112,11 +116,11 @@ Most firms are not starting from nothing; they are moving from spreadsheets, leg
 - **Who owns the first calibration.** Someone needs to sign off on what "at risk" means for your book before the first exec report goes out. Without an owner, the first wrong-looking score becomes a reason to distrust the whole system.
 - **What happens to the old tool.** Decide in advance whether the usage-data tool, if there was one, gets switched off immediately or kept running for the handful of clients where it genuinely applies. A pure prediction tool may be easier to retire than a broader subscription management system that also handles billing or account admin. Paying for two overlapping systems past the parallel-run period is the most common unforced cost in a switch like this.
 
-A 14-day pilot on your own data, before any commercial conversation, is the fastest way to test most of this and whether the software will improve retention without the risk of a full switch. Kaizan runs this as standard ([kaizan.ai/pricing](https://kaizan.ai/us/pricing/)); ask any vendor on your shortlist whether they offer the same, and treat a no as information.
+A 14-day pilot on your own data, before any commercial conversation, is the fastest way to test most of this and whether the software will improve retention without the risk of a full switch. Kaizan runs this as standard ([kaizan.ai/pricing](https://kaizan.ai/pricing/)); ask any vendor on your shortlist whether they offer the same, and treat a no as information.
 
 ## How we approached this
 
-The category split (usage-data versus conversation-data attrition models) reflects how attrition prediction tools are actually built and marketed as of November 2026, checked against vendor sites and product documentation at the time of writing. The Kaizan-specific figures and quotes are sourced from Kaizan's own published materials: [The Client Service Benchmark 2026](https://kaizan.ai/us/resources/white-paper/) (analysis of over a million calls and ten million emails across Kaizan's client portfolio, anonymised, 12-month period), the [security and trust centre](https://kaizan.ai/us/security/), and the [product page](https://kaizan.ai/us/product/). Client quotes are used with the anonymity level each speaker's company agreed to. Pricing is confirmed current as of November 2026; recheck before relying on it, since vendor pricing changes without much notice in this category.
+The category split (usage-data versus conversation-data attrition models) reflects how attrition prediction tools are actually built and marketed as of November 2026, checked against vendor sites and product documentation at the time of writing. The Kaizan-specific figures and quotes are sourced from Kaizan's own published materials: [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (analysis of over a million calls and ten million emails across Kaizan's client portfolio, anonymised, 12-month period), the [security and trust centre](https://kaizan.ai/security/), and the [product page](https://kaizan.ai/product/). Client quotes are used with the anonymity level each speaker's company agreed to. Pricing is confirmed current as of November 2026; recheck before relying on it, since vendor pricing changes without much notice in this category.
 
 ## Frequently asked questions
 

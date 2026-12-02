@@ -8,10 +8,11 @@ excerpt: A practical guide to client segmentation for client services and accoun
 meta_title: Client Segmentation Models and How to Segment
 meta_description: Learn the main client segmentation models, a step by step method for how to segment clients, and how to match a service model to each segment.
 cover: cover.png
+cover_alt: "Black and yellow title card for a practical client segmentation model for account teams"
 draft: false
 tags: [client-segmentation, how-to-segment-clients, client-segmentation-model, client-segmentation-strategy, client-success-segmentation]
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 ---
 
 Most client services teams treat every account the same way until something forces them not to. A big client threatens to leave, a small one quietly eats a month of the team's time, and suddenly the question is unavoidable: which clients actually deserve which level of attention?
@@ -20,7 +21,7 @@ Client segmentation is how you answer that question deliberately rather than in 
 
 This guide covers what client segmentation is, the models worth knowing, a step by step method you can run this quarter, and the mistakes that quietly undermine most attempts.
 
-## What is client and client segmentation?
+## What is client segmentation?
 
 Client segmentation is a client segmentation process that helps you group clients or clients into distinct groups based on shared characteristics, so you can serve each group with the right level of attention, the right service model, and the right commercial focus. The characteristics might be revenue, growth potential, lifecycle stage, health, or the way a client prefers to work with you. Combining multiple dimensions across your client base often produces more valuable insights than relying on one variable alone.
 
@@ -44,7 +45,7 @@ There is no single correct model. The right one depends on what decision you are
 
 ### 1. Value or tier based segmentation
 
-The most common starting point. It is a value based approach, similar to how many businesses prioritise existing clients by financial contribution or client lifetime. You rank clients by revenue or fees and group them into tiers, often something like strategic, key, and growth accounts, plus a long tail of smaller clients. Another value based method is RFM segmentation, which scores clients on recency, frequency, and monetary value.
+The most common starting point. It is a value based approach, similar to how many businesses prioritise existing clients by financial contribution or client lifetime. You rank clients by revenue or fees and [group them into tiers](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/), often something like strategic, key, and growth accounts, plus a long tail of smaller clients. Another value based method is RFM segmentation, which scores clients on recency, frequency, and monetary value.
 
 **Best for:** allocating senior time and setting service levels. It is simple, it is defensible to leadership, and everyone understands it.
 

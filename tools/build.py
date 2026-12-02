@@ -85,6 +85,7 @@ RESOURCES_MENU = [
     ('All resources', 'resources/',      'is-mute'),
     ('Blog',          'blog/',           'is-mute'),
     ('White paper',   'resources/white-paper/', 'is-mute'),
+    ('Client Health Playbook', 'resources/client-health-playbook/', 'is-mute'),
     ('Case studies',  'case-studies/',   'is-mute'),
     ('Knowledge Hub', 'knowledge-hub/',  'is-mute'),
     ('Hall of Fame',  'hall-of-fame/',   'is-mute'),
@@ -1061,14 +1062,95 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
+# Blog author, in metadata and JSON-LD only (no visible byline). jobTitle is his actual title.
+LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples', 'url': 'https://kaizan.ai/#james-caples',
+             'jobTitle': 'Client Success Manager'}
+
+
+def _plain_text(html_fragment: str) -> str:
+    """Visible text of an HTML fragment: tags dropped, entities decoded, whitespace collapsed."""
+    import html as _h
+    return re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', ' ', html_fragment))).strip()
+
+
+def _heading_blocks(body: str) -> list:
+    """[(level, heading text, html up to the next heading)] for a rendered post body."""
+    parts = re.split(r'<h([1-6])[^>]*>(.*?)</h\1>', body, flags=re.S)
+    return [(int(parts[i]), _plain_text(parts[i + 1]), parts[i + 2]) for i in range(1, len(parts) - 2, 3)]
+
+
+def ld_breadcrumb(post: dict) -> dict:
+    label = blog.TOPICS.get(post['topic'], (post['topic'],))[0]
+    trail = [('Home', LD_ROOT + '/'), ('Blog', LD_ROOT + '/blog/'),
+             (label, f"{LD_ROOT}/blog/{post['topic']}/"), (post['title'], LD_PAGE)]
+    return {'@type': 'BreadcrumbList', '@id': LD_PAGE + '#breadcrumb',
+            'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u}
+                                for i, (n, u) in enumerate(trail, 1)]}
+
+
+def ld_howto(post: dict):
+    """HowTo from steps that are visible in the post. Frontmatter `howto: <name>` switches it on;
+    steps are the numbered headings ("1. ...") or, with `howto_section: <H2 text>`, the H3s under that H2."""
+    name = post.get('howto')
+    if not name:
+        return None
+    sec, steps, inside = post.get('howto_section'), [], False
+    for lvl, text, content in _heading_blocks(post.get('body', '')):
+        if sec:
+            if lvl == 2:
+                inside = (text == sec)
+            elif inside and lvl == 3:
+                steps.append((text, content))
+        elif lvl in (2, 3) and re.match(r'^\d+\.\s', text):
+            steps.append((re.sub(r'^\d+\.\s*', '', text), content))
+    if len(steps) < 2:
+        return None
+    return {'@type': 'HowTo', '@id': LD_PAGE + '#howto', 'name': name, 'inLanguage': LD_LANG,
+            'mainEntityOfPage': {'@id': LD_PAGE},
+            'step': [{'@type': 'HowToStep', 'position': i, 'name': n, 'text': _plain_text(c)}
+                     for i, (n, c) in enumerate(steps, 1)]}
+
+
+def ld_post_faq(post: dict):
+    """FAQPage from a visible FAQ section: an H2 starting "Frequently asked questions" (or "FAQ"),
+    each H3 a question and the text under it the answer. Wording is taken from the page itself."""
+    pairs, inside = [], False
+    for lvl, text, content in _heading_blocks(post.get('body', '')):
+        if lvl == 2:
+            inside = bool(re.match(r'^(frequently asked questions|faqs?\b)', text, re.I))
+        elif inside and lvl == 3:
+            # Rendered accordions put the answer in <div class="kz-faq-a">; take only that, so the "+"
+            # toggle icon and any text after the last item (a closing CTA) stay out of the schema.
+            m = re.search(r'<div class="kz-faq-a">(.*?)</div></details>', content, re.S)
+            pairs.append((text, _plain_text(m.group(1) if m else content)))
+    if not pairs:
+        return None
+    return {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'inLanguage': LD_LANG,
+            'mainEntity': ld_faq_entities(pairs)}
+
+
+def blog_extra_ld(post: dict, nodes: list) -> list:
+    """BreadcrumbList (unless hand-authored), plus HowTo / FAQPage derived from visible content."""
+    have = {n.get('@type') for n in nodes}
+    extra = []
+    if 'BreadcrumbList' not in have:
+        extra.append(ld_breadcrumb(post))
+    for fn, kind in ((ld_howto, 'HowTo'), (ld_post_faq, 'FAQPage')):
+        if kind not in have:
+            n = fn(post)
+            if n:
+                extra.append(n)
+    return nodes + extra
+
+
 def ld_blogposting(post: dict) -> dict:
     node = {'@type': 'BlogPosting', '@id': LD_PAGE + '#article', 'url': LD_PAGE,
             'mainEntityOfPage': {'@type': 'WebPage', '@id': LD_PAGE},
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
             'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
             'dateModified': post.get('date_modified') or post['iso_date'],
-            'author': {'@type': 'Person', 'name': (post.get('author') or 'Lia Grant').split(',')[0].strip()},
-            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': 'https://kaizan.ai/blog/'}}
+            'author': dict(LD_AUTHOR),
+            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
         node['image'] = f"https://kaizan.ai/assets/img/{post['cover_asset']}"
     if post.get('tags'):
@@ -1090,6 +1172,9 @@ def blog_schema_nodes(post: dict) -> list:
         n = json.loads(json.dumps(n).replace('@@TITLE@@', post['title'].replace('\\', '\\\\').replace('"', '\\"')))
         if n.get('@type') == 'BlogPosting':
             n['datePublished'] = post['iso_date']
+            n['author'] = dict(LD_AUTHOR)
+            if not n.get('image') and post.get('cover_asset'):
+                n['image'] = [f"https://kaizan.ai/assets/img/{post['cover_asset']}"]
         if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
             n['dateModified'] = post['date_modified']
         nodes.append(n)
@@ -1230,6 +1315,71 @@ def page_foot() -> str:
             '</body>\n</html>\n')
 
 
+# ── UK currency note ───────────────────────────────────────────────────
+# Vendor prices in these posts are quoted in USD. The UK build adds an approximate
+# sterling figure after each dollar amount; the US build is untouched. One rate and
+# one date for the whole site: update both here (ECB reference rate via frankfurter.dev).
+FX_USD_PER_GBP = 1.3019
+FX_RATE_DATE = '2 December 2026'
+FX_UK_POSTS = {'agencyanalytics-alternatives', 'best-client-success-software-for-agencies',
+               'build-your-own-client-intelligence-engine', 'client-collaboration-software-for-agencies',
+               'client-management-software-for-agencies'}
+
+
+def _gbp_label(amount: float) -> str:
+    if amount >= 1000:
+        from math import floor, log10
+        step = 10 ** (floor(log10(amount)) - 2)
+        amount = round(amount / step) * step
+    else:
+        amount = round(amount)
+    return f'{int(amount):,}'
+
+
+def uk_usd_to_gbp(html: str) -> str:
+    """Append '(about £Y)' after each $X in the article body of a UK post, plus one conversion note."""
+    start = html.find('<article class="kz-essay kz-post"')
+    end = html.find('</article>', start)
+    if start < 0 or end < 0:
+        return html
+    body = html[start:end]
+    pat = re.compile(r'\$(\d+(?:,\d{3})*(?:\.\d+)?)([kKM]?)(?![\w])(?! \(about £)')
+    count = [0]
+
+    def conv(m):
+        raw, suf = m.group(1), m.group(2)
+        usd = float(raw.replace(',', ''))
+        mult = {'k': 1e3, 'K': 1e3, 'M': 1e6, '': 1}[suf]
+        gbp = usd * mult / FX_USD_PER_GBP
+        if suf:
+            from math import floor, log10
+            val = gbp / mult
+            step = 10 ** (floor(log10(val)) - 1) if val >= 10 else 0.1
+            label = f'{round(val / step) * step:g}{suf}'
+        else:
+            label = _gbp_label(gbp)
+        count[0] += 1
+        return f'{m.group(0)} (about £{label})'
+
+    out, skip = [], 0
+    for part in re.split(r'(<[^>]+>)', body):
+        if part.startswith('<'):
+            tag = re.match(r'<(/?)(script|style|code|pre)\b', part, re.I)
+            if tag:
+                skip += -1 if tag.group(1) else 1
+            out.append(part)
+        else:
+            out.append(part if skip > 0 else pat.sub(conv, part))
+    if not count[0]:
+        return html
+    body = ''.join(out)
+    note = (f'<p class="kz-fx-note"><em>Prices are quoted in US dollars by the vendors. Sterling figures are approximate, '
+            f'converted at £1 = ${FX_USD_PER_GBP:.2f} on {FX_RATE_DATE}.</em></p>')
+    i = body.find('</p>')
+    body = body[:i + 4] + note + body[i + 4:] if i >= 0 else body
+    return html[:start] + body + html[end:]
+
+
 def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> str:
     p = relpath(depth)
     items_html = []
@@ -1243,8 +1393,8 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             items_html.append(
                 '<span class="kz-mega-wrap" data-mega-menu '
                 'style="position:relative;display:inline-block;">'
-                '<a class="kz-mega-trigger" aria-expanded="false">'
-                f'{E(label)} <span class="kz-mega-caret">▾</span></a>'
+                '<button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">'
+                f'{E(label)} <span class="kz-mega-caret">▾</span></button>'
                 '<div class="kz-mega-panel kz-mega-panel--simple" role="menu">'
                 f'{persona_links}'
                 '</div></span>'
@@ -1327,9 +1477,9 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             # No href: the trigger only opens the dropdown (matches By role).
             items_html.append(f'''
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
-                <a class="{trigger_cls}" aria-expanded="false" tabindex="0" role="button" aria-haspopup="true">
+                <button type="button" class="{trigger_cls}" aria-expanded="false" aria-haspopup="true">
                   Resources <span class="kz-mega-caret">▾</span>
-                </a>
+                </button>
                 <div class="kz-mega-panel kz-drop-panel" role="menu">
                   {links}
                 </div>
@@ -1339,8 +1489,8 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
 
     return f'''<header class="kz-nav" role="banner">
       <a class="kz-nav-logo" href="/">
-        <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="">
-        <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan">
+        <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="" width="44" height="44">
+        <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
       </a>
       <nav class="kz-nav-links" aria-label="Primary">
         {''.join(items_html)}
@@ -1388,10 +1538,15 @@ def footer_html(depth: int) -> str:
     # site.js initNewsletter submits it via JSONP.
     role_options = '<option value="">Select your role…</option>' + ''.join(
         f'<option>{E(name)}</option>' for _, name in PERSONA_LIST) + '<option>Other</option>'
+    # Hidden attribution fields from the Mailchimp embed (audience 40f0f855d8).
+    # Merge tags differ from TRIAL_UTM_FIELDS (UTMANGLE / UTMADGROUP here).
+    nl_utm = '\n          '.join(
+        f'<input type="hidden" name="{tag}" id="kz-nl-{tag}" value="" data-utm="{param}">'
+        for tag, param in NEWSLETTER_UTM_FIELDS)
     newsletter = f'''<div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h4>Get the Kaizan <span class="kz-y">newsletter</span></h4>
+          <h3 class="kz-news-h">Get the Kaizan <span class="kz-y">newsletter</span></h3>
           <p><strong>What’s really happening inside client relationships.</strong><br>
           Benchmarks from real account data, playbooks from teams that keep clients longer, and practical AI for client service.</p>
         </div>
@@ -1406,7 +1561,8 @@ def footer_html(depth: int) -> str:
             <label for="kz-nl-role">Your job role</label>
             <select id="kz-nl-role" name="ROLE" required>{role_options}</select>
           </div>
-          <input type="hidden" name="tags" value="newsletter">
+          {''.join(f'<input type="hidden" name="{NEWSLETTER_MC_FIELD_NAMES.get(tag, tag)}" value="" data-utm="{param}">' for tag, param in TRIAL_UTM_FIELDS)}
+          <input type="hidden" name="tags" value="{NEWSLETTER_MC_TAGS}">
           <!-- Mailchimp bot-prevention field, keep, do not remove -->
           <div style="position:absolute;left:-5000px;" aria-hidden="true">
             <input type="text" name="{MC_HONEYPOT}" tabindex="-1" value="">
@@ -1779,6 +1935,11 @@ TRIAL_UTM_FIELDS = [
     ('UTMUSP', 'utm_usp'), ('UTMANGL', 'utm_angle'), ('UTMHOOK', 'utm_hook'),
     ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGRP', 'utm_adgroup'),
 ]
+
+# The newsletter audience (id 40f0f855d8) names two merge fields differently from the trial audience,
+# and tags subscribers by id. Values from its Mailchimp embed.
+NEWSLETTER_MC_FIELD_NAMES = {'UTMANGL': 'UTMANGLE', 'UTMADGRP': 'UTMADGROUP'}
+NEWSLETTER_MC_TAGS = '3789803'
 
 # Values must match the Mailchimp MMERGE12 dropdown choices exactly.
 TRIAL_HEARD_OPTIONS = [
@@ -3313,8 +3474,8 @@ def render_product() -> str:
         Priced by number of clients, with unlimited users.
       </h2>
       <p class="kz-lede" style="margin-top:14px;max-width:720px;">
-        Pricing is public and set by the number of clients you cover: per client per month on an
-        annual contract, with unlimited users on every tier and a free 14-day pilot first. Book a
+        Pricing is set by the number of clients you cover, on an annual contract, with unlimited
+        users on every plan and a free 14-day pilot first. Talk to us for a price on your own figures. Book a
         demo to plan for the next quarter, align to revenue goals, and improve cost-to-serve
         efficiency. <a href="/" style="color:var(--kz-ink);font-weight:600;">Start my free trial →</a>
       </p>
@@ -3822,13 +3983,13 @@ def og_tags(post: dict) -> str:
     t += ['<meta property="og:site_name" content="Kaizan">',
           '<meta property="og:locale" content="en_GB">',
           '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">',
-          f'<meta name="author" content="{E(post.get("meta_author") or "Kaizan")}">']
+          f'<meta name="author" content="{E(post.get("meta_author") or LD_AUTHOR["name"])}">']
     if post.get('keywords'):
         t.append(f'<meta name="keywords" content="{E(", ".join(str(k) for k in post["keywords"]))}">')
         t += [f'<meta property="article:tag" content="{E(str(k))}">' for k in post['keywords'][:6]]
     t.append(f'<meta property="article:section" content="{E(blog.TOPICS.get(post["topic"], ("",))[0])}">')
     if img:
-        alt = E(post['title'])
+        alt = E(post.get('cover_alt') or post['title'])
         t += [f'<meta property="og:image:alt" content="{alt}">', f'<meta name="twitter:image:alt" content="{alt}">']
     return '\n        '.join(t)
 
@@ -4009,7 +4170,7 @@ def render_blog_post(post: dict) -> str:
     hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
     hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
     hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
-            f'alt="{E(post["title"])}" decoding="async">') if post.get('cover_asset') else ''
+            f'alt="{E(post.get("cover_alt") or post["title"])}" decoding="async" fetchpriority="high">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
         cover_name = post['cover_asset'].rsplit('/', 1)[-1]
@@ -4037,10 +4198,13 @@ def render_blog_post(post: dict) -> str:
     {_wp_popup_html()}
     '''
     extra = og_tags(post)
+    if post.get('cover_asset'):
+        # The cover is the LCP element: start fetching it before the body is parsed.
+        extra += f'\n        <link rel="preload" as="image" href="{cover_src(post, 3)}" fetchpriority="high">'
     if post.get('schema') and post.get('schema_nodes'):
-        extra += '\n        ' + ld_script(blog_schema_nodes(post))
+        extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
-        extra += '\n        ' + ld_script([ld_blogposting(post)])
+        extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post)]))
     if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
@@ -4055,6 +4219,8 @@ def render_blog_post(post: dict) -> str:
 RESOURCES_HUB = [
     ('The 2026 Client Service Report', 'resources/white-paper/', '#FFB900', '#FFD86B', 'WP',
      'White paper', 'The Best vs The Rest: what separates the client service teams that keep and grow clients.'),
+    ('The Client Health Playbook', 'resources/client-health-playbook/', '#FFD86B', '#FFB900', 'CH',
+     'Playbook', 'See client risk before it is too late: the habits of the best client teams, the CARE framework and a plan you can start today.'),
     ('Blog', 'blog/', '#FFD86B', '#FFE9A8', 'Bl',
      'Blog', 'Field notes, playbooks and product updates for client service and account teams.'),
     ('Case studies', 'case-studies/', '#FFB900', '#FFC933', 'Cs',
@@ -4100,6 +4266,206 @@ def render_resources() -> str:
                      'Research, playbooks, case studies and answers on client relationships, '
                      'from the team behind Kaizan.',
                      extra_head=resources_head(1)) + body + page_foot()
+
+
+# Mailchimp signup form for the Client Health Playbook. UK values from the Mailchimp embed; the
+# US form id and tag are swapped in by build_us_locale().
+PB_MC = dict(u='b61e5cb1cebf0c30b44ebb455', id='1ea9163949', f_id='0039efe5f0', tags='3789801,3789536')
+PB_MC_US = dict(f_id='0038efe5f0', tags='3789802,3789550')  # US signup form id + tag (from the US Mailchimp embed)
+PB_UTM = [('UTMSRC', 'utm_source'), ('UTMMED', 'utm_medium'), ('UTMTRM', 'utm_term'), ('UTMQRPLC', 'qr_placement'),
+          ('UTMCTA', 'utm_cta'), ('UTMCAMP', 'utm_campaign'), ('UTMCONT', 'utm_content'),
+          ('UTMCOUNTRY', 'utm_country'), ('UTMUSP', 'utm_usp'), ('UTMANGL', 'utm_angle'),
+          ('UTMHOOK', 'utm_hook'), ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGRP', 'utm_adgroup')]
+
+
+def render_client_health_playbook() -> str:
+    """/resources/client-health-playbook/ (depth 2): gated landing page for The Client Health
+    Playbook. Styles in assets/css/playbook.css, form in assets/js/playbook.js. Source copy is
+    UK English; the /us/ mirror is respelt automatically by build_us_locale()."""
+    roles = ['Head of Client Services / CS', 'Account Director / Manager', 'Agency Leader',
+             'Founder / CEO', 'C-level (COO, CFO, CRO)', 'Head of AI / CTO', 'Other']
+    options = '\n'.join(f'<option>{E(r)}</option>' for r in roles)
+    css = f'<link rel="stylesheet" href="{relpath(2)}assets/css/playbook.css{asset_v("assets/css/playbook.css")}">'
+    js = f'<script defer src="{relpath(2)}assets/js/playbook.js{asset_v("assets/js/playbook.js")}"></script>'
+
+    def point(colour, text):
+        return f'<li><i style="background:{colour}"></i><span>{text}</span></li>'
+
+    def number(colour, big, text, note):
+        return (f'<div class="pb-num" style="background:{colour}"><b>{big}</b>'
+                f'<div><strong>{text}</strong><span>{note}</span></div></div>')
+
+    mc_q = f"?u={PB_MC['u']}&id={PB_MC['id']}&f_id={PB_MC['f_id']}"
+    mc_post = 'https://kaizan.us6.list-manage.com/subscribe/post' + mc_q.replace('&', '&amp;')
+    mc_json = 'https://kaizan.us6.list-manage.com/subscribe/post-json' + mc_q.replace('&', '&amp;')
+    utm_inputs = ''.join(f'<input type="hidden" name="{n}" data-utm="{k}" value="">' for n, k in PB_UTM)
+
+    habits = [
+        ('#FFB900', 'Centralise every channel into one view', 'The goal is a view of the account, not an archive.'),
+        ('#06D6A0', 'Standardise the process across every team', 'Standardise the judgement, not just the report.'),
+        ('#4CC9F0', 'Reinvest time saved on admin into watching', 'Point the freed time at early signals: reduced engagement, vaguer feedback.'),
+        ('#FF6B6B', 'Watch for underlying sentiment, not status', 'A polite or collaborative tone is not the same as a safe one.'),
+        ('#B388FF', 'Make &ldquo;at risk&rdquo; a shared definition, not tribal knowledge', 'Write it down on one page the whole team can act on.'),
+    ]
+    habits_html = '\n'.join(
+        f'<div class="pb-habit"><b style="background:{c}">{i}</b><div><strong>{t}</strong><span>{d}</span></div></div>'
+        for i, (c, t, d) in enumerate(habits, 1))
+
+    pillars = [
+        ('#B388FF', 'C', 'Client Satisfaction', '41 vs 14', 'CSAT checks a year, top against bottom accounts'),
+        ('#4CC9F0', 'A', 'Activity with Stakeholders', '1.67 vs 0.92', 'decision-maker calls a month, top against bottom'),
+        ('#FF6B6B', 'R', 'Relationship Strength', '15.3 vs 6.9', 'risks surfaced a year, top against bottom accounts'),
+        ('#06D6A0', 'E', 'Expansion Opportunities', 'Built on the rest', 'expansion depends on the other three pillars being healthy'),
+    ]
+    pillars_html = '\n'.join(
+        f'<div class="pb-pillar" style="background:{c}"><div><b>{l}</b><strong>{n}</strong></div>'
+        f'<div><em>{big}</em><span>{d}</span></div></div>' for c, l, n, big, d in pillars)
+
+    audience = [
+        ('#FFB900', 'Senior leadership', 'See what is really happening across the book of business, without the filter.'),
+        ('#06D6A0', 'COOs', 'Give every team the same method, so results can be compared.'),
+        ('#4CC9F0', 'Heads of AI or CTOs', 'Understand where a generic AI tool breaks, and what to build on instead.'),
+        ('#FF6B6B', 'Account managers', 'Turn a hunch into evidence and a conversation you can have.'),
+        ('#B388FF', 'Client service teams', 'Start with one account and a checklist you can run this week.'),
+    ]
+    audience_html = '\n'.join(
+        f'<div style="border-top-color:{c}"><strong>{t}</strong><span>{d}</span></div>' for c, t, d in audience)
+
+    stats = [('26', 'pages of playbook'), ('5', 'habits of the best teams'), ('4', 'CARE pillars'),
+             ('1M+', 'calls analysed, anonymised'), ('10M', 'emails analysed, anonymised')]
+    stats_html = '\n'.join(f'<div><b>{n}</b><span>{l}</span></div>' for n, l in stats)
+
+    chart = '''<svg viewBox="0 0 720 340" role="img" aria-label="Chart: a status report stays flat at on track while underlying sentiment declines. The window opens at the first sign of drift and closes at the decision to leave.">
+            <rect x="330" y="30" width="140" height="250" fill="#FFB900" fill-opacity="0.16"/>
+            <line x1="330" y1="30" x2="330" y2="280" stroke="#FFB900" stroke-dasharray="4 5"/>
+            <line x1="470" y1="30" x2="470" y2="280" stroke="#FFB900" stroke-dasharray="4 5"/>
+            <text x="400" y="52" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="2.5" fill="#FFB900">THE WINDOW</text>
+            <line x1="0" y1="72" x2="720" y2="72" stroke="#FFFBF0" stroke-dasharray="7 6" stroke-width="1.8"/>
+            <text x="0" y="58" font-size="14" font-weight="600" fill="#FFFBF0">Status report: on track</text>
+            <text x="0" y="116" font-size="14" font-weight="600" fill="#FFB900">Underlying sentiment</text>
+            <polyline points="0,76 120,80 240,96 330,126 470,184 590,226 720,248" fill="none" stroke="#FFB900" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="330" cy="126" r="10" fill="#000" stroke="#FFB900" stroke-width="5"/>
+            <circle cx="470" cy="184" r="10" fill="#FF6B6B" stroke="#000" stroke-width="3"/>
+            <line x1="0" y1="280" x2="720" y2="280" stroke="#6E665A"/>
+            <text x="330" y="308" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFBF0">First sign of drift</text>
+            <text x="470" y="308" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFBF0">Decision to leave</text>
+          </svg>'''
+
+    body = f'''
+    {nav_html(2, active='Resources')}
+    <div class="pb">
+    <section class="pb-hero">
+      <div class="pb-in">
+        <div class="pb-hero__copy">
+          <div class="pb-eyebrow">The Client Health Playbook &middot; Kaizan</div>
+          <h1>See client risk before it&rsquo;s <span>too late.</span></h1>
+          <div class="pb-rule"></div>
+          <p class="pb-hero__sub">How teams that solved the problem did it, what the benchmark says separates slipping accounts from healthy ones, and a plan you can start today.</p>
+          <ul class="pb-points">
+            {point('#FFB900', 'Five habits of client teams that solved the problem, and the trap that catches each')}
+            {point('#06D6A0', 'Top and bottom accounts side by side, from more than 1M calls and 10M emails')}
+            {point('#4CC9F0', 'CARE: four pillars for scoring client relationship health')}
+            {point('#FF6B6B', 'A do-it-yourself plan for any account, using tools you already have')}
+          </ul>
+        </div>
+
+        <div class="pb-form" id="form">
+          <form id="pb-form-el" novalidate method="post" target="_blank" action="{mc_post}" data-mc-json="{mc_json}"
+                data-confirm="/client-health-playbook-confirmation/" data-pdf="/assets/playbook/client-health-playbook-uk.pdf">
+            <div class="pb-eyebrow">The 2026 playbook</div>
+            <h2>Download the playbook</h2>
+            <p class="pb-form__sub">Enter your details and the PDF opens in a new tab.</p>
+            <div class="pb-field"><label for="pb-email">Work email <span aria-hidden="true">*</span></label>
+              <input id="pb-email" type="email" name="EMAIL" autocomplete="email" placeholder="you@company.com" required>
+              <div class="pb-err" role="alert"></div></div>
+            <div class="pb-field"><label for="pb-role">Job title <span aria-hidden="true">*</span></label>
+              <select id="pb-role" name="JOBT" required>
+                <option value="" disabled selected>Select your role</option>
+                {options}
+              </select>
+              <div class="pb-err" role="alert"></div></div>
+            {utm_inputs}
+            <input type="hidden" name="tags" value="{PB_MC['tags']}">
+            <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_{PB_MC['u']}_{PB_MC['id']}" tabindex="-1" value=""></div>
+            <button type="submit" class="pb-btn">Get the playbook</button>
+            <div class="pb-fail" role="alert">Something went wrong. Please try again.</div>
+            <p class="pb-consent">By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our <a href="https://kaizan.ai/privacy-policy/">Privacy Policy</a> for information on how to unsubscribe and our privacy practices.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-stats"><div class="pb-in">
+      {stats_html}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">01 &middot; Unique insights</div>
+      <h2>Most teams learn a client is unhappy <span class="pb-hl">too late</span> to change the outcome.</h2>
+      <p class="pb-lede">The cause is rarely a lack of care. It is how relationship health gets measured: monthly, from memory, one account manager at a time. Three numbers from the playbook.</p>
+      <div class="pb-nums">
+        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', 'RSW/US, 2024 New Year Outlook')}
+        {number('#06D6A0', '2.2&times;', 'more risks logged by top accounts than bottom accounts: 15.3 against 6.9 a year.', 'A quiet risk register is the warning sign')}
+        {number('#4CC9F0', '7.1', 'CSAT where measured, for top and bottom accounts alike. Top accounts are measured 41 times a year, bottom 14.', 'The CSAT gap is a measurement gap')}
+      </div>
+    </div></section>
+
+    <section class="pb-sec pb-dark"><div class="pb-in pb-window">
+      <div class="pb-window__copy">
+        <div class="pb-eyebrow">02 &middot; The window</div>
+        <h2>Relationships erode. They rarely snap.</h2>
+        <p>Status updates say a project is on track. The sentiment underneath says otherwise. Between the first sign of drift and a client&rsquo;s decision to leave, there is a window.</p>
+        <p>Visibility gives you the opportunity to act while it&rsquo;s still open.</p>
+      </div>
+      {chart}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">03 &middot; What&rsquo;s inside</div>
+      <h2>What the best client teams do <span class="pb-hl">differently</span></h2>
+      <p class="pb-lede">Five habits from client service leaders who solved the problem in practice. None of them started with a perfect system. Each comes with the trap that catches teams who adopt it half-heartedly.</p>
+      <div class="pb-habits">
+        {habits_html}
+      </div>
+    </div></section>
+
+    <section class="pb-sec pb-dark"><div class="pb-in">
+      <div class="pb-eyebrow">04 &middot; The CARE framework</div>
+      <h2 style="max-width:900px">CARE: a <span class="pb-hl">leading indicator</span>, not a retrospective score</h2>
+      <p class="pb-lede">Four pillars, each assessed on its own, because strength in one does not make up for weakness in another. The playbook shows the benchmark behind each.</p>
+      <div class="pb-care">
+        {pillars_html}
+      </div>
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">05 &middot; Who it&rsquo;s for</div>
+      <h2>If you care about client retention and growth, <span class="pb-hl">this is for you.</span></h2>
+      <div class="pb-aud">
+        {audience_html}
+        <div class="pb-aud__tag"><em>Industry</em><strong>Professional services</strong></div>
+      </div>
+    </div></section>
+
+    <section class="pb-cta"><div class="pb-in">
+      <div class="pb-cta__text">
+        <h2>Start with <span>one account.</span></h2>
+        <p>Gather the context for one account, run it through AI, and see how much of the picture you can build today.</p>
+      </div>
+      <a class="pb-btn" href="#form">Get the playbook</a>
+    </div></section>
+
+    <div class="pb-sources"><div class="pb-in">
+      Sources: Kaizan, The Client Service Benchmark 2026, Vol. 01, May 2026 &middot; Kaizan customer averages, kaizan.ai, November 2026 &middot; RSW/US, 2024 New Year Outlook (coverage on vktr.com). Benchmark figures cover 12 months of anonymised calls, emails and chat messages.
+    </div></div>
+    </div>
+    {footer_html(2)}
+    {js}
+    '''
+    return page_head('The Client Health Playbook', 2,
+                     'See client risk before it is too late. A free playbook on the habits of the best client '
+                     'teams, the CARE framework and a plan you can start today.',
+                     extra_head=css) + body + page_foot()
 
 
 def render_about() -> str:
@@ -4330,6 +4696,16 @@ def render_about() -> str:
 MC_POST = 'https://kaizan.us6.list-manage.com/subscribe/post?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_JSON = 'https://kaizan.us6.list-manage.com/subscribe/post-json?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_HONEYPOT = 'b_b61e5cb1cebf0c30b44ebb455_40f0f855d8'
+# Newsletter footer form: Mailchimp tag ID (not name) and hidden attribution merge fields.
+NEWSLETTER_MC_TAGS = '3789803'
+NEWSLETTER_UTM_FIELDS = [
+    ('UTMSRC', 'utm_source'), ('UTMMED', 'utm_medium'), ('UTMTRM', 'utm_term'),
+    ('UTMQRPLC', 'qr_placement'), ('UTMCTA', 'utm_cta'),
+    ('UTMCAMP', 'utm_campaign'), ('UTMCONT', 'utm_content'),
+    ('UTMCOUNTRY', 'utm_country'),
+    ('UTMUSP', 'utm_usp'), ('UTMANGLE', 'utm_angle'), ('UTMHOOK', 'utm_hook'),
+    ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGROUP', 'utm_adgroup'),
+]
 
 
 JULY_OFFER_STYLE = '''
@@ -4529,6 +4905,343 @@ def render_july_offer() -> str:
                      "Iced coffee's on us this July: enter your email and role to get your free coffee code.",
                      extra_head='<meta name="robots" content="noindex">\n        ' + JULY_OFFER_STYLE) + body + page_foot()
 
+
+
+# ─────────────────────────────────────────────────────────────────────
+# DARUMA — new-year 2027 gift campaign at /daruma/. Account directors and heads
+# of client services request a Daruma doll for their desk, set one client goal
+# for 2027 and colour in the first eye. The insert card's QR links to #share.
+#
+# Requests go to the Mailchimp "Lead magnets" audience (d42e1256b5) through its
+# classic embedded form (f_id 003fefe5f0; without one the endpoint 404s), submitted
+# via JSONP from assets/js/daruma.js like the footer newsletter. Fields use the
+# audience's merge tags: FNAME, LNAME, EMAIL, JOBT, COMPNAME, ADDRESS (address
+# type) and the UTM fields. DARUMA_MC_TAG is the numeric ID of the daruma tag
+# (Mailchimp only takes tag IDs); empty sends the request untagged.
+DARUMA_MC_JSON = ('https://kaizan.us6.list-manage.com/subscribe/post-json'
+                  '?u=b61e5cb1cebf0c30b44ebb455&id=d42e1256b5&f_id=003fefe5f0')
+DARUMA_MC_HONEYPOT = 'b_b61e5cb1cebf0c30b44ebb455_d42e1256b5'
+DARUMA_MC_TAG = '3789804'
+DARUMA_HASHTAG = '#KaizanDaruma'
+DARUMA_CLOSES = ''   # e.g. 'Friday 11 December'; empty leaves the closing date out
+
+
+def daruma_svg(cls: str = '', left: bool = False, right: bool = False, interactive: bool = False) -> str:
+    """The Daruma, drawn like the insert card: red body, cream face, blank eyes.
+    `left`/`right` are the doll's own eyes (its left is the viewer's right)."""
+    def eye(side, cx, on):
+        pupil = f'<circle class="dm-pupil{" is-on" if on else ""}" cx="{cx}" cy="90" r="10"/>'
+        ring = f'<circle class="dm-eye-ring" cx="{cx}" cy="90" r="15"/>'
+        if not interactive:
+            return ring + pupil
+        return (f'<g class="dm-eye" data-eye="{side}" role="button" tabindex="0" '
+                f'aria-label="Colour in its {side} eye" aria-pressed="{"true" if on else "false"}">'
+                f'<circle class="dm-eye-hit" cx="{cx}" cy="90" r="22"/>{ring}{pupil}</g>')
+    stripes = ''.join(f'<rect x="{x}" y="150" width="9" height="34" rx="4.5"/>' for x in range(60, 140, 14))
+    return f'''<svg class="dm-doll {cls}" viewBox="0 0 200 224" role="img" aria-label="A red Daruma doll with blank eyes">
+          <ellipse class="dm-shadow" cx="100" cy="216" rx="70" ry="7"/>
+          <g class="dm-body-g">
+            <path class="dm-body" d="M100 8C158 8 188 62 188 124C188 184 152 212 100 212C48 212 12 184 12 124C12 62 42 8 100 8Z"/>
+            <g class="dm-stripes">{stripes}</g>
+            <ellipse class="dm-face" cx="100" cy="94" rx="60" ry="50"/>
+            <path class="dm-brow" d="M50 70Q70 52 92 66M108 66Q130 52 150 70"/>
+            {eye("right", 76, right)}{eye("left", 124, left)}
+            <path class="dm-beard" d="M66 124Q82 110 98 122M102 122Q118 110 134 124"/>
+          </g>
+        </svg>'''
+
+
+def render_daruma() -> str:
+    p = relpath(1)
+    css, js = 'assets/css/daruma.css', 'assets/js/daruma.js'
+    closes = f' Requests close {E(DARUMA_CLOSES)}.' if DARUMA_CLOSES else ''
+    steps = [
+        ('Choose one client goal for 2027.', dict()),
+        ('Colour in its left eye (your right as you face it).', dict(left=True)),
+        ('Keep it on your desk all year.', dict(left=True)),
+        ('Hit the goal, then colour in the other eye.', dict(left=True, right=True)),
+    ]
+    steps_html = ''.join(f'''
+          <li class="dm-step">
+            <div class="dm-step-doll">{daruma_svg("dm-doll--sm", **kw)}</div>
+            <span class="dm-step-n">{i}</span>
+            <p>{E(t)}</p>
+          </li>''' for i, (t, kw) in enumerate(steps, 1))
+    goals = ['Keep every renewal', 'Grow a key account', 'Get closer to what clients really need']
+    goals_html = ''.join(f'<li>{E(g)}</li>' for g in goals)
+    box = [
+        ('A Daruma doll', 'Blank eyes, ready for your goal.'),
+        ('A card on the Daruma', 'What it is and how the two eyes work.'),
+        ('A short note on kaizen', 'The Japanese idea of continuous improvement.'),
+        ('A note from us', 'Why our name comes from kaizen.'),
+    ]
+    box_html = ''.join(f'<li><span class="dm-box-n">{i}</span><div><h4>{E(t)}</h4><p>{E(d)}</p></div></li>'
+                       for i, (t, d) in enumerate(box, 1))
+    chapters = [
+        ('c. 500 AD', 'The monk who sat for nine years',
+         'Daruma is the Japanese name for Bodhidharma, the monk who brought Zen Buddhism to China. '
+         'Legend says he sat facing a cave wall in meditation for nine years, until his arms and legs '
+         'wasted away. That&rsquo;s why the doll is round, with no arms or legs.',
+         'bodhidharma-yoshitoshi-1887.jpg', 'Bodhidharma, Tsukioka Yoshitoshi, 1887',
+         'A woodblock print of Bodhidharma in a red robe, meditating under a full moon'),
+        ('1600s&ndash;1700s', 'The toy that always gets back up',
+         'Self-righting toys called <i>okiagari-koboshi</i>, &ldquo;little monks who get back up&rdquo;, '
+         'were popular around Kyoto and Osaka by the mid-1600s. Zen painters like Hakuin Ekaku painted '
+         'Daruma again and again, and the two ideas met: a tough, unshakeable monk who can&rsquo;t be '
+         'knocked down.',
+         'daruma-hakuin.jpg', 'Portrait of Daruma, Hakuin Ekaku, 1700s',
+         'An ink painting of Daruma with a heavy brow and beard'),
+        ('1760s', 'Takasaki and the first Daruma dolls',
+         'At the Shorinzan Daruma Temple in Takasaki, north-west of Tokyo, the head priest Togaku carved '
+         'wooden moulds so local people could make papier-m&acirc;ch&eacute; Daruma themselves and sell '
+         'them as New Year charms. Takasaki still makes about 80% of Japan&rsquo;s Daruma today.',
+         'takasaki-darumaji-shrine.jpg', 'Daruma at Shorinzan Darumaji, Takasaki',
+         'Red Daruma dolls of many sizes stacked at a temple shrine'),
+        ('Today', 'One eye now, one eye later',
+         'People buy a Daruma with blank eyes at New Year. They set a goal and paint in its left eye, '
+         'then paint the right eye when the goal is done. At the end of the year old Daruma go back to '
+         'the temple to be thanked and burned, and a new one comes home.',
+         'takasaki-darumaji-dolls.jpg', 'Daruma at Shorinzan Darumaji, Takasaki',
+         'A close-up of red Daruma dolls with painted gold patterns and eyes'),
+    ]
+    chapters_html = ''.join(f'''
+            <li class="dm-chapter">
+              <figure class="dm-chapter-fig">
+                <img src="{p}assets/img/daruma/{img}{asset_v('assets/img/daruma/' + img)}" alt="{alt}" loading="lazy" decoding="async">
+                <figcaption>{cap}</figcaption>
+              </figure>
+              <div class="dm-chapter-text">
+                <span class="dm-chapter-date">{date}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </div>
+            </li>''' for date, title, text, img, cap, alt in chapters)
+    def _dm_icon(paths):
+        return ('<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" '
+                f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{paths}</svg>')
+    steps_icon = _dm_icon('<path d="M3 20h5v-5h5v-5h5V5h3"/>')
+    people_icon = _dm_icon('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/>'
+                           '<circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/>')
+    loop_icon = _dm_icon('<path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/>')
+    post_text = ('My 2027 client goal is set and the first eye is coloured in. '
+                 f'Thanks @Kaizan for the Daruma. {DARUMA_HASHTAG}')
+    li_url = 'https://www.linkedin.com/feed/?shareActive=true&text=' + quote(post_text)
+
+    def field(name, label, typ='text', auto='', req=True, wide=False, hint=''):
+        opt = '' if req else ' <span class="dm-opt">(optional)</span>'
+        return f'''
+              <div class="dm-field{" dm-field--wide" if wide else ""}">
+                <label for="dm-{name}">{label}{opt}</label>
+                <input id="dm-{name}" name="{name}" type="{typ}"{f' autocomplete="{auto}"' if auto else ''}{" required" if req else ""}{f' placeholder="{hint}"' if hint else ''}>
+                <span class="dm-err" aria-live="polite"></span>
+              </div>'''
+
+    # The form shows who you are first; the address half opens with "Continue", so the
+    # card starts the same height as "What's in the box" beside it.
+    fields_you = ''.join([
+        field('firstname', 'First name', auto='given-name'),
+        field('lastname', 'Last name', auto='family-name'),
+        field('email', 'Work email', 'email', 'email', wide=True, hint='you@agency.com'),
+        field('jobtitle', 'Job title', auto='organization-title'),
+        field('company', 'Company', auto='organization'),
+    ])
+    fields_post = ''.join([
+        field('address1', 'Address', auto='address-line1', wide=True),
+        field('address2', 'Address line 2', auto='address-line2', req=False, wide=True),
+        field('city', 'Town or city', auto='address-level2'),
+        field('zip', 'Postcode', auto='postal-code'),
+    ])
+
+    # Hidden attribution fields (same set as the trial / playbook forms), filled from the URL by daruma.js.
+    utm_hidden = ''.join(
+        f'<input type="hidden" name="{tag}" value="" data-utm="{param}">' for tag, param in TRIAL_UTM_FIELDS)
+
+    body = f'''
+    {nav_html(1)}
+    <main class="dm">
+      <section class="dm-hero">
+        <div class="dm-hero-inner">
+          <div class="dm-hero-copy">
+            <h1 class="dm-h1">A Daruma for your 2027 client goal.</h1>
+            <p class="dm-lede">A Japanese good-luck charm for setting a goal and sticking with it. Its eyes
+              are blank on purpose. Tell us where your desk is and request one, free.</p>
+            <div class="dm-cta">
+              <a class="kz-btn kz-btn-yellow dm-pill" href="#request">Get your Daruma</a>
+              <a class="kz-btn kz-btn-ghost dm-pill" href="#how">How it works</a>
+            </div>
+            <p class="dm-small">Free &middot; UK addresses &middot; In time for the new year</p>
+          </div>
+          <div class="dm-hero-art">
+            <div class="dm-stage">{daruma_svg("dm-doll--hero", interactive=True)}</div>
+            <p class="dm-tip" aria-live="polite">Set your goal: tap its left eye.</p>
+            <button type="button" class="dm-again" hidden>Start again</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-how" id="how">
+        <div class="dm-wrap">
+          <h2 class="dm-h2">Two eyes, one goal.</h2>
+          <p class="dm-sub">Daruma start the year with blank eyes. You give them their first one.</p>
+          <ol class="dm-steps">{steps_html}
+          </ol>
+          <div class="dm-goals">
+            <span class="dm-goals-label">Need a goal?</span>
+            <ul>{goals_html}</ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-story" id="story">
+        <div class="dm-wrap">
+          <header class="dm-story-head">
+            <div>
+              <span class="dm-kicker">The story of the Daruma</span>
+              <h2 class="dm-story-h2">Fall down seven times, get up eight.</h2>
+              <p class="dm-story-lede">That&rsquo;s <i>nana korobi ya oki</i>, the Japanese proverb every Daruma
+                carries. Give one a push and its weighted base rocks it straight back up. Here&rsquo;s how a
+                Zen monk became Japan&rsquo;s favourite way to set a goal.</p>
+            </div>
+            <p class="dm-vert" lang="ja" aria-hidden="true">七転び八起き</p>
+          </header>
+          <ol class="dm-chapters">{chapters_html}
+          </ol>
+          <aside class="dm-face-guide">
+            <div class="dm-face-doll">{daruma_svg("dm-doll--guide")}</div>
+            <div>
+              <h3>Read the face</h3>
+              <ul>
+                <li><b>Eyebrows</b> shaped like cranes, and <b>a beard</b> like a turtle&rsquo;s shell. In
+                  Japan the crane is said to live a thousand years and the turtle ten thousand, so the face
+                  is a wish for a long life.</li>
+                <li><b>Red</b> for the robe Bodhidharma wore. In Japan red is also thought to keep bad luck away.</li>
+                <li><b>Blank eyes</b> until the owner gives it a goal. A Daruma with one eye still to
+                  paint is a goal in progress.</li>
+              </ul>
+            </div>
+          </aside>
+          <p class="dm-credits">Images: Tsukioka Yoshitoshi, <i>Bodhidharma</i>, 1887 (public domain).
+            Hakuin Ekaku, <i>Portrait of Daruma</i>, The Metropolitan Museum of Art (public domain).
+            Daruma at Shorinzan Darumaji, Takasaki, by puffyjet,
+            <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener" target="_blank">CC BY 2.0</a>, via Wikimedia Commons.
+            Further reading: <a href="https://en.wikipedia.org/wiki/Daruma_doll" rel="noopener" target="_blank">Daruma doll on Wikipedia</a>.</p>
+        </div>
+      </section>
+
+      <section class="dm-kaizen" id="kaizen">
+        <div class="dm-wrap">
+          <h2 class="dm-h2">The Daruma holds the goal. Kaizen gets you there.</h2>
+          <p class="dm-sub">Kaizen is the Japanese idea that steady, everyday improvement beats the rare big
+            overhaul.</p>
+          <div class="dm-kaizen-grid">
+            <div class="dm-card dm-def">
+              <div class="dm-kanji" lang="ja">改善</div>
+              <p class="dm-word"><b>kaizen</b> <span>/&#712;ka&#618;.z&#603;n/</span></p>
+              <p class="dm-pos"><i>noun &middot; from Japanese</i> kai <i>(change)</i> + zen <i>(good)</i></p>
+              <ol>
+                <li><b>Change for the better.</b></li>
+                <li>Continuous improvement: big results from small changes, made every day by everyone.</li>
+              </ol>
+            </div>
+            <ul class="dm-principles">
+              <li>
+                <span class="dm-p-icon" aria-hidden="true">{steps_icon}</span>
+                <div><h3>Small steps, every day</h3>
+                  <p>No big launches or once-a-year resets. A small improvement today, another tomorrow, and
+                    they add up.</p></div>
+              </li>
+              <li>
+                <span class="dm-p-icon" aria-hidden="true">{people_icon}</span>
+                <div><h3>Everyone improves</h3>
+                  <p>It isn&rsquo;t only for managers. Everyone, from the front line to the CEO, spots what
+                    could be better and fixes it.</p></div>
+              </li>
+              <li>
+                <span class="dm-p-icon" aria-hidden="true">{loop_icon}</span>
+                <div><h3>Question what already works</h3>
+                  <p>Good enough is a starting point. Even when things run well, there&rsquo;s a small way
+                    to make them better.</p></div>
+              </li>
+            </ul>
+          </div>
+          <ol class="dm-history">
+            <li><b>1950s</b><span>Japanese manufacturers rebuild after the war. Toyota makes daily, small
+              improvement part of how its factories run.</span></li>
+            <li><b>1986</b><span>Masaaki Imai&rsquo;s book <i>Kaizen</i> takes the idea to the rest of the
+              world.</span></li>
+            <li><b>Today</b><span>Kaizen is used everywhere from hospitals to software teams, wherever small
+              changes can add up.</span></li>
+          </ol>
+          <div class="dm-ours">
+            <div>
+              <h2>Our name comes from <mark>kaizen</mark>.</h2>
+              <p>We bring the same idea to client relationships: small, steady improvements to every one of
+                them, every day.</p>
+            </div>
+            <a class="kz-btn kz-btn-yellow dm-pill" href="{p}product/">See how Kaizan works</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-request" id="request">
+        <div class="dm-wrap">
+          <h2 class="dm-h2">Get your Daruma.</h2>
+          <p class="dm-sub">We&rsquo;ll post it to your desk in time to set your goal for the
+            new year.</p>
+          <div class="dm-request-grid">
+            <div class="dm-box">
+              <h3>What&rsquo;s in the box</h3>
+              <ol class="dm-box-list">{box_html}</ol>
+            </div>
+            <div class="dm-form-card" id="dm-form-card">
+              <form id="dm-form" class="dm-form" novalidate data-mc-json="{E(DARUMA_MC_JSON)}" data-mc-tag="{E(DARUMA_MC_TAG)}" data-mc-honeypot="{E(DARUMA_MC_HONEYPOT)}">
+                <h3 class="dm-form-title">Your details</h3>
+                {utm_hidden}
+                <div class="dm-fields">{fields_you}
+                </div>
+                <button type="button" class="dm-continue" aria-expanded="false" aria-controls="dm-more">Continue: where should we post it?</button>
+                <div class="dm-more" id="dm-more" hidden>
+                  <div class="dm-fields">{fields_post}
+                  </div>
+                  <button type="submit" class="kz-btn kz-btn-yellow dm-pill dm-submit">Send me a Daruma</button>
+                  <p class="dm-fine">UK addresses only. One per person, while stocks last. Every request is checked before we post.{closes}</p>
+                  <p class="kz-consent">By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our <a href="https://kaizan.ai/privacy-policy/">Privacy Policy</a> for information on how to unsubscribe and our privacy practices.</p>
+                  <p class="dm-form-error" role="alert" hidden></p>
+                </div>
+              </form>
+              <div class="dm-sent" id="dm-sent" hidden tabindex="-1">
+                {daruma_svg("dm-doll--sent", left=True)}
+                <h3>Thanks for requesting!</h3>
+                <p>We&rsquo;ll be in touch shortly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dm-share" id="share">
+        <div class="dm-wrap dm-share-inner">
+          <h2 class="dm-h2">Got yours? Show us your goal.</h2>
+          <p class="dm-sub">Post a photo of your Daruma with its first eye coloured in, say what your 2027
+            client goal is, and tag it.</p>
+          <button type="button" class="dm-tag" data-copy="{E(DARUMA_HASHTAG)}">
+            <span>{E(DARUMA_HASHTAG)}</span><small>Copy</small>
+          </button>
+          <div class="dm-cta dm-cta--center">
+            <a class="kz-btn kz-btn-black dm-pill" href="{E(li_url)}" target="_blank" rel="noopener">Post on LinkedIn</a>
+          </div>
+          <p class="dm-small">Hit your goal? Colour in the second eye and post it again.</p>
+        </div>
+      </section>
+    </main>
+    {footer_html(1)}
+    '''
+    head = (f'<link rel="stylesheet" href="{p}{css}{asset_v(css)}">'
+            f'<script defer src="{p}{js}{asset_v(js)}"></script>')
+    return page_head('A Daruma for your 2027 client goal', 1,
+                     'Request a free Daruma doll for your desk. Set one client goal for 2027, colour in '
+                     'the first eye, and the second when you hit it. UK addresses, posted in time for the new year.',
+                     extra_head=head) + body + page_foot()
 
 
 def render_404() -> str:
@@ -4871,27 +5584,71 @@ PRICING_TIERS_US = [
 ]
 
 
-def us_pricing_section() -> str:
-    """The USD <section class="kzp"> for /us/pricing/. Injected by build_us_locale
-    in place of the mirrored GBP section. CTAs point at the US booking; the CARE
-    link and 'View UK pricing' link resolve correctly from /us/pricing/."""
-    tiers_html = '\n'.join(tier_card(t, '../', '/us/demo/') for t in PRICING_TIERS_US)
+# What each package includes, as on the deal room's pricing page. No figures:
+# prices are quoted by the team, so every card ends in a conversation.
+PACKAGES = [
+    dict(name='1. App and agents', priced='Priced per client', accent='yellow',
+         gets=['Every client with AI switched on, cheaper per client as you add more.',
+               'Meeting and email assistant, CARE™ scoring, benchmarks against comparable firms.',
+               'Agents working 24/7 on each client’s account plan: briefs, follow-ups, alerts, upsell finding.',
+               'Portfolio view for leaders, all your connected tools, unlimited users.',
+               'Basic Client Memory API and MCP access, standard integrations.',
+               'Dedicated Account Manager and a 90-day plan.'],
+         moves=['Number of clients you switch AI on for. Prospects and new business are free and don’t count.',
+                'A discount for a prepaid annual contract.']),
+    dict(name='2. Client Memory', priced='Priced by access', accent='blue',
+         gets=['<strong>Access.</strong> Read endpoints, CARE™ history and moments, MCP, webhooks. Included in every plan.',
+               '<strong>Build.</strong> Write-back, admin controls for joiners and leavers, client and competitor news, call mechanics.',
+               '<strong>Total.</strong> Benchmark data across comparable firms and bespoke endpoints.'],
+         moves=['Call volume above the included limit.',
+                'Your agents calling Kaizan’s agents.',
+                'API keys are permissioned, so a developer’s key only sees what that developer should.']),
+    dict(name='3. Professional services', priced='Priced per build', accent='orange',
+         gets=['Custom integrations built and maintained by us, for teams without developer time.',
+               'Workflow automation into your own systems. Write-back to all your tools.',
+               'A forward deployed engineer for a scoped build over three months.'],
+         moves=['Scope and days. Fixed price agreed before we start.']),
+]
+
+
+def pricing_section(demo_href: str = '/demo/') -> str:
+    """The <section class="kzp"> for /pricing/ and /us/pricing/ (build_us_locale
+    swaps it in with the US booking link). Packages only, no price figures."""
+    def ul(items):
+        return '<ul>' + ''.join(f'<li><span>{i}</span></li>' for i in items) + '</ul>'
+    cards = '\n'.join(f'''<div class="kzp-pack kzp-pack-{k['accent']}">
+          <h2 class="kzp-pack-name">{E(k['name'])}</h2>
+          <p class="kzp-pack-priced">{E(k['priced'])}</p>
+          <h3 class="kzp-pack-h">What you get</h3>
+          {ul(k['gets'])}
+          <h3 class="kzp-pack-h">What moves the price</h3>
+          {ul(k['moves'])}
+        </div>''' for k in PACKAGES)
     return f'''<section class="kzp">
       <div class="kzp-wrap">
-        <h1 class="kzp-h1">Priced by the size of the portfolio we help you grow.</h1>
-        <p class="kzp-sub">Every engagement starts with a free 14-day pilot on your own data. After that, the rate is set by how many clients you cover, so you can quickly see whether it fits your budget. Unlimited users on every tier.</p>
+        <h1 class="kzp-h1">Pricing and packaging</h1>
+        <p class="kzp-sub">The app and agents that deliver outcomes on every client. Access to Client Memory for your own tools and agents. And our team when you want something built. Annual subscription, unlimited users, priced by clients under management. Talk to us for a price built on your own figures.</p>
         <div class="kzp-badges">
-          <span class="kzp-tag">✓ New: 14-day pilot, free of charge</span>
+          <span class="kzp-tag">✓ Free 14 day pilot on your own data</span>
           <span class="kzp-tag">✓ Unlimited users on every plan</span>
         </div>
-        <div class="kzp-grid" data-swipe-row>{tiers_html}</div>
-        <p class="kzp-foot">All prices in USD, exclusive of applicable sales tax, calculated at checkout by billing state. Annual contract, unlimited users on every tier for a range of company sizes. Billed in USD through Kaizan&rsquo;s New York entity. Fair use limits apply on storage, API calls and integration volumes. Custom AI helpers, integrations and bespoke engineering quoted separately. <a href="/pricing/">View GBP / UK pricing &rarr;</a></p>
+        <div class="kzp-packs">{cards}</div>
+        <div class="kzp-actions">
+          <a class="kzp-btn kzp-btn-primary" href="{demo_href}" target="_blank" rel="noopener">Talk to us about pricing</a>
+          <a class="kzp-btn kzp-btn-outline" href="{demo_href}" target="_blank" rel="noopener">Start your free pilot</a>
+        </div>
+        <p class="kzp-foot">Every engagement starts with a free 14 day pilot. Your price and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
       </div>
     </section>'''
 
 
-PRICING_DESC = ('Pricing is set by how many clients you cover, per client per month, '
-                'with unlimited users on every tier. Every engagement starts with a free 14 day pilot.')
+def us_pricing_section() -> str:
+    """/us/pricing/ version of pricing_section, booking through the US demo page."""
+    return pricing_section('/us/demo/')
+
+
+PRICING_DESC = ('What Kaizan includes: the app and agents, Client Memory and professional services. '
+                'Priced by clients under management, with unlimited users. Every engagement starts with a free 14 day pilot.')
 
 
 def pricing_offers(tiers: list, currency: str) -> list:
@@ -4947,9 +5704,9 @@ PRICING_HELPERS = [
 
 
 # The ROI calculator is a self-contained widget (scoped #kaizan-roi markup +
-# assets/css/roi-calculator.css + assets/js/roi-calculator.js). It replaces the
-# old tier-cards pricing page — the tiers/cost are shown inside the calculator.
-# PRICING_TIERS / PRICING_HELPERS above are now unused but kept for reference.
+# assets/css/roi-calculator.css + assets/js/roi-calculator.js). It shows tier
+# prices, so it came off /pricing/ when prices stopped being published; kept
+# for reference. PRICING_TIERS now only feeds the free pilot into the schema.
 #
 # Lead capture is a HubSpot form (EU portal 144688314) rendered into
 # #kzroi-hubspot-form by roi-calculator.js. On successful submit, the JS unlocks
@@ -5187,51 +5944,15 @@ def render_pricing() -> str:
     p = relpath(1)
     extra_head = (
         '<meta name="robots" content="noindex">\n        '
-        f'<link rel="stylesheet" href="{p}assets/css/pricing.css{asset_v("assets/css/pricing.css")}">\n'
-        f'        <link rel="stylesheet" href="{p}assets/css/roi-calculator.css{asset_v("assets/css/roi-calculator.css")}">\n'
-        f'        <link rel="stylesheet" href="{p}assets/css/roi-accordion.css{asset_v("assets/css/roi-accordion.css")}">\n'
-        f'        <script charset="utf-8" defer src="//js-eu1.hsforms.net/forms/embed/v2.js"></script>\n'
-        f'        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>\n'
-        f'        <script defer src="{p}assets/js/roi-calculator.js{asset_v("assets/js/roi-calculator.js")}"></script>'
+        f'<link rel="stylesheet" href="{p}assets/css/pricing.css{asset_v("assets/css/pricing.css")}">'
     )
-    tiers_html = '\n'.join(tier_card(t, p) for t in PRICING_TIERS)
-    pricing_section = f'''
-    <section class="kzp">
-      <div class="kzp-wrap">
-        <h1 class="kzp-h1">Priced by the size of the portfolio we help you grow.</h1>
-        <p class="kzp-sub">Every engagement starts with a free 14 day pilot on your own data. After that, the rate is set by how many clients you cover, so you can quickly see whether it fits your budget. Unlimited users on every tier.</p>
-        <div class="kzp-badges">
-          <span class="kzp-tag">✓ New: 14 day pilot, free of charge</span>
-          <span class="kzp-tag">✓ Unlimited users on every plan</span>
-        </div>
-        <div class="kzp-grid" data-swipe-row>{tiers_html}</div>
-        <p class="kzp-foot">All prices GBP, annual contract. Unlimited users on every tier for a range of company sizes. Fair use limits apply on storage, API calls and integration volumes. Custom AI helpers, integrations and bespoke engineering quoted separately.</p>
-      </div>
-    </section>'''
-    chevron = ('<svg class="kzacc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
-               'stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-               '<polyline points="6 9 12 15 18 9"></polyline></svg>')
-    accordion = f'''
-    <section class="kzp-calc">
-      <details class="kzacc">
-        <summary class="kzacc-summary">
-          <div>
-            <p class="kzacc-title">Worried this costs more than it saves? See the maths.</p>
-            <p class="kzacc-sub">Takes 30 seconds. No email required.</p>
-          </div>
-          {chevron}
-        </summary>
-        <div class="kzacc-body">
-          {ROI_CALCULATOR_SECTION}
-        </div>
-      </details>
-    </section>'''
-    body = nav_html(1, active='Pricing') + pricing_section + accordion + footer_html(1)
+    body = nav_html(1, active='Pricing') + pricing_section() + footer_html(1)
     price_desc = PRICING_DESC
+    # Only the free pilot carries a price in the schema; everything else is quoted.
     price_ld = ld_script([ld_webpage('Pricing', price_desc),
-                          ld_software(price_desc, offers=pricing_offers(PRICING_TIERS, 'GBP'))],
+                          ld_software(price_desc, offers=pricing_offers(PRICING_TIERS[:1], 'GBP'))],
                          ident='pricing')
-    return page_head('Pricing by Client Count, Free 14 Day Pilot', 1, price_desc,
+    return page_head('Pricing and Packaging, Free 14 Day Pilot', 1, price_desc,
                      extra_head=extra_head + '\n        ' + price_ld) + body + page_foot()
 
 
@@ -5654,6 +6375,8 @@ FAQ_DATA = [
     ('About Kaizan', [
         ('What is Kaizan?',
          'Kaizan is an AI platform created for Client Service teams and their AI Agents. It unifies all client data, captures every client meeting, email, message, client interactions and communications, scores the health of each relationship, surfaces risks before they become issues, and drafts the follow-ups, actions, market intelligence updates and expansion plays that account managers spend most of their time doing. Kaizan is used by client-services teams globally obsessed with delivering elite client service.'),
+        ('Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?',
+         'Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.'),
         ('Who built Kaizan and where is the company based?',
          'Kaizan was founded by Glen Calvert and Pravin Paratey and is headquartered in London, UK.'),
         ('What does the name "Kaizan" mean?',
@@ -5687,7 +6410,7 @@ FAQ_DATA = [
     ]),
     ('Pricing and contracts', [
         ('How is Kaizan priced?',
-         'Kaizan is priced based on the number of clients you have, there are no limits to the number of seats or users. List pricing and a calculator are at kaizan.ai/pricing.'),
+         'Kaizan is priced based on the number of clients you have, there are no limits to the number of seats or users. What each package includes is at kaizan.ai/pricing, and the team quotes a price on your own figures.'),
         ('Is there a free trial?',
          'Yes. Every engagement starts with a free 14-day pilot on your own client data, with no card and no commitment, so you can assess the ROI and value received.'),
         ('What is the typical contract length?',
@@ -6712,6 +7435,36 @@ def render_knowledge_hub() -> str:
 # WRITE
 # ─────────────────────────────────────────────────────────────────────
 
+def render_client_health_playbook_confirmation() -> str:
+    """/client-health-playbook-confirmation/ (UK; /us/ is mirrored) - where the Client Health Playbook
+    form (assets/js/playbook.js) sends the visitor after a successful signup, like the white paper's
+    /white-paper-confirmation/. The PDF opens in a new tab from the form; the link here is the fallback
+    if the tab was blocked (the /us/ build swaps in the US PDF)."""
+    body = f'''
+    {nav_html(1)}
+
+    <section class="kz-section-tight" style="min-height:60vh;display:flex;align-items:center;justify-content:center;padding:80px 0;">
+      <div style="max-width:520px;width:100%;text-align:center;">
+        <div class="kz-trial-badge" style="justify-content:center;"><span class="dot"></span>On its way</div>
+        <h1 class="kz-h1" style="margin-top:18px;font-size:34px;">Thanks, check your inbox.</h1>
+        <p class="kz-lede" style="margin-top:16px;">
+          We&rsquo;ve sent the Client Health Playbook to your email address, it should land in
+          the next few minutes. If it didn&rsquo;t open in a new tab, you can download it below.
+        </p>
+        <div style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <a class="kz-btn kz-btn-yellow" href="/assets/playbook/client-health-playbook-uk.pdf" target="_blank" rel="noopener">Download the playbook</a>
+          <a class="kz-btn kz-btn-ghost" href="/">Back to homepage</a>
+        </div>
+      </div>
+    </section>
+
+    {footer_html(1)}
+    '''
+    return page_head('Thanks for downloading the playbook', 1,
+                     "The Client Health Playbook is ready to download.",
+                     extra_head='<meta name="robots" content="noindex">') + body + page_foot()
+
+
 def render_white_paper_confirmation() -> str:
     """/white-paper-confirmation/ — where the CARE white paper lead form
     (assets/js/white-paper.js, on /resources/white-paper/) sends the visitor after a
@@ -6944,8 +7697,18 @@ BC_LOCALES = {
 }
 
 
+_BOOK_CALL_BLOCK_RE = re.compile(
+    r'<div class="kz-bc" data-book-call-modal.*?<script defer src="/assets/(?:dist/)?js/book-call\.js[^"]*"></script>\n?',
+    re.S)
+
+
 def book_call_inject(html: str, locale: str) -> str:
-    """Append the popup + its script to a page (UK root or /us/ mirror)."""
+    """Append the popup + its script to a page (UK root or /us/ mirror).
+
+    Idempotent: any popup already in the page is removed first. Hand-written pages that are tracked
+    as source (e.g. resources/white-paper/) are re-processed on every build, so without this each
+    build added another copy (the white paper page had 58) and the /us/ mirror kept the UK popup."""
+    html = _BOOK_CALL_BLOCK_RE.sub('', html)
     return html.replace(
         '</body>',
         book_call_modal_html(locale) + '\n'
@@ -7082,6 +7845,8 @@ US_SPELLING = {
     'personalisation': 'personalization',
     'prioritise': 'prioritize', 'prioritised': 'prioritized', 'prioritising': 'prioritizing',
     'recognise': 'recognize', 'recognised': 'recognized', 'recognising': 'recognizing',
+    'analysable': 'analyzable', 'internalise': 'internalize', 'internalised': 'internalized',
+    'internalising': 'internalizing',
     'analyse': 'analyze', 'analysed': 'analyzed', 'analysing': 'analyzing',
     'maximise': 'maximize', 'maximised': 'maximized', 'maximising': 'maximizing',
     'minimise': 'minimize', 'minimised': 'minimized', 'minimising': 'minimizing',
@@ -7089,6 +7854,8 @@ US_SPELLING = {
     'standardisation': 'standardization',
     'categorise': 'categorize', 'categorised': 'categorized',
     'summarise': 'summarize', 'summarised': 'summarized', 'summarising': 'summarizing',
+    'summarisation': 'summarization', 'visualising': 'visualizing', 'visualisation': 'visualization',
+    'revolutionising': 'revolutionizing',
     'utilise': 'utilize', 'utilised': 'utilized', 'utilising': 'utilizing', 'utilisation': 'utilization',
     'specialise': 'specialize', 'specialised': 'specialized', 'specialising': 'specializing',
     'realise': 'realize', 'realised': 'realized', 'realising': 'realizing',
@@ -7122,6 +7889,11 @@ US_SPELLING = {
     'revolutionised': 'revolutionized', 'revolutionise': 'revolutionize', 'familiarise': 'familiarize',
     'annualise': 'annualize', 'annualised': 'annualized', 'penalise': 'penalize', 'penalised': 'penalized',
     'towards': 'toward', 'customisable': 'customizable',
+    'parallelised': 'parallelized', 'parallelise': 'parallelize', 'parallelising': 'parallelizing',
+    'organiser': 'organizer', 'organisers': 'organizers',
+    'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
+    'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
+    '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 
@@ -7150,7 +7922,7 @@ def us_dates(html: str) -> str:
 
 _US_BLOG_LINK_RE = re.compile(
     r'(<a\b[^>]*?\bhref=")https://(?:www\.)?kaizan\.ai(?:/((?:pricing|product|integrations|security|faq|white-paper|resources|blog|for|demo|about|'
-    r'customers|case-studies|knowledge-hub|hall-of-fame|referral-partners|client-success-software|care-framework)[^"]*))?/?"')
+    r'customers|case-studies|knowledge-hub|hall-of-fame|referral-partners|client-success-software|care-framework|privacy-policy)[^"]*))?/?"')
 
 
 def us_blog_links(html: str) -> str:
@@ -7307,7 +8079,7 @@ def write_llms_txt():
 # id), for schema that carries locale-specific facts such as USD prices.
 US_LD_BUILDERS: dict = {}
 US_LD_BUILDERS['pricing'] = lambda: ld_script(
-    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC, offers=pricing_offers(PRICING_TIERS_US, 'USD'))],
+    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC, offers=pricing_offers(PRICING_TIERS_US[:1], 'USD'))],
     ident='pricing')
 _LD_RE = re.compile(r'<script type="application/ld\+json"(?: data-kz-ld="(\w+)")?>(.*?)</script>', re.S)
 
@@ -7436,6 +8208,9 @@ def build_us_locale():
         html = _inject_default_schema(_inject_seo_head(html, path), path)
         uk_html = _resolve_ld(html, path, 'uk')
         uk_html = uk_html.replace('Book time with Glen →', 'Book a call')
+        _m = re.match(r'/blog/client-software/([^/]+)/$', path)
+        if _m and _m.group(1) in FX_UK_POSTS:
+            uk_html = uk_usd_to_gbp(uk_html)
         uk_html = re.sub(r'href="(?:(?:\.\./)*demo/|/demo/|https://kaizan\.ai/demo/)"', 'href="mailto:hello@kaizan.ai" data-book-call', uk_html)
         uk_html = book_call_inject(uk_html, 'uk')
         # Static locale-switch target (site.js still swaps it on load), so the link has
@@ -7512,9 +8287,14 @@ def build_us_locale():
 
         # Every booking CTA opens the "Book a call" popup (book-call.js); the
         # href stays as a no-JS mailto fallback.
-        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/demo/)"',
+        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/(?:us/)?demo/)"',
                     'href="mailto:hello@kaizan.ai" data-book-call', us)
         us = book_call_inject(us, 'us')
+        us = us.replace('/assets/playbook/client-health-playbook-uk.pdf', '/assets/playbook/client-health-playbook-us.pdf')
+        us = us.replace('data-confirm="/client-health-playbook-confirmation/"', 'data-confirm="/us/client-health-playbook-confirmation/"')
+        if 'id="pb-form-el"' in us:  # playbook form: US Mailchimp signup form and tag
+            us = us.replace(f"f_id={PB_MC['f_id']}", f"f_id={PB_MC_US['f_id']}")
+            us = us.replace(f'name="tags" value="{PB_MC["tags"]}"', f'name="tags" value="{PB_MC_US["tags"]}"')
         us = us.replace('<html lang="en-GB">', '<html lang="en-US">', 1).replace('<html lang="en">', '<html lang="en-US">', 1)
         out = us_dir / rel
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -8191,12 +8971,17 @@ def _wp_inner_html() -> str:
              'Founder / CEO', 'Head of AI / CTO', 'VP / Commercial Leader', 'Marketing / Operations',
              'Agency Leader', 'Other']
     options = '\n'.join(f'<option>{E(r)}</option>' for r in roles)
-    pages = ''.join(f'<img src="/assets/img/white-paper/{n}.png" alt="" width="92" loading="lazy">'
+    _wp_alts = {
+        'report-page-01': 'Report page, Finding 01: a bar chart comparing the conversation mix of top and bottom accounts, headed "Top accounts aren\'t afraid to talk about money!"',
+        'report-page-08': 'Report page, Finding 08: a bar chart of calls per year by account manager, headed "AMs do two-thirds more comms on Clients that grow."',
+        'report-page-care': 'Report page: "The benchmark, in full", a table of sixteen metrics comparing the top and bottom cohorts across the four CARE pillars.',
+    }
+    pages = ''.join(f'<img src="/assets/img/white-paper/{n}.png" alt="{E(_wp_alts[n])}" width="92" loading="lazy">'
                     for n in ('report-page-01', 'report-page-08', 'report-page-care'))
     return f'''<div class="wp-strip__in">
         <div class="wp-strip__copy">
           <span class="wp-strip__badge"><i></i>The 2026 Client Service Report &middot; Free</span>
-          <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of clients.</h2>
+          <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of account teams</h2>
           <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
           <div class="wp-strip__pages" aria-hidden="true">{pages}</div>
         </div>
@@ -9199,6 +9984,7 @@ def main():
     # is a redirect stub, tools/redirects.json).
     _remove_page(ROOT / 'research')
     write(ROOT / 'resources' / 'index.html', render_resources())
+    write(ROOT / 'resources' / 'client-health-playbook' / 'index.html', render_client_health_playbook())
     write(ROOT / 'knowledge-hub' / 'index.html', render_knowledge_hub())
     write(ROOT / 'hall-of-fame' / 'index.html', render_hall_of_fame())
     for w in HALL_OF_FAME:
@@ -9216,12 +10002,14 @@ def main():
     write(ROOT / 'confirmation' / 'index.html', render_confirmation())
     write(ROOT / 'book-demo-confirmation' / 'index.html', render_book_demo_confirmation())
     write(ROOT / 'white-paper-confirmation' / 'index.html', render_white_paper_confirmation())
+    write(ROOT / 'client-health-playbook-confirmation' / 'index.html', render_client_health_playbook_confirmation())
     write(ROOT / 'client-success-software' / 'index.html',
                                                  render_customer_success_software())
     write(ROOT / '404.html',                    render_404())
 
     # Marketing / campaign landing pages
     write(ROOT / 'marketing' / 'july-offer' / 'index.html', render_july_offer())
+    write(ROOT / 'daruma' / 'index.html', render_daruma())
 
     # Persona pages
     for slug in PERSONAS:

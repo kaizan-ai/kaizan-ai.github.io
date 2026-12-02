@@ -1,18 +1,25 @@
 ---
 title: "Client Roadmap Template"
+meta_title: "Client Roadmap Template: Filled Examples by Account Size"
 date: 2026-11-10
 author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: What belongs in a client roadmap for an agency account, how it differs from an account plan and a QBR deck, and three filled examples by account size.
 cover: client-roadmap-core-account-example.png
+cover_alt: "Example client roadmap for a core account: stakeholder map, the client's stated goals and an open competitor risk"
 draft: false
+date_modified: 2026-12-02
+howto: "How to write a client roadmap template: section by section"
+howto_section: "How to write a client roadmap template: section by section"
 tags: [client roadmap, client roadmap template, account management, client health, stakeholder map, agencies]
 ---
 
+<!-- VERIFY: primary keyword not in Content Plan; title tag lengthened to 56 chars -->
+
 A client roadmap is a living, one-page document for a single account: the client's own stated goals, who the key stakeholders are, the milestones and metrics that prove progress, the risks being tracked, and who owns the next review. Use it in place of a status report that only tracks what you delivered, not what it bought the client.
 
-This guide covers what belongs in a client roadmap template, how it differs from an account plan and a QBR deck, three filled examples at different account sizes, the client-facing version you can build jointly, how to tell whether the plan is actually working, and how to keep the whole thing current without someone updating it by hand every month.
+This guide covers what belongs in a client roadmap template, how it differs from an account plan and [a QBR deck](/blog/playbooks-and-templates/what-is-a-qbr/), three filled examples at different account sizes, the client-facing version you can build jointly, how to tell whether the plan is actually working, and how to keep the whole thing current without someone updating it by hand every month.
 
 This is written for Heads of Client Service running a book of retained accounts, not for SaaS teams running product-adoption playbooks. The fields that matter, and the point of writing any of it down, change when the relationship is a service built on trust and delivery, not a licence renewal.
 
@@ -26,11 +33,11 @@ This is written for Heads of Client Service running a book of retained accounts,
 
 A client roadmap is a single document, per client, that holds what the relationship is actually trying to achieve, who the people are on both sides are, and what's at risk, aligning the client and internal teams around clear goals and measurable outcomes across the relationship life cycle, reviewed on a set cadence rather than written once at onboarding and left to go stale. It replaces the account lead's memory, and the monthly RAG spreadsheet, as the place the relationship actually lives.
 
-The case for writing one down at all starts with what happens when nobody does. RSW/US's 2024 Agency New Business Outlook Report, drawn from a database of more than 7,000 US and Canadian agencies, found that 45% of marketers now cite a lack of proactivity from their agency as the single biggest trigger for a review, a sharp jump from the year before. A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
+The case for writing one down at all starts with what happens when nobody does. RSW/US's 2024 Agency New Business Outlook Report, drawn from a database of more than 7,000 US and Canadian agencies, found that 45% of marketers now cite a lack of proactivity from their agency as the single biggest trigger for a review, a sharp jump from the year before. <!-- ADD STAT: source needed --> A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
 
 It also answers the objection every Head of Client Service has before they've finished reading this far: does this replace the spreadsheet, or is it one more thing on top of it? Done properly, a client roadmap is the spreadsheet's replacement, not its neighbour. The monthly RAG tracker gives you a colour. A roadmap gives you the goal the colour is being measured against, the person who said it mattered, and what you're doing about the risk behind a status that just turned amber.
 
-Who should own it is worth settling before anyone writes a word. The account lead owns the plan day to day; a Head of Client Service owns the standard it's held to across the book, which account tiers get which depth of plan, and what triggers escalation when a plan shows a repeated risk, with each deliverable or milestone needing a clear owner and clear ownership to avoid stalled work. Many agencies already run tiering under names like Bronze, Silver and Gold, or Growth, Core and Strategic; whichever labels your firm uses, the plan's depth should follow the tier, not a single template forced across every account regardless of size.
+Who should own it is worth settling before anyone writes a word. The account lead owns the plan day to day; a Head of Client Service owns the standard it's held to across the book, which [account tiers](/blog/playbooks-and-templates/client-segmentation/) get which depth of plan, and what triggers escalation when a plan shows a repeated risk, with each deliverable or milestone needing a clear owner and clear ownership to avoid stalled work. Many agencies already run tiering under names like Bronze, Silver and Gold, or Growth, Core and Strategic; whichever labels your firm uses, the plan's depth should follow the tier, not a single template forced across every account regardless of size.
 
 Across Kaizan's own client portfolio, accounts get an average revenue increase of 26%+ year over year. That number isn't produced by a document. It's produced by teams that know the client's actual goals well enough to act on them through repeatable processes that create long term value before the client has to ask, and a written plan is the cheapest way to get every account lead doing that consistently, not just the naturally good ones.
 
@@ -59,7 +66,7 @@ One honest paragraph: where the relationship stands today, and what changed sinc
 
 ### The client's stated goals & success metrics
 
-Write the client's goals in the client's own words, pulled from what they've actually said, not what your team assumes a client like them wants. This is the single highest-leverage field in the whole document. Kaizan's own Client Service Benchmark, drawn from more than a million client service calls and ten million emails, found that the account teams in the top-performing cohort name the client's own stated objective in roughly 1 in 9 conversations, against roughly 1 in 13 for the weakest accounts. The gap looks small on paper and is large in effect, because it's coachable at the level of a single call: did the last conversation name a specific client goal, yes or no. A plan that captures those goals in writing turns that habit from something one strong account lead happens to do into something every account on the book does by default.
+Write the client's goals in the client's own words, pulled from what they've actually said, not what your team assumes a client like them wants. This is the single highest-value field in the whole document. Kaizan's own Client Service Benchmark, drawn from more than a million client service calls and ten million emails, found that the account teams in the top-performing cohort name the client's own stated objective in roughly 1 in 9 conversations, against roughly 1 in 13 for the weakest accounts. The gap looks small on paper and is large in effect, because it's coachable at the level of a single call: did the last conversation name a specific client goal, yes or no. A plan that captures those goals in writing turns that habit from something one strong account lead happens to do into something every account on the book does by default.
 
 Derek Grant, VP Operations & General Manager UK/US at Tradedoubler, described what that discipline unlocks on the commercial side specifically:
 
@@ -83,7 +90,7 @@ Date, milestone, named owner, status. Nothing here should ever sit at "in progre
 
 This is the field most plans get wrong by leaving empty when nothing looks obviously broken. Kaizan's benchmark found that accounts in the top-performing cohort actually surface 2.21x more risk signals than the weakest accounts (15.3 risk mentions per account per year, against 6.9), not fewer. A quiet risk section on an active account is a warning sign, not a green light; it usually means nobody's listening closely enough to catch what's already being said, rather than that nothing's wrong.
 
-The same dataset found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once beforehand, and about 38% raised the same concern more than once. Struggling accounts aren't usually silent. They're telling you, just not in the place anyone's looking. Greg Gifford, Chief Operating Officer at Agency Client B, put the operating goal behind this field plainly:
+The same dataset found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once beforehand, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> Struggling accounts aren't usually silent. They're telling you, just not in the place anyone's looking. Greg Gifford, Chief Operating Officer at Agency Client B, put the operating goal behind this field plainly:
 
 > "We're trying to be proactive in predicting which clients might be a churn risk."
 >
@@ -170,7 +177,7 @@ A plan that exists is not the same as a plan that's working. Three things are wo
 
 The honest objection to all of this: who actually has the tools to keep a stakeholder map, a risk log and a goals section current across an entire book of accounts, on top of doing the work? For most teams, the answer is nobody does, which is why the plan quietly reverts to a kickoff document that nobody reopens.
 
-Kaizan built its Client Health Model to solve exactly that gap. Every account is scored continuously against what we call the Evidence-Based Client Health Standard, four dimensions of relationship health, known internally as CARE, covering client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, scored from the actual calls, emails and meetings the account team is already having rather than from a form someone fills in once a month. In plain terms, that means the stakeholder map updates itself when a decision-maker goes quiet, the risk log picks up a concern the moment it's mentioned on a call, and the goals section can be checked against what the client is actually saying in conversation, not just what was written down at onboarding. Making that progress visible across the whole company also supports continuous improvement, because everyone is working from the same live picture instead of separate notes.
+Kaizan built its Client Health Model to solve exactly that gap. Every account is scored continuously against CARE, the predictive model for client relationships, which has four dimensions of relationship health, covering client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, scored from the actual calls, emails and meetings the account team is already having rather than from a form someone fills in once a month. In plain terms, that means the stakeholder map updates itself when a decision-maker goes quiet, the risk log picks up a concern the moment it's mentioned on a call, and the goals section can be checked against what the client is actually saying in conversation, not just what was written down at onboarding. Making that progress visible across the whole company also supports continuous improvement, because everyone is working from the same live picture instead of separate notes.
 
 That matters because measurement frequency, not the underlying sentiment, is usually the real gap. Kaizan's benchmark found that where client satisfaction is actually measured, the strongest and weakest accounts score almost identically, at 7.1 out of 10 either way. The real difference is how often anyone checks: the strongest accounts get measured roughly 2.9 times more often (41 times a year, against 14). A roadmap reviewed once a quarter is working from the same gap. The marketing team and sales team can add useful handoff context, and client inquiries can add signals that sharpen the plan as the relationship develops. Senior Client Partner Joe Etchells, at Agency Client A, described what changes when that picture stops depending on memory:
 
@@ -184,7 +191,7 @@ And Mark Raymond, Co-founder of Anything Is Possible, summed up what continuous 
 >
 > — Mark Raymond, Co-founder, Anything Is Possible
 
-Teams using Kaizan this way save an average of 5.4 hours of admin per person, every week, and protect an average of 45% of revenue that would otherwise have been at risk, because the plan is being kept current by the conversations the team is already having, not by someone blocking out an afternoon to update a document. You can see how the [Client Health Model](https://www.kaizan.ai/us/product/#health-model) and [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) do this automatically on your own accounts.
+Teams using Kaizan this way save an average of 5.4 hours of admin per person, every week, and protect an average of 45% of revenue that would otherwise have been at risk, because the plan is being kept current by the conversations the team is already having, not by someone blocking out an afternoon to update a document. <!-- ADD STAT: source needed --> You can see how the [Client Health Model](https://kaizan.ai/product/#health-model) and [AI Assistant](https://kaizan.ai/product/#ai-assistant) do this automatically on your own accounts.
 
 ## Frequently asked questions
 
@@ -214,4 +221,4 @@ Not the internal version, which carries risk flags and account economics the cli
 
 ---
 
-If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](https://kaizan.ai/).

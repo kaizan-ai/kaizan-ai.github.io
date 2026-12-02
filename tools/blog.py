@@ -303,6 +303,8 @@ _LOGOS = {
     'Dock': 'dock.svg', 'ChatGPT': 'chatgpt.svg', 'Claude': 'claude.svg', 'Gemini': 'gemini.png',
     'Microsoft Teams': 'microsoft-teams.svg', 'Zoom': 'zoom.svg', 'Gmail': 'gmail.svg',
     'Outlook': 'outlook.svg', 'Google Drive': 'google-drive.svg', 'SharePoint': 'sharepoint.svg',
+    'Microsoft Copilot': 'microsoft-copilot.svg',
+    'Custify': 'custify.png', 'Survicate': 'survicate.png',
 }
 
 
@@ -344,6 +346,9 @@ def _tables(html: str) -> str:
     """Logos in the first column and header row; flag the Kaizan row and column."""
     def table(m):
         t = m.group(0)
+        # Accessibility: header cells need text and a scope (axe: empty-table-header, td-has-header).
+        t = re.sub(r'<th(\s[^>]*)?>\s*</th>', lambda c: f'<th{c.group(1) or ""}><span class="kz-sr-only">Item</span></th>', t)
+        t = re.sub(r'<th(?=[\s>])(?![^>]*\bscope=)', '<th scope="col"', t)
         t = re.sub(r'(<tr>\s*<td[^>]*>)(.*?)(</td>)', lambda c: c.group(1) + _logo_cell(c.group(2)) + c.group(3), t, flags=re.S)
         t = re.sub(r'(<th[^>]*>)(.*?)(</th>)', lambda c: c.group(1) + _logo_cell(c.group(2)) + c.group(3), t, flags=re.S)
         t = re.sub(r'<tr>(\s*<td[^>]*><span class="kz-tl"><img[^>]*kaizan-icon)', r'<tr class="kz-row-kaizan">\1', t)
@@ -603,6 +608,8 @@ def _videos(html: str, slug: str) -> str:
 
 
 def md_to_html(body_md: str, slug: str) -> str:
+    # Editorial markers such as <!-- permission pending: ... --> stay in the source only.
+    body_md = re.sub(r'<!--\s*permission pending.*?-->\n?', '', body_md, flags=re.S)
     html = markdown2.markdown(body_md, extras=MARKDOWN_EXTRAS)
     html = re.sub(r'<img\b[^>]*>', lambda m: _rewrite_img(m, slug), html)
     html = _videos(str(html), slug)
@@ -679,6 +686,8 @@ def load_posts(include_drafts: bool = False) -> list:
             date_modified=str(meta.get('date_modified', '')),
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
+            howto=str(meta.get('howto', '')),
+            howto_section=str(meta.get('howto_section', '')),
             schema_nodes=_load_schema_nodes(md_path.parent),
             author=meta.get('author', 'Kaizan'),
             category=category,
@@ -694,6 +703,7 @@ def load_posts(include_drafts: bool = False) -> list:
             hero=str(meta.get('hero', '')),
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
+            cover_alt=str(meta.get('cover_alt', '')),
             signoff=str(meta.get('signoff', '')),
             signoff_photo=str(meta.get('signoff_photo', '')),
             words=len(re.findall(r'\w+', body_md)),
