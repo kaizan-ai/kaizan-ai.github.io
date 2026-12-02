@@ -13,7 +13,7 @@ meta_description: "How AI helps client service teams across markets stay aligned
 date_modified: 2026-11-26
 ---
 
-Looking after an expanding team which traverses a global footprint is no easy task, layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes this task even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
+Looking after an expanding multi-market client service team which traverses a global footprint is no easy task, layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes this task even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
 
 Boasting 15 offices worldwide and with a footprint in 84 countries, performance marketing and technology company, Tradedoubler, are no strangers to the challenges of managing a team spread across multiple regions. Adding to that complexity are teams who work across the same client and multiple regions!
 

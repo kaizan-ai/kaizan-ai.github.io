@@ -13,7 +13,7 @@ meta_description: "How AI helps measure client service levels and client health,
 date_modified: 2026-11-26
 ---
 
-In this article, we’ll explore how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
+In this article, we’ll explore measuring client health with AI: how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
 
 ## Why is it important to measure Client Health?
 
