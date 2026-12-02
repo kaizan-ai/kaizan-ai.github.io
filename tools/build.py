@@ -1062,8 +1062,10 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
-# Blog author, in metadata and JSON-LD only (no visible byline).
-LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples', 'url': 'https://kaizan.ai/#james-caples'}
+# Blog author, in metadata and JSON-LD only. No jobTitle (the old "Client Success Manager" was wrong).
+# No `url`: the old https://kaizan.ai/#james-caples pointed at an id that exists nowhere. Add one back
+# when an author page exists (decision pending, see PR).
+LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples'}
 
 
 def _plain_text(html_fragment: str) -> str:
@@ -4113,7 +4115,7 @@ def render_blog_feature(post: dict) -> str:
     body = ''.join(secs)
     film = re.search(r'<figure class="kz-post-video kz-film" id="([^"]+)"', body)
     minutes = max(1, round(post.get('words', 0) / 230))
-    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a 2-minute film'] if film else [])
+    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
     watch = (f'<a class="kz-feat-watch" href="#{film.group(1)}"><span class="kz-feat-watch-ic" aria-hidden="true"></span>'
              'Watch the film</a>') if film else ''
     label = blog.TOPICS.get(post['topic'], ('',))[0]
@@ -4133,7 +4135,7 @@ def render_blog_feature(post: dict) -> str:
     {nav_html(3, active='Blog')}
     <article class="kz-post kz-feature">
       <header class="kz-feat-hero">
-        <img class="kz-feat-hero-img" src="{p}{hero_rel}{asset_v(hero_rel)}" alt="" fetchpriority="high" decoding="async">
+        <img class="kz-feat-hero-img" src="{p}{hero_rel}{asset_v(hero_rel)}" alt="{E(post.get('hero_alt', ''))}" fetchpriority="high" decoding="async">
         <div class="kz-feat-hero-in">
           <h1 class="kz-feat-title">{E(post['title'])}</h1>
           {watch}
@@ -7864,7 +7866,6 @@ US_SPELLING = {
     'centralise': 'centralize', 'centralised': 'centralized',
     'capitalise': 'capitalize', 'capitalised': 'capitalized',
     'colour': 'color', 'colours': 'colors', 'coloured': 'colored',
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'behaviour': 'behavior', 'behaviours': 'behaviors', 'behavioural': 'behavioral',
     'favour': 'favor', 'favourite': 'favorite', 'favourable': 'favorable', 'favoured': 'favored',
     'labour': 'labor', 'honour': 'honor', 'honoured': 'honored',
@@ -7894,6 +7895,7 @@ US_SPELLING = {
     'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
     'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
     '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 

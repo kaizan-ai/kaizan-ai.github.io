@@ -703,6 +703,7 @@ def load_posts(include_drafts: bool = False) -> list:
             # for the section headed `closing`.
             layout=str(meta.get('layout', '')),
             hero=str(meta.get('hero', '')),
+            hero_alt=str(meta.get('hero_alt', '')),
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
             cover_alt=str(meta.get('cover_alt', '')),
