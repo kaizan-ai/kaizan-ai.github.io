@@ -679,7 +679,6 @@ def load_posts(include_drafts: bool = False) -> list:
             date_modified=str(meta.get('date_modified', '')),
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
-            cover_alt=meta.get('cover_alt'),  # optional; None -> hero alt falls back to the title
             schema_nodes=_load_schema_nodes(md_path.parent),
             author=meta.get('author', 'Kaizan'),
             category=category,

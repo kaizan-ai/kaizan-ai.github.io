@@ -7,7 +7,6 @@ category: POV
 topic: ai-for-client-service
 excerpt: Alex Beddoe, who leads biddable media at Transmission, on how AI is changing agency work and why waiting will cost leaders later.
 cover: img-1.png
-cover_alt: "Alex Beddoe, Head of Biddable Media at Transmission, beside the headline 'Agency leaders who don’t move now will be managing the fallout later', with the Transmission and Kaizan logos."
 draft: false
 tags: [client-relationship, media, artificial-intelligence, ai, b2b-marketing]
 ---
@@ -18,7 +17,7 @@ Here’s what he had to say.
 
 ## Watch the full conversation
 
-Prefer to hear it in Alex’s own words? Watch the full interview on YouTube.
+Prefer to hear it in Alex's own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/zrNlCRB28UU" target="_blank" rel="noopener">Watch the full video →</a>
 
