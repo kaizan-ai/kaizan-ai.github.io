@@ -9,7 +9,7 @@ cover_alt: "Black Kaizan title card reading Digital Entertainment and Media Plat
 draft: false
 author: James Caples
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 meta_title: Azerion on Implementing AI in Client Services
 meta_description: Colleen McDonough of Azerion talks to Kaizan CEO Glen Calvert about using AI operationally, improving client-facing teams and advice for rolling out AI.
 ---

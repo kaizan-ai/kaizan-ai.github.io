@@ -9,6 +9,7 @@ cover: img-1.png
 cover_alt: "Greg Gifford, Chief Operating Officer of SearchLab, smiling with a thumbs up beside the quote “AI leads to better results, which leads to happier clients!”"
 draft: false
 tags: [productivity, 2025-predictions, ai, clients, client-services]
+date_modified: 2026-12-02
 ---
 
 As we look ahead to a big year for AI, we sat down with some of our clients over the Christmas period to ask them what they foresee for AI in 2025 to help them deliver exceptional services to clients.

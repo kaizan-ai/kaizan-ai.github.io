@@ -8,6 +8,7 @@ excerpt: The value of reseller partnerships, the key benefits of working with a 
 cover: img-1.png
 cover_alt: "Kaizan title card in white and yellow type on a black and yellow background reading How Can AI Be Used to Optimise Partnerships With Resellers?"
 draft: false
+date_modified: 2026-12-02
 ---
 
 In this article we’ll explore the value of reseller partnerships for businesses and the key benefits of working with a reseller. We’ll also discuss the ways in which to optimise a reseller partnership and how AI can be leveraged to extract maximum value.

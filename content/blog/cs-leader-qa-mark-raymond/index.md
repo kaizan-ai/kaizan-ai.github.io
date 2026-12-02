@@ -10,7 +10,7 @@ cover_alt: "Mark Raymond, co-founder of Anything is Possible, in a portrait besi
 draft: false
 author: James Caples
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 meta_description: Mark Raymond, co-founder of Anything is Possible, on delivering a frictionless client experience, scaling client services and using AI to cut admin.
 ---
 

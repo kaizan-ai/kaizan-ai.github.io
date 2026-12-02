@@ -11,7 +11,7 @@ draft: false
 meta_title: "Stakeholder Mapping 101 for Client Relationships"
 meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring your client stakeholders."
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 howto: "How to create a stakeholder map"
 ---
 

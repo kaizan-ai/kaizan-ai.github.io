@@ -10,7 +10,7 @@ cover: img-1.png
 cover_alt: "Black Kaizan title card with the words Key Principles in Strategic Client Management, with Strategic highlighted in yellow"
 draft: false
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 author: James Caples
 ---
 
