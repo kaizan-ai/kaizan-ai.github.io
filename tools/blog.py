@@ -411,8 +411,10 @@ def _quotes(html: str) -> str:
         photo = PEOPLE_DIR / f'{slugify(name)}.jpg'
         if photo.is_file():
             src = f'../../../assets/img/people/quotes/{photo.name}{_img_v(photo)}'
+            size = _img_size(photo)
+            dims = f' width="{size[0]}" height="{size[1]}"' if size else ''
             return (f'<figure class="kz-quote-card"><blockquote>{body}</blockquote>'
-                    f'<figcaption><img class="kz-qc-photo" src="{src}" alt="{name.strip()}" loading="lazy">'
+                    f'<figcaption><img class="kz-qc-photo" src="{src}"{dims} alt="{name.strip()}" loading="lazy">'
                     f'<span><strong>{name.strip()}</strong><span>{role.strip()}</span></span></figcaption></figure>')
         return f'<blockquote>{body}<p class="kz-quote-by">{who}</p></blockquote>'
     return re.sub(r'<blockquote>.*?</blockquote>', quote, html, flags=re.S)
