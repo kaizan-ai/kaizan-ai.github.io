@@ -42,7 +42,7 @@ Tiering by client is a common idea in account service generally; the useful vers
 The top band by revenue, growth potential or strategic weight, typically the 10-20% of clients that carry a disproportionate share of portfolio revenue.
 
 - **Owner:** the account director or a senior partner, personally, not delegated to the most junior person on the bench.
-- **What it gets:** a kickoff with senior leadership from both sides in the room; a dedicated stakeholder map built in week one, covering every decision-maker, not just the day-to-day contact; weekly structured check-ins through day 60, tapering to fortnightly; a 90-day business review presented by the account director, not emailed.
+- **What it gets:** a kickoff with senior leadership from both sides in the room; a dedicated stakeholder map built in week one, covering every decision-maker, not just the day-to-day contact; weekly structured check-ins through day 60, tapering to every two weeks; a 90-day business review presented by the account director, not emailed.
 - **What's deliberately withheld from the tiers below:** the senior-partner cadence itself, and the depth of the stakeholder map. Tier 2 gets a stakeholder list; Tier 1 gets a stakeholder map that's maintained through the relationship.
 
 ### Tier 2: Core accounts
@@ -172,7 +172,7 @@ The strategies that hold up as a firm grows are the ones that scale down as clea
 Agree the tier definitions in writing before building anything else. Give each tier a named owner, a stated timeline, and an explicit list of what's withheld at the tiers below, rather than leaving the gap unspoken. Measure stakeholder coverage, contact frequency and satisfaction by tier, not just whether the client technically went live, and revisit tier assignments on a fixed cadence rather than leaving them static.
 
 **How long should onboarding take for each tier?**
-All three tracks can follow the same 30-60-90 day structure; what changes is the cadence and depth within it, not the overall length. A Tier 1 account gets weekly contact tapering to fortnightly; Tier 3 gets a single scheduled check-in at day 30 with the rest handled by a template. Stretching Tier 1 much beyond 90 days usually means the stakeholder map or the business review slipped, not that the tier needs more time by design.
+All three tracks can follow the same 30-60-90 day structure; what changes is the cadence and depth within it, not the overall length. A Tier 1 account gets weekly contact tapering to every two weeks; Tier 3 gets a single scheduled check-in at day 30 with the rest handled by a template. Stretching Tier 1 much beyond 90 days usually means the stakeholder map or the business review slipped, not that the tier needs more time by design.
 
 **Who should own onboarding at each tier?**
 Tier 1 should have a named senior owner, typically the account director, personally present at kickoff and the 90-day review. Tier 2 sits with the assigned account manager, with light senior oversight at day 30 and day 90. Tier 3 has no separate onboarding owner; it's folded into whoever owns the account day to day.
