@@ -396,7 +396,7 @@
           "name": "What is the best all-in-one agency software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Scoro is the most genuinely all-in-one platform, with CRM, projects, quoting, invoicing and time tracking natively connected, starting around $17/user/month with a 5-seat minimum. Productive trades some of Scoro's CRM depth for cleaner resource planning and is usually the first recommendation for a 20 to 150-person digital or creative agency. Neither replaces dedicated depth in every category; see the all-in-one vs. best-of-breed section above for the headcount-based trade-off.",
+            "text": "Scoro is the most genuinely all-in-one platform, with CRM, projects, quoting, invoicing and time tracking natively connected, starting around $17/user/month with a 5-seat minimum. Productive trades some CRM depth for cleaner resource planning and suits a 20 to 150-person digital or creative agency. Neither replaces dedicated depth in every category.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -405,7 +405,7 @@
           "name": "What software do creative agencies need specifically?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Creative agencies need a dedicated review and approval layer (Ziflow for documents, Krock.io for video) that generic file storage can't handle, plus production tools like Adobe Creative Cloud or Figma that the rest of the stack has to integrate around rather than replace. A project management tool built for linear task lists tends to fight creative, iterative, approval-gated work rather than help it.",
+            "text": "Creative agencies need a dedicated review and approval layer (Ziflow for documents, Krock.io for video) that generic file storage can't handle, plus production tools like Adobe Creative Cloud or Figma that the rest of the stack integrates around. A project tool built for linear task lists tends to fight iterative, approval-gated creative work.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -432,7 +432,7 @@
           "name": "What does an agency stack cost per head?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with dedicated creative tools added can run into the thousands. See the cost table above for the 20, 80 and 200-person breakdown, and note that client-intelligence tools priced per client rather than per seat scale differently from the rest of the stack.",
+            "text": "It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools priced per client, not per seat, scale differently.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -450,7 +450,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is the real adoption risk behind every purchase in this guide. Tools that require manual status updates get treated exactly like the spreadsheet they replaced, and usage quietly drops within a quarter. Test this directly in a 14-day pilot on real accounts before signing an annual contract, and ask every vendor what updates itself versus what a person has to type.",
+            "text": "This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Pilot on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -459,7 +459,7 @@
           "name": "What is the return on consolidating?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The return shows up in two places: the direct cost of redundant licences, and the admin hours an account team spends reconciling two or three partial systems instead of working from one. Kaizan clients, for the client-intelligence layer specifically, see an average 33% lower cost to serve each client and 5.4 hours of admin saved per person every week, which is a reasonable proxy for what consolidating any duplicated job in the stack is worth chasing.",
+            "text": "The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. Kaizan clients, for the client-intelligence layer specifically, see an average 33% lower cost to serve each client and 5.4 hours of admin saved per person every week, a reasonable proxy for what consolidating a duplicated job is worth.",
             "inLanguage": "@@LANG@@"
           }
         }

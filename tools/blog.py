@@ -134,6 +134,30 @@ def _img_v(path: Path) -> str:
     return '?v=' + hashlib.md5(path.read_bytes()).hexdigest()[:8]
 
 
+def _img_size(path: Path):
+    """(width, height) of a PNG or JPEG from its header, so <img> can reserve layout space
+    (no layout shift). Returns None for other formats or unreadable files."""
+    import struct
+    try:
+        data = path.read_bytes()
+    except OSError:
+        return None
+    if data[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', data[16:24])
+    if data[:2] == b'\xff\xd8':
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                h, w = struct.unpack('>HH', data[i + 5:i + 9])
+                return w, h
+            i += 2 + struct.unpack('>H', data[i + 2:i + 4])[0]
+    return None
+
+
 def _rewrite_img(match: re.Match, slug: str) -> str:
     """Rewrite a bare/relative <img src> to the depth-3 blog asset path and lazy-load it."""
     tag = match.group(0)
@@ -145,6 +169,10 @@ def _rewrite_img(match: re.Match, slug: str) -> str:
         name = src.lstrip('./')
         new_src = f"../../../assets/img/blog/{slug}/{name}{_img_v(CONTENT_DIR / slug / name)}"
         tag = tag.replace(f'src="{src}"', f'src="{new_src}"')
+    if 'width=' not in tag:
+        size = _img_size(CONTENT_DIR / slug / src.lstrip('./')) if not re.match(r'^(https?:|data:|/|\.\./)', src) else None
+        if size:
+            tag = tag.replace('<img', f'<img width="{size[0]}" height="{size[1]}"', 1)
     if 'loading=' not in tag:
         tag = tag.replace('<img', '<img loading="lazy" decoding="async"', 1)
     return tag
@@ -385,8 +413,10 @@ def _quotes(html: str) -> str:
         photo = PEOPLE_DIR / f'{slugify(name)}.jpg'
         if photo.is_file():
             src = f'../../../assets/img/people/quotes/{photo.name}{_img_v(photo)}'
+            size = _img_size(photo)
+            dims = f' width="{size[0]}" height="{size[1]}"' if size else ''
             return (f'<figure class="kz-quote-card"><blockquote>{body}</blockquote>'
-                    f'<figcaption><img class="kz-qc-photo" src="{src}" alt="{name.strip()}" loading="lazy">'
+                    f'<figcaption><img class="kz-qc-photo" src="{src}"{dims} alt="{name.strip()}" loading="lazy">'
                     f'<span><strong>{name.strip()}</strong><span>{role.strip()}</span></span></figcaption></figure>')
         return f'<blockquote>{body}<p class="kz-quote-by">{who}</p></blockquote>'
     return re.sub(r'<blockquote>.*?</blockquote>', quote, html, flags=re.S)

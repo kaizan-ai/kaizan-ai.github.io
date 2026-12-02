@@ -1187,7 +1187,7 @@ def ld_script(nodes: list, ident: str = '') -> str:
     return f'<script type="application/ld+json"{attr}>{json.dumps(data, ensure_ascii=False)}</script>'
 
 
-def page_head(title: str, depth: int, description: str = '', extra_head: str = '') -> str:
+def page_head(title: str, depth: int, description: str = '', extra_head: str = '', brand: bool = True) -> str:
     p = relpath(depth)
     desc = description or 'Kaizan: client super intelligence for professional services firms.'
     # Content-hash cache busting: the query changes only when the file does,
@@ -1204,7 +1204,7 @@ def page_head(title: str, depth: int, description: str = '', extra_head: str = '
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         {gtm_head_snippet()}
-        <title>{E(title)} · Kaizan</title>
+        <title>{E(title)}{' · Kaizan' if brand else ''}</title>
         <meta name="description" content="{E(desc)}">
         <link rel="icon" type="image/png" sizes="32x32" href="{p}assets/img/favicon-32x32.png{asset_v('assets/img/favicon-32x32.png')}">
         <link rel="icon" type="image/png" sizes="16x16" href="{p}assets/img/favicon-16x16.png{asset_v('assets/img/favicon-16x16.png')}">
@@ -4097,7 +4097,9 @@ def render_blog_post(post: dict) -> str:
     """Render a single blog post page at /blog/<topic>/<slug>/index.html (depth 3)."""
     if post.get('layout') == 'feature':
         return render_blog_feature(post)
-    hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}" '
+    hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
+    hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
+    hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
             f'alt="{E(post.get("cover_alt") or post["title"])}" decoding="async">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
@@ -4126,9 +4128,12 @@ def render_blog_post(post: dict) -> str:
     if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
-    return page_head(post.get('meta_title') or post['title'], 3,
+    # Keep the whole <title> within 60 characters: drop the " · Kaizan" suffix when it would overflow.
+    page_title = post.get('meta_title') or post['title']
+    return page_head(page_title, 3,
                      post.get('meta_description') or post.get('excerpt', ''),
-                     extra_head=extra + '\n        ' + resources_head(3)) + body + page_foot()
+                     extra_head=extra + '\n        ' + resources_head(3),
+                     brand=len(page_title) + len(' · Kaizan') <= 60) + body + page_foot()
 
 
 RESOURCES_HUB = [

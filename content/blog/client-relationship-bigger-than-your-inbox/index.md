@@ -11,7 +11,7 @@ meta_title: "The Client Relationship Is Bigger Than Your Inbox"
 meta_description: "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early."
 schema: true
 date_modified: 2026-10-09
-tags: [ai-for-cavemen, artificial-intelligence, client-intelligence, client-relationship, client-attrition]
+tags: [artificial-intelligence, client-intelligence, client-relationship, client-attrition]
 ---
 
 Your client does not just talk to you.
@@ -82,3 +82,5 @@ See clearly, then act early. In that order.
 A generic AI assistant remembers what you tell it.
 
 Kaizan remembers what your client told everyone, giving teams a clearer view of the future of client service. This is a new era in client relationships at scale, and a defining era for how teams work.
+
+See the [Kaizan product](https://kaizan.ai/product/), compare [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), or start with a [pilot](https://kaizan.ai/pricing/).

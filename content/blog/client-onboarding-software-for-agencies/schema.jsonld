@@ -92,7 +92,7 @@
           "name": "What is the best client onboarding software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There isn't a single best one; it depends on your CRM and your pricing sensitivity. Rocketlane is the strongest all-rounder if you want onboarding plus ongoing delivery management in one tool. Arrows is the best fit if HubSpot is already your system of record. GUIDEcx suits high-volume, highly templated onboarding where consistency matters more than price transparency. Dock is the most accessible for a smaller team that wants a free tier to start on.",
+            "text": "There isn't a single best one; it depends on your CRM and pricing sensitivity. Rocketlane is the strongest all-rounder for onboarding plus delivery management. Arrows fits best if HubSpot is your system of record. GUIDEcx suits high-volume, templated onboarding. Dock is the most accessible for a smaller team that wants a free tier.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -101,7 +101,7 @@
           "name": "What are the best client onboarding solutions for small agencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a small agency, Dock's free tier or a cloned template inside Notion or ClickUp (see \"Automating client onboarding with the tools you already have\" above) will cover most needs without a seat-based contract. By contrast, accounting firms often need secure, document-heavy onboarding from the start. Most small agencies fail the decision test in this guide and don't need a paid tool at all.",
+            "text": "For a small agency, Dock's free tier or a cloned template inside Notion or ClickUp (see \"Automating client onboarding with the tools you already have\" above) will cover most needs without a seat-based contract. Accounting firms often need secure, document-heavy onboarding from the start. Most small agencies fail the decision test and don't need a paid tool.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -110,7 +110,7 @@
           "name": "What happens after onboarding ends?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Onboarding software's job finishes once the client is live. What happens afterward, relationship health, retainer renewal risk, expansion opportunities, sits in a different category: client intelligence or client success software. See \"Onboarding software vs. client intelligence\" above for how the two fit together.",
+            "text": "Onboarding software's job finishes once the client is live. What happens afterward, relationship health, retainer renewal risk, upsell opportunities, sits in a different category: client intelligence or client success software. See \"Onboarding software vs. client intelligence\" above for how the two fit together.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -119,7 +119,7 @@
           "name": "How much does client onboarding software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends heavily on the pricing model. Some tools offer a free plan, while paid plans vary by seat count, volume, or tier. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your internal team size. Dock ($350/month for 5 users, plus $50/month per extra seat, up to $1,000/month for Premium) is a flat tier plus $50 per extra seat. Volume-based tools like Arrows ($500/month) scale with how many onboardings you run, not your headcount. Model your own numbers using the worked example in the cost table above before comparing sticker prices.",
+            "text": "Pricing models differ. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your team size. Dock is a flat tier ($350/month for 5 users, plus $50 per extra seat, up to $1,000/month for Premium). Arrows ($500/month) scales with onboardings, not headcount. Model your own numbers in the cost table above.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -137,7 +137,7 @@
           "name": "Do we need it if we already have a project management tool?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only if your PM tool's client-facing experience is weak and your onboarding volume is high enough to justify a dedicated layer. Dedicated tools are stronger when client-facing task tracking and progress tracking really matter. Most PM tools can approximate a client portal with a shared view; a dedicated onboarding tool is worth the extra cost mainly for its templates, automated nudges and CRM triggers, not for capabilities a PM tool entirely lacks.",
+            "text": "Only if your PM tool's client-facing experience is weak and your onboarding volume justifies a dedicated layer. Most PM tools can approximate a client portal with a shared view. A dedicated tool is worth the extra cost mainly for templates, automated nudges and CRM triggers, or when client-facing task tracking matters most.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -146,7 +146,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is the real adoption risk, and it's worth testing in a 14-day pilot before signing an annual contract. The failure pattern is consistent across the tools we've seen agencies try: a tool that requires manual status updates gets treated exactly like the spreadsheet it replaced, and usage quietly drops within a quarter. Adoption is better when it removes repetitive work and shortens time to value. Ask every vendor, in the pilot, how much of the status update is automatic versus typed by a human.",
+            "text": "This is the real adoption risk, so test it in a 14-day pilot before signing an annual contract. A tool that requires manual status updates gets treated exactly like the spreadsheet it replaced, and usage quietly drops within a quarter. Ask every vendor in the pilot how much of the status update is automatic versus typed by a human.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -206,7 +206,7 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "Client Onboarding Software: Do Agencies Need It?",
+      "name": "Client Onboarding Software: Do Agencies Need It? (2026)",
       "description": "Most agencies don't need client onboarding software until they run about 10 concurrent onboardings. Rocketlane, GUIDEcx, Dock and Arrows compared.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {

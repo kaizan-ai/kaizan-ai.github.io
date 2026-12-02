@@ -11,7 +11,9 @@ draft: false
 tags: [client success software, client success platform, agencies, professional services, gainsight, software comparison]
 ---
 
-**The short answer:** there is no single best client success software for every agency. Gainsight and Totango were built for SaaS renewal teams managing product seats, not retainers. Vitally and ClientSuccess are faster to launch but thinner on agency-specific workflows like scope and billable hours. Kaizan is the one built from the ground up for client service teams at marketing, advertising, and professional services firms, priced per client rather than per seat. The table below gives you the verdict in one look; the rest of this page shows our method and the evidence behind it.
+**The short answer:** there is no single best client success software for every agency. Gainsight and Totango were built for SaaS renewal teams managing product seats, not retainers. Vitally and ClientSuccess launch faster but are thinner on agency workflows like scope and billable hours. Kaizan is the one built from the ground up for client service teams at agencies and professional services firms.
+
+Kaizan is priced per client rather than per seat. The table below gives you the verdict in one look; the rest of this page shows our method and the evidence behind it.
 
 ![Verdict summary: which client success tools suit agencies and professional services firms, and where each struggles.](best-client-success-software-for-agencies-verdict.png)
 
@@ -37,7 +39,7 @@ If your team runs retainers, projects, or a mixed book of accounts, the shape of
 
 ## What "client success software" actually means, and why the agency version looks different
 
-Client success software is a category built to answer one question: is this account healthy, and what should we do about it? Most of the tools that rank for that search were built for a specific buyer: a B2B software company with product usage data, in-app telemetry, and an account manager who inherits accounts after sales closes them.
+Client success software is a category built to answer one question: is this account healthy, and what should we do about it? "Client success management software" and "client success management platform" describe the same category; the agency-specific version is sometimes called a client success platform instead. Most of the tools that rank for that search were built for a specific buyer: a B2B software company with product usage data, in-app telemetry, and an account manager who inherits accounts after sales closes them.
 
 Agencies and professional services firms are a different animal. There's no product login to measure. The signal lives in meetings, emails, Slack threads, and the thousand small judgement calls an account director makes about tone, scope, and risk. A client success management platform built around product usage events has almost nothing to read on an agency account, because there usually isn't a product to instrument.
 
@@ -47,7 +49,7 @@ That's the gap this market has left open, and it's why "best client success soft
 
 ### Kaizan
 
-Kaizan is a client success platform built specifically for agencies and professional services firms running many high-touch relationships across dispersed teams. It joins every client call, email, and chat thread automatically, builds a permissioned, always-current memory for each client, and scores every relationship against four dimensions of health: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, known together as [The Evidence-Based Client Health Standard](https://www.kaizan.ai/us/product/#health-model). AI Helpers then act on that memory: drafting follow-ups, flagging stakeholder coverage gaps, and surfacing upsell signals the account team didn't ask for. It's priced per client rather than per seat, which matters because agency account teams are usually bigger relative to client count than a typical SaaS client success org.
+Kaizan is a client success platform built specifically for agencies and professional services firms running many high-touch relationships across dispersed teams. It joins every client call, email, and chat thread automatically, builds a permissioned, always-current memory for each client, and scores every relationship against four dimensions of health: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, known together as [The Evidence-Based Client Health Standard](https://kaizan.ai/us/product/#health-model). AI Helpers then act on that memory: drafting follow-ups, flagging stakeholder coverage gaps, and surfacing upsell signals the account team didn't ask for. It's priced per client rather than per seat, which matters because agency account teams are usually bigger relative to client count than a typical SaaS client success org.
 
 ### Gainsight
 
@@ -97,7 +99,7 @@ We built a simple rubric to help agencies choose the right client success tools,
 
 - **Gives leadership a portfolio view.** A strong tool should help leaders see risk, forecast retainer renewals, and spot growth opportunities across accounts.
 
-- **Connects to the tools your team already uses.** Time-to-value matters, and so does avoiding a heavy admin burden just to keep data flowing.
+- **Connects to the tools your team already uses.** Time to first useful output matters, and so does avoiding a heavy admin burden just to keep data flowing.
 
 - **Prices in a way that fits service firms.** Per-seat pricing can get expensive fast when account teams, delivery leads, and leadership all need visibility.
 
@@ -207,7 +209,7 @@ Every tool on this list except Kaizan and Vitally keeps its real pricing behind 
 - **Odie**, the AI "Customer Knowledge Engine" that Totango rebranded into in September 2026, publishes a starting price of $500/month for its knowledge engine and $1,500/month for its full Customer Operating System, though this is a different product shape (AI-agent knowledge retrieval) from the classic client success dashboard most agencies searching for "Totango" are actually picturing.
 - **Gainsight, legacy Totango/Catalyst, Planhat, ChurnZero, and ClientSuccess** are all quote-based above an entry tier (where one exists at all). Third-party deal-tracking sources put typical small and mid-market annual contracts for these tools anywhere from roughly $18,000 to $180,000 a year depending on team size and tier, almost always billed per seat rather than per client, which means the price rises as you add account directors, not as your client count grows.
 
-That per-seat-versus-per-client distinction is the practical difference most agencies feel first. An agency adding a fourth account director to cover client growth pays more for a per-seat tool regardless of whether client count changed, and pays the same for Kaizan unless the number of clients covered actually increases. That matters when the goal is to grow client accounts efficiently, not just add headcount. You can model your own numbers, including retention and upsell assumptions specific to your portfolio, using [Kaizan's ROI calculator](https://www.kaizan.ai/us/pricing/#roi-calculator), which is free, takes about 30 seconds, and needs no email to see the first result.
+That per-seat-versus-per-client distinction is the practical difference most agencies feel first. An agency adding a fourth account director to cover client growth pays more for a per-seat tool regardless of whether client count changed, and pays the same for Kaizan unless the number of clients covered actually increases. That matters when the goal is to grow client accounts efficiently, not just add headcount. You can model your own numbers, including retention and upsell assumptions specific to your portfolio, using [Kaizan's ROI calculator](https://kaizan.ai/us/pricing/#roi-calculator), which is free, takes about 30 seconds, and needs no email to see the first result.
 
 ## How to choose, in seven steps
 
@@ -223,34 +225,30 @@ Also check whether the platform can assign accounts and manage accounts consiste
 
 ## Frequently asked questions
 
+**What is the best client success software for agencies?**
+There is no single best client success software for every agency. Gainsight and Totango were built for SaaS renewal teams managing product seats, not retainers. Vitally and ClientSuccess launch faster but are thinner on agency workflows like scope and billable hours. Kaizan is the one built from the ground up for client service teams at agencies and professional services firms.
+
 **What is client success software?**
-Client success software is a platform that tracks the health of a client or client relationship, usually by scoring signals like engagement, satisfaction, and usage, so a team can act on risk or growth before a retainer renewal conversation. Most of the category was built for B2B software companies tracking product usage; a smaller set, including Kaizan, is built specifically for agencies and professional services firms whose signal lives in conversations rather than product logins. "Client success management software" and "client success management platform" describe the same category; the agency-specific version is sometimes called a client success platform instead.
+Client success software is a platform that tracks the health of a client relationship, usually by scoring signals like engagement, satisfaction and usage, so a team can act on risk or growth before a renewal conversation. Most of the category was built for B2B software companies. A smaller set, including Kaizan, is built for agencies, whose signal lives in conversations.
 
 **Which client success software should an agency actually choose?**
-It depends on your operating model. The best choice depends on whether your team needs to improve client retention across a relationship-led client journey or manage product-led onboarding and adoption. The right client success tools should match how your client success team actually works day to day. If you run high-touch accounts, look for software that helps you track relationship health, spot risk early, and coordinate actions across the people involved. If you run a product-led motion, you may need stronger in-app adoption, usage tracking, and automated lifecycle workflows instead.
+It depends on your operating model. If you run high-touch accounts, look for software that tracks relationship health, spots risk early and coordinates actions across the people involved. If you run a product-led motion, you may need stronger in-app adoption, usage tracking and automated lifecycle workflows instead.
 
 **Can we use both a CRM and a client success platform?**
-Yes. In many firms, the two systems do different jobs and work better together than as substitutes. A CRM is usually built for pre-sale client relationship management and pipeline data, while a client success platform manages the post-sale client relationship across the client lifecycle.
-
-Your CRM may tell you who the account owner is, the deal value, and when the contract closes. But it usually does not show the full picture of client health, delivery risk, stakeholder sentiment, or the next best action after go-live.
-
-Client success software fills that gap. It helps account teams track onboarding, engagement, retainer renewal risk, upsell signals, and service issues in one place. That makes it easier to spot problems early, coordinate across teams, and act before a client relationship starts to slip.
-
-For many agencies and professional services firms, the best setup is not CRM or client success software. It is both: CRM for pipeline and commercial data, and client success software for retention, growth, and day-to-day client management.
+Yes. A CRM holds pre-sale pipeline data: the account owner, deal value and contract close date. A client success platform manages the post-sale relationship: client health, delivery risk, stakeholder sentiment, retainer renewal risk and the next best action. For many agencies and professional services firms the best setup is both, not one or the other.
 
 **What does switching client success software actually involve?**
-Yes—most teams can switch without too much disruption if they plan the migration carefully. That usually means exporting notes, health scores, support data, and other records used to assess client health before moving into the new system.
-
-It's also worth confirming that the new platform supports retainer renewal management before you retire the old process. A phased rollout, clear ownership, and basic data checks usually make the transition smoother for the team and safer for client relationships.
+Most teams can switch without much disruption if they plan the migration. Export notes, health scores, support data and other records used to assess client health before moving. Confirm the new platform supports retainer renewal management before retiring the old process, and use a phased rollout with clear ownership and basic data checks.
 
 **Where is client success software the wrong choice for an agency?**
-A client success platform can be the wrong choice when your main need is a help desk, ticket routing, and support workflows, in which case something like HubSpot Service Hub may be a better fit than a dedicated post-sale platform. It can also be the wrong fit for a business seeking perfect call records and coaching features first, where a conversation-intelligence tool may be more appropriate.
+A client success platform is the wrong choice when your main need is a help desk, ticket routing and support workflows, where something like HubSpot Service Hub may fit better. It is also the wrong fit if you want perfect call records and coaching features first, where a conversation-intelligence tool is more appropriate.
 
 **How much does client success software cost for an agency?**
-When you compare tools on cost, judge spend against revenue retention, not just seat count, because the cheaper option is not better if it weakens retainer renewals or limits scope expansion in existing accounts.
+Judge spend against revenue retention, not just seat count, because the cheaper option is not better if it weakens retainer renewals or limits scope expansion in existing accounts. Features like advanced analytics push the price up, but only justify the premium if your team will use the reporting to improve client experience and retention.
 
-Features like advanced analytics can push the price up, but they only justify that premium if your team will actually use the reporting to improve client experience and retention.
+
+Related guides: [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/), [AgencyAnalytics alternatives](https://kaizan.ai/blog/client-software/agencyanalytics-alternatives/), [attrition management software vendor questions](https://kaizan.ai/blog/client-software/attrition-management-software-vendor-questions/) for retention buyers, [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/) and [how to build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/) for build-versus-buy readers. See [pricing](https://kaizan.ai/pricing/) for Kaizan.
 
 ---
 
-*This page was last checked for pricing and feature accuracy in November 2026, including Totango's September 10, 2026 rebrand to Odie. Vendor pricing shown without a vendor source link is drawn from third-party deal-tracking estimates, not vendor-published list prices, and should be treated as directional. See our [full pricing](https://www.kaizan.ai/us/pricing/) for Kaizan's current, published rates.*
+*This page was last checked for pricing and feature accuracy in November 2026, including Totango's September 10, 2026 rebrand to Odie. Vendor pricing shown without a vendor source link is drawn from third-party deal-tracking estimates, not vendor-published list prices, and should be treated as directional. See our [full pricing](https://kaizan.ai/us/pricing/) for Kaizan's current, published rates.*

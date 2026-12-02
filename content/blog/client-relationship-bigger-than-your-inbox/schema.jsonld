@@ -1,0 +1,117 @@
+{
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "The Client Relationship Is Bigger Than Your Inbox",
+      "description": "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-10-09",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": [
+          "@@PAGE@@"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@id": "@@PAGE@@#img-1"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#lia-grant",
+      "name": "Lia Grant"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early.",
+      "abstract": "Your client does not just talk to you.",
+      "author": {
+        "@id": "https://kaizan.ai/#lia-grant"
+      },
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "dateModified": "2026-10-09",
+      "articleSection": "Client software",
+      "keywords": [
+        "artificial-intelligence",
+        "client-intelligence",
+        "client-relationship",
+        "client-attrition"
+      ],
+      "wordCount": 931,
+      "inLanguage": "@@LANG@@",
+      "isAccessibleForFree": true,
+      "image": [
+        "https://kaizan.ai/assets/img/blog/client-relationship-bigger-than-your-inbox/cover.png"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/client-relationship-bigger-than-your-inbox/cover.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/client-relationship-bigger-than-your-inbox/cover.png",
+      "caption": "@@TITLE@@",
+      "description": "@@TITLE@@",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}
