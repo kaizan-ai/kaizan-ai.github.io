@@ -5,6 +5,7 @@ date: 2026-05-18
 author: Lia
 category: POV
 topic: client-software
+meta_description: "Gabriella Krite of The Kite Factory on using Kaizan AI to unify fragmented client data, improve visibility across client relationships and build accountability."
 excerpt: Gabriella Krite of The Kite Factory shares how AI helps her team unify fragmented client data, improve visibility and create accountability.
 cover: img-1.png
 draft: false
@@ -18,6 +19,8 @@ tags: [client-success, advertising, artificial-intelligence, client-relationship
 Prefer to hear it in Gabriella's own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/z0F95dq25o4" target="_blank" rel="noopener">Watch the full video →</a>
+
+**Video summary:** in the full interview, Gabriella Krite, Managing Partner of Operations at The Kite Factory, explains how client data became fragmented across teams, tools and individuals as the agency grew, and how implementing Kaizan AI gave her team one view of every client, less reliance on status meetings and manual updates, and a shared record of what has been said and agreed.
 
 
 The Kite Factory is an independent media agency known for delivering highly tailored client servicing.
@@ -63,6 +66,8 @@ Instead of relying on multiple systems or internal check-ins, teams can now acce
 This shift removes the need to chase updates or rely on fragmented information.
 
 Teams can now access insights instantly, in a consistent and unbiased format.
+
+For a wider look at why this matters, see our guide to [what a CRM misses about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/), and why [CRM data decays without a clear process](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/) when updating a field competes with a client conversation.
 
 **A New Level of Visibility**
 
@@ -121,3 +126,9 @@ This enables them to:
 For operations leaders, this creates a more scalable and reliable way to manage client servicing.
 
 > “The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.”
+
+## Related reading
+
+- [How The Kite Factory uses AI to level up client relationships](https://kaizan.ai/blog/client-health/kite-factory-ai-client-relationships/)
+- [CRM hygiene for account teams: what to keep clean and why it decays](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/)
+- [CRM for service businesses: what CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)

@@ -23,7 +23,7 @@
           "name": "What is client relation management, and how is it different from CRM?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Client relation management is the ongoing discipline of understanding, serving, and growing a client relationship. CRM, customer relationship management software, is one tool that supports part of that discipline: the administrative record of contacts, deals, contact management, and contract terms. A business can run strong client relation management with a basic CRM, or a clean CRM while being genuinely blind to client sentiment. The two are not interchangeable.",
+            "text": "Client relation management is the ongoing discipline of understanding, serving, and growing a client relationship. CRM, client relationship management software, is one tool that supports part of that discipline: the administrative record of contacts, deals, contact management, and contract terms. A business can run strong client relation management with a basic CRM, or a clean CRM while being genuinely blind to client sentiment. The two are not interchangeable.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -87,8 +87,8 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "CRM for Service Businesses: What a CRM Misses About Clients",
-      "description": "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it.",
+      "name": "CRM for Service Businesses: What CRMs Miss About Client Relationships",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -187,7 +187,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it.",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
       "abstract": "A CRM for a service business stores contacts, deals, and activity logs. It was built to run a sales pipeline, not to hold a client relationship. The emails, calls, and meetings where a relationship actually lives mostly never reach a CRM field, which is how a team can keep a clean CRM and still get blindsided by a client who leaves.",
       "image": [
         "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/crm-vs-client-success-platform-ownership.png"
@@ -252,7 +252,10 @@
         "@@ROOT@@/blog/client-software/client-relationship-bigger-than-your-inbox/",
         "@@ROOT@@/integrations/",
         "@@ROOT@@/product/#health-model",
-        "@@ROOT@@/pricing/"
+        "@@ROOT@@/pricing/",
+        "@@ROOT@@/blog/client-software/crm-for-advertising-agencies/",
+        "@@ROOT@@/blog/client-software/crm-hygiene-for-account-teams/",
+        "@@ROOT@@/blog/client-software/client-management-software-for-agencies/"
       ],
       "associatedMedia": [
         {
@@ -260,6 +263,9 @@
         },
         {
           "@id": "@@PAGE@@#img-3"
+        },
+        {
+          "@id": "@@PAGE@@#video"
         }
       ]
     },
@@ -289,6 +295,19 @@
       "caption": "Venn diagram: CRM software is a small part of client relation management.",
       "description": "Venn diagram: CRM software is a small part of client relation management.",
       "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "Client health scores, written straight back into your CRM",
+      "description": "A client health score written back onto a CRM record, with the risk flag linking to the call or email behind it.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video-poster.jpg",
+      "uploadDate": "2026-11-05",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video.mp4",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      }
     }
   ]
 }

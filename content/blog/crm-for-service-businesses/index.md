@@ -1,5 +1,5 @@
 ---
-title: "CRM For Service Business: What CRMs Miss About Client Relationships"
+title: "CRM for Service Businesses: What CRMs Miss About Client Relationships"
 date: 2026-11-05
 author: James Caples
 category: POV
@@ -9,7 +9,7 @@ cover: crm-vs-client-success-platform-ownership.png
 draft: false
 tags: [crm, client relationships, client health, salesforce, hubspot, service businesses]
 meta_title: "CRM for Service Businesses: What a CRM Misses About Clients"
-meta_description: "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it."
+meta_description: "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring."
 keywords: [CRM for service business, CRM for service businesses, CRM account management, client relation management, client health scoring, Salesforce client health, HubSpot client health]
 date_modified: 2026-11-05
 meta_author: James Caples
@@ -25,7 +25,7 @@ A CRM for a service business stores contacts, deals, and activity logs. It was b
 - You do not need to replace Salesforce or HubSpot to fix this. Client health scoring can write back into the CRM you already run, so leadership still has one place to look.
 - Account managers are not the problem. About 35 to 40% of an account handler's job is now admin, by one agency's own chief client officer's estimate, which leaves little time to fill in everything a CRM field expects.
 
-Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why.
+Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why. If you are choosing between tools, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/); if you run an agency, the [CRM for advertising agencies](https://kaizan.ai/blog/client-software/crm-for-advertising-agencies/) guide covers the objects that matter there.
 
 ## What Client Relationship Management (CRM) For A Service Business Is Actually Built To Do
 
@@ -109,6 +109,8 @@ If you already run a CRM for a service business, the fix for many small business
 
 ![Client health scores, written straight back into your CRM](video.mp4)
 
+**Video summary:** the clip shows a client health score written back onto a CRM record, with the risk flag linking to the call or email behind it, as described in the steps below.
+
 Here is what that looks like in practice, based on [Kaizan's published integration behaviour](https://kaizan.ai/integrations/) with the two CRMs most service businesses run:
 
 1. **Connect the CRM by OAuth.** Both the HubSpot and Salesforce integrations run on two-way sync, so the connection reads existing records, writes back to them, and fits alongside your existing tools.
@@ -121,7 +123,7 @@ What this does not require is choosing between tools. The CRM keeps its job as t
 
 ## Why Account Managers Don't Update The CRM
 
-It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages. The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
+It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages (see [CRM hygiene for account teams](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/) for the routine that fixes it). The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
 
 The pattern shows up directly in how account managers describe their own week. One commercial leader building an internal CRM for his team told us account managers were not consistently maintaining the data his project depended on, not from a lack of will but because nothing about the system made that update feel necessary at the time it mattered. Another agency's chief client officer put a number on the same pressure: with 35 to 40% of an account handler's time already gone to admin, a non-essential CRM update is one of the first things to slip.
 
