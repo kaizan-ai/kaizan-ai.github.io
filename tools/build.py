@@ -7838,6 +7838,8 @@ US_SPELLING = {
     'personalisation': 'personalization',
     'prioritise': 'prioritize', 'prioritised': 'prioritized', 'prioritising': 'prioritizing',
     'recognise': 'recognize', 'recognised': 'recognized', 'recognising': 'recognizing',
+    'analysable': 'analyzable', 'internalise': 'internalize', 'internalised': 'internalized',
+    'internalising': 'internalizing',
     'analyse': 'analyze', 'analysed': 'analyzed', 'analysing': 'analyzing',
     'maximise': 'maximize', 'maximised': 'maximized', 'maximising': 'maximizing',
     'minimise': 'minimize', 'minimised': 'minimized', 'minimising': 'minimizing',
