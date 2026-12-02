@@ -116,7 +116,7 @@ Share the audit results from step 2 without blame. The framing that works: "This
 
 **Owner:** Head of Ops / COO, with whoever owns the CRM admin. **Time:** Half a day to connect; ongoing after that with no manual work.
 
-Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations run two-way sync by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. In Salesforce, the relationship health score, scored against [The Evidence-Based Client Health Standard](https://www.kaizan.ai/us/product/#health-model), writes back directly to the Account object. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith.
+Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations run two-way sync by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. In Salesforce, the relationship health score, scored against [CARE](https://www.kaizan.ai/product/#health-model), writes back directly to the Account object. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith.
 
 **Failure mode:** Automating the fields that were never the problem (deal stage, retainer renewal date, which the CRM already handles well) and leaving the ones that actually decay, stakeholder and sentiment, as manual fields. Automation only helps if it targets where the hygiene problem actually lives.
 
@@ -177,7 +177,7 @@ Maintaining clean CRM data takes continuous improvement, not a one-off push.
 
 Track the same scorecard from step 6, including the key metrics, over at least two cycles before judging it. The signal to watch is not whether every field is perfect; it is whether the baseline number keeps moving without anyone having to run a manual push to move it. The aim is better data quality and measurable data quality improvements over time.
 
-For scale, these are Kaizan's own portfolio averages, published on our pricing page, not a guarantee for any single firm: clients see **26%+ average revenue growth per client**, **45% of at-risk revenue protected** through earlier signals, **33% lower cost to serve** each client, and **5.4 hours of admin saved per person, per week**, time that used to go into exactly this kind of manual update. The size of the gain for any one firm depends on how much of the relationship currently lives outside any system at all, which is precisely what the baseline audit in step 2 measures, with cleaner records supporting operational efficiency and stronger client relationships.
+For scale, our pricing page has a calculator that models the effect on your own numbers; time that used to go into exactly this kind of manual update is the first place to look. The size of the gain for any one firm depends on how much of the relationship currently lives outside any system at all, which is precisely what the baseline audit in step 2 measures, with cleaner records supporting operational efficiency and stronger client relationships.
 
 ## What to automate, and what must stay human
 
@@ -238,4 +238,4 @@ They're used interchangeably in most conversations, and for the purposes of this
 
 ---
 
-Want to see what automatic capture looks like against your own book of accounts? [Book a demo](https://www.kaizan.ai/us/).
+Want to see what automatic capture looks like against your own book of accounts? [Book a demo](https://www.kaizan.ai/).

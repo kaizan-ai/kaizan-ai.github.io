@@ -20,7 +20,7 @@ Most onboarding guides describe one process and assume every new client deserves
 - Tier the client first, then build onboarding around the tier. Reversing the order is the most common failure mode.
 - What you withhold below Tier 1 should be a stated design choice, not an unspoken gap a client discovers on their own.
 - Professional services firms retain roughly 83-85% of clients a year on average across recent benchmark studies, which means losing something close to 1 in 6 accounts annually before any intervention.
-- Kaizan clients see 26%+ average revenue growth per client and protect 45% of revenue at risk through early signal, which is the argument for spending differently across tiers rather than equally.
+- Catching risk and growth signals early is the argument for spending differently across tiers rather than equally.
 
 ## When to tier onboarding, and when not to
 
@@ -78,7 +78,7 @@ That revenue isn't lost evenly. It concentrates in accounts that were never give
 
 Here's an illustrative worked example, built for this guide rather than drawn from a single client's real numbers (every input below is a stated assumption, not a survey finding): a 300-person agency with 40% of its headcount client-facing (120 people), running a portfolio worth $20M a year. At 16% average attrition, that's $3.2M of revenue at risk annually before anyone intervenes. If the top tier holds a reasonably typical 35-40% of total portfolio revenue across perhaps 12-15 accounts, as is common in agencies that already tier by value, that's upward of $1.1M-$1.3M riding on a small enough group of relationships that giving them a different first 90 days, rather than the same templated kickoff as everyone else, is not a hard case to make internally.
 
-Kaizan's own published portfolio mechanics put a number on what's recoverable once a firm is actively managing that risk rather than discovering it late: Kaizan clients see 26%+ average revenue growth per client, and the platform's own ROI model credits roughly 45% of revenue at risk as protected through early signal, both figures drawn from Kaizan's own client portfolio, not the illustrative example above. The same math scales whether a firm sits at the 150-employee end of this range or the 10,000-employee end; only the absolute dollars change, not the argument for treating the top band of accounts differently from day one, because investing differently by tier supports long term success and business growth, not just immediate revenue protection.
+Kaizan's own ROI model on its pricing page lets a firm test what's recoverable once it is actively managing that risk rather than discovering it late. The same math scales whether a firm sits at the 150-employee end of this range or the 10,000-employee end; only the absolute dollars change, not the argument for treating the top band of accounts differently from day one, because investing differently by tier supports long term success and business growth, not just immediate revenue protection.
 
 ## A worked example, end to end: one Tier 1 onboarding
 

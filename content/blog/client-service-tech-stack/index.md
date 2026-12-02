@@ -146,7 +146,7 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 | **Looker Studio** | Teams wanting free, flexible dashboards | Free | You have to build and maintain every report yourself; no native client data capture |
 | **Rocketlane** | Client onboarding project tracking | Per-seat, quote-based at scale | Strong for client onboarding engagement specifically; less suited to the ongoing relationship after day 30 |
 
-**Why Kaizan sits in the score-and-health lane and not in reporting or automation alone:** it captures calls, email and chat automatically, scores every relationship against [The Evidence-Based Client Health Standard](https://kaizan.ai/product/#health-model), and then drafts the follow-up, updates the CRM and flags the risk, which spans capture, scoring and action rather than one lane. That's a deliberate design choice, not a claim that one tool should replace all four lanes for every firm. A 10-person team running five clients off HubSpot and a shared inbox doesn't need this. A 60-person agency running 80 relationships across three offices usually does.
+**Why Kaizan sits in the score-and-health lane and not in reporting or automation alone:** it captures calls, email and chat automatically, scores every relationship against [CARE](https://kaizan.ai/product/#health-model), and then drafts the follow-up, updates the CRM and flags the risk, which spans capture, scoring and action rather than one lane. That's a deliberate design choice, not a claim that one tool should replace all four lanes for every firm. A 10-person team running five clients off HubSpot and a shared inbox doesn't need this. A 60-person agency running 80 relationships across three offices usually does.
 
 ## How We Assessed These Tools
 
