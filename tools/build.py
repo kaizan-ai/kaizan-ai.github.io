@@ -1119,7 +1119,10 @@ def ld_post_faq(post: dict):
         if lvl == 2:
             inside = bool(re.match(r'^(frequently asked questions|faqs?\b)', text, re.I))
         elif inside and lvl == 3:
-            pairs.append((text, _plain_text(re.sub(r'<span class="ic"[^>]*>.*?</span>', '', content, flags=re.S))))
+            # Rendered accordions put the answer in <div class="kz-faq-a">; take only that, so the "+"
+            # toggle icon and any text after the last item (a closing CTA) stay out of the schema.
+            m = re.search(r'<div class="kz-faq-a">(.*?)</div></details>', content, re.S)
+            pairs.append((text, _plain_text(m.group(1) if m else content)))
     if not pairs:
         return None
     return {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'inLanguage': LD_LANG,

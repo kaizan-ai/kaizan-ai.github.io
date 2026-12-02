@@ -9,6 +9,8 @@ excerpt: Rik Moore of The Kite Factory shares how AI helps teams understand clie
 cover: cover.png
 draft: false
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
+meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations."
+cover_alt: "Rik Moore, Managing Partner for Strategy at The Kite Factory, on an interview quote card."
 ---
 
 **Rik Moore, Managing Partner for Strategy at The Kite Factory, shares how AI is helping teams better understand clients, spot risks earlier, and continuously improve client interactions.**
@@ -49,7 +51,7 @@ During meetings, teams are often balancing listening, note-taking, and leading t
 
 ## The solution: capturing sentiment at scale
 
-Kaizan enables The Kite Factory to capture and analyse client sentiment across every interaction. Instead of relying on memory or notes, teams receive structured insights after every conversation.
+Kaizan enables The Kite Factory to capture and analyse client sentiment across every interaction. Instead of relying on memory or notes, teams receive [structured insights](https://kaizan.ai/product/) after every conversation.
 
 > "Here are the key beats from the call… the sentiment… the actions to take next."
 
@@ -69,7 +71,7 @@ By reviewing recordings and insights, teams can:
 
 ## Spotting risk earlier
 
-By analysing sentiment and communication patterns, Kaizan helps teams identify potential risks earlier.
+By analysing sentiment and communication patterns, Kaizan helps teams [identify potential risks earlier](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/).
 
 > "It helps us confirm that what we heard is what was said."
 
@@ -91,3 +93,25 @@ Since implementing Kaizan, The Kite Factory has transformed how it understands a
 - build stronger, more aligned relationships
 
 > "We always thought we were good at client relationships, but this takes it to the next level. It's a game changer."
+
+<!-- ADD STAT: source needed. Key Results are qualitative; ask The Kite Factory for one measured outcome. Do not invent results. -->
+
+**Related reading:** [how Gravity Global confirms instinct with data](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [The Kite Factory's earlier story on unifying client data](https://kaizan.ai/blog/client-software/kite-factory-unify-client-data/) and what [voice of the client](https://kaizan.ai/knowledge-hub/) means for client teams.
+
+## Frequently asked questions
+
+### How can AI help an agency read client sentiment?
+
+After every conversation, Kaizan gives The Kite Factory structured insights: the key beats from the call, the sentiment and the actions to take next. The team no longer relies on memory or notes, and gets a more accurate and consistent picture of what each client wants and what they mean.
+
+### Why do client teams miss subtle cues in meetings?
+
+Teams balance listening, note-taking and leading the conversation, so important signals can slip past. Rik Moore also notes that tone and sentiment are lost in email. Capturing sentiment after each conversation gives the team a record of what the client meant as well as what they said.
+
+### How can teams use call recordings to improve client conversations?
+
+The Kite Factory replays recordings and insights to see how clients reacted while the team was busy presenting. Teams use them to improve how they communicate, refine their approach in meetings and coach colleagues on better client interactions, using real moments rather than recollection.
+
+### How does sentiment analysis help spot client risk earlier?
+
+Analysing sentiment and communication patterns helps The Kite Factory identify risks and opportunities earlier. Rik Moore says it also helps the team confirm that what they heard is what was said, so they can act with greater confidence and respond proactively.
