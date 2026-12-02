@@ -11,6 +11,7 @@ draft: false
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
 meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations."
 cover_alt: "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
+date_modified: 2026-12-02
 ---
 
 **Rik Moore, Managing Partner for Strategy at The Kite Factory, shares how AI is helping teams better understand clients, spot risks earlier, and continuously improve client interactions.**
@@ -25,7 +26,8 @@ In this case study, Rik Moore explains how Kaizan AI helps his team better under
 
 Prefer to hear it in Rik's own words? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/CgF1e_vHCvs" target="_blank" rel="noopener">Watch the full video →</a>
+<div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/CgF1e_vHCvs" title="How The Kite Factory Uses AI to Level Up Client Relationships" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=CgF1e_vHCvs" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 
 ## Key Results
 
@@ -93,8 +95,6 @@ Since implementing Kaizan, The Kite Factory has transformed how it understands a
 - build stronger, more aligned relationships
 
 > "We always thought we were good at client relationships, but this takes it to the next level. It's a game changer."
-
-<!-- ADD STAT: source needed. Key Results are qualitative; ask The Kite Factory for one measured outcome. Do not invent results. -->
 
 **Related reading:** [how Gravity Global confirms instinct with data](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [The Kite Factory's earlier story on unifying client data](https://kaizan.ai/blog/client-software/kite-factory-unify-client-data/) and what [voice of the client](https://kaizan.ai/knowledge-hub/) means for client teams.
 

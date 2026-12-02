@@ -20,7 +20,7 @@
         "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-07-01",
-      "dateModified": "2026-10-09",
+      "dateModified": "2026-07-01",
       "articleSection": "Client health",
       "inLanguage": "@@LANG@@",
       "keywords": "client relationship, artificial intelligence, advertising, client retention, account management",
@@ -44,7 +44,10 @@
         {
           "@id": "@@PAGE@@#img-1"
         }
-      ]
+      ],
+      "video": {
+        "@id": "@@PAGE@@#video"
+      }
     },
     {
       "@type": "Person",
@@ -82,7 +85,7 @@
       "mainEntity": {
         "@id": "@@PAGE@@#article"
       },
-      "dateModified": "2026-10-09"
+      "dateModified": "2026-07-01"
     },
     {
       "@type": "Blog",
@@ -92,6 +95,21 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "How Gravity Global Uses AI to Strengthen Client Relationships",
+      "description": "Gravity Global’s Ada Cavalmoretti on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iEmMPkblbs8/hqdefault.jpg",
+      "uploadDate": "2026-07-03",
+      "duration": "PT4M30S",
+      "embedUrl": "https://www.youtube.com/embed/iEmMPkblbs8",
+      "contentUrl": "https://www.youtube.com/watch?v=iEmMPkblbs8",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "inLanguage": "@@LANG@@"
     }
   ]
 }

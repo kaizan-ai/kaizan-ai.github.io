@@ -10,18 +10,20 @@ cover: img-1.png
 draft: false
 tags: [digital-marketing-agency, digital-marketing, ai, client-retention, client-relationship]
 cover_alt: "Title card with a portrait of Brandon Smith, Managing Director, and the NP Digital logo, beside the title How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention."
+meta_description: "How NP Digital's Brandon Smith says AI gives client teams one view of every client relationship, with some managers saving up to eight hours a month."
+date_modified: 2026-12-02
 ---
 
 **Brandon Smith, Managing Director at NP Digital, shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.**
 
-The short version: NP Digital brought signals from across its client conversations into one client memory, saved account managers up to eight hours a month, and spotted high-risk clients earlier.
+The short version: NP Digital brought signals from across its client conversations into one client memory, saved some managers up to eight hours a month, and spotted high-risk clients earlier.
 
 ## Watch the full conversation
 
 Prefer to hear it in Brandon's own words? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/QRm-4IypOv0" target="_blank" rel="noopener">Watch the full video →</a>
-
+<div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/QRm-4IypOv0" title="How NP Digital Saves 8 Hours a Month Per Account Manager" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=QRm-4IypOv0" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 
 NP Digital is a global performance marketing agency helping brands grow through data-driven digital strategies across SEO, paid media, and content marketing.
 
@@ -35,7 +37,7 @@ In this case study, Brandon Smith explains how implementing Kaizan AI has helped
 
 Using Kaizan, NP Digital’s client teams are now able to:
 
-- **Save up to 8 hours per month.** Manual administrative work for account managers is significantly reduced.
+- **Save up to eight hours a month.** Some NP Digital managers save up to eight hours a month, as manual administrative work is significantly reduced.
 - **Gain full visibility across client relationships.** Communication across emails, meetings, and messaging platforms is analysed in one place.
 - **Identify risk and revenue opportunities earlier.** AI highlights potential issues and scope expansion opportunities before they become obvious.
 
@@ -65,9 +67,7 @@ By analysing communication data and engagement signals, Kaizan helps the agency 
 
 This allows teams to respond to client needs earlier and manage relationships more proactively.
 
-## The Solution: Unified Client Intelligence
-
-<!-- VERIFY: "Unified Client Intelligence" is a product claim; confirm it is live and cleared (Brand Voice: live capabilities only). -->
+## The Solution: One Client Memory
 
 By implementing Kaizan, NP Digital gained the ability to analyse communication data across multiple platforms and team members in one place.
 
@@ -91,13 +91,11 @@ With this unified visibility, teams can quickly revisit previous conversations a
 
 One of the most immediate benefits for NP Digital has been the time saved for client service teams.
 
-Previously, account managers spent significant time documenting conversations, reviewing historical discussions, and manually assessing the health of client accounts.
+Previously, managers spent significant time documenting conversations, reviewing historical discussions, and manually assessing the health of client accounts.
 
 With Kaizan analysing communication data automatically, much of this manual work is eliminated.
 
-Some of NP Digital’s client service managers are now saving **up to eight hours a month**.
-
-<!-- VERIFY with NP Digital (Q11): the body now says "up to eight hours a month" to match Key Results, meta and the FAQ. Confirm the figure and whether the role is account managers or client service managers. -->
+Some NP Digital managers are now saving **up to eight hours a month**.
 
 > “This gives time back to the teams to focus on strategy, and that’s the most important thing in a healthy client relationship.”
 
@@ -151,7 +149,7 @@ For agencies managing complex client relationships, having this level of visibil
 
 ### How much time does AI save client teams at NP Digital?
 
-NP Digital client teams save up to eight hours per month per account manager, according to the case study. The time comes from not having to piece together client signals from emails, meetings and chat across Teams, Google Workspace, Outlook and Slack by hand.
+Some NP Digital managers save up to eight hours a month, according to the case study. The time comes from not having to piece together client signals from emails, meetings and chat across Teams, Google Workspace, Outlook and Slack by hand.
 
 ### How does NP Digital keep a client memory of each client relationship?
 

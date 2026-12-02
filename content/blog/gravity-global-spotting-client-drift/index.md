@@ -11,7 +11,7 @@ cover: cover.png
 draft: false
 tags: [client-relationship, artificial-intelligence, advertising, client-retention, account-management]
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-07-01
 cover_alt: "Title card with a portrait of Ada Cavalmoretti, Group Account Director, and the Gravity logo, beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late."
 ---
 
@@ -33,7 +33,8 @@ The conversation covers the client relationship challenges that tend to stay hid
 
 Prefer to hear it in Ada's own words? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/iEmMPkblbs8" target="_blank" rel="noopener">Watch the full video →</a>
+<div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/iEmMPkblbs8" title="How Gravity Global Uses AI to Strengthen Client Relationships" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=iEmMPkblbs8" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 
 ## More with less, without dropping the human part
 
@@ -81,7 +82,7 @@ Kaizan keeps every client interaction in one [structured memory](https://kaizan.
 
 ## The scoring she cannot stop checking
 
-If there was one thing Ada returned to most, it was the [client health scoring using the CARE framework](https://kaizan.ai/blog/the-client-relationship-has-always-been-the-asset-today-it-has-become/). She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
+If there was one thing Ada returned to most, it was the [client health scoring using the CARE framework](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/). She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
 
 > "I've got to be honest, I'm quite obsessed with the scoring. How are we doing? Has anything changed? What can I do to make it better?"
 
@@ -96,8 +97,6 @@ We asked Ada to describe Kaizan in three words. She could not quite stop at thre
 That is the version of AI worth building. It supports the client team, keeps the relationship human, and gives people back the time for strategic work. It catches the signals you would have missed and confirms the instincts you already trust.
 
 In a world of more with less, that is what stops a relationship from going quiet before you ever see it coming.
-
-<!-- VERIFY: (1) "AI Helpers" in "Never walk into a call cold" is unconfirmed as live (Brand Voice: live or within about 12 weeks). (2) The API claim was removed from the structured memory paragraph; reinstate only if live. (3) The CARE-framework link URL comes from the live audit; confirm it returns 200. (4) date_modified 2026-10-09 is unchanged: owner to say what changed, then show "Updated" or reset it to the published date. -->
 
 **Related reading:** [how another agency caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and the [client health playbook](https://kaizan.ai/resources/client-health-playbook/).
 

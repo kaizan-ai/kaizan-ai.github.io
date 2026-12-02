@@ -20,7 +20,7 @@
         "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-05-26",
-      "dateModified": "2026-05-26",
+      "dateModified": "2026-12-02",
       "articleSection": "Client health",
       "inLanguage": "@@LANG@@",
       "keywords": "digital marketing agency, digital marketing, AI, client retention, client relationship",
@@ -44,7 +44,10 @@
         {
           "@id": "@@PAGE@@#img-1"
         }
-      ]
+      ],
+      "video": {
+        "@id": "@@PAGE@@#video"
+      }
     },
     {
       "@type": "Person",
@@ -82,7 +85,7 @@
       "mainEntity": {
         "@id": "@@PAGE@@#article"
       },
-      "dateModified": "2026-05-26"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "Blog",
@@ -92,6 +95,21 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "How NP Digital Saves 8 Hours a Month Per Account Manager",
+      "description": "How NP Digital's Brandon Smith says AI gives client teams one view of every client relationship, with some managers saving up to eight hours a month.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QRm-4IypOv0/hqdefault.jpg",
+      "uploadDate": "2026-07-06",
+      "duration": "PT3M49S",
+      "embedUrl": "https://www.youtube.com/embed/QRm-4IypOv0",
+      "contentUrl": "https://www.youtube.com/watch?v=QRm-4IypOv0",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "inLanguage": "@@LANG@@"
     }
   ]
 }

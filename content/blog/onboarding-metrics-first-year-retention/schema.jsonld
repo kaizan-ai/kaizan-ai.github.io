@@ -9,7 +9,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Kaizan's benchmark data shows the early cadence and coverage numbers that separate growing client accounts from ones heading out the door, and how to score your own.",
+      "description": "Kaizan's 2026 benchmark compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
       "image": [
         "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-top-vs-bottom-cohort.png",
         "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-self-scoring.png"
@@ -21,7 +21,7 @@
         "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-11-10",
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-12-02",
       "articleSection": "Client health",
       "inLanguage": "@@LANG@@",
       "keywords": "onboarding metrics, client retention, benchmark, client health, account management, client attrition",
@@ -39,7 +39,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "Kaizan's benchmark data shows the early cadence and coverage numbers that separate growing client accounts from ones heading out the door, and how to score your own.",
+      "description": "Kaizan's 2026 benchmark compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -47,7 +47,7 @@
       "mainEntity": {
         "@id": "@@PAGE@@#article"
       },
-      "dateModified": "2026-11-10"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "Blog",

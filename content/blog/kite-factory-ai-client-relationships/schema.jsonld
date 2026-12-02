@@ -20,7 +20,7 @@
         "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-07-06",
-      "dateModified": "2026-07-06",
+      "dateModified": "2026-12-02",
       "articleSection": "Client health",
       "inLanguage": "@@LANG@@",
       "keywords": "client relationship, artificial intelligence, media agency, client services, AI",
@@ -44,7 +44,10 @@
         {
           "@id": "@@PAGE@@#img-1"
         }
-      ]
+      ],
+      "video": {
+        "@id": "@@PAGE@@#video"
+      }
     },
     {
       "@type": "Person",
@@ -82,7 +85,7 @@
       "mainEntity": {
         "@id": "@@PAGE@@#article"
       },
-      "dateModified": "2026-07-06"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "Blog",
@@ -92,6 +95,21 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "How The Kite Factory Uses AI to Level Up Client Relationships",
+      "description": "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CgF1e_vHCvs/hqdefault.jpg",
+      "uploadDate": "2026-07-06",
+      "duration": "PT3M45S",
+      "embedUrl": "https://www.youtube.com/embed/CgF1e_vHCvs",
+      "contentUrl": "https://www.youtube.com/watch?v=CgF1e_vHCvs",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "inLanguage": "@@LANG@@"
     }
   ]
 }

@@ -22,15 +22,7 @@
       "creator": {
         "@id": "@@PAGE@@#brandon-smith"
       },
-      "spokenByCharacter": {
-        "@id": "@@PAGE@@#brandon-smith"
-      },
-      "isPartOf": {
-        "@id": "@@PAGE@@#article"
-      },
-      "about": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "inLanguage": "@@LANG@@"
     },
     {
       "@type": "Quotation",
@@ -39,15 +31,7 @@
       "creator": {
         "@id": "@@PAGE@@#brandon-smith"
       },
-      "spokenByCharacter": {
-        "@id": "@@PAGE@@#brandon-smith"
-      },
-      "isPartOf": {
-        "@id": "@@PAGE@@#article"
-      },
-      "about": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "inLanguage": "@@LANG@@"
     },
     {
       "@type": "Quotation",
@@ -56,15 +40,7 @@
       "creator": {
         "@id": "@@PAGE@@#brandon-smith"
       },
-      "spokenByCharacter": {
-        "@id": "@@PAGE@@#brandon-smith"
-      },
-      "isPartOf": {
-        "@id": "@@PAGE@@#article"
-      },
-      "about": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "inLanguage": "@@LANG@@"
     },
     {
       "@type": "Quotation",
@@ -73,15 +49,7 @@
       "creator": {
         "@id": "@@PAGE@@#brandon-smith"
       },
-      "spokenByCharacter": {
-        "@id": "@@PAGE@@#brandon-smith"
-      },
-      "isPartOf": {
-        "@id": "@@PAGE@@#article"
-      },
-      "about": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "inLanguage": "@@LANG@@"
     },
     {
       "@type": "Quotation",
@@ -90,20 +58,12 @@
       "creator": {
         "@id": "@@PAGE@@#brandon-smith"
       },
-      "spokenByCharacter": {
-        "@id": "@@PAGE@@#brandon-smith"
-      },
-      "isPartOf": {
-        "@id": "@@PAGE@@#article"
-      },
-      "about": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "inLanguage": "@@LANG@@"
     },
     {
       "@type": "Report",
       "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026",
-      "name": "The Client Service Benchmark 2026",
+      "name": "The 2026 Client Service Report",
       "url": "@@ROOT@@/resources/white-paper/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -111,7 +71,8 @@
       "author": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "inLanguage": "@@LANG@@"
+      "inLanguage": "@@LANG@@",
+      "alternateName": "Client Service Benchmark 2026"
     },
     {
       "@type": "WebPage",
@@ -132,7 +93,7 @@
       "primaryImageOfPage": {
         "@id": "@@PAGE@@#img-1"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-12-02",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -227,7 +188,7 @@
       "isPartOf": {
         "@id": "@@PAGE@@#webpage"
       },
-      "dateModified": "2026-11-05",
+      "dateModified": "2026-12-02",
       "articleSection": "Client health",
       "keywords": [
         "client retention software",
@@ -258,6 +219,21 @@
       "hasPart": [
         {
           "@id": "@@PAGE@@#faq"
+        },
+        {
+          "@id": "@@PAGE@@#quote-1"
+        },
+        {
+          "@id": "@@PAGE@@#quote-2"
+        },
+        {
+          "@id": "@@PAGE@@#quote-3"
+        },
+        {
+          "@id": "@@PAGE@@#quote-4"
+        },
+        {
+          "@id": "@@PAGE@@#quote-5"
         }
       ],
       "citation": [
@@ -265,15 +241,16 @@
           "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026"
         }
       ],
-      "relatedLink": [
-        "@@ROOT@@/blog/client-health/np-digital-ai-client-retention/"
-      ],
       "mentions": [
         {
           "@id": "@@PAGE@@#np-digital"
         },
         {
           "@id": "@@PAGE@@#brandon-smith"
+        },
+        {
+          "@type": "WebPage",
+          "url": "@@ROOT@@/blog/client-health/np-digital-ai-client-retention/"
         }
       ],
       "associatedMedia": [

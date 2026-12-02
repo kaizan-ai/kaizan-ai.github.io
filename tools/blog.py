@@ -588,6 +588,15 @@ def _videos(html: str, slug: str) -> str:
                        if poster.is_file() else '')
         label = alt.group(1) if alt else ''
         kicker = title.group(1) if title else 'See it in Kaizan'
+        # A silent or demo video can carry a visible text alternative: <name>-summary.md beside it.
+        summary_f = CONTENT_DIR / slug / f'{name}-summary.md'
+        summary_html, described = '', ''
+        if summary_f.is_file():
+            summary_html = ('<div class="kz-video-summary" id="%s-summary"><p class="kz-video-summary-h">'
+                            '<strong>Video summary</strong></p>%s</div>'
+                            % (name, str(markdown2.markdown(summary_f.read_text(encoding='utf-8').strip(),
+                                                            extras=MARKDOWN_EXTRAS))))
+            described = f' aria-describedby="{name}-summary"'
         head = (f'<figcaption class="kz-video-head"><span class="kz-video-kicker">{kicker}</span>'
                 f'<strong>{label}</strong></figcaption>') if label else ''
         link = ('<a class="kz-video-link" href="../../../demo/">See it on your own clients '
@@ -597,19 +606,24 @@ def _videos(html: str, slug: str) -> str:
             head = f'<figcaption class="kz-video-head"><strong>{label}</strong></figcaption>' if label else ''
             return (f'<figure class="kz-post-video kz-film" id="{name}">{head}<div class="kz-film-frame">'
                     f'<video src="{src}"{poster_attr} playsinline controls controlslist="nodownload noplaybackrate" '
-                    f'disablepictureinpicture preload="metadata" aria-label="{label}"></video>'
+                    f'disablepictureinpicture preload="metadata" aria-label="{label}"{described}></video>'
                     '<button class="kz-film-play" type="button" aria-label="Play the film with sound">'
                     '<span class="kz-film-play-ic" aria-hidden="true"></span><span>Play with sound</span></button>'
-                    f'</div>{link}</figure>')
+                    f'</div>{link}{summary_html}</figure>')
         return (f'<figure class="kz-post-video">{head}<video src="{src}"{poster_attr} muted loop playsinline '
-                f'controls controlslist="nodownload noplaybackrate" disablepictureinpicture preload="metadata" data-play-inview data-play-resume aria-label="{label}"></video>'
-                f'{link}</figure>')
+                f'controls controlslist="nodownload noplaybackrate" disablepictureinpicture preload="metadata" data-play-inview data-play-resume aria-label="{label}"{described}></video>'
+                f'{link}{summary_html}</figure>')
     return re.sub(r'<p>\s*<img\b[^>]*src="([^"]+\.mp4[^"]*)"[^>]*>\s*</p>', vid, html)
 
 
 def md_to_html(body_md: str, slug: str) -> str:
     # Editorial markers such as <!-- permission pending: ... --> stay in the source only.
     body_md = re.sub(r'<!--\s*permission pending.*?-->\n?', '', body_md, flags=re.S)
+    # Internal review notes (VERIFY / ADD STAT / TODO) must never ship. Strip them, then fail
+    # the build if any survive (e.g. a malformed, unterminated comment).
+    body_md = re.sub(r'[ \t]*<!--\s*(?:VERIFY|ADD STAT|TODO)\b.*?-->[ \t]*\n?', '', body_md, flags=re.S | re.I)
+    if re.search(r'<!--\s*(?:VERIFY|ADD STAT|TODO)\b', body_md, re.I):
+        raise SystemExit(f"[blog] {slug}: internal VERIFY/ADD STAT/TODO comment would reach the output")
     html = markdown2.markdown(body_md, extras=MARKDOWN_EXTRAS)
     html = re.sub(r'<img\b[^>]*>', lambda m: _rewrite_img(m, slug), html)
     html = _videos(str(html), slug)

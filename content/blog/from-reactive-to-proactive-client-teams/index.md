@@ -11,6 +11,7 @@ draft: false
 tags: [agency, client-relationship, client-services, content-marketing, ai]
 meta_description: "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive."
 cover_alt: "Title card with a portrait of Fiona Skilton, Client Services Director, and the Collective Content logo, beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead."
+date_modified: 2026-12-02
 ---
 
 Managing client relationships has never been more demanding. With inboxes overflowing, calendars packed, and the expectation to always be “on,” staying meaningfully connected with clients takes more than good intentions. It takes the right habits, the right mindset, and increasingly, the right tools.
@@ -29,8 +30,8 @@ The short version: a quiet client is a warning sign, in-person time still builds
 
 Prefer to hear it in Fiona's own words? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/LuiHoKH4M2w" target="_blank" rel="noopener">Watch the full video →</a>
-
+<div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/LuiHoKH4M2w" title="From Reactive to Proactive: How Great Client Teams Stay Ahead | Collective Content" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=LuiHoKH4M2w" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 
 Collective Content is a content marketing agency that helps brands tell better stories, producing strategic, high-quality content that connects with audiences and drives real business results. With a team spanning editorial, strategy, and client services, they work with clients across a range of sectors, making strong relationship management central to everything they do.
 
@@ -64,7 +65,7 @@ Knowing your client, their business, their sector, their challenges, is the foun
 
 > “Previously we were having to do lots of desk research and that took an awfully long time. We don’t have to spend that time doing that anymore.”
 
-Kaizan’s [Client 360](https://kaizan.ai/product/) gives the team a client memory of what’s happening in each client’s world, freeing them up to spend less time gathering information and more time acting on it. Ideas come faster. Conversations go deeper. And the client feels it.
+Kaizan gives the team [one view of every client](https://kaizan.ai/product/), a client memory of what’s happening in each client’s world, freeing them up to spend less time gathering information and more time acting on it. Ideas come faster. Conversations go deeper. And the client feels it.
 
 The same efficiency extends to collaboration. What Kaizan captures from each call can be shared instantly with the wider team, including freelance writers, so everyone delivering work is working from the same, accurate picture.
 
@@ -89,8 +90,6 @@ Having that visibility at a leadership level means problems can be spotted and a
 The best client teams aren’t just responsive. They’re knowledgeable, present, and proactive. They show up in person when it matters. They notice when something feels off. And they use the right tools to free themselves from the administrative overhead that used to get in the way of doing their best work.
 
 That’s the standard worth building towards.
-
-<!-- VERIFY: "Client 360" and automatic call capture are live capabilities (Brand Voice: describe only what is live). -->
 
 **Related reading:** [how Gravity Global spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/) and [how NP Digital caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/).
 
