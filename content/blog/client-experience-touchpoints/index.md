@@ -10,7 +10,7 @@ cover_alt: "Black Kaizan title card reading Client Experience Touchpoints: What 
 draft: false
 author: James Caples
 meta_description: "What client experience touchpoints are, with examples of client and digital touchpoints and four ways to optimise them to lift satisfaction and loyalty."
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 ---
 
 The concept of a touchpoint comes up so often in client success that it can easily be taken for granted. But it’s an important area to get right and it’s vital for a team to have a shared understanding of what it means.

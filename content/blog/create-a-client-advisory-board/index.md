@@ -10,7 +10,7 @@ draft: false
 author: James Caples
 meta_title: "How to Create a Client Advisory Board (CAB)"
 meta_description: "What a client advisory board is, the benefits of running one and how to set one up: define terms, write a charter, recruit members and run meetings."
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 howto: "How to create a client advisory board"
 howto_section: "How to Create a Client Advisory Board (CAB)"
 ---

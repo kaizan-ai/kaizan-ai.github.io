@@ -10,7 +10,7 @@ cover: img-1.png
 cover_alt: "Ulrik Ljungberg, Head of International Client Development at Tradedoubler, in a portrait beside the title Using AI to increase alignment in multi-market Client Service teams"
 draft: false
 meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A with Tradedoubler."
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 ---
 
 Looking after an expanding multi-market client service team which traverses a global footprint is no easy task, layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes this task even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.

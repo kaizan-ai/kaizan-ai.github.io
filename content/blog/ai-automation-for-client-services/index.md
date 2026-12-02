@@ -11,7 +11,7 @@ draft: false
 meta_title: Intelligent Automation for Client Services
 meta_description: How AI-first intelligent automation helps client services teams cut routine admin, spot client health signals earlier and focus on relationships.
 schema: true
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 ---
 
 Intelligent automation uses AI to take routine admin off client services teams so they can focus on the relationships that drive sustainable revenue. The new frontier of Client Services is AI first, and this guide covers what that means, why it matters and how to start.

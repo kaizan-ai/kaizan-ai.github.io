@@ -10,7 +10,7 @@ cover_alt: "Black Kaizan title card reading How a B2B Customer Journey Map Can B
 draft: false
 author: James Caples
 meta_description: "How to build a B2B client journey map for a professional services firm: a nine-step process, the benefits and how it improves client retention."
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 howto: "How to create a B2B client journey map"
 ---
 

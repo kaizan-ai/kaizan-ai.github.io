@@ -10,7 +10,7 @@ cover_alt: "Black Kaizan title card reading Measuring Client Health & Client Ser
 draft: false
 author: James Caples
 meta_description: "How AI helps measure client service levels and client health, why client health matters and which leading indicators and metrics to track first."
-date_modified: 2026-11-26
+date_modified: 2026-12-02
 ---
 
 In this article, we’ll explore measuring client health with AI: how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
