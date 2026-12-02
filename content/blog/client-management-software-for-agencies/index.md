@@ -11,7 +11,7 @@ tags: [client management software, agencies, crm, client success, client health,
 meta_title: "Client Management Software for Agencies: 12 Tools (2026)"
 meta_description: "Client management software explained: five tool types, 12 tools compared with list prices, a 7-step buying process and a 30-day plan off the RAG spreadsheet."
 keywords: [client management software, client management software for agencies, client management app, client management platform, client dashboard software, client success software, client management workflow, RAG spreadsheet]
-date_modified: 2026-11-05
+date_modified: 2026-12-02
 meta_author: James Caples
 ---
 
@@ -98,6 +98,7 @@ A spreadsheet and a CRM share one weakness. Both hold what someone remembered to
 
 ![Monthly RAG spreadsheet with stale cells beside a ranked client portfolio with trends and evidence.](client-management-software-spreadsheet-vs-portfolio.png)
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 The Friday RAG update is a snapshot of opinion, built by hand, looking backward. A head of client service described her health tracker as a Google Sheet her team updates every month, and called the process manual. Another said the sheet is always lagging behind when it comes to issues.
 
 The cost is [proactivity](https://kaizan.ai/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/). In the RSW/US 2024 New Year Outlook, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
@@ -132,7 +133,7 @@ Leaders get a view filtered through the account manager. A Head of International
 >
 > — Head of International Client Team, Agency Client C
 
-The warnings exist. In Kaizan's 2026 benchmark, 18 of 26 struggling accounts, about 69%, [raised their own warning signs in conversation at least once](https://kaizan.ai/white-paper). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
+The warnings exist. In [Kaizan's 2026 benchmark](https://kaizan.ai/white-paper), 18 of 26 struggling accounts (about 69%) surfaced a warning sign in conversation at least once, and about 38% (10 of 26) surfaced it repeatedly. The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
 
 Keeping a client costs far less than replacing one. Harvard Business Review reports that, depending on the study and the industry, [winning a new client costs 5 to 25 times more than keeping an existing one](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers).
 
@@ -214,7 +215,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 | Productive | Agency operations (PSA) | Agencies that plan resources and budgets | Per user. About $9 to $32 per month, sources vary | Budgeting, time and expenses built in | Tracks delivery, not the relationship |
 | Scoro | Agency operations (PSA) | Firms that want quote-to-cash in one tool | Per user. $19.90 to $59.90 per month, 5-user minimum reported | Quotes, projects and billing in one | Five-user minimum reported. Tracks delivery, not the relationship |
 | SuiteDash | Client portal | Small firms that want a white-label portal | Flat rate. $19, $49 or $99 per month, unlimited users | Zoom, WordPress, PayPal | Shows work to clients. Does not score health |
-| Moxo | Client portal | Regulated firms with approval workflows | Flat team plan reported at $500 per month, unlimited seats | Structured workflows and approvals | Highest entry price among the portals we checked |
+| Moxo | Client portal | Regulated firms with approval workflows | Not published; third-party trackers report from about $200 per month | Structured workflows and approvals | Pricing not published, so budget is unclear until you ask |
 | Kaizan | Client success software | Agencies and professional services firms with many stakeholders per client | Per client. Priced by number of clients. Price on quote. Unlimited users | [CRM, email, calendar, meeting, chat and work tools](https://kaizan.ai/integrations/) | Needs conversation data. Annual contract only |
 | Planhat | Client success software | B2B SaaS client success teams | Quote-based, by client account count | Confirm the connector list with the vendor | Built around SaaS client lifecycles |
 | Airtable | Project and work tool | Teams that want to build their own tracker | Per editor. Free for 5 editors. Team $20 per month on annual billing | Synced tables, automations, Portals add-on | You build and maintain it. Holds what you enter |
@@ -253,7 +254,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### Moxo
 
-**What it is:** a client portal built around structured workflows and approvals. **Best for:** regulated firms that need auditable client processes. **Standout:** approval flows with unlimited seats. **Pricing:** [a team plan reported at $500 per month or $5,000 per year](https://resources.rework.com/tools/client-portal/best-suitedash-alternatives). Clinked, a per-user alternative, starts around $11 per user per month. **Limits:** the highest entry price among the portals we checked. **Agency verdict:** right for compliance-heavy client work. Heavy for a ten-person agency.
+**What it is:** a client portal built around structured workflows and approvals. **Best for:** regulated firms that need auditable client processes. **Standout:** approval flows with unlimited seats. **Pricing:** Moxo does not publish prices; third-party trackers report from about $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm with the vendor. Clinked, a per-user alternative, starts around $11 per user per month. **Limits:** pricing is not published. **Agency verdict:** right for compliance-heavy client work. Heavy for a ten-person agency.
 
 ### Kaizan
 
@@ -320,7 +321,7 @@ Client management software costs from $0 to more than $100,000 a year. The price
 | Pricing model | Tools | List price | What pushes the price up |
 | --- | --- | --- | --- |
 | Per seat | HubSpot, Salesforce, Zoho CRM, monday CRM, Teamwork.com, Productive, Scoro, Airtable | $9 to $175 per user per month | Headcount, onboarding fees ($1,500 and $3,500 reported on HubSpot tiers), add-ons, seat minimums |
-| Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Around $500 per month (Moxo, reported) | Storage and automation tiers |
+| Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Moxo does not publish prices; third-party trackers report from about $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm with the vendor | Storage and automation tiers |
 | Per client or account | Kaizan, Planhat | Priced by number of clients, price on quote (Kaizan). Quote-based (Planhat) | Client count, annual contract, implementation |
 
 ### Cost At 25, 50 And 100 Clients
@@ -499,7 +500,8 @@ Client dashboard software shows the state of a client on one screen, for your te
 - Productive pricing: [G2](https://www.g2.com/products/productive/reviews?page=4)
 - Scoro pricing: [Agiled](https://agiled.app/blog/scoro-pricing)
 - SuiteDash pricing: [Agiled](https://agiled.app/blog/suitedash-review)
-- Moxo and Clinked pricing: [Rework](https://resources.rework.com/tools/client-portal/best-suitedash-alternatives)
+- Clinked pricing: [Rework](https://resources.rework.com/tools/client-portal/best-suitedash-alternatives)
+- Moxo pricing (third-party report): [Agiled](https://agiled.app/blog/moxo-pricing)
 - Planhat pricing: [Vendr](https://www.vendr.com/marketplace/planhat)
 - Airtable pricing: [Layer3 Labs](https://www.layer3labs.io/guides/airtable-pricing-guide)
 

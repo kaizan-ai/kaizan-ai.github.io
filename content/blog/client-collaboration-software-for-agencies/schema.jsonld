@@ -26,7 +26,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Copilot",
+          "name": "Assembly (formerly Copilot)",
           "item": {
             "@id": "@@PAGE@@#tool-copilot"
           }
@@ -92,7 +92,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-copilot",
-      "name": "Copilot",
+      "name": "Assembly (formerly Copilot)",
       "applicationCategory": "Portal-first",
       "description": "Best for: Premium client experience",
       "url": "https://assembly.com/"
@@ -163,7 +163,7 @@
           "name": "What is the best client dashboard software for agencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The best client dashboard software depends on the audience. For clients, a portal such as SuiteDash, Clinked or Copilot shows progress and deliverables. For your own team, an internal dashboard such as Kaizan combines reporting features with health, risk, and coverage scoring drawn from real conversations. Most agencies need one of each.",
+            "text": "The best client dashboard software depends on the audience. For clients, a portal such as SuiteDash, Clinked or Assembly shows progress and deliverables. For your own team, an internal dashboard such as Kaizan combines reporting features with health, risk, and coverage scoring drawn from real conversations. Most agencies need one of each.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -364,7 +364,7 @@
         "client tracking",
         "SuiteDash",
         "Clinked",
-        "Copilot",
+        "Assembly (formerly Copilot)",
         "Moxo"
       ],
       "wordCount": 3924,
@@ -429,23 +429,13 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://copilot.app/guide/plans",
-          "name": "Copilot plans"
-        },
-        {
-          "@type": "CreativeWork",
-          "url": "https://www.copilot.com/guide/plans",
-          "name": "Copilot guide"
+          "url": "https://assembly.com/pricing",
+          "name": "Assembly pricing"
         },
         {
           "@type": "CreativeWork",
           "url": "https://agiled.app/blog/copilot-review",
           "name": "Agiled"
-        },
-        {
-          "@type": "CreativeWork",
-          "url": "https://www.moxo.com/blog/moxo-pricing",
-          "name": "Moxo"
         },
         {
           "@type": "CreativeWork",
@@ -471,6 +461,11 @@
           "@type": "CreativeWork",
           "url": "https://agiled.app/statistics/client-retention-statistics",
           "name": "First Page Sage via Agiled"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://assembly.com/updates/copilot-is-now-assembly",
+          "name": "Assembly: Copilot is now Assembly"
         }
       ],
       "relatedLink": [

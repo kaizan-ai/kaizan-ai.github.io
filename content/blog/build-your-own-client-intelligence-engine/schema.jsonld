@@ -66,13 +66,34 @@
     },
     {
       "@type": "Person",
-      "@id": "https://kaizan.ai/#pravin-paratey",
-      "name": "Pravin Paratey",
-      "jobTitle": "CTO",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "url": "https://kaizan.ai/author/pravin/"
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
     },
     {
       "@type": "BlogPosting",
@@ -86,7 +107,7 @@
       "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?",
       "abstract": "We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: good. Go and build it. Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.",
       "author": {
-        "@id": "https://kaizan.ai/#pravin-paratey"
+        "@id": "https://kaizan.ai/#james-caples"
       },
       "publisher": {
         "@id": "https://kaizan.ai/#organization"

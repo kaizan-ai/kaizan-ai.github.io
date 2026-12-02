@@ -34,6 +34,7 @@ Client loss does not arrive as a surprise. It arrives as a series of small signa
 
 A stakeholder goes quiet. Sentiment cools on one workstream while the headline numbers stay green. The person who championed you internally moves on and the new contact never gets briefed. Each of those sits in a different inbox, a different call recording, a different head. Better analysis of relationship data can close that gap before the risk is obvious.
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 By the time it reaches a QBR, the decision has usually already been made. Ricky Abbott, CEO at Transmission, reduced it to one question:
 
 > "I just want to know, is my revenue at risk?"
@@ -61,6 +62,7 @@ CARE is a leading indicator, not a report card written after the fact. It tells 
 
 ## Memory you can interrogate with AI agents
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 Institutional memory earns its keep the moment someone needs faster access to what matters under pressure. Joe Etchells at AIP/SearchLab uses it daily:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
