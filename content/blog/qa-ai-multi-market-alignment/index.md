@@ -7,6 +7,7 @@ category: POV
 topic: qa
 excerpt: How AI helps client service teams spread across markets stay aligned on clients and stakeholders with different requirements.
 cover: img-1.png
+cover_alt: "Ulrik Ljungberg, Head of International Client Development at Tradedoubler, in a portrait beside the title Using AI to increase alignment in multi-market Client Service teams"
 draft: false
 meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A with Tradedoubler."
 date_modified: 2026-11-26

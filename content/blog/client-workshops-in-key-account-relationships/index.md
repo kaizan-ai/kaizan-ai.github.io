@@ -5,6 +5,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: Client workshops can play a significant role in building strategic relationships in the B2B context. When conducted thoughtfully, workshops can help foster trust…
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading The role of Client Workshops in Enterprise Relationships, with Enterprise in yellow"
 draft: false
 author: James Caples
 meta_title: Client Workshops in Key Account Relationships

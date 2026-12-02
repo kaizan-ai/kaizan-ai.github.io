@@ -6,6 +6,7 @@ category: POV
 topic: client-health
 excerpt: What client touchpoints are, why they matter in client success, and practical ways to optimise each one.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading Client Experience Touchpoints: What Are They and How Can You Optimise Them?"
 draft: false
 author: James Caples
 meta_description: "What client experience touchpoints are, with examples of client and digital touchpoints and four ways to optimise them to lift satisfaction and loyalty."
@@ -137,6 +138,8 @@ Touchpoints affect your relationships with prospective clients as well as the on
 Finally, optimising client touchpoints can lead to increased brand awareness and equity. Clients talk about their experiences with companies, and a lot of those conversations take place online, including through online reviews. The things that they say about you, not just to their friends but to the wider circles who see their online comments, will raise awareness of your brand. If you want that awareness to be positive, then you need the touchpoints shaping it to be positive. People like to share good experiences, so give them something to talk about, because these moments can have a significant impact on brand perception.
 
 ## The Whole Client Experience and Client Journey
+
+Together, consistent, client-centric touchpoints form the core of a client experience strategy.
 
 Using client data gives businesses a better understanding of changing client preferences and expectations over time, so they can stay attuned to these shifts and adapt their strategies accordingly. By providing a seamless and delightful experience at every touchpoint, you can strengthen client engagement, foster strong, long-lasting relationships with your clients and support business success.
 

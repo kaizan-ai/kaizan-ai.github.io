@@ -6,6 +6,7 @@ category: POV
 topic: client-health
 excerpt: How businesses can use AI to measure client service levels and the leading indicators that affect client health.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading Measuring Client Health & Client Service Using AI, with Client Health and AI in yellow"
 draft: false
 author: James Caples
 meta_description: "How AI helps measure client service levels and client health, why client health matters and which leading indicators and metrics to track first."
@@ -36,7 +37,7 @@ There are a number of processes and technologies that businesses can use to meas
 
 A business may choose to focus on applying one or two of these whilst working with its clients or apply a combination of these. Either way, they will help to build a picture of client health and identify particular clients which require some additional focus.
 
-For real examples, read how NP Digital uses [early warning alerts](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and how teams can move [from reactive to proactive](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). Let’s explore AI (Artificial Intelligence) in more detail to understand how it can be leveraged whilst working with clients.
+For real examples, read how NP Digital uses [early warning alerts](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and how teams can move [from reactive to proactive](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). See how teams apply this in practice in our [case studies](https://kaizan.ai/case-studies/). Let’s explore AI (Artificial Intelligence) in more detail to understand how it can be leveraged whilst working with clients.
 
 ## How can AI be used to measure Client Service Levels and Client Health?
 
@@ -70,7 +71,7 @@ Generative AI offers a number of techniques that businesses can use to measure c
 
 ## Which Client Health Metrics should I track?
 
-Start with client engagement, sentiment, decision-maker sentiment and coverage, account manager response time, stakeholder coverage, time on client and a red, amber or green status. Together these metrics show how healthy each relationship is and which clients need attention first.
+Start with client engagement, sentiment, decision-maker sentiment and coverage, account manager response time, stakeholder coverage, time on client and a red, amber or green status that works as a simple client health score. Treat them as your client success KPIs: together they show how healthy each relationship is and which clients need attention first.
 
 Measuring client health metrics is crucial for businesses to assess the overall satisfaction and success of their clients. These metrics provide valuable insights into the relationship between the business and its clients, helping identify areas of improvement and potential risks. While the specific metrics to measure may vary depending on the nature of the business and its services, here are some essential client health metrics that businesses should consider:
 

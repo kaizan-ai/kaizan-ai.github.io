@@ -5,6 +5,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: Azerion is a leading digital entertainment and media platform, who scale the distribution, consumption and monetization of digital gaming and entertainment content. As a…
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading Digital Entertainment and Media Platform, Azerion, Discusses Implementing AI Operationally"
 draft: false
 author: James Caples
 schema: true

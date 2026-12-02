@@ -6,6 +6,7 @@ category: POV
 topic: qa
 excerpt: Mark Raymond, co-founder of media, creative and tech agency Anything is Possible, on delivering a frictionless, world-class client experience and the pitfalls of scaling client services.
 cover: img-1.png
+cover_alt: "Mark Raymond, co-founder of Anything is Possible, in a portrait beside the title Client Service leader quick fire Q&A"
 draft: false
 author: James Caples
 schema: true

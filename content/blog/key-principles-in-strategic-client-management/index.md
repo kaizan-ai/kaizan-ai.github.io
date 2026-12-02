@@ -7,6 +7,7 @@ excerpt: Strategic client management is an ongoing process that involves buildin
 meta_title: Key Principles in Strategic Client Management
 meta_description: What strategic client management is, why it matters, the main challenges from time to expectations, and how to build the skills to retain and grow clients.
 cover: img-1.png
+cover_alt: "Black Kaizan title card with the words Key Principles in Strategic Client Management, with Strategic highlighted in yellow"
 draft: false
 schema: true
 date_modified: 2026-10-09

@@ -5,6 +5,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: What a client advisory board is, why companies run one, and how to set one up to get honest feedback on services and strategy.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading How to Create a Client Advisory Board, with Client Advisory Board in yellow"
 draft: false
 author: James Caples
 meta_title: "How to Create a Client Advisory Board (CAB)"

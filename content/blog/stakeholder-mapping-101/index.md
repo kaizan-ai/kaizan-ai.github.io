@@ -6,6 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: Successful client management relies on understanding your clients, identifying their needs and understanding how best to engage with them. Stakeholder mapping is a…
 cover: img-1.png
+cover_alt: "Black Kaizan title card with yellow lettering reading Stakeholder Mapping 101: Why Is It Critical In Managing Client Relationships?"
 draft: false
 meta_title: "Stakeholder Mapping 101 for Client Relationships"
 meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring your client stakeholders."

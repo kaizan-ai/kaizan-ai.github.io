@@ -6,6 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: How a B2B client journey map helps professional services firms understand and improve their clients' experience.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading How a B2B Customer Journey Map Can Be Utilised in Professional Services"
 draft: false
 author: James Caples
 meta_description: "How to build a B2B client journey map for a professional services firm: a nine-step process, the benefits and how it improves client retention."

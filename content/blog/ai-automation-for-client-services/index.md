@@ -6,6 +6,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: How AI automation helps Client Services teams cut routine work and focus on the relationships that drive sustainable revenue.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading How to use AI Automation to Enrich Client Services, with AI Automation in yellow"
 draft: false
 meta_title: Intelligent Automation for Client Services
 meta_description: How AI-first intelligent automation helps client services teams cut routine admin, spot client health signals earlier and focus on relationships.
@@ -45,6 +46,8 @@ For a worked example, read the [Azerion interview](https://kaizan.ai/blog/ai-for
 
 ## How AI is changing client services
 
+AI-powered services help teams automate client engagement tasks such as call notes and follow-up prompts, so people can spend their time on the relationship itself.
+
 - **Tracking:** Increasing visibility on client health.
 
 - **Data:** Rich data sets informed by actual client data not open source.
@@ -73,7 +76,7 @@ Offering exceptional Client Services is the bare minimum of every organisation. 
 Client Service requires bespoke solutions for clients to improve health and retain clients and grow revenues. Professional service firms have long dodged disruption by offering bespoke services, but through the addition of AI lead automation there is an inevitability to how these services can be supercharged with the support of technology.
 
 
-To go further, read how to [build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/), [MCP vs API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and how [client attrition prediction on conversation data](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) works. Security and data handling questions are covered on our [security page](https://kaizan.ai/security/), and the [Head of AI](https://kaizan.ai/for/head-of-ai/) page explains how Kaizan supports AI leads.
+An intelligent automation strategy follows the steps above: add the tool, explain it to the team, and track client health with real data. To go further, read how to [build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/), [MCP vs API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and how [client attrition prediction on conversation data](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) works. Security and data handling questions are covered on our [security page](https://kaizan.ai/security/), and the [Head of AI](https://kaizan.ai/for/head-of-ai/) page explains how Kaizan supports AI leads.
 
 ## Frequently asked questions
 
