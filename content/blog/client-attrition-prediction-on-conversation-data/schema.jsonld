@@ -4,8 +4,7 @@
       "@type": "BlogPosting",
       "@id": "@@PAGE@@#article",
       "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "@@PAGE@@"
+        "@id": "@@PAGE@@#webpage"
       },
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
@@ -21,7 +20,7 @@
         "@id": "https://kaizan.ai/#organization"
       },
       "isPartOf": {
-        "@id": "https://kaizan.ai/blog/"
+        "@id": "@@ROOT@@/blog/#blog"
       },
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10",
@@ -54,7 +53,7 @@
       "name": "How to get started with client attrition prediction in 30 days",
       "inLanguage": "@@LANG@@",
       "mainEntityOfPage": {
-        "@id": "@@PAGE@@"
+        "@id": "@@PAGE@@#webpage"
       },
       "step": [
         {
@@ -108,9 +107,33 @@
       "@id": "@@PAGE@@#img-2",
       "url": "https://kaizan.ai/assets/img/blog/client-attrition-prediction-on-conversation-data/client-attrition-prediction-vs-health-scoring.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/client-attrition-prediction-on-conversation-data/client-attrition-prediction-vs-health-scoring.png",
-      "caption": "Comparison of attrition prediction, client health scoring, CSAT and NPS surveys, and CRM win-loss reporting by what each measures and what it tells you.",
-      "description": "Comparison of attrition prediction, client health scoring, CSAT and NPS surveys, and CRM win-loss reporting by what each measures and what it tells you.",
+      "caption": "Comparison of client attrition prediction, client health scoring, CSAT and NPS surveys, and CRM win-loss reporting by what each measures and what it tells you.",
+      "description": "Comparison of client attrition prediction, client health scoring, CSAT and NPS surveys, and CRM win-loss reporting by what each measures and what it tells you.",
       "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "@@TITLE@@",
+      "description": "Client attrition prediction software reads calls, emails and chat to flag at-risk retainers early. See how it works, how to measure it and how to start.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-11-10"
+    },
+    {
+      "@type": "Blog",
+      "@id": "@@ROOT@@/blog/#blog",
+      "name": "Kaizan blog",
+      "url": "@@ROOT@@/blog/",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      }
     }
   ]
 }

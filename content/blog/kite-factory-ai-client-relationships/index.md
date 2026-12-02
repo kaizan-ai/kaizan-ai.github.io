@@ -10,7 +10,7 @@ cover: cover.png
 draft: false
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
 meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations."
-cover_alt: "Rik Moore, Managing Partner for Strategy at The Kite Factory, on an interview quote card."
+cover_alt: "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
 ---
 
 **Rik Moore, Managing Partner for Strategy at The Kite Factory, shares how AI is helping teams better understand clients, spot risks earlier, and continuously improve client interactions.**
@@ -33,7 +33,7 @@ Using Kaizan, The Kite Factory's strategy teams are now able to:
 
 - **Capture client sentiment and intent in every conversation:** understand not just what clients say, but what they mean.
 - **Identify risks and opportunities earlier:** spot subtle signals before they become bigger issues.
-- **Improve coaching and review of client interactions:** replay conversations and continuously improve how teams engage with clients.
+- **Improve coaching and review of client interactions:** revisit conversations and continuously improve how teams engage with clients.
 
 ## The challenge: understanding what clients really mean
 
@@ -63,7 +63,7 @@ One of the most powerful benefits is the ability to review and improve client in
 
 > "You're so focused on presenting… you can't take in every reaction."
 
-By reviewing recordings and insights, teams can:
+By reviewing what Kaizan has captured from each conversation, teams can:
 
 - improve how they communicate with clients
 - refine their approach in meetings
@@ -108,9 +108,9 @@ After every conversation, Kaizan gives The Kite Factory structured insights: the
 
 Teams balance listening, note-taking and leading the conversation, so important signals can slip past. Rik Moore also notes that tone and sentiment are lost in email. Capturing sentiment after each conversation gives the team a record of what the client meant as well as what they said.
 
-### How can teams use call recordings to improve client conversations?
+### How can teams use captured conversations to improve client interactions?
 
-The Kite Factory replays recordings and insights to see how clients reacted while the team was busy presenting. Teams use them to improve how they communicate, refine their approach in meetings and coach colleagues on better client interactions, using real moments rather than recollection.
+The Kite Factory revisits what Kaizan captured from each conversation, along with its insights, to see how clients reacted while the team was busy presenting. Teams use them to improve how they communicate, refine their approach in meetings and coach colleagues on better client interactions, using real moments rather than recollection.
 
 ### How does sentiment analysis help spot client risk earlier?
 
