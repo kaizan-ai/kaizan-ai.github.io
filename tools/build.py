@@ -4177,11 +4177,18 @@ def render_blog_post(post: dict) -> str:
         if f'/{cover_name}' not in post.get('body', ''):
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
+    # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
+    by = (post.get('author') or '').split(',')[0].strip()
+    parts = ([f'By {E(by)}'] if by else []) + [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
+    if post.get('date_modified') and post['date_modified'] != post['iso_date']:
+        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>')
+    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
     body = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
         <h1 class="kz-post-title">{E(post['title'])}</h1>
+        {byline}
         {hero}
         {post.get('body', '<p>(empty)</p>')}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
