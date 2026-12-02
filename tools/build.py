@@ -1067,7 +1067,7 @@ def ld_blogposting(post: dict) -> dict:
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
             'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
             'dateModified': post.get('date_modified') or post['iso_date'],
-            'author': {'@type': 'Person', 'name': 'Lia Grant'},
+            'author': {'@type': 'Person', 'name': (post.get('author') or 'Lia Grant').split(',')[0].strip()},
             'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': 'https://kaizan.ai/blog/'}}
     if post.get('cover_asset'):
         node['image'] = f"https://kaizan.ai/assets/img/{post['cover_asset']}"
@@ -4006,7 +4006,9 @@ def render_blog_post(post: dict) -> str:
     """Render a single blog post page at /blog/<topic>/<slug>/index.html (depth 3)."""
     if post.get('layout') == 'feature':
         return render_blog_feature(post)
-    hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}" '
+    hero_size = blog._img_size(ROOT / 'assets' / 'img' / post['cover_asset']) if post.get('cover_asset') else None
+    hero_dims = f' width="{hero_size[0]}" height="{hero_size[1]}"' if hero_size else ''
+    hero = (f'<img class="kz-post-hero" src="{cover_src(post, 3)}"{hero_dims} '
             f'alt="{E(post["title"])}" decoding="async">') if post.get('cover_asset') else ''
     if hero:
         # The cover's text version, unless the same graphic also appears in the body (it gets one there).
@@ -4014,11 +4016,18 @@ def render_blog_post(post: dict) -> str:
         if f'/{cover_name}' not in post.get('body', ''):
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
+    # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
+    by = (post.get('author') or '').split(',')[0].strip()
+    parts = ([f'By {E(by)}'] if by else []) + [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
+    if post.get('date_modified') and post['date_modified'] != post['iso_date']:
+        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>')
+    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
     body = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
         <h1 class="kz-post-title">{E(post['title'])}</h1>
+        {byline}
         {hero}
         {post.get('body', '<p>(empty)</p>')}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
