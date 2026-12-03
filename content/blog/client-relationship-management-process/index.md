@@ -181,7 +181,7 @@ Review these four numbers at the same monthly cadence as Step 5, so the process 
 
 > "We have a target of achieving 20% better efficiency across the business, 20% less time spent on administration. Kaizan has significantly helped us achieve that target."
 >
-> — Derek Grant, Head of Tradedoubler Business Unit <!-- permission pending -->
+> — Head of Business Unit, Agency Client E
 
 This is the practical dividing line most teams land on once they've run the process for a few cycles: the capture and the paperwork get automated, offloading repetitive tasks, while the judgement calls stay with the people who own the relationship.
 
