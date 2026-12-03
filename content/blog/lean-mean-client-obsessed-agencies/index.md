@@ -1,25 +1,27 @@
 ---
 title: "Lean, Mean, and Client-Obsessed: What AI Is Really Changing Inside Agencies"
 date: 2026-07-13
-author: Lia Grant
+author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
 excerpt: Greg Gifford, COO of SearchLab, on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.
 cover: cover.png
 cover_alt: "Greg Gifford, Chief Operating Officer at SearchLab, beside the headline 'Why the Future of Agencies Is Lean, Strategic, and Client-Obsessed', with the SearchLab and Kaizan logos."
 draft: false
-meta_title: "AI in Agencies: Lean, Mean, and Client-Obsessed"
+meta_title: "AI in Agencies: Lean, Mean and Client-Obsessed"
 meta_description: "SearchLab COO Greg Gifford on where AI helps agencies, where it's overhyped, and how understanding the client relationship is the real win."
 schema: true
 date_modified: 2026-10-09
 tags: [client-relationship, artificial-intelligence, agency, digital-marketing, client-services]
 ---
 
-**Greg Gifford, COO of SearchLab, on where AI genuinely helps agencies, where it’s overhyped, and why understanding the client relationship is the real win.**
+**Greg Gifford, COO of SearchLab, on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.**
 
 Ask most agency owners what AI has done for them and you’ll get a wall of buzzwords. Ask one who actually runs client relationships day to day, and the answer gets a lot more interesting, and a lot more honest.
 
-We recently sat down with Greg Gifford, Chief Operating Officer of SearchLab, to talk about where AI is genuinely helping, where it’s overhyped, and what it means for the future of agency work. The conversation kept circling back to one theme: the agencies that win aren’t the ones checking the most boxes. They’re the ones who actually understand their clients. Here’s what stood out.
+We recently sat down with Greg Gifford, Chief Operating Officer of SearchLab, to talk about where AI is genuinely helping, where it's overhyped, and what it means for the future of agency work. The conversation kept circling back to one theme: the agencies that win aren't the ones checking the most boxes. They're the ones who actually understand their clients. Here's what stood out.
+
+<!-- permission pending: named Greg Gifford quotes below are not in Cleared Quotes (named or anonymous use of this interview to be confirmed by Maria) -->
 
 ## Watch the full conversation
 
@@ -71,7 +73,9 @@ Those insights help the team prove when a relationship is healthy and when it’
 
 You can already guess how that went.
 
-> “That manual process obviously introduced a lot of error, and you’d have people who would just forget to do it. All of a sudden a client would cancel, and we’d say, ‘Why wasn’t this on our radar?’ You’d go look at the sheet, and they hadn’t filled it out in six months”—the kind of drift that can build month after month before anyone notices.
+> "That manual process obviously introduced a lot of error, and you'd have people who would just forget to do it. All of a sudden a client would cancel, and we'd say, 'Why wasn't this on our radar?' You'd go look at the sheet, and they hadn't filled it out in six months."
+
+That is the kind of drift that can build month after month before anyone notices.
 
 The backup plan was worse. Managers would record client calls and then “randomly pick a call and watch the recording on double speed to see what was said, to try to figure things out,” which also created revenue risk when warning signs were missed. It was just so inefficient. His most honest line of the whole conversation:
 

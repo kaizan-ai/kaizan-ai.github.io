@@ -1,5 +1,6 @@
 ---
 title: Key Principles in Strategic Client Management
+author: James Caples, Client Success Manager
 date: 2023-05-23
 category: POV
 topic: playbooks-and-templates
@@ -80,7 +81,7 @@ One way to overcome this challenge is to create a daily or weekly schedule and s
 
 Another option is to use a prioritisation grid to differentiate important tasks from urgent ones, then focus on important over urgent whenever you can.
 
-There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/product/) is client success software powered by AI, created for client service teams. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients. See how Kaizan supports [account managers](https://kaizan.ai/for/account-manager/).
+There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/) is client success software powered by AI, created for client service teams. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients. It also tracks customer success KPIs such as client sentiment, time since last contact and stakeholder coverage across the book.
 
 ### Client expectations
 

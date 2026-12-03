@@ -2,7 +2,7 @@
 title: "Attrition Management Software: What to Ask Vendors About Data and Models"
 meta_title: "Attrition Management Software: What to Ask Vendors"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Attrition management software splits into usage-data and conversation-data models. See which fits your firm and the twelve questions to ask every vendor.
@@ -51,7 +51,7 @@ Where they break: a services business has no usage layer to watch. An agency, a 
 
 ### Choose a conversation-data model when the relationship is the product
 
-Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of over a million calls and ten million emails across its client portfolio, struggling accounts were rarely silent about it. Close to four in ten of the weakest accounts raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/resources/white-paper/)). The signal was there. Nobody was scoring it.
+Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of over a million calls and ten million emails across its client portfolio, struggling accounts were rarely silent about it. In a small sample of 26 struggling accounts, close to four in ten (10 of 26) raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/resources/white-paper/)). The signal was there. Nobody was scoring it.
 
 Where conversation-data models break, including Kaizan's own: they need a reasonable volume of calls, emails and messages to work from. A client relationship run almost entirely through a third party, or one with very little recorded communication, gives the model thin material. And no conversation-data model replaces judgement entirely. The output is a score and the evidence behind it, which supports client health monitoring rather than replacing team judgement, not a verdict; a team still has to read the risk and decide what to do about it.
 

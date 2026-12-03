@@ -110,7 +110,7 @@ CLIENT_LOGOS = [
     dict(name='Transmission',             file='transmission.png'),
     dict(name='Acceleration Partners',    file='acceleration-partners.png', h=58),
     dict(name='Marketing Architects',     file='marketing-architects.png'),
-    dict(name='Searchlab',                file='searchlab.png'),
+    dict(name='SearchLab',                file='searchlab.png'),
     dict(name='NP Digital',               file='np-digital.png', big=True),
     dict(name='Other.',                   file='other.png', big=True),
     dict(name='The Gap Partnership',      file='the-gap-partnership.svg', big=True),
@@ -1062,10 +1062,18 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
-# Blog author, in metadata and JSON-LD only. No jobTitle (the old "Client Success Manager" was wrong).
-# No `url`: the old https://kaizan.ai/#james-caples pointed at an id that exists nowhere. Add one back
-# when an author page exists (decision pending, see PR).
-LD_AUTHOR = {'@type': 'Person', 'name': 'James Caples'}
+LD_AUTHOR_ID = 'https://kaizan.ai/#james-caples'
+
+
+def ld_author_person() -> dict:
+    """The one blog author (James Caples, Client Success Manager). The @id resolves to the
+    element id="james-caples" on the homepage."""
+    return {'@type': 'Person', '@id': LD_AUTHOR_ID, 'name': 'James Caples',
+            'jobTitle': 'Client Success Manager',
+            'worksFor': {'@id': LD_ORG_ID},
+            'workLocation': {'@type': 'Place', 'address': {
+                '@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'}},
+            'sameAs': ['https://www.linkedin.com/in/james-caples/']}
 
 
 def _plain_text(html_fragment: str) -> str:
@@ -1150,7 +1158,7 @@ def ld_blogposting(post: dict) -> dict:
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
             'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
             'dateModified': post.get('date_modified') or post['iso_date'],
-            'author': dict(LD_AUTHOR),
+            'author': {'@id': LD_AUTHOR_ID},
             'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
         node['image'] = f"https://kaizan.ai/assets/img/{post['cover_asset']}"
@@ -1171,14 +1179,19 @@ def blog_schema_nodes(post: dict) -> list:
         if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website'):
             continue
         n = json.loads(json.dumps(n).replace('@@TITLE@@', post['title'].replace('\\', '\\\\').replace('"', '\\"')))
+        if n.get('@type') == 'Person' and n.get('@id') in ('https://kaizan.ai/#pravin-paratey',
+                                                            'https://kaizan.ai/#lia-grant', 'https://kaizan.ai/#glen-calvert'):
+            continue   # the blog has one author, James Caples
         if n.get('@type') == 'BlogPosting':
+            n['author'] = {'@id': LD_AUTHOR_ID}
             n['datePublished'] = post['iso_date']
-            n['author'] = dict(LD_AUTHOR)
             if not n.get('image') and post.get('cover_asset'):
                 n['image'] = [f"https://kaizan.ai/assets/img/{post['cover_asset']}"]
         if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
             n['dateModified'] = post['date_modified']
         nodes.append(n)
+    if not any(n.get('@id') == LD_AUTHOR_ID for n in nodes):
+        nodes.append(ld_author_person())
     return nodes
 
 
@@ -2546,7 +2559,7 @@ def render_home() -> str:
         for slug, label in PERSONA_LIST
     )
 
-    # Carousel quotes: lead with the US case studies (Gravity Global, Searchlab,
+    # Carousel quotes: lead with the US case studies (Gravity Global, SearchLab,
     # NP Digital) for the US market push, then the strongest case-study quote
     # from each remaining persona page (same people/photos as the persona heroes).
     carousel_quotes = [
@@ -2556,7 +2569,7 @@ def render_home() -> str:
              blog='client-health/gravity-global-spotting-client-drift'),
         dict(q='This tool is an absolute game-changer. Don’t even question it. '
                'It’s money very well spent. An invaluable customer tool.',
-             name='Greg Gifford', role='Chief Operating Officer', co='Searchlab',
+             name='Greg Gifford', role='Chief Operating Officer', co='SearchLab',
              blog='agency-profitability/lean-mean-client-obsessed-agencies'),
         dict(q='We’ve had numerous occasions where we’ve been able to spot and '
                'identify high-risk clients that potentially were going to leave.',
@@ -2582,7 +2595,7 @@ def render_home() -> str:
                                     blog=_persona_blog.get(_n)))
     # Company logo per quote — shown on the card for credibility.
     company_logo = {
-        'Gravity Global': 'gravity-global.svg', 'Searchlab': 'searchlab.png',
+        'Gravity Global': 'gravity-global.svg', 'SearchLab': 'searchlab.png',
         'NP Digital': 'np-digital.png', 'Tradedoubler': 'tradedoubler.png',
         'Collective Content': 'collective-content.svg', 'Verkeer': 'verkeer.png',
         'PASHN': 'pashn-media-agency.svg', 'The Kite Factory': 'the-kite-factory.png',
@@ -2591,7 +2604,7 @@ def render_home() -> str:
 
     # Per-company logo height (px) so every mark reads at a proportionate size.
     logo_h = {
-        'Gravity Global': 52, 'Searchlab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
+        'Gravity Global': 52, 'SearchLab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
         'Collective Content': 46, 'Verkeer': 52, 'PASHN': 35,
         'The Kite Factory': 84, 'Transmission': 42,
     }
@@ -3984,7 +3997,7 @@ def og_tags(post: dict) -> str:
     t += ['<meta property="og:site_name" content="Kaizan">',
           '<meta property="og:locale" content="en_GB">',
           '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">',
-          f'<meta name="author" content="{E(post.get("meta_author") or LD_AUTHOR["name"])}">']
+          f'<meta name="author" content="{E(post.get("meta_author") or "James Caples")}">']
     if post.get('keywords'):
         t.append(f'<meta name="keywords" content="{E(", ".join(str(k) for k in post["keywords"]))}">')
         t += [f'<meta property="article:tag" content="{E(str(k))}">' for k in post['keywords'][:6]]
@@ -4115,7 +4128,7 @@ def render_blog_feature(post: dict) -> str:
     body = ''.join(secs)
     film = re.search(r'<figure class="kz-post-video kz-film" id="([^"]+)"', body)
     minutes = max(1, round(post.get('words', 0) / 230))
-    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
+    meta = ([f'By {E(post["author"])}'] if post.get('author') else []) + [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
     watch = (f'<a class="kz-feat-watch" href="#{film.group(1)}"><span class="kz-feat-watch-ic" aria-hidden="true"></span>'
              'Watch the film</a>') if film else ''
     label = blog.TOPICS.get(post['topic'], ('',))[0]
@@ -4154,7 +4167,7 @@ def render_blog_feature(post: dict) -> str:
     '''
     extra = og_tags(post)
     if post.get('schema'):
-        extra += '\n        ' + ld_script([ld_blogposting(post)])
+        extra += '\n        ' + ld_script([ld_blogposting(post), ld_author_person()])
     extra += f'\n        <script defer src="{p}assets/js/blog-post.js{asset_v("assets/js/blog-post.js")}"></script>'
     # feature.css after resources.css, so it wins over the standard post styles.
     extra += ('\n        ' + resources_head(3) +
@@ -4179,10 +4192,11 @@ def render_blog_post(post: dict) -> str:
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
     # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
-    by = (post.get('author') or '').split(',')[0].strip()
+    by = (post.get('author') or '').strip()
     parts = ([f'By {E(by)}'] if by else []) + [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
-        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>')
+        note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
+        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
     byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
     body = f'''
     {nav_html(3, active='Blog')}
@@ -4205,7 +4219,7 @@ def render_blog_post(post: dict) -> str:
     if post.get('schema') and post.get('schema_nodes'):
         extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
-        extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post)]))
+        extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post), ld_author_person()]))
     if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
@@ -4214,7 +4228,7 @@ def render_blog_post(post: dict) -> str:
     return page_head(page_title, 3,
                      post.get('meta_description') or post.get('excerpt', ''),
                      extra_head=extra + '\n        ' + resources_head(3),
-                     brand=len(page_title) + len(' · Kaizan') <= 60) + body + page_foot()
+                     brand=post.get('brand', True) and len(page_title) + len(' · Kaizan') <= 60) + body + page_foot()
 
 
 RESOURCES_HUB = [
@@ -4645,6 +4659,8 @@ def render_about() -> str:
         </div>
 
         <div class="kz-essay-sign-off">Glen</div>
+        <p class="kz-about-name">The name is a play on the word kaizen, the Japanese idea of continuous improvement.
+          Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen, Kizen or Kaizenflow AI.</p>
       </div>
     </article>
 
@@ -6381,7 +6397,7 @@ FAQ_DATA = [
         ('Who built Kaizan and where is the company based?',
          'Kaizan was founded by Glen Calvert and Pravin Paratey and is headquartered in London, UK.'),
         ('What does the name "Kaizan" mean?',
-         'Kaizan is taken from the Japanese word kaizen (改善), which means continuous improvement. The product is designed around the same idea: client relationships compound, and small, consistent improvements in how an account manager listens, follows up and reports improve client relationships now and in the future, compounding into materially better retention and expansion outcomes.'),
+         'Kaizan is a play on the word kaizen (改善), the Japanese idea of continuous improvement. The product is designed around the same idea: client relationships compound, and small, consistent improvements in how an account manager listens, follows up and reports improve client relationships now and in the future, compounding into materially better retention and expansion outcomes.'),
     ]),
     ('Who Kaizan is for', [
         ('Who is Kaizan designed for?',
@@ -7838,6 +7854,7 @@ US_TRIAL_TAGS = '3789549,3789550'
 # en-GB → en-US spelling (base forms; -ing/-ed/-ation variants listed explicitly
 # where they occur). Applied to visible text only, case-preserving.
 US_SPELLING = {
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'optimise': 'optimize', 'optimised': 'optimized', 'optimising': 'optimizing',
     'optimisation': 'optimization', 'optimises': 'optimizes',
     'organise': 'organize', 'organised': 'organized', 'organising': 'organizing',
@@ -7895,6 +7912,7 @@ US_SPELLING = {
     'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
     'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
     '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
+    'enquiries': 'inquiries', 'enquiry': 'inquiry', 'hoover up': 'vacuum up',
     'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
@@ -9179,7 +9197,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
              blog='client-health/gravity-global-spotting-client-drift'),
         dict(q='This tool is an absolute game-changer. Don’t even question it. '
                'It’s money very well spent. An invaluable customer tool.',
-             name='Greg Gifford', role='Chief Operating Officer', co='Searchlab',
+             name='Greg Gifford', role='Chief Operating Officer', co='SearchLab',
              blog='agency-profitability/lean-mean-client-obsessed-agencies'),
         dict(q='We’ve had numerous occasions where we’ve been able to spot and '
                'identify high-risk clients that potentially were going to leave.',
@@ -9203,14 +9221,14 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
                                     role=_pp['quote_role'], co=_pp['quote_co'],
                                     blog=_persona_blog.get(_n)))
     company_logo = {
-        'Gravity Global': 'gravity-global.svg', 'Searchlab': 'searchlab.png',
+        'Gravity Global': 'gravity-global.svg', 'SearchLab': 'searchlab.png',
         'NP Digital': 'np-digital.png', 'Tradedoubler': 'tradedoubler.png',
         'Collective Content': 'collective-content.svg', 'Verkeer': 'verkeer.png',
         'PASHN': 'pashn-media-agency.svg', 'The Kite Factory': 'the-kite-factory.png',
         'Transmission': 'transmission.png',
     }
     logo_h = {
-        'Gravity Global': 52, 'Searchlab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
+        'Gravity Global': 52, 'SearchLab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
         'Collective Content': 46, 'Verkeer': 52, 'PASHN': 35,
         'The Kite Factory': 84, 'Transmission': 42,
     }
@@ -9342,6 +9360,14 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
 
     <!-- INTEGRATIONS + FAQ -->
     {_cs_integrations_faq_html()}
+
+    <!-- BLOG AUTHOR (target of https://kaizan.ai/#james-caples in the blog schema) -->
+    <section class="kz-section" id="james-caples" style="padding-top:32px;padding-bottom:32px;">
+      <p class="kz-lede" style="max-width:760px;margin:0 auto;text-align:center;">
+        Our blog is written by James Caples, Client Success Manager at Kaizan.
+        <a href="blog/">Read the blog</a>.
+      </p>
+    </section>
 
     {footer_html(0)}
     '''

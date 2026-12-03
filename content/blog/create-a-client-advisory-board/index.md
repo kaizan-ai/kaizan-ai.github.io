@@ -1,5 +1,6 @@
 ---
 title: How to Create a Client Advisory Board
+author: James Caples, Client Success Manager
 date: 2023-06-13
 category: POV
 topic: playbooks-and-templates
@@ -155,7 +156,7 @@ Also send out agendas in advance. All board members know what to expect and can 
 
 ### Taking Minutes
 
-Make sure that someone has responsibility for taking minutes during the meeting and distributing them afterwards. If the meeting takes place online then it may be possible to capture it with a platform such as [Kaizan](https://kaizan.ai/product/), which remembers every client conversation across calls and email, then points to the next action. That record can help ensure accurate minutes are captured and a follow-up summary with action items is ready to send to participants. Minutes are invaluable as a record of any decisions made and a reference to look back on before the next meeting.
+Make sure that someone has responsibility for taking minutes during the meeting and distributing them afterwards. If the meeting takes place online then it may be possible to capture it with a platform such as [Kaizan](https://kaizan.ai/), which remembers every client conversation across calls and email, then points to the next action. That record can help ensure accurate minutes are captured and a follow-up summary with action items is ready to send to participants. Minutes are invaluable as a record of any decisions made and a reference to look back on before the next meeting.
 
 ### Following Up
 

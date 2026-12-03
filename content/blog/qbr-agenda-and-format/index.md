@@ -2,17 +2,19 @@
 title: "Quarterly Business Review Format: QBR Agenda and a 45-Minute Run of Show"
 meta_title: "QBR Agenda and Format: A 45-Minute Run of Show"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A 45-minute QBR format with a named owner, script and failure mode for every step, built for Heads of Client Service running a full tier of accounts.
 cover: qbr-agenda-45-minute-timeline.png
-cover_alt: "Minute-by-minute timeline of a 45-minute QBR in six steps, from the opening headline to confirming actions and closing"
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 draft: false
 date_modified: 2026-12-02
 howto: "The 45-minute run of show, step by step"
 howto_section: "The 45-minute run of show, step by step"
 tags: [qbr, quarterly business review, qbr agenda, client reviews, account management, client service]
+brand: false
 ---
 
 A quarterly business review format only earns its place on the calendar if it survives contact with a real account. This is the version built to survive it: a 45-minute run of show with a named owner, a script and a failure mode for every step, built for a Head of Client Service running a full tier of accounts, not a 90-minute SaaS template borrowed from a client success playbook.
@@ -92,7 +94,7 @@ This is where most of the room's attention should go, and it's the single bigges
 
 **Owner:** Account lead names the risk, client responds.
 
-If your QBR agenda has never once included a risk your own team raised first, that's not a sign of a clean account. Kaizan's benchmark data shows the strongest accounts actually surface roughly 2.2 times more risk signals in conversation than struggling ones, not fewer, because the relationship has enough depth for the client to say the quiet part out loud. *(Kaizan, The Client Service Benchmark 2026, Vol. 01, Finding 07.)* Silence in this section is the warning sign, not the absence of one.
+If your QBR agenda has never once included a risk your own team raised first, that's not a sign of a clean account. Kaizan's benchmark data shows the strongest accounts actually surface about 2.2 times more risk signals in conversation than struggling ones (15.3 vs 6.9), not fewer, because the relationship has enough depth for the client to say the quiet part out loud. *(Kaizan, The Client Service Benchmark 2026, Vol. 01, Finding 07.)* Silence in this section is the warning sign, not the absence of one.
 
 **Script:** "Here's something we want to flag before it becomes a bigger conversation: [specific risk]. We'd rather raise it now, with a plan, than have you raise it with us in three months."
 
@@ -183,7 +185,7 @@ Three numbers, tracked across the whole book, not just one account.
 
 **Time-in-room discipline.** The share of reviews that actually held to 45 minutes. *Worked example:* an account team runs 20 QBRs in a quarter on this format. 13 finish at or under 45 minutes. 13 ÷ 20 = 65%. A number below that is worth treating as a signal that Step 2 or Step 5 is running long, usually because the deck has more slides than the format has minutes.
 
-Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://kaizan.ai/product/#ai-assistant) scores every call continuously against [CARE, the predictive model for client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
+Measuring any of these by hand means going back through calendar invites and call recordings after the fact, which is exactly the kind of admin that quietly stops happening once a quarter gets busy. Kaizan's own [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) scores every call continuously with the predictive model for client relationships, [described here](https://www.kaizan.ai/us/blog/client-software/client-relationship-is-an-operating-system/), so stakeholder coverage and decision-maker contact are visible between reviews, helping teams identify potential risks early instead of naming them only once everyone is already in the room.
 
 ## What to automate, and what has to stay human
 
@@ -201,7 +203,7 @@ What has to stay human is everything inside the room: naming the risk in Step 3,
 >
 > — Chief Operating Officer, Agency Client C
 
-The impartial read is the input. The decision on what to do with it in the room is still the account lead's call, especially because once a relationship goes single-threaded you can lose visibility with senior leadership and other decision-makers. Teams running on this kind of automated prep report saving meaningfully on the admin side, Kaizan's own client base averages 5.4 hours of admin saved per person every week, with an average 26%+ revenue growth per client across the portfolio once that time goes back into the relationship rather than the paperwork around it. <!-- ADD STAT: source needed -->
+The impartial read is the input. The decision on what to do with it in the room is still the account lead's call, especially because once a relationship goes single-threaded you can lose visibility with senior leadership and other decision-makers. Automated prep saves time on the admin side, and that time can go back into the relationship rather than the paperwork around it.
 
 ## Common pitfalls, and what they cost
 

@@ -1,6 +1,7 @@
 ---
 title: How can AI be used to optimise partnerships with Resellers?
 meta_title: Using AI to Strengthen Reseller Partnerships
+author: James Caples, Client Success Manager
 date: 2023-07-18
 category: POV
 topic: ai-for-client-service

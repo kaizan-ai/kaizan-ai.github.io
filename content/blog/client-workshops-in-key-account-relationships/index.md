@@ -7,7 +7,7 @@ excerpt: Client workshops can play a significant role in building strategic rela
 cover: img-1.png
 cover_alt: "Black Kaizan title card reading The role of Client Workshops in Enterprise Relationships, with Enterprise in yellow"
 draft: false
-author: James Caples
+author: James Caples, Client Success Manager
 meta_title: Client Workshops in Key Account Relationships
 meta_description: How client workshops build trust and alignment in B2B relationships: types of workshop, their value, common challenges and how to facilitate them well.
 schema: true
@@ -122,8 +122,4 @@ If participants come from diverse cultural backgrounds or speak different langua
 
 ## Final Thoughts
 
-Mapping the client journey together can be a workshop in itself; see our guide to the [B2B client journey map](https://kaizan.ai/blog/playbooks-and-templates/b2b-client-journey-map/), and our overview of [strategic client management](https://kaizan.ai/blog/playbooks-and-templates/key-principles-in-strategic-client-management/).
-
 Client workshops serve as multifaceted tools that can contribute to relationship building, educating clients, problem-solving, driving innovation, and aligning stakeholders at the start of an engagement, whether through a broader initiative or a discovery workshop. When executed effectively, these workshops can lead to stronger, more strategic, and enduring relationships between businesses and their clients. Whether conducted in person or remotely, successful facilitation of these workshops requires careful planning, effective communication, and the ability to adapt to various challenges. By setting clear objectives and understanding the company background, engaging participants, and utilising appropriate tools and techniques, facilitators can create impactful and productive workshop experiences. Moreover, continuous improvement, feedback integration, and a commitment to meeting client needs are essential for ensuring the long-term success of these workshops. With these strategies in mind, client workshops can serve as valuable platforms for achieving shared objectives, enhancing client relationships, and driving meaningful outcomes.
-
-Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).

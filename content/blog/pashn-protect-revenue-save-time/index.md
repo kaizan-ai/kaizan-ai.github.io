@@ -2,7 +2,7 @@
 title: How PASHN Uses AI to Strengthen Client Relationships, Protect Revenue, and Save Time
 meta_title: PASHN: AI to Protect Revenue and Save Time
 date: 2026-05-18
-author: Lia
+author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
 excerpt: Adam Hopkinson, founder of media agency PASHN, on where the industry is heading and how AI helps protect revenue and save time.
@@ -11,9 +11,11 @@ draft: false
 tags: [client-success, artificial-intelligence, marketing, productivity, revenue-management]
 ---
 
-Adam Hopkinson is the founder and managing director of PASHN, a specialist media agency serving fashion, leisure and entertainment brands. We spoke to him about where the industry is heading, what most agencies get wrong about client relationships, and what’s changed since bringing Kaizan into the business.
+Adam Hopkinson, Founder, PASHN, runs a specialist media agency serving fashion, leisure and entertainment brands. We spoke to him about where the industry is heading, what most agencies get wrong about client relationships, and what’s changed since bringing Kaizan into the business.
 
 Here’s what he had to say.
+
+<!-- permission pending: named Adam Hopkinson quotes below are not in Cleared Quotes -->
 
 ## Watch the full conversation
 
@@ -40,11 +42,11 @@ Meaningful connections aren’t built on check-ins and status updates. They’re
 
 ## What agencies can and can’t control
 
-As a media agency, PASHN Limited operates within a constraint most client-side teams don’t face: they can’t influence the budgets they’re given. But Adam is clear about what they can control.
+As a media agency, PASHN operates within a constraint most client-side teams don’t face: they can’t influence the budgets they’re given. But Adam is clear about what they can control.
 
 > “We are an agent, so we deploy clients’ budgets in the best, most effective way. We can’t influence the budgets that they have, but we can influence whether or not they come back to us because of what we’re doing.”
 
-Retention isn’t a relationship problem. It’s a performance and perception problem. The agencies that keep clients are the ones that consistently demonstrate value and stay close enough to act when something shifts.
+Retention isn’t only a relationship problem. It’s also a performance and perception problem. The agencies that keep clients are the ones that consistently demonstrate value and stay close enough to act when something shifts.
 
 ## Visibility across teams
 

@@ -1,0 +1,12 @@
+{
+  "@graph": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "@@PAGE@@#defined-term",
+      "name": "Quarterly business review",
+      "termCode": "QBR",
+      "description": "A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period.",
+      "inDefinedTermSet": "@@ROOT@@/blog/"
+    }
+  ]
+}

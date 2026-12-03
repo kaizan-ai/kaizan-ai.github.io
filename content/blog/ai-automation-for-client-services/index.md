@@ -1,7 +1,7 @@
 ---
 title: How to use AI automation to enrich Client Services
-date: 2024-06-20
-author: James Caples
+author: James Caples, Client Success Manager
+date: 2024-06-25
 category: POV
 topic: ai-for-client-service
 excerpt: How AI automation helps Client Services teams cut routine work and focus on the relationships that drive sustainable revenue.
@@ -16,9 +16,11 @@ date_modified: 2026-12-02
 
 Intelligent automation uses AI to take routine admin off client services teams so they can focus on the relationships that drive sustainable revenue. The new frontier of Client Services is AI first, and this guide covers what that means, why it matters and how to start.
 
-## What is intelligent automation in client services?
+Client Services play a fundamental role in shaping the way every organisation is able to generate and create long lasting and sustainable revenues. Enabling teams to feel supported and dynamic means equipping those employees with the skills, time and tools to continuously improve client relationships. Technology, specifically AI, has become an essential part of the technology stack for any organisation that is proactively looking to enhance their Client Services offering. There has been a seismic shift in the way organisations look to simply use technology, no longer considered a nice to have, using AI to support and enhance teams has become a fundamental source of competitive advantage. According to Hubspot, 68% of organisations say scaling their organisations would be an impossibility without AI ([HubSpot](https://blog.hubspot.com/marketing/state-of-ai-report), 2023).
 
-Intelligent automation in client services means using AI to take on routine, administrative work, such as meeting notes, follow-up prompts and sentiment tracking, so teams can spend their time on client relationships. It gives senior leaders visibility of client health without being involved in every account, and it keeps people firmly in the loop.
+One of the most common challenges facing Client Services teams today is the ability to understand what work needs to be done and what to prioritise, not just for the client but for the organisation. Every client is completely unique and in that, they have distinct requirements which in itself creates nuances i.e. some clients are happy to wait 48hrs for a response to an email whilst others may want immediate attention. That said, all clients are similar in that they want exactly what was promised and the service they have asked for, beyond that those nuances need to be understood through relationship building. Tailoring Client Services to client needs requires understanding exactly what that specific client needs, failing to do that is one of the most common challenges which Client Services teams face. Client Service teams need the time and ability to maintain those relationships on top of the more administrative tasks. AI tools can take the pressure off teams by supporting administrative tasks and freeing up time to focus on the strategic activities that help the clients achieve their goals and increase revenues.
+
+**People will always be part of the loop:**
 
 Client Services has and will always be about building relationships with clients, the key focus is understanding client health and needs better, that’s why using AI is essential to providing informed decision making. Forming meaningful long term relationships with their clients is the best any agency can do. Beyond understanding client needs, upselling and increasing client revenues is another challenge Client Services teams face. These issues go hand in hand. Client Service managers are often limited on time, resulting in less time to listen to clients properly and understand their needs more generally.
 
@@ -40,29 +42,9 @@ Two of the biggest challenges currently facing client service managers are; trac
 
 ## How does AI automation improve client retention?
 
-Driving repeat services and client retention is all about solving client problems and consistently delivering good quality service. Keeping clients happy, as mentioned earlier, is about understanding client needs and also having visibility across the overall health of the client, particularly for more senior team members who might not be as active day to day in the account management. Providing a service that increases client satisfaction will undoubtedly result in client retention, this stems from understanding the sentiment and health of the relationship. AI can provide layers of automation and use technology to detect sentiment across calls and emails to provide a score based analysis of client sentiment. Senior leaders can view the sentiment analysis without being actively involved in the account management, giving the Client Services teams the freedom and autonomy to maintain those relationships. AI tools can improve response time by prompting teams with follow up notes and discussion points after a call. By automating the notes and discussion points, Client Services managers will trust that the AI agent will generate those prompts and can dedicate time to value added services.
+Driving repeat services and client retention is all about solving client problems and consistently delivering good quality service. Keeping clients happy, as mentioned earlier, is about understanding client needs and also having visibility across the overall health of the client, particularly for more senior team members who might not be as active day to day in the account management. Providing a service that increases client satisfaction will undoubtedly result in client retention, this stems from understanding the sentiment and health of the relationship. AI can provide layers of automation and use technology to detect sentiment across calls and emails to provide a score based analysis of client sentiment. Senior leaders can view the sentiment analysis without being actively involved in the account management, giving the Client Services teams the freedom and autonomy to maintain those relationships. AI tools can improve response time by prompting teams with follow up notes and discussion points after a call. By automating the notes and discussion points, the team can review the recommended next actions and dedicate more time to value added services.
 
 For a worked example, read the [Azerion interview](https://kaizan.ai/blog/ai-for-client-service/azerion-ai-in-client-services/), where Azerion’s Director of Client Services explains how AI is changing client-facing teams.
-
-## How AI is changing client services
-
-AI-powered services help teams automate client engagement tasks such as call notes and follow-up prompts, so people can spend their time on the relationship itself.
-
-- **Tracking:** Increasing visibility on client health.
-
-- **Data:** Rich data sets informed by actual client data not open source.
-
-- **Call scripts:** Automated call scripts to improve attentiveness.
-
-- **Insights:** Added AI informed visibility into specific client needs.
-
-
-AI automation exists to support Client Services teams by improving their productivity. Using data which is client specific and situation relevant, AI tools can free up time and provide opportunities for revenue growth back to organisations. Certain areas of expertise which are human centric, like Client Services, are not likely to ever be fully replaced by AI particularly where human interaction is paramount to the role. What AI can do, is remove or reduce the unwanted tasks which then enhance the agency experience for the client in a seamless way. Automation which is fully based on real time and relevant data, unique to the client, allows client service teams to make informed decisions. Better decision making from teams improves client satisfaction which increases client engagement. Engaged clients will inevitably show greater loyalty and provide great value if the relationship is nurtured. Organisations are already pivoting towards AI supported strategies and this will only continue to grow as more advanced AI tools enter the marketplace and are added to the technology stack.
-
-Offering exceptional Client Services is the bare minimum of every organisation. Organisations are already pulling ahead by using bespoke AI tools to maintain competitive advantage. In a world of increased automation, advancing technology and reduced human interaction, there’s never been more of a necessity to use a sophisticated and dynamic approach to Client Services. AI can help businesses of every organisation to transform their client experience with significant gains, providing one of the fastest and most effective routes to market for personalised Client Services.
-
-
-## How to implement AI in client services: practical steps
 
 - Deploy an AI productivity tool into the organisation’s tech stack to improve efficiencies
 
@@ -72,31 +54,4 @@ Offering exceptional Client Services is the bare minimum of every organisation. 
 
 - Track client health and client sentiment with real time data points not just feeling, a combined approach is sensible
 
-Client Service requires bespoke solutions for clients to improve health and retain clients and grow revenues. Professional service firms have long dodged disruption by offering bespoke services, but through the addition of AI-led automation there is an inevitability to how these services can be supercharged with the support of technology.
-
-
-An intelligent automation strategy follows the steps above: add the tool, explain it to the team, and track client health with real data. To go further, read how to [build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/), [MCP vs API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and how [client attrition prediction on conversation data](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) works. Security and data handling questions are covered on our [security page](https://kaizan.ai/security/), and the [Head of AI](https://kaizan.ai/for/head-of-ai/) page explains how Kaizan supports AI leads.
-
-## Frequently asked questions
-
-### What does it mean for client services to be AI first?
-
-It means treating AI as part of the foundation of how the team works: automating routine tasks, surfacing client-health signals earlier and giving teams client-specific insights. Organisations are already pivoting towards AI-supported strategies, so the question is no longer whether client services teams will use AI, but how soon.
-
-### How does AI automation improve client retention?
-
-AI automation improves client retention by detecting sentiment across calls and emails and scoring the health of each relationship. Senior leaders can see client health without being involved in every account, and automated notes and follow-up prompts let account managers spend more time on value-added work with clients.
-
-### Will AI replace client services teams?
-
-No. Client services is built on relationships, and human-centric roles are not likely to be fully replaced by AI. AI removes or reduces unwanted admin tasks, so teams can use real-time, client-specific data to make better decisions while people stay part of the loop.
-
-### What problems does AI help client services teams solve?
-
-Two of the biggest problems are tracking client health and having visibility over the service clients receive. Admin tasks slow response times and leave less time to listen to clients or spot opportunities to upsell. AI tools can reduce these bottlenecks by supporting administrative work and surfacing insights from client interactions.
-
-### How do you start implementing AI in client services?
-
-Add an AI productivity tool to your technology stack, explain to the team what it is and how they will benefit so they adopt it comfortably, and track client health and sentiment with real-time data rather than feeling alone. Industry adoption is already under way, so waiting carries its own risk.
-
-Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+Client Service requires bespoke solutions for clients to improve health and retain clients and grow revenues. Professional service firms have long dodged disruption by offering bespoke services, but through the addition of AI-led automation these services can be strengthened with the support of technology.

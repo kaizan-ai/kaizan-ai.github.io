@@ -1,6 +1,7 @@
 ---
 title: How a B2B Client Journey Map can be utilised in Professional Services
 meta_title: B2B Client Journey Maps for Professional Services
+author: James Caples, Client Success Manager
 date: 2023-06-29
 category: POV
 topic: playbooks-and-templates
@@ -8,10 +9,8 @@ excerpt: How a B2B client journey map helps professional services firms understa
 cover: img-1.png
 cover_alt: "Black Kaizan title card reading How a B2B Customer Journey Map Can Be Utilised in Professional Services"
 draft: false
-author: James Caples
-meta_description: "How to build a B2B client journey map for a professional services firm: a nine-step process, the benefits and how it improves client retention."
-date_modified: 2026-12-02
-howto: "How to create a B2B client journey map"
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 ---
 
 A client journey map is a powerful tool for understanding your clients’ experiences. By visualising the steps that a client takes when interacting with your company, it can help you to understand and improve the service you provide.
@@ -22,7 +21,7 @@ A B2B client journey map is a visual representation of the stages a client goes 
 
 ## Why Is Client Journey Mapping Important?
 
-According to the Aberdeen Group’s 2016 survey of 211 organisations, companies with a formal client journey management programme saw their return on marketing investment [grow by 24.9% year on year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [service costs improved by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf), against 16.2% and -2.2% for the comparison group. Client journey mapping is an important tool as it allows businesses to see the experience from the client’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
+According to the Aberdeen Group, companies that actively manage the client journey see their return on marketing investment [increase by 24.9% year-on-year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [reducing service costs by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf). Client journey mapping is an important tool as it allows businesses to see the experience from the client’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
 
 The question of perspective is a critical one. People working inside a business often have a strong grasp on what their processes look like *from the inside*. They understand why processes work the way they do, which ones look efficient to them, and how it feels to work with the process.
 
@@ -48,9 +47,9 @@ A focus on the client experience draws attention to inbound marketing, how it ca
 
 ### Improve the client experience and touchpoints
 
-In Salesforce’s sixth State of the Connected Customer report, which surveyed more than 14,000 consumers and business buyers, [80% said](https://www.salesforce.com/news/stories/customer-engagement-research-2023/) the experience a company provides matters as much as its products and services. Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
+[80% of clients](https://www.salesforce.com/news/stories/customer-engagement-research-2023/) consider the experience of dealing with a company as important as the service the company provides. Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
 
-Mapping a client journey is also useful for identifying and eliminating the specific touchpoints that lose your company clients. [32% of customers](https://www.pwc.com.au/retail-consumer-markets/report-cis-future-customer-experience.html) (PwC, Future of Customer Experience survey 2017/18) would walk away from a brand they love after a single bad experience, so identifying, understanding, and eliminating those negative experiences is invaluable.
+Mapping a client journey is also useful for identifying and eliminating the specific touchpoints that lose your company clients. [32% of customers](https://www.pwc.com/us/en/services/consulting/library/consumer-intelligence-series/future-of-customer-experience.html) say they would stop doing business with a brand they love after one bad experience (PwC, Experience is Everything, 2018, 12 countries), so identifying, understanding, and eliminating those negative experiences is invaluable.
 
 ### Increase client satisfaction and client retention
 
@@ -127,8 +126,6 @@ There are a number of potential sources you could use, including:
 - client testing results.
 
 For client health data, see how to [measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
-
-### 4. Identify touchpoints
 
 Three steps in, and it’s finally time to start the mapping itself.
 

@@ -2,7 +2,7 @@
 title: Q&A: Using AI to increase alignment in multi-market Client Service teams
 meta_title: Q&A: AI for Multi-Market Client Service Alignment
 date: 2024-08-21
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: qa
 excerpt: How AI helps client service teams spread across markets stay aligned on clients and stakeholders with different requirements.
@@ -15,13 +15,15 @@ date_modified: 2026-12-02
 
 Looking after an expanding multi-market client service team which traverses a global footprint is no easy task. Layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes it even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
 
+Looking after an expanding team which traverses a global footprint is no easy task. Layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes it even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
+
 With offices across Europe, Australia and the US and a footprint of more than 90 markets, performance marketing and technology company, Tradedoubler, are no strangers to the challenges of managing a team spread across multiple regions. Adding to that complexity are teams who work across the same client and multiple regions!
 
 Specialising in performance marketing, Tradedoubler amongst other services, also offers clients affiliate, influencer, app and programmatic marketing. Tradedoubler have been using Kaizan’s client success software as a way to measure client sentiment and health, as well as aggregate comms channels for increased alignment and visibility. This isn’t easy at the best of times but AI has been simplifying the process and continuously improving their client relationships.
 
 Kaizan is client success software powered by AI, built to protect and grow revenue from the clients firms already have. CEO and Co-Founder of Kaizan, [Glen Calvert](https://www.linkedin.com/in/glencalvert/), caught up with [Ulrik Ljungberg](https://www.linkedin.com/in/ulrikljungberg/), Head of International Client Development, at Tradedoubler to talk through some of the nuances and benefits of implementing AI within a global team.
 
-Ulrik Ljungberg says AI is helping his team manage several contacts per client across Tradedoubler’s offices, through client sentiment scores, meeting transcripts with summaries and actions, and objective data on time spent with clients and how often the team interacts with them.
+<!-- permission pending: Ulrik Ljungberg quotes cleared for anonymous use only (Cleared Quotes); named use to be confirmed by Maria -->
 
 ## Q. Hi Ulrik, it’s great to chat with you. Tradedoubler have been on a remarkable journey implementing AI into their business. Can you tell us a bit about yourself, what your team does and how you’ve been using AI?
 
@@ -35,7 +37,7 @@ A. One of the notable areas for us has been understanding client sentiment bette
 
 A. Definitely, implementing AI has helped improve professionalism. We want to be as organised and action driven as possible. Having an AI tool, such as Kaizan, means we can focus more on the dialogue with the client. We are finding as Kaizan generates a transcript of every client meeting and includes the summary and actions from those meetings, it has allowed the team to have that extra focus time. Also, being able to send out timely follow up notes from all our meetings which include clear actions not only makes everyone accountable but also shows professionalism.
 
-## Q. It’s a great point, adding that level of professionalism into every interaction is important to maintaining healthy client relationships and client excellence. Obviously healthy relationships are associated with client retention and increased revenues so it’s a win-win. How are you finding the data points you’re getting from AI supporting your CS teams?
+**Q. It’s a great point, adding that level of professionalism into every interaction is important to maintaining healthy client relationships and client excellence. Obviously healthy relationships are associated with client retention and increased revenues so it’s a win-win. How are you finding the data points you’re getting from AI supporting your CS teams?**
 
 A. We definitely find that we can improve client relationships with objective data points and we can get those data points from Kaizan. It’s not all complex data either, some of those data points allow us to understand how much time we spend on our clients and how often we interact with them which is super important to know. We want to remain relevant and be top of mind with our clients so being able to monitor our client interactions is super important. Given how global we are, with some of our clients we have a lot of contacts client side and it’s important that we touch base with all of them, AI allows us to track whether we’re doing a good job of maintaining those relationships.
 

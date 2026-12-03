@@ -20,10 +20,10 @@
         },
         {
           "@type": "Question",
-          "name": "What is client relation management, and how is it different from CRM?",
+          "name": "What is client relationship management, and how is it different from CRM?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Client relation management is the ongoing discipline of understanding, serving, and growing a client relationship. CRM, client relationship management software, is one tool that supports part of that discipline: the administrative record of contacts, deals, contact management, and contract terms. A business can run strong client relation management with a basic CRM, or a clean CRM while being genuinely blind to client sentiment. The two are not interchangeable.",
+            "text": "Client relationship management is the ongoing discipline of understanding, serving, and growing a client relationship. CRM is one tool that supports part of that discipline: the administrative record of contacts, deals, contact management, and contract terms. A business can run strong client relationship management with a basic CRM, or a clean CRM while being genuinely blind to client sentiment. The two are not interchangeable.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -32,7 +32,7 @@
           "name": "What does a CRM not capture?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a decision-maker who has gone quiet, a passing comment that signals an upsell opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.",
+            "text": "A CRM does not capture the conversation itself: the tone of a call, a concern raised twice in a month, a recurring concern, a passing comment that signals a scope-expansion opportunity. It only holds what someone chose to type into a field, and most of what matters in a relationship never gets typed in, because nobody has time to transcribe every call by hand.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -50,7 +50,7 @@
           "name": "Can we add client health scoring to Salesforce or HubSpot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Kaizan connects to both by OAuth with two-way sync, captures every call, email, and chat tied to a client automatically, scores the relationship against four plain-language health dimensions, and meetings and client activity sync to the Salesforce and HubSpot activity timeline.",
+            "text": "Yes. Kaizan connects to both by OAuth, captures every call, email, and chat tied to a client automatically, and scores the relationship against four plain-language health dimensions. In HubSpot the score can sit as a synced property alongside other client records.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -59,7 +59,7 @@
           "name": "Do we need to replace our CRM?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The CRM keeps doing the job it was built for: contacts, deals, and contract records. Adding relationship health scoring on top of it closes the gap without a migration project, preserves your broader CRM functionality, and writes the evidence behind each score back into the same record leadership already checks.",
+            "text": "No. The CRM keeps doing the job it was built for: contacts, deals, and contract records. Adding relationship health scoring on top of it closes the gap without a migration project and preserves your broader CRM functionality.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -206,7 +206,7 @@
         "CRM for service business",
         "CRM for service businesses",
         "CRM account management",
-        "client relation management",
+        "client relationship management",
         "client health scoring",
         "Salesforce client health",
         "HubSpot client health"
@@ -222,8 +222,8 @@
         {
           "@type": "DefinedTerm",
           "@id": "@@PAGE@@#defined-term",
-          "name": "Client relation management",
-          "description": "Client relation management is the ongoing discipline of understanding, serving, and growing a client relationship.",
+          "name": "Client relationship management",
+          "description": "Client relationship management is the ongoing discipline of understanding, serving, and growing a client relationship.",
           "inDefinedTermSet": "@@ROOT@@/blog/"
         },
         {
@@ -291,8 +291,8 @@
       "@id": "@@PAGE@@#img-3",
       "url": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/client-relation-management-vs-crm.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/client-relation-management-vs-crm.png",
-      "caption": "Venn diagram: CRM software is a small part of client relation management.",
-      "description": "Venn diagram: CRM software is a small part of client relation management.",
+      "caption": "Venn diagram: CRM software is a small part of client relationship management.",
+      "description": "Venn diagram: CRM software is a small part of client relationship management.",
       "inLanguage": "@@LANG@@"
     },
     {

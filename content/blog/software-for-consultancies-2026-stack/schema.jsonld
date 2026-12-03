@@ -263,7 +263,7 @@
           "name": "What is the return on this?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Measure return in revenue protected and expansion won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method returns about $3.4 million in annual benefit before platform cost (modelled, illustrative, not a forecast; converted at 1.3381 USD per GBP, the mid-market rate on 22 July 2026). Treat it as a model, not a forecast. Run the live calculator with your own numbers.",
+            "text": "Measure return in revenue protected and expansion won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method models about $3.4 million in annual benefit before platform cost, which is priced on quote. Treat it as a model, not a forecast. Run the live calculator with your own numbers.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -332,7 +332,7 @@
       "@type": "Report",
       "@id": "@@ROOT@@/white-paper#benchmark-2026",
       "name": "The Client Service Benchmark 2026",
-      "url": "@@ROOT@@/white-paper",
+      "url": "@@ROOT@@/resources/white-paper",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },

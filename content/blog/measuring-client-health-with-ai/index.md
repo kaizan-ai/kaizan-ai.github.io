@@ -1,6 +1,7 @@
 ---
 title: Measuring Client Health & Client Service Using AI
-meta_title: "Measuring Client Health with AI: Key Metrics"
+meta_title: Measuring Client Health with AI
+author: James Caples, Client Success Manager
 date: 2023-08-01
 category: POV
 topic: client-health
@@ -41,15 +42,13 @@ For real examples, read how NP Digital uses [early warning alerts](https://kaiza
 
 ## How can AI be used to measure Client Service Levels and Client Health?
 
-AI can measure client service levels and client health by analysing client satisfaction, sentiment, attrition signals, speech and topics across calls, emails and feedback. These leading indicators help teams spot problems early and act before a client leaves. Eight techniques are covered below.
-
-### What is AI?
-
 Artificial Intelligence (AI) is a field of computer science that focuses on creating intelligent machines capable of mimicking human-like cognitive processes. The primary goal of AI is to enable machines to perceive, learn, reason, and act in ways that imitate human intelligence. Through algorithms and models, AI systems can process vast amounts of data, recognise patterns, make decisions, and continuously improve their performance over time. AI has significantly impacted the business world across various industries. Its applications have grown rapidly, changing how businesses operate and make decisions.
 
 Generative AI is a category of artificial intelligence that can not only analyse existing data or make decisions based on past data but also create new and original data. It involves building models that can generate content such as text, images, videos, music, or other types of media based on inputs (prompts) from the user.
 
 Generative AI has been increasingly applied in various aspects of working with clients across different industries. Its ability to analyse vast amounts of data, recognise patterns, and make informed decisions quickly has made it a valuable tool for enhancing client experience and optimising service delivery.
+
+## How can AI be used to measure Client Service Levels and Client Health?
 
 Generative AI offers a number of techniques that businesses can use to measure client service levels and leading indicators of client health; let’s look at these in more detail:
 
@@ -93,7 +92,7 @@ Measuring client health metrics is crucial for businesses to assess the overall 
 
 - **RAG Status:** Traffic light system to illustrate the overall health of each client. Red, Amber or Green status is determined by the factors which impact client health. These factors include client engagement, sentiment, engagement with decision makers and stakeholder coverage.
 
-These metrics can be captured by client success software such as [Kaizan](https://kaizan.ai/product/), whose CARE model is the predictive model for client relationships. It’s essential to integrate these AI tools effectively with your client relationship management (CRM) system or other relevant data sources to ensure accurate and real-time data analysis, which can lead to actionable insights and informed decision-making in client success and client development.
+These metrics can be captured by client success software such as [Kaizan](https://kaizan.ai/). It’s essential to integrate these AI tools effectively with your client relationship management (CRM) system or other relevant data sources to ensure accurate and real-time data analysis, which can lead to actionable insights and informed decision-making in client success and client development.
 
 Another framework that can be used to capture client health metrics when working with multiple decision-makers and key stakeholders is the **MEDDIC** framework. MEDDIC comes from sales qualification, but its questions also work for existing clients because they show who holds influence, what success looks like and where a relationship could be at risk. By leveraging the MEDDIC framework, a client success team can:
 

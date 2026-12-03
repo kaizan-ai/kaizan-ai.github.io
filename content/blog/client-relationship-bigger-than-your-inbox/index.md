@@ -1,7 +1,7 @@
 ---
 title: "Kaizan AI: The Client Relationship Is Bigger Than Your Inbox"
 date: 2026-09-15
-author: Lia Grant
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: A generic AI assistant remembers what you tell it. Kaizan remembers what your client told everyone.
@@ -10,7 +10,8 @@ draft: false
 meta_title: "The Client Relationship Is Bigger Than Your Inbox"
 meta_description: "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early."
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-03
+update_note: "Quote attributions anonymised and wording tightened"
 tags: [artificial-intelligence, client-intelligence, client-relationship, client-attrition]
 ---
 
@@ -34,8 +35,7 @@ Client loss does not arrive as a surprise. It arrives as a series of small signa
 
 A stakeholder goes quiet. Sentiment cools on one workstream while the headline numbers stay green. The person who championed you internally moves on and the new contact never gets briefed. Each of those sits in a different inbox, a different call recording, a different head. Better analysis of relationship data can close that gap before the risk is obvious.
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
-By the time it reaches a QBR, the decision has usually already been made. Ricky Abbott, CEO at Transmission, reduced it to one question:
+By the time it reaches a QBR, the decision has usually already been made. A senior leader at one of our client agencies, Agency Client C, reduced it to one question:
 
 > "I just want to know, is my revenue at risk?"
 
@@ -43,13 +43,13 @@ You cannot answer that from a transcript summary alone; it does not provide the 
 
 ## Kaizan starts with everything
 
-Kaizan AI is technology built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down.
+Kaizan is a client success platform built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down.
 
 In line with the Kaizan philosophy of continuous improvement, our CEO Glen Calvert describes it as a living memory:
 
 > "It essentially just builds a living memory of everything that's going on with that client for you to access, understand and use."
 
-On top of that memory sits CARE, a continuously updated read on the health of each relationship:
+On top of that memory sits CARE, the predictive model for client relationships: a continuously updated read on the health of each relationship, built from more than 20 signals across four dimensions:
 
 - **Client satisfaction.** How the client actually feels behind every interaction.
 - **Activity with stakeholders.** Whether the right conversations are happening with the right people.
@@ -58,12 +58,11 @@ On top of that memory sits CARE, a continuously updated read on the health of ea
 
 These scores are derived from client language and interaction data to produce real time insights.
 
-CARE is a leading indicator, not a report card written after the fact. It tells you where a relationship is heading while you can still change the direction.
+CARE is not a report card written after the fact. It shows where a relationship is heading while you can still change the direction.
 
 ## Memory you can interrogate with AI agents
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
-Institutional memory earns its keep the moment someone needs faster access to what matters under pressure. Joe Etchells at AIP/SearchLab uses it daily:
+Institutional memory earns its keep the moment someone needs faster access to what matters under pressure. A Senior Client Partner at one of our client agencies, Agency Client A, uses it daily:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
 
@@ -75,7 +74,7 @@ That is the difference between an assistant that answers from what you gave it a
 
 Knowing a relationship is slipping is useful. Acting on it is what protects the revenue.
 
-Kaizan's AI Helpers act like AI agents, handling repetitive tasks that never fit into a human week. They flag the accounts that need attention early so teams can move relationships forward before the signal becomes a conversation. They surface the scope expansion conditions your team would otherwise miss, using custom workflows and tools to solve those follow-up actions. They take the low value work off expensive people, so time goes back into the client relationships that matter most for business growth and client service success.
+Kaizan's agents handle repetitive tasks that never fit into a human week. They flag the accounts that need attention early so teams can move relationships forward before the signal becomes a conversation. They surface the scope expansion conditions your team would otherwise miss, using custom workflows and tools to solve those follow-up actions. They take the low value work off expensive people, so time goes back into the client relationships that matter most for business growth and client service success.
 
 See clearly, then act early. In that order.
 

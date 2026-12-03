@@ -1,16 +1,18 @@
 ---
 title: Quarterly Business Review Template for Agencies
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
-meta_description: "How to structure and fill in a quarterly business review template for agencies: the eight-part agenda, what a good answer looks like, and common mistakes."
+date_modified: 2026-12-03
+update_note: FAQ added and statistics rechecked
 draft: false
 date_modified: 2026-12-02
 howto: "How to use the QBR template, step by step"
 howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
+brand: false
 ---
 
 A quarterly business review template is the agenda and slide structure an agency uses to run a QBR: a relationship health check, the quarter's numbers against target, wins and risks, stakeholder coverage, and next quarter's agreed actions. Most quarterly business review templates online are generic slide galleries built for any industry. This one is built specifically for agencies and professional services firms.
@@ -34,9 +36,9 @@ A quarterly business review template is only as good as what goes into it. Here'
 
 ### Relationship health snapshot
 
-Rate each of the four boxes green, amber or red, and write one line explaining why. Not "amber because things are a bit quiet," but the specific thing that's true: *decision-maker hasn't been on a call in six weeks*, or *client flagged budget pressure twice this quarter*. The reason is the useful part because it helps identify the issue clearly. The colour is just a flag to the reader that a reason exists.
+Rate each of the four boxes green, amber or red, and write one line explaining why. Not "amber because things are a bit quiet," but the specific thing that's true: *decision-maker hasn't been on a call this quarter*, or *client flagged budget pressure twice this quarter*. The reason is the useful part because it helps identify the issue clearly. The colour is just a flag to the reader that a reason exists.
 
-If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto what we call CARE, the predictive model for client relationships, which scores every account on client satisfaction, engagement activity, relationship strength and expansion readiness continuously from the real conversation history, not a monthly guess.
+If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto the predictive model for client relationships, which scores every account on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, not a monthly guess.
 
 ### The quarter in numbers
 
@@ -46,7 +48,7 @@ Use charts only where they make changes in trend easier to read.
 
 ### Wins and challenges
 
-Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. Kaizan's own research across more than a million agency client calls found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once before anyone treated it as a risk on paper, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
+Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. In Kaizan's own research, about 38% (10 of 26) of accounts that later struggled had raised the same concern more than once before anyone treated it as a risk on paper. This is a small sample of 26, so treat it as a pattern to watch rather than a rule. The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
 
 ### Stakeholder coverage
 
@@ -99,6 +101,24 @@ Start with a qbr agenda, then gather the most relevant metrics and feedback, and
 
 **How do I keep the QBR template current without redoing it from scratch every quarter?**
 Keep the account plan updated between reviews so the next QBR starts from current information instead of being rebuilt from scratch. A simple one pager or single slide summary can be refreshed weekly to track company goals and revenue changes. Teams that prefer a presentation-based workflow can maintain it in PowerPoint or Google Slides.
+
+**What does a quarterly business review template contain?**
+Eight parts: a relationship health snapshot, the quarter in numbers, wins and challenges, stakeholder coverage, risks and mitigations, where the account can grow, action items and next steps, and an appendix metrics sheet the account team keeps on file.
+
+**Why should the template show challenges as well as wins?**
+A QBR that only ever shows good news reads as curated, and clients notice. A quarter with zero named challenges is usually a QBR that got edited for comfort, not a strong quarter.
+
+**How should the stakeholder coverage section be filled in?**
+List every stakeholder on your target map, including the ones who have gone quiet, and mark each Engaged, Needs attention or At risk based on when they last had a meaningful interaction with your team. The common mistake is listing who you would like to be talking to rather than who you are actually talking to.
+
+**When should the "where this account can grow" section be used?**
+Only when the relationship can support it. For each opportunity, name the signal that triggered it, something the client actually said or did, and a next step with an owner and timing. Save the proposal for the follow-up.
+
+**What makes a clean risk register suspicious?**
+A clean risk register on an active account usually means a risk is being heard somewhere in the account and not written down. Name each risk plainly, link it to the agreed goals, state its likely impact, and write what is being done about it, with an owner.
+
+**What are the most common mistakes when filling in a QBR template?**
+Treating it as a status read-out, filling it in from memory the night before, skipping the challenges column, running one format for every account, and letting the growth section drift into a pitch.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Why Is Stakeholder Mapping Important in Managing Client Relationships?"
 date: 2023-04-25
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: Successful client management relies on understanding your clients, identifying their needs and understanding how best to engage with them. Stakeholder mapping is a…
@@ -73,7 +73,7 @@ The first step is to identify who your stakeholders are. This step involves cond
 
 In a project context, it helps to separate internal and external stakeholders so you can assess their influence and involvement clearly.
 
-A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. You can extract a list directly from your CRM or client success software like Kaizan. A [client workshop](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another way to identify the key stakeholders involved.
+A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. You can extract a list directly from your CRM or client success software like Kaizan.
 
 ### 2. Identify Your Stakeholders’ Interests
 
@@ -111,7 +111,7 @@ If you’re looking at clients rather than a project, then categorisation is lik
 
 Any of these approaches can be useful as a stakeholder mapping framework. For more on dividing clients into groups, see our guide to [client segmentation](https://kaizan.ai/blog/playbooks-and-templates/client-segmentation/). What matters is to divide them on criteria that are meaningful for you, and to group stakeholders based on shared characteristics that will be useful in deciding how to work with them.
 
-### 4. Identify Your Stakeholders’ Level of Influence and Interest
+## 4. Identify Your Stakeholders’ Level of Influence and Interest
 
 Once you’ve categorised your stakeholders, you need to identify their influence and interest levels. This will help you determine how much weight to give their interests when making decisions.
 
@@ -165,9 +165,9 @@ Like any plan, it shouldn’t become a shackle that stops you adapting to circum
 
 ### 8. Monitor Your Stakeholder Relationships
 
-Once you’ve implemented your stakeholder management strategy, you need to monitor your stakeholder relationships. Client success software, such as [Kaizan](https://kaizan.ai/product/), can provide valuable insights on stakeholder coverage, engagement time, sentiment analysis and date of last contact based on communication data collected from emails and calls with clients, helping teams gain valuable insights for stakeholder relationship management. This data is valuable in understanding the depth of key stakeholder relationships and how you might need to improve them.
+Once you’ve implemented your stakeholder management strategy, you need to monitor your stakeholder relationships. Client success software, such as [Kaizan](https://kaizan.ai/), can provide valuable insights on stakeholder coverage, engagement time, sentiment analysis and date of last contact based on communication data collected from emails and calls with clients, helping teams gain valuable insights for stakeholder relationship management. This data is valuable in understanding the depth of key stakeholder relationships and how you might need to improve them.
 
-You can also create a feedback loop to collect feedback from your stakeholders on a regular basis and use it to improve your stakeholder management strategy. Set regular time aside to assess feedback from clients or other stakeholders and see what it tells you about the effectiveness of your strategy, while also helping uncover reputational risks. Are there important communications that are missing or misguided?
+You can also create a feedback loop, or a voice of the customer program, to collect feedback from your stakeholders on a regular basis and use it to improve your stakeholder management strategy. Set regular time aside to assess feedback from clients or other stakeholders and see what it tells you about the effectiveness of your strategy, while also helping uncover reputational risks. Are there important communications that are missing or misguided?
 
 Review the stakeholder map regularly. For a client success team, clients can and should move from one part of the grid to another as you get them invested in your company’s services and relationships evolve.
 

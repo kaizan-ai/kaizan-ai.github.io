@@ -1,17 +1,19 @@
 ---
 title: "Client Onboarding Automation: Steps, Tools, Pitfalls"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A seven-step client onboarding automation workflow for agencies and professional services firms: owners, timings, scripts to copy, and what breaks.
 cover: how-to-automate-client-onboarding-flow.png
-cover_alt: "Seven-step client onboarding automation workflow, each step with an owner and a timing, starting at contract signature"
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 draft: false
 date_modified: 2026-12-02
 howto: "The client onboarding automation workflow, step by step"
 howto_section: "The client onboarding automation workflow, step by step"
 tags: [client onboarding, automation, workflow, agencies, professional services, playbook]
+brand: false
 ---
 
 Automating client onboarding means using workflow tools and triggers, not more headcount, to handle the repeatable parts of bringing on a new client: sending the intake form, scheduling the kickoff, provisioning access, and confirming scope. The kickoff call, the scope conversation, and the first escalation stay with a person.
@@ -101,7 +103,7 @@ Before the client ever sees a deliverable, the internal team needs a kickoff of 
 
 **Owner:** Account lead, with the Head of Client Service tracking the portfolio view. **Time:** Scheduled at kickoff, not after.
 
-As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this with CARE, the predictive model for client relationships, rather than gut feel, because the [first 90 days](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/) are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
+As part of the wider onboarding phase after kickoff, put the 30, 60 and 90-day review dates in the calendar during kickoff week, not when someone remembers in month two. This is also the point to start tracking relationship health from day one, rather than waiting for the first QBR to find out how the client actually feels. We score this with the predictive model for client relationships rather than gut feel, because the first 90 days are when a client decides whether the switch was worth it, and that is exactly when nobody is looking yet.
 
 **Failure mode:** Health gets checked for the first time at the three-month renewal conversation, which is too late to do anything about what it finds.
 
@@ -172,7 +174,7 @@ Track these from the first week, because clear client onboarding goals give thes
 - **Number of separate tools the account team has to open to onboard one client.** If this is climbing, the automation is adding steps rather than removing them.
 - **30-day health score**, tracked from kickoff rather than guessed at renewal.
 
-For scale, Gainsight's 2025 Customer Success Index found that teams using AI-assisted onboarding automation spent an average of 2.4 hours of manual admin per new account, against 8.7 hours for teams without it, and teams use measures like these to improve client satisfaction. <!-- ADD STAT: source needed --> <!-- VERIFY: unquoted competitor claim, check before it stays --> Treat that gap as directional rather than a guarantee: the study covers client success teams broadly, not professional services firms specifically, and your own baseline is the number that actually matters. One operator's internal log of 63 client automations found the same pattern from the other direction: the steps that saved the most time were the unglamorous ones (chasing documents, creating folders, validating form fields), not the welcome sequence everyone automates first. Automated analytics make these patterns easier to see across accounts.
+For scale, Gainsight (January 2025) reports that client-facing teams spend more than 10 hours a week on manual admin, and teams use measures like these to improve client satisfaction. Treat that as directional rather than a guarantee: it covers client success teams broadly, not professional services firms specifically, and your own baseline is the number that actually matters. One operator's internal log of 63 client automations found the same pattern from the other direction: the steps that saved the most time were the unglamorous ones (chasing documents, creating folders, validating form fields), not the welcome sequence everyone automates first. Automated analytics make these patterns easier to see across accounts.
 
 ## Common pitfalls
 
@@ -208,4 +210,4 @@ Start with one repetitive task inside the onboarding flow rather than trying to 
 
 ---
 
-Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://kaizan.ai/) clients see an average 26%+ revenue increase per client and get 5.4 hours back per person every week, time that used to go on the admin this guide just showed you how to remove. <!-- ADD STAT: source needed --> [Book a demo](https://kaizan.ai/pricing/) to see what a day-one health check looks like on your own accounts.
+Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://www.kaizan.ai/us/) is built to take that admin off the team, so the hours go on the parts of onboarding that need a person. [Book a demo](https://www.kaizan.ai/us/pricing/) to see what a day-one health check looks like on your own accounts.

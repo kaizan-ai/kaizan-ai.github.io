@@ -1,7 +1,7 @@
 ---
 title: "Client Management Software For Agencies: 12 Tools Compared By Type (2026)"
 date: 2026-11-05
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Client management software covers five types of tool. Compare 12 tools by type, cost and fit, and learn how to choose in seven steps.
@@ -11,7 +11,8 @@ tags: [client management software, agencies, crm, client success, client health,
 meta_title: "Client Management Software for Agencies: 12 Tools (2026)"
 meta_description: "Client management software explained: five tool types, 12 tools compared with list prices, a 7-step buying process and a 30-day plan off the RAG spreadsheet."
 keywords: [client management software, client management software for agencies, client management app, client management platform, client dashboard software, client success software, client management workflow, RAG spreadsheet]
-date_modified: 2026-12-02
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 meta_author: James Caples
 ---
 
@@ -101,7 +102,7 @@ A spreadsheet and a CRM share one weakness. Both hold what someone remembered to
 <!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 The Friday RAG update is a snapshot of opinion, built by hand, looking backward. A head of client service described her health tracker as a Google Sheet her team updates every month, and called the process manual. Another said the sheet is always lagging behind when it comes to issues.
 
-The cost is [proactivity](https://kaizan.ai/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/). In the RSW/US 2024 New Year Outlook, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
+The cost is [proactivity](https://kaizan.ai/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/). In the RSW/US 2024 New Year Outlook Report, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
 
 Surveys have the same flaw. In Kaizan's 2026 benchmark, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/white-paper). The satisfaction gap most reports cite is a measurement gap.
 
@@ -133,7 +134,7 @@ Leaders get a view filtered through the account manager. A Head of International
 >
 > — Head of International Client Team, Agency Client C
 
-The warnings exist. In [Kaizan's 2026 benchmark](https://kaizan.ai/white-paper), 18 of 26 struggling accounts (about 69%) surfaced a warning sign in conversation at least once, and about 38% (10 of 26) surfaced it repeatedly. The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
+The warnings exist. In Kaizan's 2026 benchmark, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/white-paper). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
 
 Keeping a client costs far less than replacing one. Harvard Business Review reports that, depending on the study and the industry, [winning a new client costs 5 to 25 times more than keeping an existing one](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers).
 
@@ -183,7 +184,7 @@ A score without evidence is an opinion. Insist on the quote or message behind ev
 
 ### A Portfolio View For Leadership
 
-The job: answer "which clients are at risk, and why" in one screen. The view should rank accounts, show trend and let a leader click through to the evidence. Derek Grant, VP Operations at [Tradedoubler](https://kaizan.ai/blog/how-tradedoubler-is-driving-20-greater-operational-efficiency-across/), uses it to find growth: "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
+The job: answer "which clients are at risk, and why" in one screen. The view should rank accounts, show trend and let a leader click through to the evidence. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, at [Tradedoubler](https://kaizan.ai/blog/how-tradedoubler-is-driving-20-greater-operational-efficiency-across/), uses it to find growth: "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 
 ### Integrations
 
@@ -215,7 +216,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 | Productive | Agency operations (PSA) | Agencies that plan resources and budgets | Per user. About $9 to $32 per month, sources vary | Budgeting, time and expenses built in | Tracks delivery, not the relationship |
 | Scoro | Agency operations (PSA) | Firms that want quote-to-cash in one tool | Per user. $19.90 to $59.90 per month, 5-user minimum reported | Quotes, projects and billing in one | Five-user minimum reported. Tracks delivery, not the relationship |
 | SuiteDash | Client portal | Small firms that want a white-label portal | Flat rate. $19, $49 or $99 per month, unlimited users | Zoom, WordPress, PayPal | Shows work to clients. Does not score health |
-| Moxo | Client portal | Regulated firms with approval workflows | Not published; third-party trackers report from about $200 per month | Structured workflows and approvals | Pricing not published, so budget is unclear until you ask |
+| Moxo | Client portal | Regulated firms with approval workflows | Pricing on request, unlimited seats | Structured workflows and approvals | Pricing not published |
 | Kaizan | Client success software | Agencies and professional services firms with many stakeholders per client | Per client. Priced by number of clients. Price on quote. Unlimited users | [CRM, email, calendar, meeting, chat and work tools](https://kaizan.ai/integrations/) | Needs conversation data. Annual contract only |
 | Planhat | Client success software | B2B SaaS client success teams | Quote-based, by client account count | Confirm the connector list with the vendor | Built around SaaS client lifecycles |
 | Airtable | Project and work tool | Teams that want to build their own tracker | Per editor. Free for 5 editors. Team $20 per month on annual billing | Synced tables, automations, Portals add-on | You build and maintain it. Holds what you enter |
@@ -254,7 +255,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### Moxo
 
-**What it is:** a client portal built around structured workflows and approvals. **Best for:** regulated firms that need auditable client processes. **Standout:** approval flows with unlimited seats. **Pricing:** Moxo does not publish prices; third-party trackers report from about $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm with the vendor. Clinked, a per-user alternative, starts around $11 per user per month. **Limits:** pricing is not published. **Agency verdict:** right for compliance-heavy client work. Heavy for a ten-person agency.
+**What it is:** a client portal built around structured workflows and approvals. **Best for:** regulated firms that need auditable client processes. **Standout:** approval flows with unlimited seats. **Pricing:** pricing on request. Clinked, a per-user alternative, starts around $11 per user per month. **Limits:** pricing is not published. **Agency verdict:** right for compliance-heavy client work. Heavy for a ten-person agency.
 
 ### Kaizan
 
@@ -321,7 +322,7 @@ Client management software costs from $0 to more than $100,000 a year. The price
 | Pricing model | Tools | List price | What pushes the price up |
 | --- | --- | --- | --- |
 | Per seat | HubSpot, Salesforce, Zoho CRM, monday CRM, Teamwork.com, Productive, Scoro, Airtable | $9 to $175 per user per month | Headcount, onboarding fees ($1,500 and $3,500 reported on HubSpot tiers), add-ons, seat minimums |
-| Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Moxo does not publish prices; third-party trackers report from about $200 per month ([Agiled](https://agiled.app/blog/moxo-pricing)). Confirm with the vendor | Storage and automation tiers |
+| Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Pricing on request (Moxo) | Storage and automation tiers |
 | Per client or account | Kaizan, Planhat | Priced by number of clients, price on quote (Kaizan). Quote-based (Planhat) | Client count, annual contract, implementation |
 
 ### Cost At 25, 50 And 100 Clients
@@ -343,17 +344,17 @@ The table shows indicative list price for the licence only, and competitor figur
 
 ### What The Cost Buys: A Modelled Example
 
-Take a 200-person agency with 100 clients averaging £120,000 a year each, and a client delivery team of 80. Published benchmarks put professional services client retention at [84% a year](https://agiled.app/statistics/client-retention-statistics), which is 16% attrition. Benchmarks for marketing agencies run lower, from [60% to 70%](https://pushleads.com/agency-growth-blueprint/marketing-agency-growth-benchmarks/) in some sources, so use your own figure.
+Take a 200-person agency with 100 clients averaging £120,000 a year each, and a client delivery team of 80. First Page Sage puts professional services client retention at [79% (November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/), which is 21% attrition. Benchmarks for marketing agencies run lower, from [60% to 70%](https://pushleads.com/agency-growth-blueprint/marketing-agency-growth-benchmarks/) in some sources, so use your own figure.
 
 Kaizan's pricing calculator method gives this result in its Expected mode:
 
 | Line | Annual value |
 | --- | --- |
-| Revenue at risk from 16% attrition | £1,920,000 |
-| Revenue protected from client attrition (45% of at-risk revenue) | £864,000 |
+| Revenue at risk from 21% attrition | £2,520,000 |
+| Revenue protected from client attrition (modelled at 45% of at-risk revenue) | £1,134,000 |
 | Revenue from white space (8% pool, 60% counted) | £576,000 |
 | Capacity recovered (9 admin hours a week per person, 60% handed back) | £596,160 |
-| Total modelled benefit | £2,036,160 |
+| Total modelled benefit | £2,306,160 |
 
 This is a model, not a result, and it is meant to show how stronger client retention can protect revenue and support better sales figures. The agency size, revenue per client and team size are examples we chose. The shares come from the [pricing calculator](https://kaizan.ai/pricing/). Run your own numbers there. Kaizan is priced by number of clients, with price on quote.
 
@@ -501,7 +502,6 @@ Client dashboard software shows the state of a client on one screen, for your te
 - Scoro pricing: [Agiled](https://agiled.app/blog/scoro-pricing)
 - SuiteDash pricing: [Agiled](https://agiled.app/blog/suitedash-review)
 - Clinked pricing: [Rework](https://resources.rework.com/tools/client-portal/best-suitedash-alternatives)
-- Moxo pricing (third-party report): [Agiled](https://agiled.app/blog/moxo-pricing)
 - Planhat pricing: [Vendr](https://www.vendr.com/marketplace/planhat)
 - Airtable pricing: [Layer3 Labs](https://www.layer3labs.io/guides/airtable-pricing-guide)
 

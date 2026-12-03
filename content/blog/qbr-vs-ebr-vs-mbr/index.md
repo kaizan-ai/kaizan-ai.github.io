@@ -1,15 +1,17 @@
 ---
 title: "QBR Definition vs EBR vs MBR: Which Review Fits Which Client"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A QBR, an EBR and an MBR answer three different questions for three different audiences. Here is which review each client tier needs, and when.
 cover: qbr-vs-ebr-vs-mbr-hero.png
-cover_alt: "Three cards defining the quarterly, executive and monthly business review, and the audience each one serves"
+date_modified: 2026-12-03
+update_note: FAQ and wording refreshed
 draft: false
 date_modified: 2026-12-02
 tags: [qbr, ebr, mbr, business reviews, client tiers, client success]
+brand: false
 ---
 
 A QBR is the quarterly (or monthly, for your biggest accounts) review of value delivered against a client's own goals. An EBR is that same relationship pushed up a level: a strategic conversation with the executive sponsor, run once or twice a year, built to make the case for renewal or growth rather than to walk through the last ninety days. An MBR is usually internal, a monthly check on delivery metrics, though a few teams run a lighter version of it with the client between QBRs. The table below settles which one you need and when, before the rest of this guide gets into where each one wins, where it breaks, and how to pick a cadence by account tier instead of running one format for every client.
@@ -50,7 +52,7 @@ The table above settles who's in the room and how often. This one settles what a
 | First useful output | A next-quarter plan with named owners and dates | A renewal or scope expansion decision | A fixed delivery issue |
 | Reports up to | Head of Client Service | The client's executive sponsor, and your own leadership | Delivery lead, internally |
 
-The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. [CARE](https://kaizan.ai/product/), Kaizan's predictive model for client relationships, exists to cut that reconstruction time by scoring Client Satisfaction, Activity, Relationship Strength and Expansion Opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
+The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. [The predictive model for client relationships](https://www.kaizan.ai/us/product/) exists to cut that reconstruction time by scoring client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
 
 ## Where each one wins for the upcoming quarter, and where it breaks
 
@@ -117,9 +119,6 @@ The comparison above draws on two sources: the practical difference between QBR,
 
 ## Frequently asked questions
 
-**What's a QBR (quarterly business review)?**
-A QBR, or quarterly business review, is a structured meeting held every three months between a business and its client or internal team. It is used to review performance, discuss progress against goals, identify challenges, and align on priorities for the next quarter. It also gives both parties a platform for open communication about progress, priorities, and how the vendor can better support the client.
-
 **How do I choose between a QBR and a monthly or weekly client review?**
 Use a QBR when the conversation needs to step back and focus on outcomes, priorities, risks, and opportunities across the relationship, rather than day-to-day delivery updates. Use monthly or weekly reviews for project status, immediate issues, actions, timelines, and routine coordination.
 
@@ -130,26 +129,17 @@ In practice, many teams use both: regular check-ins to manage the work, and a qu
 **Can we use both a QBR and an EBR on the same account?**
 Yes, and on your top-tier accounts you usually should. Run the QBR quarterly or monthly for the working-level detail, and the EBR once or twice a year for the strategic, executive-level conversation. They cover different ground, so running both isn't duplication.
 
-**What is a QBR in business?**
-In business, a QBR usually means a Quarterly Business Review: a structured meeting held every quarter to review performance, outcomes, priorities, risks, and next steps with a client. Some teams also use QBR to mean Quarterly Relationship Review, especially when the focus is more on trust, communication, stakeholder alignment, and the overall health of the partnership.
-
-**What is the difference between a QBR and an EBR?**
-A QBR typically focuses on operational performance, recent results, delivery, priorities, and actions for the next quarter. An EBR, or Executive Business Review, is aimed at senior stakeholders and usually focuses more on strategic outcomes, business goals, long-term value, and executive alignment. Using both formats can help grow the relationship when the QBR handles working priorities and the EBR covers future executive goals.
-
 **What should be included in a QBR?**
 A strong QBR usually includes agreed goals, performance against targets, key wins, delivery updates, risks or blockers, client feedback, relationship context, priorities for the next quarter, and clear owners for follow-up actions. The best QBRs also reflect what matters most to the client, rather than just reporting activity.
-
-**How often should you run a QBR?**
-Traditionally, QBRs are held every quarter. In practice, the right cadence depends on the complexity of the account, the pace of change, the contract stage, and the client's expectations. Some teams use quarterly reviews for strategic accounts and lighter monthly or milestone-based reviews for others.
-
-**Who should attend a QBR?**
-That depends on the account, but attendees often include the account manager, client lead, delivery or client success owner, and relevant client stakeholders. For more strategic reviews, it can also make sense to include senior sponsors or decision-makers on both sides.
 
 **Are QBRs only for client success teams?**
 No. QBRs are used across client success, account management, client services, consulting, and agency teams, anywhere ongoing relationships, retention, delivery quality, and growth matter. The format may change by industry, but the purpose is the same: create alignment, show value, and improve the next phase of the relationship.
 
 **Can you switch a QBR to an EBR?**
 Yes. Many companies do this as they move from a service or support-led review to a more strategic conversation with senior stakeholders. For example, switching usually means changing the deck, the audience, and the prep so the review stays focused on the right outcome. The key is not just changing the name, but changing the content, the audience, and the objective behind the meeting.
+
+**What is an MBR, and does the client see it?**
+An MBR is usually an internal monthly check on delivery metrics. A few teams run a lighter version of it with the client between QBRs, but it is mainly there to feed the QBR and the EBR rather than replace either.
 
 **Where is each one the wrong choice?**
 A review is the wrong choice when it slips into defence or turns into a status meeting instead of a strategic conversation.

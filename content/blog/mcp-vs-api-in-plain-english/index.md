@@ -1,7 +1,6 @@
 ---
 title: "MCP vs API, in Plain English"
-meta_title: "MCP vs API, in Plain English: What It Means for Client Data"
-meta_description: "MCP vs API explained without jargon: how each connects AI to your systems, and why the difference decides whether AI can answer questions about your clients."
+author: James Caples, Client Success Manager
 date: 2026-09-03
 date_modified: 2026-12-02
 author: James Caples
@@ -11,12 +10,14 @@ excerpt: MCP vs API, explained without the tech jargon: why the difference decid
 cover_alt: "Cartoon caveman between two stone tablets, one labelled API ('You ask') and one labelled MCP ('AI know how use thing'), beside the title 'MCP vs API'"
 cover: cover.png
 draft: false
+date_modified: 2026-12-03
+update_note: "Client quote anonymised and wording tightened"
 tags: [mcp, api, artificial-intelligence, client-intelligence, ai-for-cavemen]
 ---
 
 MCP and an API both connect software, but they do different jobs. An API is a fixed set of requests that a developer builds for one specific pair of systems. MCP is a shared standard that lets an AI read what a system offers and combine several of those requests itself, which is what makes questions about [client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/) answerable.
 
-If you got here from the reel, good news: the caveman was basically right. Here is the same thing in full sentences, with no technical background needed.
+Here is the same thing in full sentences, with no technical background needed. If you lead AI or technology, it also covers what to ask your vendors about access, security and prompt injection.
 
 ## The question everyone is actually asking
 
@@ -75,7 +76,7 @@ With a traditional integration, you have a dashboard. It answers the questions i
 
 With MCP, you just ask. In your own words.
 
-One of our clients put it like this:
+A Senior Client Partner at one of our client agencies, Agency Client A, put it like this:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
 
@@ -98,7 +99,7 @@ Kaizan runs an [MCP server](https://kaizan.ai/product/#integrations), which mean
 What it can reach:
 
 - Your client list, including tiers, so you can ask about one account or a whole segment
-- CARE scores, both the latest picture and how each score has moved over the last year
+- CARE scores (CARE is Kaizan's predictive model for client relationships), both the latest picture and how each score has moved over the last year
 - A ranking of your whole portfolio, worst accounts first, because that is the list that needs acting on
 - Every meeting, including summaries you can search by meaning rather than keyword, and full transcripts when you need the exact words
 - Sentiment moments, from a client quietly going cold to a genuine high point worth building on
@@ -106,7 +107,7 @@ What it can reach:
 
 That is a fixed list, and we decided what is on it. The point is what happens when an AI can combine them. The questions stop being "what does the report show" and start being:
 
-Which of my accounts are at risk right now. Has responsiveness on this client improved since we changed the team. What did they say about the budget in the spring. What did we promise on the last three calls, and did any of it happen.
+Which of my accounts are at risk right now? Has sentiment on this client improved since we changed the team? What did they say about the budget in the spring? What did we promise on the last three calls, and did any of it happen?
 
 None of those has a button. All of them are answerable.
 
@@ -116,7 +117,7 @@ Two things are worth being clear about, because they are our engineering rather 
 
 APIs are how software passes data around. MCP is a standard way to hand an AI a labelled set of things it can do with that data, and let it work out which ones your question needs.
 
-The truth on every client relationship, and the AI Helpers to act on it.
+The truth on every client relationship, and the agents to act on it.
 
 The caveman was close enough. MCP is the one that makes AI actually useful.
 

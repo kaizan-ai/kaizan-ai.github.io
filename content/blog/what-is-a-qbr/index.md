@@ -1,16 +1,18 @@
 ---
 title: "What is a QBR? Definition, purpose and agenda"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A QBR is a structured client review of value against goals. Learn what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show.
 meta_description: "A QBR is a structured client review of value against goals. See what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
 cover: qbr-cycle-diagram.png
-cover_alt: "Four-step QBR cycle: prepare, review, agree actions and follow up, looping back before the next review"
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 draft: false
 date_modified: 2026-12-02
 tags: [qbr, quarterly business review, client success, agency, ebr]
+brand: false
 ---
 
 A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
@@ -35,11 +37,11 @@ Most people searching "what is a QBR" already run something they call a business
 
 A QBR is not an admin task you owe a client. It is one of the few guaranteed moments each quarter where someone senior on the client side sits across from someone senior on yours, with time set aside to talk about the relationship rather than the task list, keeping both parties on the same page about business goals as well as relationship status. That makes it one of the most consequential meetings an account team runs, and one of the easiest to let slide into a status read-out.
 
-The stakes are real. Agency client retention is commonly cited in the 80 to 90% range annually, which means even a well-run book is losing one client in ten most years. <!-- ADD STAT: source needed --> Executive engagement is widely linked to that number: McKinsey research, cited widely across client success literature, found B2B clients with strong executive engagement are around 2.5 times more likely to renew. Treat that figure as directional rather than exact, since it comes from outside Kaizan's own dataset, but the direction matches what shows up in agency client conversations too: the accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build trust and improve client satisfaction before problems escalate.
+The stakes are real. The accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build that trust and improve client satisfaction before problems escalate.
 
 Kaizan's own benchmark data, drawn from over a million client service calls and ten million emails across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
 
-The same dataset found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. Roughly 69% had raised a concern in conversation at least once before anyone treated it as a risk, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
+The same research found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. In a small sample of 26 accounts that later struggled, about 38% (10 of 26) had raised the same concern more than once before anyone treated it as a risk. A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
 
 ## The components of the QBR process
 
@@ -53,11 +55,11 @@ The single biggest difference between a QBR that lands and one that doesn't is w
 
 ### Evidence of value delivered, in terms the client already uses
 
-"Evidence" here means performance and business outcomes, not outputs. A QBR that lists 40 deliverables shipped is an activity report. A QBR that opens with "here's where we said we'd move your lead volume, and here's where it landed" is a value report. Fiona Skilton, Client Services Director at Collective Content, described the gap this closes for her team directly:
+"Evidence" here means performance and business outcomes, not outputs. A QBR that lists 40 deliverables shipped is an activity report. A QBR that opens with "here's where we said we'd move your lead volume, and here's where it landed" is a value report. A Client Services Director at one agency client described the gap this closes for her team directly:
 
 > "The Client 360 gives us an at-a-glance view of what's going on in our clients' worlds. We can then come up with ideas off the back of that. Previously, we were having to do lots of desk research, and that took an awfully long time."
 >
-> — Fiona Skilton, Client Services Director, Collective Content
+> — Client Services Director, Agency Client B
 
 Pulling that context together manually, call by call and email by email, is exactly the prep work that turns a QBR into a scramble the night before.
 
@@ -69,11 +71,11 @@ If your QBR agenda has never once included a risk your team raised first, includ
 
 ### Stakeholder and relationship coverage across the account
 
-A QBR is the natural moment to check who's actually in the room, on both sides, against who should be. Alex Beddoe, Head of Biddable Media at Transmission, described what changes when that view stops living in one person's head:
+A QBR is the natural moment to check who's actually in the room, on both sides, against who should be. A Head of Biddable Media at one agency client described what changes when that view stops living in one person's head:
 
 > "Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have much greater visibility into what's going on day-to-day, without the subjectivity of what my teams or even our clients are telling me."
 >
-> — Alex Beddoe, Head of Biddable Media, Transmission
+> — Head of Biddable Media, Agency Client A
 
 Kaizan's benchmark data shows the client-to-team contact ratio holds remarkably steady across strong and weak accounts, at roughly nine client stakeholders per internal team member either way. What differs is scale: the strongest accounts simply run more of everything, roughly 1.7 times more client stakeholders engaged and nearly three times more client-initiated contact. The fix for a thin relationship usually isn't a different shape. It's more of the right kind of contact, and a QBR is one of the few moments that guarantees it.
 
@@ -127,7 +129,7 @@ Three numbers tell you more than a satisfaction score after the fact, giving a c
 
 *Formula:* QBRs attended by the real decision-maker ÷ total QBRs run, over a quarter.
 
-*Worked example:* An account team running 40 retained clients holds 11 QBRs in a quarter (not every account warrants one every quarter). The actual budget holder attends 7 of them. 7 ÷ 11 = 64%. Given how strongly executive engagement tracks with renewal, a number below roughly half is worth treating as a target to move, not a fact of life.
+*Worked example:* An account team running 40 retained clients holds 11 QBRs in a quarter (not every account warrants one every quarter). The actual budget holder attends 7 of them. 7 ÷ 11 = 64%. Because senior engagement matters so much to the relationship, a number below roughly half is worth treating as a target to move, not a fact of life.
 
 **Action closure rate.** The share of commitments made at one QBR that are actually closed by the next one.
 

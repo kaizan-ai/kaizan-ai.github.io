@@ -1,7 +1,7 @@
 ---
 title: How Tradedoubler is Quantifying Client Conversations to Power AI and Product Decisions
 date: 2026-05-20
-author: Lia Grant
+author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
 excerpt: Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
@@ -12,12 +12,15 @@ cover_alt: "Corin Ward, Director of AI at Tradedoubler, beside the headline 'Mos
 draft: false
 tags: [affiliate-marketing, client-relationship, artificial-intelligence, ai-strategy, ai]
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-03
+update_note: Wording and claims rechecked
 ---
 
 **Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.**
 
-## Watch the Full Conversation
+<!-- permission pending: Corin Ward quotes are not in Cleared Quotes; anonymise or log permission (Maria) -->
+
+## Watch the full conversation
 
 Prefer to hear it in Corin’s own words? Watch the full interview on YouTube.
 
@@ -73,7 +76,7 @@ When teams rely on inconsistent inputs, getting a clear understanding from avail
 
 Kaizan enables Tradedoubler to transform unstructured client conversations into structured, analysable information.
 
-Instead of relying on subjective feedback loops, teams can now quantify what is being said across thousands of interactions.
+Instead of relying on subjective feedback loops, teams can now quantify what is being said across many client interactions.
 
 > “You can see how many times an issue is mentioned and how much positive feedback is coming in.”
 
@@ -121,7 +124,7 @@ This removes guesswork and enables faster, more confident decision-making.
 
 As adoption has grown, so has the dataset.
 
-Tradedoubler now has access to years of meeting data, enabling deeper analysis of market trends over time and helping teams spot future trends.
+Tradedoubler now has a growing archive of meeting data, enabling deeper analysis of market trends over time.
 
 > “We have this huge dataset now… we can start making not just client decisions, but product decisions.”
 
@@ -155,7 +158,7 @@ For AI leaders, this represents a shift from isolated tools to **connected syste
 
 Since implementing Kaizan, Tradedoubler has transformed how it captures, structures, and uses client data.
 
-Instead of relying on fragmented, anecdotal insight, the organisation now has access to a scalable dataset built from real conversations. Kaizan captures every client interaction to create structured memory and health scores.
+Instead of relying on fragmented, anecdotal insight, the organisation now has access to a scalable dataset built from real conversations. Kaizan captures client interactions to create structured memory and health scores.
 
 This enables them to:
 

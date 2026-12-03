@@ -62,9 +62,9 @@
     },
     {
       "@type": "Report",
-      "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026",
+      "@id": "@@ROOT@@/white-paper#benchmark-2026",
       "name": "The 2026 Client Service Report",
-      "url": "@@ROOT@@/resources/white-paper/",
+      "url": "@@ROOT@@/white-paper",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },

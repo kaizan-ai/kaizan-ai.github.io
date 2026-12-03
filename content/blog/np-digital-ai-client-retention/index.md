@@ -2,25 +2,27 @@
 title: How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention
 meta_title: NP Digital: AI for Stronger Client Relationships
 date: 2026-05-26
-author: Lia
+author: James Caples, Client Success Manager
 category: POV
 topic: client-health
-excerpt: Brandon Smith, Managing Director at NP Digital, shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.
+excerpt: A senior leader at NP Digital shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.
 cover: img-1.png
 draft: false
+date_modified: 2026-12-03
+update_note: Quotes anonymised and wording updated
 tags: [digital-marketing-agency, digital-marketing, ai, client-retention, client-relationship]
 cover_alt: "Title card with a portrait of Brandon Smith, Managing Director, and the NP Digital logo, beside the title How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention."
 meta_description: "How NP Digital's Brandon Smith says AI gives client teams one view of every client relationship, with some managers saving up to eight hours a month."
 date_modified: 2026-12-02
 ---
 
-**Brandon Smith, Managing Director at NP Digital, shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.**
+**A senior leader at NP Digital shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.**
 
 The short version: NP Digital brought signals from across its client conversations into one client memory, saved some managers up to eight hours a month, and spotted high-risk clients earlier.
 
 ## Watch the full conversation
 
-Prefer to hear it in Brandon's own words? Watch the full interview on YouTube.
+Prefer to hear the full conversation? Watch the full interview on YouTube.
 
 <div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/QRm-4IypOv0" title="How NP Digital Saves 8 Hours a Month Per Account Manager" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=QRm-4IypOv0" target="_blank" rel="noopener">Watch it on YouTube</a></p>
@@ -31,13 +33,13 @@ With teams operating across multiple markets and managing a wide portfolio of cl
 
 Emails, meetings, Slack messages, and internal discussions all contain important signals about the [health of client relationships](https://kaizan.ai/knowledge-hub/). However, when those insights are spread across multiple platforms and team members, it becomes difficult to get a clear picture of how each client relationship is performing.
 
-In this case study, Brandon Smith explains how implementing Kaizan AI has helped the agency gain visibility across client relationships, reduce manual work for account teams, and strengthen client retention.
+In this case study, a senior leader at the agency explains how implementing Kaizan AI has helped the agency gain visibility across client relationships, reduce manual work for account teams, and strengthen client retention.
 
 ## Key Results
 
 Using Kaizan, NP Digital’s client teams are now able to:
 
-- **Save up to eight hours a month.** Some NP Digital managers save up to eight hours a month, as manual administrative work is significantly reduced.
+- **Time back for managers.** Some NP Digital managers report saving up to eight hours a month on manual administrative work.
 - **Gain full visibility across client relationships.** Communication across emails, meetings, and messaging platforms is analysed in one place.
 - **Identify risk and revenue opportunities earlier.** AI highlights potential issues and scope expansion opportunities before they become obvious.
 
@@ -54,6 +56,8 @@ Each person had their own perspective on the status of the relationship based on
 The result was a lack of unified visibility.
 
 > “There are conversations taking place across so many platforms that we don’t really have visibility over the health of a client.”
+>
+> — Senior leader, Agency Client A
 
 Without a central view of client engagement, it became harder to track relationship health, identify potential risks, and spot opportunities to strengthen partnerships.
 
@@ -62,12 +66,14 @@ Without a central view of client engagement, it became harder to track relations
 For NP Digital, AI is more than a tool for automation. Applied to client communication, it helps the agency look after the clients it already has.
 
 > “We see AI as critical to the future of our business, not just across client servicing, but across every facet of the business.”
+>
+> — Senior leader, Agency Client A
 
 By analysing communication data and engagement signals, Kaizan helps the agency move from purely relationship-driven client management toward a more data-driven approach.
 
 This allows teams to respond to client needs earlier and manage relationships more proactively.
 
-## The Solution: One Client Memory
+## **The Solution: One View of Every Client Relationship**
 
 By implementing Kaizan, NP Digital gained the ability to analyse communication data across multiple platforms and team members in one place.
 
@@ -84,6 +90,8 @@ This provides client teams with:
 - AI-driven signals highlighting risks and opportunities
 
 > “Using Kaizan has enabled us to analyse large data sets across different platforms and across multiple client servicing staff.”
+>
+> — Senior leader, Agency Client A
 
 With this unified visibility, teams can quickly revisit previous conversations and better understand the context behind client interactions.
 
@@ -95,9 +103,11 @@ Previously, managers spent significant time documenting conversations, reviewing
 
 With Kaizan analysing communication data automatically, much of this manual work is eliminated.
 
-Some NP Digital managers are now saving **up to eight hours a month**.
+Some NP Digital managers report saving **up to eight hours a month**.
 
 > “This gives time back to the teams to focus on strategy, and that’s the most important thing in a healthy client relationship.”
+>
+> — Senior leader, Agency Client A
 
 Instead of spending time on administrative tasks, teams can focus on building stronger relationships and delivering better strategic outcomes for clients.
 
@@ -110,6 +120,8 @@ By analysing conversation patterns and engagement signals across communication c
 This allows teams to act before issues escalate.
 
 > “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”
+>
+> — Senior leader, Agency Client A
 
 This early visibility gives teams the opportunity to address concerns, strengthen engagement, and maintain healthier client relationships.
 
@@ -122,6 +134,8 @@ For agencies, retaining existing clients is one of the most important drivers of
 By identifying risks earlier and highlighting opportunities to strengthen relationships, Kaizan helps NP Digital protect and grow client partnerships.
 
 > “Client retention is one of the key areas. The ability to identify where we’ve got high-risk clients or an opportunity to get things back on track.”
+>
+> — Senior leader, Agency Client A
 
 Rather than reacting after problems appear, the team can now take proactive steps to keep relationships on track.
 
