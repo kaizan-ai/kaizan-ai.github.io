@@ -1,12 +1,13 @@
 ---
-title: How Tradedoubler is Quantifying Client Conversations to Power AI and Product Decisions
+title: "Quantifying Client Conversations with AI: How Tradedoubler Does It"
+keywords: [client conversation data, quantifying client feedback, AI client intelligence, conversation intelligence]
 date: 2026-05-20
 author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
 excerpt: Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
-meta_title: How Tradedoubler is Quantifying Client Conversations
-meta_description: Corin Ward, Director of AI at Tradedoubler, on standardising client data across markets, quantifying feedback at scale and feeding it into product decisions.
+meta_title: "Tradedoubler: Quantifying Client Conversations"
+meta_description: "Corin Ward, Director of AI at Tradedoubler, on standardising client data across markets and turning client feedback into product decisions."
 cover: img-1.png
 cover_alt: "Corin Ward, Director of AI at Tradedoubler, beside the headline 'Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations', with the Tradedoubler and Kaizan logos."
 draft: false
@@ -177,3 +178,5 @@ For AI leaders, the ability to turn unstructured communication into structured i
 That creates stronger strategies built from client evidence.
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

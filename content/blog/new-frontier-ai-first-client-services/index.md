@@ -1,5 +1,8 @@
 ---
-title: The new frontier of Client Services is AI first
+title: "The New Frontier of Client Services Is AI First: What Changes for Agencies"
+meta_title: "The New Frontier of Client Services: AI First"
+meta_description: "Why AI-first client services is the next frontier for agencies and consultancies, and what changes for account teams and client retention."
+keywords: [AI-first client services, AI for client service, client success software, agency AI]
 author: James Caples, Client Success Manager
 date: 2024-06-20
 category: POV
@@ -34,3 +37,5 @@ AI automation exists to support Client Services teams by improving their product
 ### **How to engage with AI meaningfully**
 
 Offering exceptional Client Services is the bare minimum of every organisation. Organisations are already pulling ahead by using bespoke AI tools to maintain competitive advantage. In a world of increased automation, advancing technology and reduced human interaction, there’s never been more of a necessity to use a sophisticated and dynamic approach to Client Services. AI can help businesses of every organisation to improve their client experience and deliver more personalised Client Services.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

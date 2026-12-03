@@ -26,7 +26,7 @@ AgencyAnalytics is a client reporting dashboard, not a relationship health tool.
 | DashThis | Marketing reporting dashboard | Fast, simple automated reports | From $49/month (annual) |
 | Whatagraph | Marketing reporting dashboard | Visual, cross-channel storytelling reports | From $812/month (annual) |
 | Looker Studio | Marketing reporting dashboard | Free, DIY dashboards | Free |
-| Kaizan | Client success / relationship intelligence platform | Client health, risk and stakeholder visibility, across the relationship rather than the campaign | From £99/client/month (Starter, minimum 10 clients) |
+| Kaizan | Client success / relationship intelligence platform | Client health, risk and stakeholder visibility, across the relationship rather than the campaign | [Get a quote](https://kaizan.ai/pricing/) |
 
 Kaizan is not a reporting-dashboard alternative to AgencyAnalytics. It answers a different question. More on that below.
 
@@ -86,7 +86,7 @@ Most agencies searching for an AgencyAnalytics alternative are actually looking 
 
 ## Kaizan vs AgencyAnalytics, side by side
 
-![Side-by-side comparison of Kaizan and AgencyAnalytics across data captured, predictions, reporting, integrations and pricing.](kaizan-vs-agencyanalytics.png)
+![Side-by-side comparison of Kaizan and AgencyAnalytics across data captured, predictions, reporting, and integrations.](kaizan-vs-agencyanalytics.png)
 
 |  | AgencyAnalytics | Kaizan |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Most agencies searching for an AgencyAnalytics alternative are actually looking 
 | What it predicts | Nothing. It reports what already happened in the campaign | Client health, attrition risk, stakeholder gaps and upsell readiness, scored against [CARE](https://kaizan.ai/product/) |
 | Reporting | Branded, scheduled client-facing reports | Internal portfolio and account views for the team, not a client-facing report |
 | Integrations | 85+ marketing and ad platforms, with common reporting sources like Google Analytics and Google Ads | Calendars, email, meeting tools, CRM and chat, plus [API and MCP access](https://kaizan.ai/integrations/) |
-| Price model | Per client, feature-complete on one plan | Per client, unlimited users on every tier |
+| Price model | Per client, feature-complete on one plan | Get a quote; unlimited users |
 | Time to first win | Minutes to connect a data source and generate a first report | A 14-day free pilot on the firm's own client data, with findings by day 14 |
 
 ### Where AgencyAnalytics wins
@@ -141,13 +141,13 @@ Running both does not mean paying twice for the same thing. A reporting tool and
 
 ## What this actually costs
 
-AgencyAnalytics' Core plan runs $20 to $25 per client, per month, in USD, with Enterprise volume pricing available from 25 clients. Kaizan's list pricing is published in GBP: Starter runs £99 per client, per month, with a 10-client minimum, and Growth runs £119 per client, per month, with a 25-client minimum, both with unlimited users at no extra cost. Enterprise pricing for larger, multi-practice portfolios is scoped individually. Figures checked November 2026; confirm current pricing and any local-currency quote directly with each vendor before budgeting. Across alternatives, pricing models vary widely, so check limits on clients, dashboards, and connected accounts, compare key pricing metrics alongside plan caps and feature access, note where vendors switch to custom pricing for larger teams, and, for smaller agencies, confirm whether advanced features sit behind higher tiers or whether a free plan or free trial changes the near-term cost.
+AgencyAnalytics' Core plan runs $20 to $25 per client, per month, in USD, with Enterprise volume pricing available from 25 clients. Kaizan includes unlimited users at no extra cost; [get a quote](https://kaizan.ai/pricing/) for your own client count. Figures checked November 2026; confirm current pricing and any local-currency quote directly with each vendor before budgeting. Across alternatives, pricing models vary widely, so check limits on clients, dashboards, and connected accounts, compare key pricing metrics alongside plan caps and feature access, note where vendors switch to custom pricing for larger teams, and, for smaller agencies, confirm whether advanced features sit behind higher tiers or whether a free plan or free trial changes the near-term cost.
 
-As one illustrative example (not a guarantee, and not specific to any one firm): a 150-employee professional services firm with roughly 60 client-facing staff and 70 active clients, at an average client value of $140,000 a year, is carrying a portfolio worth around $9.8 million. Professional-services client retention benchmarks vary by source; using [79% for professional services (First Page Sage, November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/) as a working assumption puts a modelled $2.06 million of that portfolio at risk from client attrition in a typical year. [Kaizan's published ROI methodology](https://kaizan.ai/pricing/) models the revenue that early signals could protect, which you can test against this illustrative portfolio. Run your own numbers against your own client count and average value using the live calculator at kaizan.ai/pricing; this worked example uses assumptions chosen for illustration, not your firm's actual figures.
+As one illustrative example (not a guarantee, and not specific to any one firm): a 150-employee professional services firm with roughly 60 client-facing staff and 70 active clients, at an average client value of $140,000 a year, is carrying a portfolio worth around $9.8 million. Professional-services client retention benchmarks vary by source; using [79% for professional services (First Page Sage, November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/) as a working assumption puts a modelled $2.06 million of that portfolio at risk from client attrition in a typical year. Kaizan's ROI methodology models the revenue that early signals could protect, which you can test against this illustrative portfolio. Run your own numbers against your own client count and average value; this worked example uses assumptions chosen for illustration, not your firm's actual figures.
 
 ## How we assessed this
 
-The right alternative to AgencyAnalytics depends entirely on which question you're trying to answer, so we compared each reporting tool's current public pricing and review scores (G2, Capterra, Software Advice) as published in November 2026, also considering robust reporting capabilities and specialised reporting fit by tool type, and checked Kaizan's own pricing, methodology and client outcome figures directly against its live pricing page in the same month. Written by James Caples, Client Success Manager at Kaizan. Pricing changes; always confirm current rates before budgeting a switch.
+The right alternative to AgencyAnalytics depends entirely on which question you're trying to answer, so we compared each reporting tool's current public pricing and review scores (G2, Capterra, Software Advice) as published in November 2026, also considering robust reporting capabilities and specialised reporting fit by tool type, and checked Kaizan's own methodology and client outcome figures directly against its live site in the same month. Written by James Caples, Client Success Manager at Kaizan. Pricing changes; always confirm current rates before budgeting a switch.
 
 ## Frequently asked questions
 

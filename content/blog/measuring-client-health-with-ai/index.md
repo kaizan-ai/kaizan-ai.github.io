@@ -1,6 +1,7 @@
 ---
-title: Measuring Client Health & Client Service Using AI
-meta_title: Measuring Client Health with AI
+title: "Measuring Client Health with AI: Metrics, Scores and Leading Indicators"
+keywords: [client health score, measuring client health, AI client health, client success metrics]
+meta_title: "Measuring Client Health with AI"
 author: James Caples, Client Success Manager
 date: 2023-08-01
 category: POV
@@ -10,7 +11,7 @@ cover: img-1.png
 cover_alt: "Black Kaizan title card reading Measuring Client Health & Client Service Using AI, with Client Health and AI in yellow"
 draft: false
 author: James Caples
-meta_description: "How AI helps measure client service levels and client health, why client health matters and which leading indicators and metrics to track first."
+meta_description: "How AI helps measure client health and service levels, why client health matters, and which leading indicators and scores to track."
 date_modified: 2026-12-02
 ---
 
@@ -131,3 +132,5 @@ However, it’s essential to ensure the accuracy and ethical use of AI tools, to
 AI-driven insights should always be combined with human expertise to provide exceptional client service and to create a successful partnership between a business and its clients.
 
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

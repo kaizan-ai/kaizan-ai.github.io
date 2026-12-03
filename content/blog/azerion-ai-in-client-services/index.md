@@ -1,5 +1,6 @@
 ---
-title: Digital entertainment and media platform, Azerion, discusses implementing AI operationally
+title: "Azerion on Implementing AI in Client Services: A Media Platform Case Study"
+keywords: [AI in client services, client success software, media platform case study, operational AI]
 date: 2024-07-15
 category: POV
 topic: ai-for-client-service
@@ -10,8 +11,8 @@ draft: false
 author: James Caples, Client Success Manager
 schema: true
 date_modified: 2026-12-02
-meta_title: Azerion on Implementing AI in Client Services
-meta_description: Colleen McDonough of Azerion talks to Kaizan CEO Glen Calvert about using AI operationally, improving client-facing teams and advice for rolling out AI.
+meta_title: "Azerion on AI in Client Services"
+meta_description: "Colleen McDonough of Azerion talks to Kaizan CEO Glen Calvert about using AI operationally and improving client-facing teams."
 ---
 
 [Azerion](https://www.azerion.com/) is a leading digital entertainment and media platform that scales the distribution, consumption and monetisation of digital gaming and entertainment content. As a strategic digital brand partner, Azerion is focused on improving the brands of their clients and the audiences they engage with through digital advertising work for brands and advertisers. At the core of what the organisation does is the need for capable Client Services teams who are able to understand the needs and goals of their clients, work closely with agencies, and translate those into actionable results across campaigns. In progressing their Client Services capabilities, the implementation of automation and AI was viewed as a rudimentary requirement for upskilling the team and consistently delivering for clients.
@@ -37,3 +38,5 @@ A. AI will continue to revolutionise the digital marketing industry as well as A
 A. Deploying AI across an organisation can be a transformative journey, but it requires careful planning, execution, and ongoing management. First, make sure to identify your business goals using AI and make sure that those goals are aligned with your overall strategy. Second, focus on establishing ethical guidelines and policies for using AI by addressing issues like data privacy and transparency. Finally, define KPIs to measure the success of the AI initiatives and keep all stakeholders informed about the AI projects.
 
 For more on this topic, read our guide to [intelligent automation for client services](https://kaizan.ai/blog/ai-for-client-service/ai-automation-for-client-services/), explore more [client stories](https://kaizan.ai/case-studies/) and see how [Kaizan’s client success software](https://kaizan.ai/product/) works. Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

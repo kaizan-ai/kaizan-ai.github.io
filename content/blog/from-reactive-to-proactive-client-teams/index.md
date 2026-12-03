@@ -1,6 +1,7 @@
 ---
-title: "From Reactive to Proactive: How Great Client Teams Stay Ahead"
-meta_title: Reactive to Proactive: Great Client Teams
+title: "From Reactive to Proactive Client Management: How Great Client Teams Stay Ahead"
+keywords: [proactive client management, client relationship management, early warning client risk, client retention]
+meta_title: "Reactive to Proactive Client Management"
 date: 2026-05-21
 author: James Caples, Client Success Manager
 category: POV
@@ -11,7 +12,7 @@ draft: false
 date_modified: 2026-12-03
 update_note: Quotes anonymised and wording updated
 tags: [agency, client-relationship, client-services, content-marketing, ai]
-meta_description: "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive."
+meta_description: "Collective Content's Fiona Skilton on why a quiet client is a warning sign, why in-person meetings still matter and how to manage clients proactively."
 cover_alt: "Title card with a portrait of Fiona Skilton, Client Services Director, and the Collective Content logo, beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead."
 date_modified: 2026-12-02
 ---

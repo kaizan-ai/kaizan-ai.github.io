@@ -1,12 +1,13 @@
 ---
-title: How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late
-meta_title: Gravity Global: Spotting Client Drift Early
+title: "Spotting Client Drift Early: How Gravity Global Uses AI for Client Health"
+keywords: [client drift, client health monitoring, AI client retention, agency client success software]
+meta_title: "Gravity Global: Spotting Client Drift Early"
 date: 2026-07-01
 author: James Caples, Client Success Manager
 category: POV
 topic: client-health
 excerpt: A Group Account Director at Gravity Global shares how AI helps client teams catch the quiet signals of a slipping relationship, confirm their instincts, and protect the time for human work that keeps clients close.
-meta_description: A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.
+meta_description: "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship and confirming instinct with data."
 cover: cover.png
 draft: false
 update_note: Quotes anonymised and wording updated

@@ -1,11 +1,12 @@
 ---
-title: How The Kite Factory Uses AI to Unify Client Data and Improve Operational Visibility
-meta_title: The Kite Factory: Unifying Client Data with AI
+title: "How The Kite Factory Unifies Client Data with Client Success Software"
+keywords: [unify client data, client success software, client visibility, agency operations]
+meta_title: "The Kite Factory: Unify Client Data"
 date: 2026-05-18
 author: James Caples, Client Success Manager
 category: POV
 topic: client-software
-meta_description: "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability."
+meta_description: "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve client visibility and build accountability."
 excerpt: Gabriella Krite of The Kite Factory shares how AI helps her team unify fragmented client data, improve visibility and create accountability.
 cover_alt: "Gabriella Krite, Operations, The Kite Factory, beside the title 'How The Kite Factory Uses AI to Unify Client Data'"
 cover: img-1.png

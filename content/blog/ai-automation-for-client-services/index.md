@@ -1,5 +1,6 @@
 ---
-title: How to use AI automation to enrich Client Services
+title: "AI Automation for Client Services: How to Enrich Client Relationships"
+keywords: [AI automation for client services, client service automation, AI for account management, client health signals]
 author: James Caples, Client Success Manager
 date: 2024-06-25
 category: POV
@@ -8,8 +9,8 @@ excerpt: How AI automation helps Client Services teams cut routine work and focu
 cover: img-1.png
 cover_alt: "Black Kaizan title card reading How to use AI Automation to Enrich Client Services, with AI Automation in yellow"
 draft: false
-meta_title: Intelligent Automation for Client Services
-meta_description: How AI-first intelligent automation helps client services teams cut routine admin, spot client health signals earlier and focus on relationships.
+meta_title: "AI Automation for Client Services"
+meta_description: "AI automation for client services teams: cut routine admin, spot client health signals earlier and free account managers for higher-value work."
 schema: true
 date_modified: 2026-12-02
 ---
@@ -55,3 +56,5 @@ For a worked example, read the [Azerion interview](https://kaizan.ai/blog/ai-for
 - Track client health and client sentiment with real time data points not just feeling, a combined approach is sensible
 
 Client Service requires bespoke solutions for clients to improve health and retain clients and grow revenues. Professional service firms have long dodged disruption by offering bespoke services, but through the addition of AI-led automation these services can be strengthened with the support of technology.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

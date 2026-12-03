@@ -1,5 +1,6 @@
 ---
-title: "Why Is Stakeholder Mapping Important in Managing Client Relationships?"
+title: "Stakeholder Mapping for Client Relationships: An Eight-Step Guide"
+keywords: [stakeholder mapping, stakeholder mapping client relationships, stakeholder analysis, account planning]
 date: 2023-04-25
 author: James Caples, Client Success Manager
 category: POV
@@ -8,8 +9,8 @@ excerpt: Successful client management relies on understanding your clients, iden
 cover: img-1.png
 cover_alt: "Black Kaizan title card with yellow lettering reading Stakeholder Mapping 101: Why Is It Critical In Managing Client Relationships?"
 draft: false
-meta_title: "Stakeholder Mapping 101 for Client Relationships"
-meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring your client stakeholders."
+meta_title: "Stakeholder Mapping for Client Relationships"
+meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring stakeholders."
 schema: true
 date_modified: 2026-12-02
 howto: "How to create a stakeholder map"
@@ -178,3 +179,5 @@ Creating a feedback loop can help you ensure that your stakeholder management st
 Stakeholder mapping is one part of [strategic client management](https://kaizan.ai/blog/playbooks-and-templates/key-principles-in-strategic-client-management/), and it is a critical process that businesses should undertake to manage their client relationships successfully. By identifying and analysing key stakeholders, businesses can tailor their services to address stakeholder needs, improve stakeholder engagement, support strategic planning, mitigate potential risks, and contribute to stronger project outcomes and the success of their projects or businesses.
 
 If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

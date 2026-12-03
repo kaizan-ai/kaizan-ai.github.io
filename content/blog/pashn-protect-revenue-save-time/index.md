@@ -1,6 +1,8 @@
 ---
-title: How PASHN Uses AI to Strengthen Client Relationships, Protect Revenue, and Save Time
-meta_title: PASHN: AI to Protect Revenue and Save Time
+title: "How PASHN Uses AI to Protect Revenue, Save Time and Retain Clients"
+meta_description: "How PASHN uses AI to strengthen client relationships, protect revenue and save account teams time, with client success software."
+keywords: [protect client revenue, AI client retention, agency profitability, client success software]
+meta_title: "PASHN: AI to Protect Revenue and Save Time"
 date: 2026-05-18
 author: James Caples, Client Success Manager
 category: POV
@@ -77,3 +79,5 @@ Presence in meetings. Follow-through after them. Those are the two things that d
 Adam’s final word on Kaizan is characteristically direct. He’d recommend it to anyone in a broad agency. Just not to his immediate competitors.
 
 The agencies that stay closer to their clients, catch problems earlier, and give their teams the visibility they need to act will be the ones that last. That’s not a prediction. For PASHN, it’s already happening.
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

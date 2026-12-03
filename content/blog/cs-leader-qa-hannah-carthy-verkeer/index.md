@@ -1,6 +1,8 @@
 ---
-title: "CS Leader Quick Fire Q&A: Hannah Carthy @ Verkeer"
-meta_title: CS Leader Q&A: Hannah Carthy, Verkeer
+title: "Client Success Leader Q&A: Hannah Carthy, Verkeer, on Client Service"
+meta_description: "Hannah Carthy of Verkeer answers quick-fire questions on client success, client service leadership and what keeps agency clients."
+keywords: [client success leader interview, client service leadership, agency client retention, client success Q&A]
+meta_title: "Client Success Leader Q&A: Hannah Carthy"
 author: James Caples, Client Success Manager
 date: 2026-05-18
 category: POV
@@ -31,3 +33,5 @@ There’s a couple of different ways: firstly for our client services to take ca
 ## What does the future of client service look like? What changes do you expect?
 
 That’s a difficult one as 12 months ago we probably wouldn’t have imagined AI playing such a role already, I think for us the key is going to be that clients feel the same care and attention whilst we find ways to scale that up without increasing head count.
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

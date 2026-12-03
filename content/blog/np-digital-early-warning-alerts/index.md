@@ -10,7 +10,7 @@ draft: false
 tags: [client retention, early warning, client story, agencies, client health]
 meta_title: "NP Digital Case Study: Spotting At-Risk Clients"
 cover_alt: "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”"
-meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving some managers up to 8 hours a month."
+meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving managers up to 8 hours a month."
 keywords: [client retention software, early-warning alerts, client attrition, NP Digital case study, client health, client retention for agencies, account health monitoring]
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked

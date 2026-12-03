@@ -181,7 +181,7 @@ Maintaining clean CRM data takes continuous improvement, not a one-off push.
 
 Track the same scorecard from step 6, including the key metrics, over at least two cycles before judging it. The signal to watch is not whether every field is perfect; it is whether the baseline number keeps moving without anyone having to run a manual push to move it. The aim is better data quality and measurable data quality improvements over time.
 
-For scale, our pricing page has a calculator that models the effect on your own numbers; time that used to go into exactly this kind of manual update is the first place to look. The size of the gain for any one firm depends on how much of the relationship currently lives outside any system at all, which is precisely what the baseline audit in step 2 measures, with cleaner records supporting operational efficiency and stronger client relationships.
+For scale, time that used to go into exactly this kind of manual update is the first place to look. The size of the gain for any one firm depends on how much of the relationship currently lives outside any system at all, which is precisely what the baseline audit in step 2 measures, with cleaner records supporting operational efficiency and stronger client relationships.
 
 ## What to automate, and what must stay human
 

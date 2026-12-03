@@ -1,6 +1,7 @@
 ---
-title: "Client Experience Touchpoints: What Are They and How Can You Optimise Them?"
-meta_title: Client Experience Touchpoints: How to Improve Them
+title: "Client Experience Touchpoints: Examples and How to Optimise Them"
+keywords: [client experience touchpoints, client touchpoints examples, client experience, client lifecycle]
+meta_title: "Client Experience Touchpoints and How to Improve"
 author: James Caples, Client Success Manager
 date: 2023-07-04
 category: POV
@@ -10,7 +11,7 @@ cover: img-1.png
 cover_alt: "Black Kaizan title card reading Client Experience Touchpoints: What Are They and How Can You Optimise Them?"
 draft: false
 author: James Caples
-meta_description: "What client experience touchpoints are, with examples of client and digital touchpoints and four ways to optimise them to lift satisfaction and loyalty."
+meta_description: "What client experience touchpoints are, with examples of client and digital touchpoints and four ways to optimise them across the client lifecycle."
 date_modified: 2026-12-02
 ---
 
@@ -141,3 +142,5 @@ Together, consistent, client-centric touchpoints form the core of a client exper
 Using client data gives businesses a better understanding of changing client preferences and expectations over time, so they can stay attuned to these shifts and adapt their strategies accordingly. By providing a seamless and delightful experience at every touchpoint, you can strengthen client engagement, foster strong, long-lasting relationships with your clients and support business success.
 
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

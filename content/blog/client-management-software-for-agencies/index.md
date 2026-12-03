@@ -9,7 +9,7 @@ cover: client-management-software-five-types.png
 draft: false
 tags: [client management software, agencies, crm, client success, client health, pricing]
 meta_title: "Client Management Software for Agencies: 12 Tools (2026)"
-meta_description: "Client management software explained: five tool types, 12 tools compared with list prices, a 7-step buying process and a 30-day plan off the RAG spreadsheet."
+meta_description: "Client management software explained: five tool types, 12 tools compared, a 7-step buying process and a 30-day plan off the RAG spreadsheet."
 keywords: [client management software, client management software for agencies, client management app, client management platform, client dashboard software, client success software, client management workflow, RAG spreadsheet]
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -40,7 +40,7 @@ Try this test on your own stack. Ask: what did the client's finance director say
 
 ### What Client Management Means In An Agency
 
-An agency's relationship with a client is not one contact and one contract. A retainer has a day-to-day lead, a marketing director, a procurement owner and a finance approver. Each one forms a view of the work, which is why [stakeholder mapping](https://kaizan.ai/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/) comes first. Delivery, billing and renewal run on different calendars. Software built around a single buyer misses most of this.
+An agency's relationship with a client is not one contact and one contract. A retainer has a day-to-day lead, a marketing director, a procurement owner and a finance approver. Each one forms a view of the work, which is why [stakeholder mapping](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) comes first. Delivery, billing and renewal run on different calendars. Software built around a single buyer misses most of this.
 
 The scale is real. Kaizan's own client base describes its typical daily user as an account director or account manager who owns a portfolio of [6 to 25 client relationships](https://kaizan.ai/faq/). At that load, managing clients across multiple clients gets harder without a shared record that protects client relationships with existing clients.
 
@@ -76,7 +76,7 @@ PSA tools such as Teamwork.com, Productive and Scoro run the business side of de
 
 This type listens to the relationship itself. It captures meetings, emails and chat, builds a memory for each client, scores the health of the relationship and flags risk with the evidence behind it. Most [client success software](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/) is built for B2B SaaS companies. Planhat is a well-known example. Kaizan is built for marketing agencies and professional services firms, where one client has many stakeholders and the relationship lives in calls and inboxes.
 
-Client tracking sits at the line between types. A CRM tracks the [touchpoints](https://kaizan.ai/blog/client-experience-touchpoints-what-are-they-and-how-can-you-optimise/) people log. Client success software tracks the touchpoints that happen.
+Client tracking sits at the line between types. A CRM tracks the [touchpoints](https://kaizan.ai/blog/client-health/client-experience-touchpoints/) people log. Client success software tracks the touchpoints that happen.
 
 ### Which Type Do You Need? A 60-Second Decision Table
 
@@ -102,9 +102,9 @@ A spreadsheet and a CRM share one weakness. Both hold what someone remembered to
 <!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 The Friday RAG update is a snapshot of opinion, built by hand, looking backward. A head of client service described her health tracker as a Google Sheet her team updates every month, and called the process manual. Another said the sheet is always lagging behind when it comes to issues.
 
-The cost is [proactivity](https://kaizan.ai/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/). In the RSW/US 2024 New Year Outlook Report, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
+The cost is [proactivity](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). In the RSW/US 2024 New Year Outlook Report, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
 
-Surveys have the same flaw. In Kaizan's 2026 benchmark, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/white-paper). The satisfaction gap most reports cite is a measurement gap.
+Surveys have the same flaw. In Kaizan's 2026 benchmark, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/resources/white-paper/). The satisfaction gap most reports cite is a measurement gap.
 
 ### The Relationship Lives In Inboxes And Calls, Not CRM Fields
 
@@ -134,7 +134,7 @@ Leaders get a view filtered through the account manager. A Head of International
 >
 > — Head of International Client Team, Agency Client C
 
-The warnings exist. In Kaizan's 2026 benchmark, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/white-paper). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
+The warnings exist. In Kaizan's 2026 benchmark, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/resources/white-paper/). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
 
 Keeping a client costs far less than replacing one. Harvard Business Review reports that, depending on the study and the industry, [winning a new client costs 5 to 25 times more than keeping an existing one](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers).
 
@@ -174,7 +174,7 @@ A client management workflow is the repeatable sequence of client management pro
 
 ### Health Scoring And Early Risk Alerts
 
-This is the layer a CRM cannot supply. [Measuring client health with AI](https://kaizan.ai/blog/measuring-client-health-client-service-using-ai/) covers the method in depth. Kaizan's method is [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships. It scores every relationship on four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities. Sub-elements include CSAT, Market and Sector Awareness, Decision-Maker Recency, Communication Recency and Risk Mention Trend. Each score cites the conversation behind it.
+This is the layer a CRM cannot supply. [Measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/) covers the method in depth. Kaizan's method is [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships. It scores every relationship on four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength, and Expansion Opportunities. Sub-elements include CSAT, Market and Sector Awareness, Decision-Maker Recency, Communication Recency and Risk Mention Trend. Each score cites the conversation behind it.
 
 > "You're relying on human error and you're relying on them not looking at things with rose coloured glasses. Kaizan is impartial and will say, hey, look guys, this guy's not happy."
 >
@@ -184,7 +184,7 @@ A score without evidence is an opinion. Insist on the quote or message behind ev
 
 ### A Portfolio View For Leadership
 
-The job: answer "which clients are at risk, and why" in one screen. The view should rank accounts, show trend and let a leader click through to the evidence. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, at [Tradedoubler](https://kaizan.ai/blog/how-tradedoubler-is-driving-20-greater-operational-efficiency-across/), uses it to find growth: "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
+The job: answer "which clients are at risk, and why" in one screen. The view should rank accounts, show trend and let a leader click through to the evidence. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, at [Tradedoubler](https://kaizan.ai/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/), uses it to find growth: "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 
 ### Integrations
 
@@ -192,11 +192,11 @@ List your stack before you shop: CRM, email, calendar, meeting tool, chat, docum
 
 ### Security, Permissions, SOC 2 And GDPR
 
-Clients ask first. Kaizan's [data policy](https://kaizan.ai/blog/your-data-is-yours-thats-our-policy/) and [security page](https://kaizan.ai/security/) show the kind of commitment to request, including robust security features that protect client data. Request role-based permissions, the SOC 2 report, a data processing agreement and the data residency terms. Check which of your clients prohibit recording or private chat capture, because those accounts will show thin data in any tool.
+Clients ask first. Kaizan's [data policy](https://kaizan.ai/blog/client-software/your-data-is-yours/) and [security page](https://kaizan.ai/security/) show the kind of commitment to request, including robust security features that protect client data. Request role-based permissions, the SOC 2 report, a data processing agreement and the data residency terms. Check which of your clients prohibit recording or private chat capture, because those accounts will show thin data in any tool.
 
 ### AI Features Worth Paying For, And The Gimmicks
 
-Worth paying for: drafts grounded in client memory, meeting prep, risk alerts with source quotes, next actions you can approve or decline, and [API or MCP access](https://kaizan.ai/blog/mcp-vs-api-in-plain-english/) so your own AI tools read the same client memory. Gimmicks: summaries with no client context, scores with no evidence, and a chatbot that cannot cite its source. A COO who uses Kaizan drew the line this way:
+Worth paying for: drafts grounded in client memory, meeting prep, risk alerts with source quotes, next actions you can approve or decline, and [API or MCP access](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) so your own AI tools read the same client memory. Gimmicks: summaries with no client context, scores with no evidence, and a chatbot that cannot cite its source. A COO who uses Kaizan drew the line this way:
 
 > "The note taker is great and it's better than a lot of the other ones. But all of the additional stuff is the value for us. It's what it does with the notes, but it's not the notes themselves."
 >
@@ -217,7 +217,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 | Scoro | Agency operations (PSA) | Firms that want quote-to-cash in one tool | Per user. $19.90 to $59.90 per month, 5-user minimum reported | Quotes, projects and billing in one | Five-user minimum reported. Tracks delivery, not the relationship |
 | SuiteDash | Client portal | Small firms that want a white-label portal | Flat rate. $19, $49 or $99 per month, unlimited users | Zoom, WordPress, PayPal | Shows work to clients. Does not score health |
 | Moxo | Client portal | Regulated firms with approval workflows | Pricing on request, unlimited seats | Structured workflows and approvals | Pricing not published |
-| Kaizan | Client success software | Agencies and professional services firms with many stakeholders per client | Per client. Priced by number of clients. Price on quote. Unlimited users | [CRM, email, calendar, meeting, chat and work tools](https://kaizan.ai/integrations/) | Needs conversation data. Annual contract only |
+| Kaizan | Client success software | Agencies and professional services firms with many stakeholders per client | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | [CRM, email, calendar, meeting, chat and work tools](https://kaizan.ai/integrations/) | Needs conversation data. Annual contract only |
 | Planhat | Client success software | B2B SaaS client success teams | Quote-based, by client account count | Confirm the connector list with the vendor | Built around SaaS client lifecycles |
 | Airtable | Project and work tool | Teams that want to build their own tracker | Per editor. Free for 5 editors. Team $20 per month on annual billing | Synced tables, automations, Portals add-on | You build and maintain it. Holds what you enter |
 
@@ -259,9 +259,9 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### Kaizan
 
-**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan is priced by number of clients. Price on quote. Users are unlimited. Contracts are annual, and every engagement starts with [a free 14-day pilot on your own data](https://kaizan.ai/pricing/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. Per-client pricing rises as your portfolio grows. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
+**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan includes unlimited users. Contracts are annual, and every engagement starts with [a free 14-day pilot on your own data](https://kaizan.ai/pricing/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
 
-**Results:** Kaizan automates routine admin so teams can spend more time on higher-value client work. Its calculator models the revenue that early signals could protect. These are modelled figures, not independent measurements, so test them in the pilot.
+**Results:** Kaizan automates routine admin so teams can spend more time on higher-value client work. Its ROI method models the revenue that early signals could protect. These are modelled figures, not independent measurements, so test them in the pilot.
 
 ### Planhat
 
@@ -291,7 +291,7 @@ List where client information lives: CRM, inbox, calendar, meeting tool, chat, s
 
 ### 3. Count Clients, Not Seats
 
-Per-seat tools charge for headcount. Per-client tools charge for your portfolio. Run both models on your own numbers. Take an agency with 50 clients and 30 people who need access. At list price, Salesforce Enterprise costs $63,000 a year (30 users at $175 a month). Zoho CRM Professional costs $8,280 (30 users at $23 a month). Kaizan is priced by number of clients. Price on quote. It stays the same if 10 more people need access, and it rises only as you add clients. Competitor prices here are indicative list prices from third-party trackers, not hard figures. The next section shows the full comparison at 25, 50 and 100 clients.
+Per-seat tools charge for headcount. Per-client tools charge for your portfolio. Run both models on your own numbers. Take an agency with 50 clients and 30 people who need access. At list price, Salesforce Enterprise costs $63,000 a year (30 users at $175 a month). Zoho CRM Professional costs $8,280 (30 users at $23 a month). Kaizan includes unlimited users, so it does not change if 10 more people need access. Competitor prices here are indicative list prices from third-party trackers, not hard figures. The next section shows the full comparison at 25, 50 and 100 clients.
 
 ### 4. Manual Entry Against Automatic Capture
 
@@ -309,7 +309,7 @@ Pick two healthy accounts, two uncertain ones and one at risk. Run the tool besi
 
 - **Head of client service:** proof that it replaces the RAG spreadsheet, and the evidence behind every flag.
 - **COO:** the adoption plan, the admin hours removed, the fit with your stack and who maintains it.
-- **CFO:** price per client, revenue at risk each year, and the payback period.
+- **CFO:** the cost of the tool, revenue at risk each year, and the payback period.
 
 ### 7. Score The Shortlist
 
@@ -323,11 +323,11 @@ Client management software costs from $0 to more than $100,000 a year. The price
 | --- | --- | --- | --- |
 | Per seat | HubSpot, Salesforce, Zoho CRM, monday CRM, Teamwork.com, Productive, Scoro, Airtable | $9 to $175 per user per month | Headcount, onboarding fees ($1,500 and $3,500 reported on HubSpot tiers), add-ons, seat minimums |
 | Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Pricing on request (Moxo) | Storage and automation tiers |
-| Per client or account | Kaizan, Planhat | Priced by number of clients, price on quote (Kaizan). Quote-based (Planhat) | Client count, annual contract, implementation |
+| Per client or account | Kaizan, Planhat | Quote-based (Planhat). Get a quote (Kaizan) | Client count, annual contract, implementation |
 
 ### Cost At 25, 50 And 100 Clients
 
-This comparison assumes the number of users who need access equals 60% of your client count: 15, 30 and 60 users. That ratio is our assumption. Replace it with your own headcount. Figures are annual list cost. Kaizan is priced by number of clients. Price on quote.
+This comparison assumes the number of users who need access equals 60% of your client count: 15, 30 and 60 users. That ratio is our assumption. Replace it with your own headcount. Figures are annual list cost. Kaizan is not shown here: [get a quote](https://kaizan.ai/pricing/) for your own client count.
 
 | Tool and plan | 25 clients, 15 users | 50 clients, 30 users | 100 clients, 60 users |
 | --- | --- | --- | --- |
@@ -346,7 +346,7 @@ The table shows indicative list price for the licence only, and competitor figur
 
 Take a 200-person agency with 100 clients averaging £120,000 a year each, and a client delivery team of 80. First Page Sage puts professional services client retention at [79% (November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/), which is 21% attrition. Benchmarks for marketing agencies run lower, from [60% to 70%](https://pushleads.com/agency-growth-blueprint/marketing-agency-growth-benchmarks/) in some sources, so use your own figure.
 
-Kaizan's pricing calculator method gives this result in its Expected mode:
+Kaizan's ROI method gives this result on expected assumptions:
 
 | Line | Annual value |
 | --- | --- |
@@ -356,7 +356,7 @@ Kaizan's pricing calculator method gives this result in its Expected mode:
 | Capacity recovered (9 admin hours a week per person, 60% handed back) | £596,160 |
 | Total modelled benefit | £2,306,160 |
 
-This is a model, not a result, and it is meant to show how stronger client retention can protect revenue and support better sales figures. The agency size, revenue per client and team size are examples we chose. The shares come from the [pricing calculator](https://kaizan.ai/pricing/). Run your own numbers there. Kaizan is priced by number of clients, with price on quote.
+This is a model, not a result, and it is meant to show how stronger client retention can protect revenue and support better sales figures. The agency size, revenue per client and team size are examples we chose. The shares come from Kaizan's ROI method. Run your own numbers with your own client count and average client value.
 
 ## Which Client Management Software Fits A 10, 50 And 200+ Person Agency?
 
@@ -464,7 +464,7 @@ No. A CRM records contacts and deals that people log. Client management software
 
 ### How Much Does Client Management Software Cost?
 
-Prices run from free to more than $100,000 a year. Per-seat tools cost $9 to $175 per user per month. Flat-rate portals cost $19 to $99 per month. Per-client tools such as Kaizan are priced by number of clients, with unlimited users. Kaizan's price is on quote. Competitor prices are indicative, not hard figures. Onboarding and add-ons cost extra.
+Prices run from free to more than $100,000 a year. Per-seat tools cost $9 to $175 per user per month. Flat-rate portals cost $19 to $99 per month. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count. Competitor prices are indicative, not hard figures. Onboarding and add-ons cost extra.
 
 ### Is There Free Client Management Software?
 
@@ -490,7 +490,7 @@ Client dashboard software shows the state of a client on one screen, for your te
 
 ### Sources
 
-- Kaizan pricing, FAQ and benchmark: [pricing](https://kaizan.ai/pricing/), [FAQ](https://kaizan.ai/faq/), [Client Service Benchmark 2026](https://kaizan.ai/white-paper)
+- Kaizan FAQ and benchmark: [FAQ](https://kaizan.ai/faq/), [Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/)
 - RSW/US 2024 New Year Outlook: [press release](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry)
 - Client retention benchmarks: [Agiled statistics](https://agiled.app/statistics/client-retention-statistics), [Pushleads benchmarks](https://pushleads.com/agency-growth-blueprint/marketing-agency-growth-benchmarks/)
 - HubSpot pricing: [SaaSworthy](https://www.saasworthy.com/blog/hubspot-crm-pricing)

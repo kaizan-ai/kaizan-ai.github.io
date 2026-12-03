@@ -1,11 +1,13 @@
 ---
-title: How Tradedoubler Targets 20% Greater Operational Efficiency Across 3,000+ Advertisers
-meta_title: Tradedoubler Targets 20% Operational Efficiency
+title: "Tradedoubler Targets 20% Greater Operational Efficiency with Client Intelligence"
+keywords: [operational efficiency client service, AI client operations, client intelligence, affiliate marketing client management]
+meta_title: "Tradedoubler Targets 20% Operational Efficiency"
 date: 2026-05-21
 author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
 excerpt: Derek Grant, Head of the Tradedoubler Business Unit, shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.
+meta_description: "Derek Grant of Tradedoubler on how AI standardises client operations, cuts admin and improves visibility across global teams."
 cover: img-1.png
 draft: false
 date_modified: 2026-12-03
@@ -198,3 +200,5 @@ This enables them to:
 For operations leaders managing complex, global client bases, this creates a more scalable and efficient way to run client servicing.
 
 Tradedoubler’s goal is 20% greater efficiency across the business, and Kaizan is part of how it is working toward that.
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

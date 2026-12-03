@@ -9,7 +9,7 @@ cover: agency-software-stack-eight-jobs.png
 draft: false
 tags: [agency software, software stack, client management, psa, client intelligence, client retention]
 meta_title: "Agency Tools Stack 2026: Software by Job, Pitch to Retention"
-meta_description: "The 2026 agency tools stack across eight jobs, from new business to retention: all-in-one vs best-of-breed, cost at 20, 80 and 200 people, and tools compared."
+meta_description: "The 2026 agency tools stack across eight jobs, from new business to retention: all-in-one vs best-of-breed, and cost at 20, 80 and 200 people."
 keywords: [agency software stack, agency tools, digital agency software, software for creative agencies, all-in-one agency software, agency tech stack, marketing agency tools, PSA software]
 date_modified: 2026-11-05
 meta_author: James Caples
@@ -210,7 +210,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 | Finance, billing and invoicing | QuickBooks, Xero, or a PSA's native billing | $15 to $90+/month | Retainer billing and revenue recognition often need the PSA layer on top |
 | Client reporting | AgencyAnalytics, Databox, Google Looker Studio | Free to $79+/month | Shows the numbers; rarely adds the narrative a client actually wants |
 | All-in-one / PSA | Scoro, Productive, Function Point, Workamajig | $10 to $29+/user/month | Good-enough everywhere, rarely best-in-class in any one job |
-| Client intelligence and retention | Kaizan | Priced by number of clients. Price on quote. Unlimited users | Scope: this layer doesn't run delivery or hold the sales pipeline, it watches the relationship on top of whatever does |
+| Client intelligence and retention | Kaizan | Get a quote. Unlimited users | Scope: this layer doesn't run delivery or hold the sales pipeline, it watches the relationship on top of whatever does |
 
 ### CRM And New Business: HubSpot, Salesforce, Pipedrive
 
@@ -272,7 +272,7 @@ That memory gets scored by CARE, the predictive model for client relationships, 
 
 Gabriella Krite, Managing Partner, Operations, The Kite Factory, described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale her team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
 
-Kaizan is priced by number of clients, with unlimited users. Price on quote. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan prices per client rather than per seat, growing your account team doesn't change the bill, only growing your client portfolio does, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a free 14-day pilot on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
+Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a free 14-day pilot on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
 
 This doesn't replace the other seven categories in this guide. It's the layer that sits across whichever CRM and project tools you already run, closing the one job a stack otherwise leaves entirely to memory and a monthly spreadsheet.
 
@@ -304,7 +304,7 @@ Most of the stack prices per seat, which means cost scales directly with headcou
 
 ![Monthly cost ranges for three agency software stack shapes at 20, 80 and 200 people.](agency-software-stack-cost-by-headcount.png)
 
-These are illustrative ranges built from the published per-seat and per-tier prices cited throughout this guide, not a verified agency-wide spending survey; actual cost varies by which modules each agency licences, discounting on annual contracts, and how many seats genuinely need the top tier versus the entry one. Kaizan's own pricing sits outside this table by design: because it's priced per client rather than per seat, with unlimited users, the number that matters is portfolio size, not headcount, which is worth factoring in separately against whichever of the three stack shapes above you're running.
+These are illustrative ranges built from the published per-seat and per-tier prices cited throughout this guide, not a verified agency-wide spending survey; actual cost varies by which modules each agency licences, discounting on annual contracts, and how many seats genuinely need the top tier versus the entry one. Kaizan sits outside this table by design: it includes unlimited users, so headcount is not the variable that matters, which is worth factoring in separately against whichever of the three stack shapes above you're running.
 
 For context on the scale of the wider problem: general SaaS benchmarks, not an agency-specific survey, put the average company's total application count anywhere from around 150 at smaller businesses to over 650 at large enterprises, according to Zylo's 2026 SaaS Management Index. The figures vary enormously between research firms depending on methodology, and we couldn't find an agency-specific equivalent study, so treat any single number here as directional rather than precise. What's consistent across every source we checked is the direction of travel: tool counts climb with headcount, and a meaningful share of licences, roughly half in several of the studies we reviewed, go unused in any given year.
 
@@ -337,7 +337,7 @@ Most agencies have never actually audited their own stack; tools get added proje
 
 **All-in-one or best-of-breed?** It depends on headcount more than preference. Around 20 people, best-of-breed kept deliberately lean usually wins on cost and simplicity. Around 80 people, an all-in-one PSA starts paying for itself by removing integration overhead. Around 200 people, most firms run a hybrid: an all-in-one operational core plus dedicated depth in CRM, creative and client intelligence.
 
-**What does an agency stack cost per head?** It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools priced per client, not per seat, scale differently.
+**What does an agency stack cost per head?** It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools that do not charge per seat scale differently, and Kaizan includes unlimited users.
 
 **Which tools can we drop?** Start with any tool fewer than a handful of people log into monthly, and any pair of tools quietly competing to be the "client record" for the same accounts, usually a CRM and a project tool each holding a partial picture. The tech stack audit section above has the four questions worth running against every line on your software bill.
 

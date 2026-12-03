@@ -1,6 +1,7 @@
 ---
-title: How The Kite Factory Uses AI to Level Up Client Relationships
-meta_title: The Kite Factory: AI for Client Relationships
+title: "How The Kite Factory Uses AI to Read Client Sentiment and Strengthen Relationships"
+keywords: [client sentiment analysis, AI client relationships, media agency client retention, client health scores]
+meta_title: "The Kite Factory: AI for Client Sentiment"
 date: 2026-07-06
 author: James Caples, Client Success Manager
 category: POV
@@ -11,7 +12,7 @@ draft: false
 date_modified: 2026-12-03
 update_note: Quotes anonymised and wording updated
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
-meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations."
+meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams."
 cover_alt: "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
 date_modified: 2026-12-02
 ---
@@ -113,3 +114,5 @@ Since implementing Kaizan, The Kite Factory has transformed how it understands a
 > "We always thought we were good at client relationships, but this takes it to the next level. It's a game changer."
 >
 > — Managing Partner for Strategy, Agency Client A
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

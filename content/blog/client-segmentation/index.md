@@ -1,12 +1,13 @@
 ---
-title: "Client Segmentation: Models and How to Segment Clients"
+title: "Client Segmentation: Models and How to Segment Clients (Step by Step)"
+keywords: [client segmentation, client segmentation models, how to segment clients, client success segmentation]
 date: 2026-07-15
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A practical guide to client segmentation for client services and account teams. Learn the main models, a step by step method, and how to match a service level to each segment.
-meta_title: Client Segmentation Models and How to Segment
-meta_description: Learn the main client segmentation models, a step by step method for how to segment clients, and how to match a service model to each segment.
+meta_title: "Client Segmentation Models and How to Segment"
+meta_description: "The main client segmentation models, a step by step method for how to segment clients, and how to match a service model to each segment."
 cover: cover.png
 cover_alt: "Black and yellow title card for a practical client segmentation model for account teams"
 draft: false
@@ -119,3 +120,4 @@ If you have never formally segmented your clients, start simple. Plot your accou
 
 The step that separates a segmentation that sticks from one that gathers dust is the data, because it helps agencies and other businesses tailor service and marketing to specific requirements. Unlike market segmentation, which looks outward, client segmentation focuses on current clients. The moment your segments depend on signals you can only gather by hand, they start to decay. Ground them in the intelligence already flowing through your client relationships, and segmentation becomes something your team lives by rather than a slide they revisit once a year.
 
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
