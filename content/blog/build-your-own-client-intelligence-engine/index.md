@@ -1,7 +1,7 @@
 ---
 title: How to build your own client intelligence engine
 date: 2026-10-06
-author: Pravin Paratey, CTO
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?

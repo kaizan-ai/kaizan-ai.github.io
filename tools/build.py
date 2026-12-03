@@ -109,7 +109,7 @@ CLIENT_LOGOS = [
     dict(name='Transmission',             file='transmission.png'),
     dict(name='Acceleration Partners',    file='acceleration-partners.png', h=58),
     dict(name='Marketing Architects',     file='marketing-architects.png'),
-    dict(name='Searchlab',                file='searchlab.png'),
+    dict(name='SearchLab',                file='searchlab.png'),
     dict(name='NP Digital',               file='np-digital.png', big=True),
     dict(name='Other.',                   file='other.png', big=True),
     dict(name='The Gap Partnership',      file='the-gap-partnership.svg', big=True),
@@ -1061,14 +1061,28 @@ def ld_faq_entities(qa_pairs) -> list:
              'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa_pairs]
 
 
+LD_AUTHOR_ID = 'https://kaizan.ai/#james-caples'
+
+
+def ld_author_person() -> dict:
+    """The one blog author (James Caples, Client Success Manager). The @id resolves to the
+    element id="james-caples" on the homepage."""
+    return {'@type': 'Person', '@id': LD_AUTHOR_ID, 'name': 'James Caples',
+            'jobTitle': 'Client Success Manager',
+            'worksFor': {'@id': LD_ORG_ID},
+            'workLocation': {'@type': 'Place', 'address': {
+                '@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'}},
+            'sameAs': ['https://www.linkedin.com/in/james-caples/']}
+
+
 def ld_blogposting(post: dict) -> dict:
     node = {'@type': 'BlogPosting', '@id': LD_PAGE + '#article', 'url': LD_PAGE,
             'mainEntityOfPage': {'@type': 'WebPage', '@id': LD_PAGE},
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
             'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
             'dateModified': post.get('date_modified') or post['iso_date'],
-            'author': {'@type': 'Person', 'name': (post.get('author') or 'Lia Grant').split(',')[0].strip()},
-            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': 'https://kaizan.ai/blog/'}}
+            'author': {'@id': LD_AUTHOR_ID},
+            'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
         node['image'] = f"https://kaizan.ai/assets/img/{post['cover_asset']}"
     if post.get('tags'):
@@ -1088,11 +1102,17 @@ def blog_schema_nodes(post: dict) -> list:
         if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website'):
             continue
         n = json.loads(json.dumps(n).replace('@@TITLE@@', post['title'].replace('\\', '\\\\').replace('"', '\\"')))
+        if n.get('@type') == 'Person' and n.get('@id') in ('https://kaizan.ai/#pravin-paratey',
+                                                            'https://kaizan.ai/#lia-grant', 'https://kaizan.ai/#glen-calvert'):
+            continue   # the blog has one author, James Caples
         if n.get('@type') == 'BlogPosting':
+            n['author'] = {'@id': LD_AUTHOR_ID}
             n['datePublished'] = post['iso_date']
         if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
             n['dateModified'] = post['date_modified']
         nodes.append(n)
+    if not any(n.get('@id') == LD_AUTHOR_ID for n in nodes):
+        nodes.append(ld_author_person())
     return nodes
 
 
@@ -1388,6 +1408,11 @@ def footer_html(depth: int) -> str:
     # site.js initNewsletter submits it via JSONP.
     role_options = '<option value="">Select your role…</option>' + ''.join(
         f'<option>{E(name)}</option>' for _, name in PERSONA_LIST) + '<option>Other</option>'
+    # Hidden attribution fields from the Mailchimp embed (audience 40f0f855d8).
+    # Merge tags differ from TRIAL_UTM_FIELDS (UTMANGLE / UTMADGROUP here).
+    nl_utm = '\n          '.join(
+        f'<input type="hidden" name="{tag}" id="kz-nl-{tag}" value="" data-utm="{param}">'
+        for tag, param in NEWSLETTER_UTM_FIELDS)
     newsletter = f'''<div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -1406,7 +1431,8 @@ def footer_html(depth: int) -> str:
             <label for="kz-nl-role">Your job role</label>
             <select id="kz-nl-role" name="ROLE" required>{role_options}</select>
           </div>
-          <input type="hidden" name="tags" value="newsletter">
+          {nl_utm}
+          <div hidden><input type="hidden" name="tags" value="{NEWSLETTER_MC_TAGS}"></div>
           <!-- Mailchimp bot-prevention field, keep, do not remove -->
           <div style="position:absolute;left:-5000px;" aria-hidden="true">
             <input type="text" name="{MC_HONEYPOT}" tabindex="-1" value="">
@@ -2384,7 +2410,7 @@ def render_home() -> str:
         for slug, label in PERSONA_LIST
     )
 
-    # Carousel quotes: lead with the US case studies (Gravity Global, Searchlab,
+    # Carousel quotes: lead with the US case studies (Gravity Global, SearchLab,
     # NP Digital) for the US market push, then the strongest case-study quote
     # from each remaining persona page (same people/photos as the persona heroes).
     carousel_quotes = [
@@ -2394,7 +2420,7 @@ def render_home() -> str:
              blog='client-health/gravity-global-spotting-client-drift'),
         dict(q='This tool is an absolute game-changer. Don’t even question it. '
                'It’s money very well spent. An invaluable customer tool.',
-             name='Greg Gifford', role='Chief Operating Officer', co='Searchlab',
+             name='Greg Gifford', role='Chief Operating Officer', co='SearchLab',
              blog='agency-profitability/lean-mean-client-obsessed-agencies'),
         dict(q='We’ve had numerous occasions where we’ve been able to spot and '
                'identify high-risk clients that potentially were going to leave.',
@@ -2420,7 +2446,7 @@ def render_home() -> str:
                                     blog=_persona_blog.get(_n)))
     # Company logo per quote — shown on the card for credibility.
     company_logo = {
-        'Gravity Global': 'gravity-global.svg', 'Searchlab': 'searchlab.png',
+        'Gravity Global': 'gravity-global.svg', 'SearchLab': 'searchlab.png',
         'NP Digital': 'np-digital.png', 'Tradedoubler': 'tradedoubler.png',
         'Collective Content': 'collective-content.svg', 'Verkeer': 'verkeer.png',
         'PASHN': 'pashn-media-agency.svg', 'The Kite Factory': 'the-kite-factory.png',
@@ -2429,7 +2455,7 @@ def render_home() -> str:
 
     # Per-company logo height (px) so every mark reads at a proportionate size.
     logo_h = {
-        'Gravity Global': 52, 'Searchlab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
+        'Gravity Global': 52, 'SearchLab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
         'Collective Content': 46, 'Verkeer': 52, 'PASHN': 35,
         'The Kite Factory': 84, 'Transmission': 42,
     }
@@ -3953,7 +3979,7 @@ def render_blog_feature(post: dict) -> str:
     body = ''.join(secs)
     film = re.search(r'<figure class="kz-post-video kz-film" id="([^"]+)"', body)
     minutes = max(1, round(post.get('words', 0) / 230))
-    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a 2-minute film'] if film else [])
+    meta = ([f'By {E(post["author"])}'] if post.get('author') else []) + [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a 2-minute film'] if film else [])
     watch = (f'<a class="kz-feat-watch" href="#{film.group(1)}"><span class="kz-feat-watch-ic" aria-hidden="true"></span>'
              'Watch the film</a>') if film else ''
     label = blog.TOPICS.get(post['topic'], ('',))[0]
@@ -3992,7 +4018,7 @@ def render_blog_feature(post: dict) -> str:
     '''
     extra = og_tags(post)
     if post.get('schema'):
-        extra += '\n        ' + ld_script([ld_blogposting(post)])
+        extra += '\n        ' + ld_script([ld_blogposting(post), ld_author_person()])
     extra += f'\n        <script defer src="{p}assets/js/blog-post.js{asset_v("assets/js/blog-post.js")}"></script>'
     # feature.css after resources.css, so it wins over the standard post styles.
     extra += ('\n        ' + resources_head(3) +
@@ -4017,10 +4043,11 @@ def render_blog_post(post: dict) -> str:
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
     # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
-    by = (post.get('author') or '').split(',')[0].strip()
+    by = (post.get('author') or '').strip()
     parts = ([f'By {E(by)}'] if by else []) + [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
-        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>')
+        note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
+        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
     byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
     body = f'''
     {nav_html(3, active='Blog')}
@@ -4040,7 +4067,7 @@ def render_blog_post(post: dict) -> str:
     if post.get('schema') and post.get('schema_nodes'):
         extra += '\n        ' + ld_script(blog_schema_nodes(post))
     elif post.get('schema'):
-        extra += '\n        ' + ld_script([ld_blogposting(post)])
+        extra += '\n        ' + ld_script([ld_blogposting(post), ld_author_person()])
     if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
@@ -4049,7 +4076,7 @@ def render_blog_post(post: dict) -> str:
     return page_head(page_title, 3,
                      post.get('meta_description') or post.get('excerpt', ''),
                      extra_head=extra + '\n        ' + resources_head(3),
-                     brand=len(page_title) + len(' · Kaizan') <= 60) + body + page_foot()
+                     brand=post.get('brand', True) and len(page_title) + len(' · Kaizan') <= 60) + body + page_foot()
 
 
 RESOURCES_HUB = [
@@ -4100,6 +4127,216 @@ def render_resources() -> str:
                      'Research, playbooks, case studies and answers on client relationships, '
                      'from the team behind Kaizan.',
                      extra_head=resources_head(1)) + body + page_foot()
+
+
+# Mailchimp audience for the Client Health Playbook form. UK values from the Mailchimp embed; the
+# US audience swaps in via build_us_locale() once its embed is supplied.
+PB_MC = dict(u='b61e5cb1cebf0c30b44ebb455', id='d42e1256b5', f_id='0019efe5f0', tags='3789539,3789538')
+PB_MC_US_F_ID = '003aefe5f0'  # same audience and tags as UK; its own signup form id (from the US embed)
+PB_UTM = [('UTMSRC', 'utm_source'), ('UTMMED', 'utm_medium'), ('UTMTRM', 'utm_term'), ('UTMQRPLC', 'qr_placement'),
+          ('UTMCTA', 'utm_cta'), ('UTMCAMP', 'utm_campaign'), ('UTMCONT', 'utm_content'),
+          ('UTMCOUNTRY', 'utm_country'), ('UTMUSP', 'utm_usp'), ('UTMANGL', 'utm_angle'),
+          ('UTMHOOK', 'utm_hook'), ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGRP', 'utm_adgroup')]
+
+
+def render_client_health_playbook() -> str:
+    """/resources/client-health-playbook/ (depth 2): gated landing page for The Client Health
+    Playbook. Styles in assets/css/playbook.css, form in assets/js/playbook.js. Source copy is
+    UK English; the /us/ mirror is respelt automatically by build_us_locale()."""
+    roles = ['Head of Client Services / CS', 'Account Director / Manager', 'Agency Leader',
+             'Founder / CEO', 'C-level (COO, CFO, CRO)', 'Head of AI / CTO', 'Other']
+    options = '\n'.join(f'<option>{E(r)}</option>' for r in roles)
+    css = f'<link rel="stylesheet" href="{relpath(2)}assets/css/playbook.css{asset_v("assets/css/playbook.css")}">'
+    js = f'<script defer src="{relpath(2)}assets/js/playbook.js{asset_v("assets/js/playbook.js")}"></script>'
+
+    def point(colour, text):
+        return f'<li><i style="background:{colour}"></i><span>{text}</span></li>'
+
+    def number(colour, big, text, note):
+        return (f'<div class="pb-num" style="background:{colour}"><b>{big}</b>'
+                f'<div><strong>{text}</strong><span>{note}</span></div></div>')
+
+    mc_q = f"?u={PB_MC['u']}&id={PB_MC['id']}&f_id={PB_MC['f_id']}"
+    mc_post = 'https://kaizan.us6.list-manage.com/subscribe/post' + mc_q.replace('&', '&amp;')
+    mc_json = 'https://kaizan.us6.list-manage.com/subscribe/post-json' + mc_q.replace('&', '&amp;')
+    utm_inputs = ''.join(f'<input type="hidden" name="{n}" data-utm="{k}" value="">' for n, k in PB_UTM)
+
+    habits = [
+        ('#FFB900', 'Centralise every channel into one view', 'The goal is a view of the account, not an archive.'),
+        ('#06D6A0', 'Standardise the process across every team', 'Standardise the judgement, not just the report.'),
+        ('#4CC9F0', 'Reinvest time saved on admin into watching', 'Point the freed time at early signals: reduced engagement, vaguer feedback.'),
+        ('#FF6B6B', 'Watch for underlying sentiment, not status', 'A polite or collaborative tone is not the same as a safe one.'),
+        ('#B388FF', 'Make &ldquo;at risk&rdquo; a shared definition, not tribal knowledge', 'Write it down on one page the whole team can act on.'),
+    ]
+    habits_html = '\n'.join(
+        f'<div class="pb-habit"><b style="background:{c}">{i}</b><div><strong>{t}</strong><span>{d}</span></div></div>'
+        for i, (c, t, d) in enumerate(habits, 1))
+
+    pillars = [
+        ('#B388FF', 'C', 'Client Satisfaction', '41 vs 14', 'CSAT checks a year, top against bottom accounts'),
+        ('#4CC9F0', 'A', 'Activity with Stakeholders', '1.67 vs 0.92', 'decision-maker calls a month, top against bottom'),
+        ('#FF6B6B', 'R', 'Relationship Strength', '15.3 vs 6.9', 'risks surfaced a year, top against bottom accounts'),
+        ('#06D6A0', 'E', 'Expansion Opportunities', 'Built on the rest', 'expansion depends on the other three pillars being healthy'),
+    ]
+    pillars_html = '\n'.join(
+        f'<div class="pb-pillar" style="background:{c}"><div><b>{l}</b><strong>{n}</strong></div>'
+        f'<div><em>{big}</em><span>{d}</span></div></div>' for c, l, n, big, d in pillars)
+
+    audience = [
+        ('#FFB900', 'Senior leadership', 'See what is really happening across the book of business, without the filter.'),
+        ('#06D6A0', 'COOs', 'Give every team the same method, so results can be compared.'),
+        ('#4CC9F0', 'Heads of AI or CTOs', 'Understand where a generic AI tool breaks, and what to build on instead.'),
+        ('#FF6B6B', 'Account managers', 'Turn a hunch into evidence and a conversation you can have.'),
+        ('#B388FF', 'Client service teams', 'Start with one account and a checklist you can run this week.'),
+    ]
+    audience_html = '\n'.join(
+        f'<div style="border-top-color:{c}"><strong>{t}</strong><span>{d}</span></div>' for c, t, d in audience)
+
+    stats = [('26', 'pages of playbook'), ('5', 'habits of the best teams'), ('4', 'CARE pillars'),
+             ('1M+', 'calls analysed, anonymised'), ('10M', 'emails analysed, anonymised')]
+    stats_html = '\n'.join(f'<div><b>{n}</b><span>{l}</span></div>' for n, l in stats)
+
+    chart = '''<svg viewBox="0 0 720 340" role="img" aria-label="Chart: a status report stays flat at on track while underlying sentiment declines. The window opens at the first sign of drift and closes at the decision to leave.">
+            <rect x="330" y="30" width="140" height="250" fill="#FFB900" fill-opacity="0.16"/>
+            <line x1="330" y1="30" x2="330" y2="280" stroke="#FFB900" stroke-dasharray="4 5"/>
+            <line x1="470" y1="30" x2="470" y2="280" stroke="#FFB900" stroke-dasharray="4 5"/>
+            <text x="400" y="52" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="2.5" fill="#FFB900">THE WINDOW</text>
+            <line x1="0" y1="72" x2="720" y2="72" stroke="#FFFBF0" stroke-dasharray="7 6" stroke-width="1.8"/>
+            <text x="0" y="58" font-size="14" font-weight="600" fill="#FFFBF0">Status report: on track</text>
+            <text x="0" y="116" font-size="14" font-weight="600" fill="#FFB900">Underlying sentiment</text>
+            <polyline points="0,76 120,80 240,96 330,126 470,184 590,226 720,248" fill="none" stroke="#FFB900" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="330" cy="126" r="10" fill="#000" stroke="#FFB900" stroke-width="5"/>
+            <circle cx="470" cy="184" r="10" fill="#FF6B6B" stroke="#000" stroke-width="3"/>
+            <line x1="0" y1="280" x2="720" y2="280" stroke="#6E665A"/>
+            <text x="330" y="308" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFBF0">First sign of drift</text>
+            <text x="470" y="308" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFBF0">Decision to leave</text>
+          </svg>'''
+
+    body = f'''
+    {nav_html(2, active='Resources')}
+    <div class="pb">
+    <section class="pb-hero">
+      <div class="pb-in">
+        <div class="pb-hero__copy">
+          <div class="pb-eyebrow">The Client Health Playbook &middot; Kaizan</div>
+          <h1>See client risk before it&rsquo;s <span>too late.</span></h1>
+          <div class="pb-rule"></div>
+          <p class="pb-hero__sub">How teams that solved the problem did it, what the benchmark says separates slipping accounts from healthy ones, and a plan you can start today.</p>
+          <ul class="pb-points">
+            {point('#FFB900', 'Five habits of client teams that solved the problem, and the trap that catches each')}
+            {point('#06D6A0', 'Top and bottom accounts side by side, from more than 1M calls and 10M emails')}
+            {point('#4CC9F0', 'CARE: four pillars for scoring client relationship health')}
+            {point('#FF6B6B', 'A do-it-yourself plan for any account, using tools you already have')}
+          </ul>
+        </div>
+
+        <div class="pb-form" id="form">
+          <form id="pb-form-el" novalidate method="post" target="_blank" action="{mc_post}" data-mc-json="{mc_json}">
+            <div class="pb-eyebrow">The 2026 playbook</div>
+            <h2>Download the playbook</h2>
+            <p class="pb-form__sub">Enter your details and the PDF opens straight away.</p>
+            <div class="pb-field"><label for="pb-email">Work email <span aria-hidden="true">*</span></label>
+              <input id="pb-email" type="email" name="EMAIL" autocomplete="email" placeholder="you@company.com" required>
+              <div class="pb-err" role="alert"></div></div>
+            <div class="pb-field"><label for="pb-role">Job title <span aria-hidden="true">*</span></label>
+              <select id="pb-role" name="JOBT" required>
+                <option value="" disabled selected>Select your role</option>
+                {options}
+              </select>
+              <div class="pb-err" role="alert"></div></div>
+            {utm_inputs}
+            <input type="hidden" name="tags" value="{PB_MC['tags']}">
+            <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_{PB_MC['u']}_{PB_MC['id']}" tabindex="-1" value=""></div>
+            <button type="submit" class="pb-btn">Get the playbook</button>
+            <div class="pb-fail" role="alert">Something went wrong. Please try again.</div>
+            <p class="pb-consent">By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our <a href="https://kaizan.ai/privacy-policy/">Privacy Policy</a> for information on how to unsubscribe and our privacy practices.</p>
+          </form>
+          <div class="pb-done" role="status" tabindex="-1" hidden>
+            <div class="pb-done__tick"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M5 13.5 L10.5 19 L21 7.5" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h2>Your playbook is ready.</h2>
+            <p class="pb-form__sub">We&rsquo;ve also sent a copy to <span data-pb-email></span>.</p>
+            <a class="pb-btn" href="/assets/playbook/client-health-playbook-uk.pdf" target="_blank" rel="noopener">Download the playbook (PDF)</a>
+            <div class="pb-done__next">
+              <div class="pb-eyebrow">Or skip the manual stage</div>
+              <p>Put every step on autopilot with the Kaizan 14-day free trial.</p>
+              <a href="/demo/">Start your 14-day free trial</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-stats"><div class="pb-in">
+      {stats_html}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">01 &middot; Unique insights</div>
+      <h2>Most teams learn a client is unhappy <span class="pb-hl">too late</span> to change the outcome.</h2>
+      <p class="pb-lede">The cause is rarely a lack of care. It is how relationship health gets measured: monthly, from memory, one account manager at a time. Three numbers from the playbook.</p>
+      <div class="pb-nums">
+        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', 'RSW/US, 2024 New Year Outlook')}
+        {number('#06D6A0', '2.2&times;', 'more risks logged by top accounts than bottom accounts: 15.3 against 6.9 a year.', 'A quiet risk register is the warning sign')}
+        {number('#4CC9F0', '7.1', 'CSAT where measured, for top and bottom accounts alike. Top accounts are measured 41 times a year, bottom 14.', 'The CSAT gap is a measurement gap')}
+      </div>
+    </div></section>
+
+    <section class="pb-sec pb-dark"><div class="pb-in pb-window">
+      <div class="pb-window__copy">
+        <div class="pb-eyebrow">02 &middot; The window</div>
+        <h2>Relationships erode. They rarely snap.</h2>
+        <p>Status updates say a project is on track. The sentiment underneath says otherwise. Between the first sign of drift and a client&rsquo;s decision to leave, there is a window.</p>
+        <p>Visibility gives you the opportunity to act while it&rsquo;s still open.</p>
+      </div>
+      {chart}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">03 &middot; What&rsquo;s inside</div>
+      <h2>What the best client teams do <span class="pb-hl">differently</span></h2>
+      <p class="pb-lede">Five habits from client service leaders who solved the problem in practice. None of them started with a perfect system. Each comes with the trap that catches teams who adopt it half-heartedly.</p>
+      <div class="pb-habits">
+        {habits_html}
+      </div>
+    </div></section>
+
+    <section class="pb-sec pb-dark"><div class="pb-in">
+      <div class="pb-eyebrow">04 &middot; The CARE framework</div>
+      <h2 style="max-width:900px">CARE: a <span class="pb-hl">leading indicator</span>, not a retrospective score</h2>
+      <p class="pb-lede">Four pillars, each assessed on its own, because strength in one does not make up for weakness in another. The playbook shows the benchmark behind each.</p>
+      <div class="pb-care">
+        {pillars_html}
+      </div>
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">05 &middot; Who it&rsquo;s for</div>
+      <h2>If you care about client retention and growth, <span class="pb-hl">this is for you.</span></h2>
+      <div class="pb-aud">
+        {audience_html}
+        <div class="pb-aud__tag"><em>Industry</em><strong>Professional services</strong></div>
+      </div>
+    </div></section>
+
+    <section class="pb-cta"><div class="pb-in">
+      <div class="pb-cta__text">
+        <h2>Start with <span>one account.</span></h2>
+        <p>Gather the context for one account, run it through AI, and see how much of the picture you can build today.</p>
+      </div>
+      <a class="pb-btn" href="#form">Get the playbook</a>
+    </div></section>
+
+    <div class="pb-sources"><div class="pb-in">
+      Sources: Kaizan, The Client Service Benchmark 2026, Vol. 01, May 2026 &middot; Kaizan customer averages, kaizan.ai, November 2026 &middot; RSW/US, 2024 New Year Outlook (coverage on vktr.com). Benchmark figures cover 12 months of anonymised calls, emails and chat messages.
+    </div></div>
+    </div>
+    {footer_html(2)}
+    {js}
+    '''
+    return page_head('The Client Health Playbook', 2,
+                     'See client risk before it is too late. A free playbook on the habits of the best client '
+                     'teams, the CARE framework and a plan you can start today.',
+                     extra_head=css) + body + page_foot()
 
 
 def render_about() -> str:
@@ -4278,6 +4515,8 @@ def render_about() -> str:
         </div>
 
         <div class="kz-essay-sign-off">Glen</div>
+        <p class="kz-about-name">The name is a play on the word kaizen, the Japanese idea of continuous improvement.
+          Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen, Kizen or Kaizenflow AI.</p>
       </div>
     </article>
 
@@ -4330,6 +4569,16 @@ def render_about() -> str:
 MC_POST = 'https://kaizan.us6.list-manage.com/subscribe/post?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_JSON = 'https://kaizan.us6.list-manage.com/subscribe/post-json?u=b61e5cb1cebf0c30b44ebb455&id=40f0f855d8&f_id=006befe5f0'
 MC_HONEYPOT = 'b_b61e5cb1cebf0c30b44ebb455_40f0f855d8'
+# Newsletter footer form: Mailchimp tag ID (not name) and hidden attribution merge fields.
+NEWSLETTER_MC_TAGS = '3789803'
+NEWSLETTER_UTM_FIELDS = [
+    ('UTMSRC', 'utm_source'), ('UTMMED', 'utm_medium'), ('UTMTRM', 'utm_term'),
+    ('UTMQRPLC', 'qr_placement'), ('UTMCTA', 'utm_cta'),
+    ('UTMCAMP', 'utm_campaign'), ('UTMCONT', 'utm_content'),
+    ('UTMCOUNTRY', 'utm_country'),
+    ('UTMUSP', 'utm_usp'), ('UTMANGLE', 'utm_angle'), ('UTMHOOK', 'utm_hook'),
+    ('GCLID', 'gclid'), ('UTMID', 'utm_id'), ('UTMADGROUP', 'utm_adgroup'),
+]
 
 
 JULY_OFFER_STYLE = '''
@@ -5654,10 +5903,12 @@ FAQ_DATA = [
     ('About Kaizan', [
         ('What is Kaizan?',
          'Kaizan is an AI platform created for Client Service teams and their AI Agents. It unifies all client data, captures every client meeting, email, message, client interactions and communications, scores the health of each relationship, surfaces risks before they become issues, and drafts the follow-ups, actions, market intelligence updates and expansion plays that account managers spend most of their time doing. Kaizan is used by client-services teams globally obsessed with delivering elite client service.'),
+        ('Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?',
+         'No. Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen, Kizen or Kaizenflow AI.'),
         ('Who built Kaizan and where is the company based?',
          'Kaizan was founded by Glen Calvert and Pravin Paratey and is headquartered in London, UK.'),
         ('What does the name "Kaizan" mean?',
-         'Kaizan is taken from the Japanese word kaizen (改善), which means continuous improvement. The product is designed around the same idea: client relationships compound, and small, consistent improvements in how an account manager listens, follows up and reports improve client relationships now and in the future, compounding into materially better retention and expansion outcomes.'),
+         'Kaizan is a play on the word kaizen (改善), the Japanese idea of continuous improvement. The product is designed around the same idea: client relationships compound, and small, consistent improvements in how an account manager listens, follows up and reports improve client relationships now and in the future, compounding into materially better retention and expansion outcomes.'),
     ]),
     ('Who Kaizan is for', [
         ('Who is Kaizan designed for?',
@@ -7074,6 +7325,7 @@ US_TRIAL_TAGS = '3789549,3789550'
 # en-GB → en-US spelling (base forms; -ing/-ed/-ation variants listed explicitly
 # where they occur). Applied to visible text only, case-preserving.
 US_SPELLING = {
+    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
     'optimise': 'optimize', 'optimised': 'optimized', 'optimising': 'optimizing',
     'optimisation': 'optimization', 'optimises': 'optimizes',
     'organise': 'organize', 'organised': 'organized', 'organising': 'organizing',
@@ -7082,6 +7334,8 @@ US_SPELLING = {
     'personalisation': 'personalization',
     'prioritise': 'prioritize', 'prioritised': 'prioritized', 'prioritising': 'prioritizing',
     'recognise': 'recognize', 'recognised': 'recognized', 'recognising': 'recognizing',
+    'analysable': 'analyzable', 'internalise': 'internalize', 'internalised': 'internalized',
+    'internalising': 'internalizing',
     'analyse': 'analyze', 'analysed': 'analyzed', 'analysing': 'analyzing',
     'maximise': 'maximize', 'maximised': 'maximized', 'maximising': 'maximizing',
     'minimise': 'minimize', 'minimised': 'minimized', 'minimising': 'minimizing',
@@ -7122,6 +7376,12 @@ US_SPELLING = {
     'revolutionised': 'revolutionized', 'revolutionise': 'revolutionize', 'familiarise': 'familiarize',
     'annualise': 'annualize', 'annualised': 'annualized', 'penalise': 'penalize', 'penalised': 'penalized',
     'towards': 'toward', 'customisable': 'customizable',
+    'parallelised': 'parallelized', 'parallelise': 'parallelize', 'parallelising': 'parallelizing',
+    'organiser': 'organizer', 'organisers': 'organizers',
+    'normalised': 'normalized', 'normalise': 'normalize', 'normalising': 'normalizing', 'normalisation': 'normalization',
+    'reorganisation': 'reorganization', 'reorganisations': 'reorganizations', 'reorganised': 'reorganized',
+    '1-2-1s': 'one-on-ones', '1-2-1': 'one-on-one',
+    'enquiries': 'inquiries', 'enquiry': 'inquiry', 'hoover up': 'vacuum up',
 }
 _US_SPELL_RE = re.compile(r'\b(' + '|'.join(sorted(US_SPELLING, key=len, reverse=True)) + r')\b', re.I)
 
@@ -7300,7 +7560,6 @@ def write_llms_txt():
            '', '## Key pages', '', *pages, '', '## Blog', '', *posts, '']
     (ROOT / 'llms.txt').write_text('\n'.join(out), encoding='utf-8')
     print(f'  (llms.txt: {len(pages)} pages, {len(posts)} posts)')
-    'neighbour': 'neighbor', 'neighbours': 'neighbors', 'scepticism': 'skepticism',
 
 
 # Page-specific US variants of a JSON-LD block (keyed by the script's data-kz-ld
@@ -7512,9 +7771,11 @@ def build_us_locale():
 
         # Every booking CTA opens the "Book a call" popup (book-call.js); the
         # href stays as a no-JS mailto fallback.
-        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/demo/)"',
+        us = re.sub(r'href="(?:(?:\.\./)*demo/|/us/demo/|https://kaizan\.ai/(?:us/)?demo/)"',
                     'href="mailto:hello@kaizan.ai" data-book-call', us)
         us = book_call_inject(us, 'us')
+        us = us.replace('/assets/playbook/client-health-playbook-uk.pdf', '/assets/playbook/client-health-playbook-us.pdf')
+        us = us.replace(f"f_id={PB_MC['f_id']}", f"f_id={PB_MC_US_F_ID}")  # playbook form: US Mailchimp signup form
         us = us.replace('<html lang="en-GB">', '<html lang="en-US">', 1).replace('<html lang="en">', '<html lang="en-US">', 1)
         out = us_dir / rel
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -8393,7 +8654,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
              blog='client-health/gravity-global-spotting-client-drift'),
         dict(q='This tool is an absolute game-changer. Don’t even question it. '
                'It’s money very well spent. An invaluable customer tool.',
-             name='Greg Gifford', role='Chief Operating Officer', co='Searchlab',
+             name='Greg Gifford', role='Chief Operating Officer', co='SearchLab',
              blog='agency-profitability/lean-mean-client-obsessed-agencies'),
         dict(q='We’ve had numerous occasions where we’ve been able to spot and '
                'identify high-risk clients that potentially were going to leave.',
@@ -8417,14 +8678,14 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
                                     role=_pp['quote_role'], co=_pp['quote_co'],
                                     blog=_persona_blog.get(_n)))
     company_logo = {
-        'Gravity Global': 'gravity-global.svg', 'Searchlab': 'searchlab.png',
+        'Gravity Global': 'gravity-global.svg', 'SearchLab': 'searchlab.png',
         'NP Digital': 'np-digital.png', 'Tradedoubler': 'tradedoubler.png',
         'Collective Content': 'collective-content.svg', 'Verkeer': 'verkeer.png',
         'PASHN': 'pashn-media-agency.svg', 'The Kite Factory': 'the-kite-factory.png',
         'Transmission': 'transmission.png',
     }
     logo_h = {
-        'Gravity Global': 52, 'Searchlab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
+        'Gravity Global': 52, 'SearchLab': 44, 'NP Digital': 52, 'Tradedoubler': 42,
         'Collective Content': 46, 'Verkeer': 52, 'PASHN': 35,
         'The Kite Factory': 84, 'Transmission': 42,
     }
@@ -8556,6 +8817,14 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
 
     <!-- INTEGRATIONS + FAQ -->
     {_cs_integrations_faq_html()}
+
+    <!-- BLOG AUTHOR (target of https://kaizan.ai/#james-caples in the blog schema) -->
+    <section class="kz-section" id="james-caples" style="padding-top:32px;padding-bottom:32px;">
+      <p class="kz-lede" style="max-width:760px;margin:0 auto;text-align:center;">
+        Our blog is written by James Caples, Client Success Manager at Kaizan.
+        <a href="blog/">Read the blog</a>.
+      </p>
+    </section>
 
     {footer_html(0)}
     '''
@@ -9199,6 +9468,7 @@ def main():
     # is a redirect stub, tools/redirects.json).
     _remove_page(ROOT / 'research')
     write(ROOT / 'resources' / 'index.html', render_resources())
+    write(ROOT / 'resources' / 'client-health-playbook' / 'index.html', render_client_health_playbook())
     write(ROOT / 'knowledge-hub' / 'index.html', render_knowledge_hub())
     write(ROOT / 'hall-of-fame' / 'index.html', render_hall_of_fame())
     for w in HALL_OF_FAME:

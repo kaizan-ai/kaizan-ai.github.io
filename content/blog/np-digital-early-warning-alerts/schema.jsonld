@@ -150,7 +150,7 @@
     {
       "@type": "Report",
       "@id": "@@ROOT@@/white-paper#benchmark-2026",
-      "name": "The Client Service Benchmark 2026",
+      "name": "The 2026 Client Service Report",
       "url": "@@ROOT@@/white-paper",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"

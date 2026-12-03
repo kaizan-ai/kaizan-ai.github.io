@@ -1,7 +1,7 @@
 ---
 title: "Client Segmentation: Models and How to Segment Clients"
 date: 2026-07-15
-author: Lia Grant
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A practical guide to client segmentation for client services and account teams. Learn the main models, a step by step method, and how to match a service level to each segment.
@@ -96,13 +96,13 @@ You can run a first pass on this in an afternoon. Making it stick takes a little
 
 6. **Review on a cadence.** Clients move. A client can climb from long tail to strategic in two quarters, or slide from healthy to at risk in two weeks. Re-segment quarterly at least, and let health signals move a client between segments in close to real time, because this is an ongoing process.
 
-## The role of client intelligence in segmentation
+## The role of a client success platform in segmentation
 
 The hard part of segmentation is rarely the model. It is using regular analysis to keep the inputs accurate and current across an entire book of clients, from current clients to the broader client base, rather than treating it as a one-off review.
 
-Revenue numbers are simple to pull. The signals that actually predict retention and growth, engagement, sentiment, client feedback, the strength of a relationship, the risks surfacing in conversations, are buried in the day to day interactions your team is already having. That is exactly the data that goes uncaptured, or gets written down in someone's notes and never seen again, even though it should be shaping personalised experiences through live insight.
+Revenue numbers are simple to pull. The customer success metrics that actually shape retention and growth, engagement, sentiment, client feedback, the strength of a relationship, the risks surfacing in conversations, are buried in the day to day interactions your team is already having. That is exactly the data that goes uncaptured, or gets written down in someone's notes and never seen again, even though it should be shaping personalised experiences through live insight.
 
-This is where a client intelligence platform changes the exercise. When the health and engagement signals from every client conversation are captured and structured automatically, segmentation stops being a quarterly manual project and becomes a live view of your book. Clients move between segments as the relationship actually changes, not months later when someone gets round to updating the spreadsheet. Kaizan is built for exactly this: turning the interactions across your client relationships into the intelligence that helps teams master client segmentation and decide which accounts to protect, which to grow, and which are quietly at risk, including service recommendations or actions for distinct client groups.
+This is where a client success platform changes the exercise. When the health and engagement signals from every client conversation are captured and structured automatically, segmentation stops being a quarterly manual project and becomes a live view of your book. Clients move between segments as the relationship actually changes, not months later when someone gets round to updating the spreadsheet. Kaizan is built for exactly this: turning the interactions across your client relationships into the client intelligence that helps teams master client segmentation and decide which accounts to protect, which to grow, and which are quietly at risk, including service recommendations or actions for distinct client groups.
 
 ## Common client segmentation mistakes
 

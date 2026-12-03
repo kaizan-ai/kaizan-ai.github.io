@@ -1,17 +1,20 @@
 ---
 title: "CS Leader Quick Fire Q&A: Hannah Carthy @ Verkeer"
 meta_title: CS Leader Q&A: Hannah Carthy, Verkeer
+author: James Caples, Client Success Manager
 date: 2026-05-18
 category: POV
 topic: qa
-excerpt: Hannah Carthy, Managing Director at Verkeer, on running a digital marketing agency and keeping client service on track.
+excerpt: Hannah Carthy, Managing Partner at Verkeer, on running a digital marketing agency and keeping client service on track.
 cover: img-1.png
 draft: false
 ---
 
+<!-- permission pending: only "We've seen the sentiment of every client go up" is cleared by name; other answers are not in Cleared Quotes -->
+
 **Tell us about your company, role and what you’re responsible for?**
 
-Managing Director at Verkeer, an integrated digital marketing agency. I’m responsible for making sure everything runs to plan across the business; including client services and new biz.
+Managing Partner at Verkeer, an integrated digital marketing agency. I’m responsible for making sure everything runs to plan across the business; including client services and new biz.
 
 **What advice would you like to share for aspiring leaders looking to deliver a world-class client experience?**
 

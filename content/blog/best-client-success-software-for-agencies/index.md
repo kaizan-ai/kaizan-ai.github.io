@@ -2,7 +2,7 @@
 title: Best Client Success Software for Agencies and Professional Services, Tested and Scored
 meta_title: Best Client Success Software for Agencies (2026)
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: No single client success software fits every agency. Compare Kaizan, Gainsight, Odie, Planhat, ChurnZero, Vitally and ClientSuccess on agency fit.
@@ -49,7 +49,7 @@ That's the gap this market has left open, and it's why "best client success soft
 
 ### Kaizan
 
-Kaizan is a client success platform built specifically for agencies and professional services firms running many high-touch relationships across dispersed teams. It joins every client call, email, and chat thread automatically, builds a permissioned, always-current memory for each client, and scores every relationship against four dimensions of health: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, known together as [The Evidence-Based Client Health Standard](https://kaizan.ai/us/product/#health-model). AI Helpers then act on that memory: drafting follow-ups, flagging stakeholder coverage gaps, and surfacing upsell signals the account team didn't ask for. It's priced per client rather than per seat, which matters because agency account teams are usually bigger relative to client count than a typical SaaS client success org.
+Kaizan is a client success platform built specifically for agencies and professional services firms running many high-touch relationships across dispersed teams. It joins every client call, email, and chat thread automatically, builds a permissioned, always-current memory for each client, and scores every relationship against four dimensions of health: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities, known together as [CARE](https://kaizan.ai/product/#health-model). AI Helpers then act on that memory: drafting follow-ups, flagging stakeholder coverage gaps, and surfacing upsell signals the account team didn't ask for. It's priced per client rather than per seat, which matters because agency account teams are usually bigger relative to client count than a typical SaaS client success org.
 
 ### Gainsight
 
@@ -57,7 +57,7 @@ Gainsight is the category's oldest and most feature-dense platform, built for B2
 
 ### Totango (now Odie)
 
-Totango, the customer success platform, no longer exists as a product new clients can buy under that name. On September 10, 2026, the company rebranded entirely to Odie and repositioned around an AI "Customer Knowledge Engine" and MCP server for post-sales teams, sold from $500/month. Existing Totango and Catalyst clients keep their original contracts and pricing, and the legacy platforms are still supported, but they're no longer marketed to new buyers. For anyone starting a search today, "Totango" points to a brand in transition rather than a stable product to evaluate, and Odie's new direction is built around AI agents querying client data, not the kind of agency account-health dashboard this comparison is about.
+Totango, the customer success platform, no longer exists as a product new clients can buy under that name. On September 10, 2026, the company rebranded entirely to Odie and repositioned around an AI "Customer Knowledge Engine" and MCP server for post-sales teams, with Odie pricing reported by PricingSaaS as from $500/month and $1,500/month for its two products. Existing Totango and Catalyst clients keep their original contracts and pricing, and the legacy platforms are still supported, but they're no longer marketed to new buyers. For anyone starting a search today, "Totango" points to a brand in transition rather than a stable product to evaluate, and Odie's new direction is built around AI agents querying client data, not the kind of agency account-health dashboard this comparison is about.
 
 ### Planhat
 
@@ -86,7 +86,7 @@ ClientSuccess leans into simplicity: a straightforward health dashboard and QBR 
 | What it's built to predict | Relationship risk and upsell readiness from conversation signal | Attrition risk from product usage and engagement | Attrition risk from product usage (legacy); Odie focuses on AI-agent knowledge retrieval, not scoring | Whatever health score you configure | Attrition risk from in-app behaviour | Client attrition and upsell from usage patterns | Retainer renewal likelihood from logged activity |
 | Reporting for leadership | Portfolio-wide view, retainer renewal forecast, board-ready export | Executive dashboards, mature reporting suite | Dashboards, lighter than Gainsight (legacy); Odie has no classic dashboard | Configurable dashboards | Dashboards tied to engagement campaigns | Modern dashboards, usage-centric | Simple health dashboard |
 | Integrations | Teams, Zoom, Google Meet, Slack, Salesforce, Gmail, Outlook, Notion, Asana, REST + MCP API | Large partner ecosystem, Salesforce-native | Salesforce, HubSpot, product analytics tools (legacy); MCP server (Odie) | Broad CRM and product data connectors | Product analytics, marketing automation | Product analytics, lighter CRM set | Basic CRM integrations |
-| Price model | Per client per month, unlimited users | Per seat, enterprise contract | Legacy Totango/Catalyst: quote-based, no longer sold to new clients. Odie: from $500/month | Platform fee plus per-client fee | Custom, quote-based | Published tiers from roughly $299/month | Custom, quote-based |
+| Price model | Per client per month, unlimited users | Per seat, enterprise contract | Legacy Totango/Catalyst: quote-based, no longer sold to new clients. Odie: from $500/month (reported by PricingSaaS) | Platform fee plus per-client fee | Custom, quote-based | Published tiers from roughly $299/month | Custom, quote-based |
 | Time to first useful output | Days: connects by OAuth, scores from day one of the pilot | Typically 2 to 4 months | Typically 4 to 8 weeks (legacy); Odie is a new product with limited independent implementation data | Typically 4 to 8 weeks, configuration-heavy | Typically 4 to 8 weeks | Typically 2 to 3 weeks | Typically days to a few weeks |
 
 We built a simple rubric to help agencies choose the right client success tools, not just score products side by side.
@@ -105,7 +105,7 @@ We built a simple rubric to help agencies choose the right client success tools,
 
 Any client success tool should be evaluated against current needs, integration requirements, and the ability to scale.
 
-A word on the pricing rows: none of these vendors, including Gainsight, Totango, Planhat, ChurnZero, or ClientSuccess, publish a fixed list price for anything beyond an entry tier. The figures above and in the table further down are drawn from vendor pricing pages where published, and otherwise from third-party deal-tracking sources (aggregated anonymised contract data), checked on the date at the bottom of this page. Treat anything not sourced from a vendor's own site as directional, not quoted, and remember that data quality in CRM records and product-event tagging affects how reliable any evaluation will be.
+A word on the pricing rows: none of these vendors, including Gainsight, Totango, Planhat, ChurnZero, or ClientSuccess, publish a fixed list price for anything beyond an entry tier. The figures above and in the table further down are drawn from vendor pricing pages where published, and otherwise from third-party deal-tracking sources (aggregated anonymised contract data), prices as of 29 October 2026. Treat anything not sourced from a vendor's own site as directional, not quoted, and remember that data quality in CRM records and product-event tagging affects how reliable any evaluation will be.
 
 ## How we scored these tools
 
@@ -131,7 +131,7 @@ If the relationship lives in calls, emails, and Slack messages rather than produ
 
 A CEO running a 65-client portfolio described the leadership-level version of the same problem:
 
-> "We have 65 clients, 45 of which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels — that helps us shortcut some of the stuff we've done manually."
+> "We have 65 clients, 45 of which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels, that helps us shortcut some of the stuff we've done manually."
 >
 > — James Smith, CEO, The Kite Factory
 
@@ -182,9 +182,9 @@ The brief for this page called for interviews with five account directors across
 A few of the findings are worth knowing before you shortlist anything, because they tell you what to actually look for in a tool, not just what the vendor says it does, but whether it improves client satisfaction and reduces client attrition:
 
 - **A quiet risk register is a warning sign, not a green light.** Top-performing accounts in the benchmark surfaced 2.2 times more risk mentions per year than struggling accounts, not fewer. Teams whose dashboard shows all-green on every client, with no risks ever logged, aren't healthier. They're not capturing signal for proactive client engagement.
-- **Struggling accounts almost always tell you first.** Around 69% of accounts that eventually ran into trouble had surfaced a warning sign in conversation at least once beforehand, and 38% surfaced it repeatedly. The gap isn't that clients go silent. It's that nobody is capturing what they said, which means teams fail to reflect client health accurately.
+- **Struggling accounts almost always tell you first.** In a small sample of 26 struggling accounts, 38% (10 of 26) had surfaced the same warning sign repeatedly in conversation beforehand. The gap isn't that clients go silent. It's that nobody is capturing what they said, which means teams fail to reflect client health accurately.
 - **CSAT scores aren't usually the problem; measurement frequency is.** Where client satisfaction is actually measured, top and bottom-performing accounts score almost identically. The real difference is that top accounts get measured roughly three times as often. A tool that only asks for a CSAT score once a quarter is measuring client satisfaction too rarely to catch anything moving.
-- **45% of clients who leave an agency cite a lack of proactivity as the top reason**, according to RSW/US's 2024 Agency New Business Outlook Report, a nearly 50% jump from the year before. That's the single most direct argument for a tool that surfaces upsell and risk signals before a client has to raise them.
+- **45% of marketers named a lack of proactivity as the top reason they reviewed new agencies**, according to RSW/US's 2024 New Year Outlook Report. That's the single most direct argument for a tool that surfaces upsell and risk signals before a client has to raise them.
 
 Set against that backdrop, here's what Kaizan's own clients, who run exactly this kind of relationship-led book, say drives their day-to-day use of the platform:
 
@@ -198,7 +198,7 @@ Set against that backdrop, here's what Kaizan's own clients, who run exactly thi
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
-> — Derek Grant, VP Operations, Tradedoubler
+> — Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit
 
 ## What this actually costs, at your scale
 
@@ -206,10 +206,10 @@ Every tool on this list except Kaizan and Vitally keeps its real pricing behind 
 
 - **Kaizan** is published and public: £99 per client per month on the Starter plan (minimum 10 clients), £119 per client per month on Growth (minimum 25 clients, most popular), and custom enterprise pricing above that. Every tier includes unlimited users, so a 12-person account team and a 40-person one pay the same rate for the same client count.
 - **Vitally** publishes entry tiers starting from roughly $299/month, scaling with client count and feature tier.
-- **Odie**, the AI "Customer Knowledge Engine" that Totango rebranded into in September 2026, publishes a starting price of $500/month for its knowledge engine and $1,500/month for its full Customer Operating System, though this is a different product shape (AI-agent knowledge retrieval) from the classic client success dashboard most agencies searching for "Totango" are actually picturing.
+- **Odie**, the AI "Customer Knowledge Engine" that Totango rebranded into in September 2026, is reported by PricingSaaS at from $500/month and $1,500/month for its two products, though this is a different product shape (AI-agent knowledge retrieval) from the classic client success dashboard most agencies searching for "Totango" are actually picturing.
 - **Gainsight, legacy Totango/Catalyst, Planhat, ChurnZero, and ClientSuccess** are all quote-based above an entry tier (where one exists at all). Third-party deal-tracking sources put typical small and mid-market annual contracts for these tools anywhere from roughly $18,000 to $180,000 a year depending on team size and tier, almost always billed per seat rather than per client, which means the price rises as you add account directors, not as your client count grows.
 
-That per-seat-versus-per-client distinction is the practical difference most agencies feel first. An agency adding a fourth account director to cover client growth pays more for a per-seat tool regardless of whether client count changed, and pays the same for Kaizan unless the number of clients covered actually increases. That matters when the goal is to grow client accounts efficiently, not just add headcount. You can model your own numbers, including retention and upsell assumptions specific to your portfolio, using [Kaizan's ROI calculator](https://kaizan.ai/us/pricing/#roi-calculator), which is free, takes about 30 seconds, and needs no email to see the first result.
+That per-seat-versus-per-client distinction is the practical difference most agencies feel first. An agency adding a fourth account director to cover client growth pays more for a per-seat tool regardless of whether client count changed, and pays the same for Kaizan unless the number of clients covered actually increases. That matters when the goal is to grow client accounts efficiently, not just add headcount. You can model your own numbers, including retention and upsell assumptions specific to your portfolio, using [Kaizan's ROI calculator](https://kaizan.ai/pricing/#roi-calculator), which is free, takes about 30 seconds, and needs no email to see the first result.
 
 ## How to choose, in seven steps
 
@@ -251,4 +251,4 @@ Related guides: [client management software for agencies](https://kaizan.ai/blog
 
 ---
 
-*This page was last checked for pricing and feature accuracy in November 2026, including Totango's September 10, 2026 rebrand to Odie. Vendor pricing shown without a vendor source link is drawn from third-party deal-tracking estimates, not vendor-published list prices, and should be treated as directional. See our [full pricing](https://kaizan.ai/us/pricing/) for Kaizan's current, published rates.*
+*Prices as of 29 October 2026; this page was last checked for feature accuracy in November 2026, including Totango's September 10, 2026 rebrand to Odie. Vendor pricing shown without a vendor source link is drawn from third-party deal-tracking estimates, not vendor-published list prices, and should be treated as directional. See our [full pricing](https://kaizan.ai/pricing/) for Kaizan's current, published rates.*

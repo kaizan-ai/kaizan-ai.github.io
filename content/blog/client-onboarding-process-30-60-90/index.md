@@ -2,22 +2,25 @@
 title: "Client onboarding process: a 30-60-90 day plan for agencies"
 meta_title: "Client Onboarding Process: 30-60-90 Day Plan for Agencies"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A client onboarding process maps a new account from signed contract to steady-state delivery across 30, 60 and 90 days. Steps, owners, scripts and a worked example.
 cover: client-onboarding-process-30-60-90-timeline.png
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 draft: false
 tags: [client onboarding, onboarding process, 30-60-90 plan, agencies, stakeholder mapping, client success]
+brand: false
 ---
 
-A client onboarding process, also called a client onboarding process, is the structured plan that takes a new account from signed contract to steady-state delivery, usually mapped across 30, 60 and 90 days. Done well, it locks scope in writing, maps every stakeholder on the client side, and gets the team proactively flagging risks before the client has to raise them first. This guide is for agencies, consultancies and other professional services firms running retainer or project-based client relationships. It gives you the steps, who owns each one, how long it takes, the exact wording to copy, and a worked example.
+A client onboarding process, also called a client onboarding workflow, is the structured plan that takes a new account from signed contract to steady-state delivery, usually mapped across 30, 60 and 90 days. Done well, it locks scope in writing, maps every stakeholder on the client side, and gets the team proactively flagging risks before the client has to raise them first. This guide is for agencies, consultancies and other professional services firms running retainer or project-based client relationships. It gives you the steps, who owns each one, how long it takes, the exact wording to copy, and a worked example.
 
 ## When this applies, and when it doesn't
 
 Run the full version below for new clients when a new client signs, when an existing client moves to a materially different scope (a new service line, a new region, a new budget tier), or when the account lead on a live relationship changes and the client notices the gap. Compress it to a one-week version for a small project-based engagement with a single stakeholder and a fixed end date. The plan still holds: lock scope, name the decision-maker, agree how you'll report, and schedule the first proactive check-in, so everyone stays on the same page. You're just running all four in week one instead of spreading them across 90 days.
 
-Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, up roughly 50% year-on-year, according to RSW/US's 2024 Agency New Business Outlook Report (drawn from a database of over 7,000 agencies and 30,000 marketing contacts). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
+Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, according to the RSW/US 2024 New Year Outlook Report. Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
 
 ## Before day 1: the handover from sales and the kickoff call (Week 0)
 
@@ -49,7 +52,7 @@ The first 30 days are the core of an effective onboarding process: turn a signed
 
 Agree communication channels early too, so the client knows where updates, approvals, and requests will happen.
 
-The stakeholder map deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from over 1 million calls and 10 million emails across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet for six weeks is worth escalating on its own, even when the rest of the account looks healthy.
+The stakeholder map deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from over 1 million calls and 10 million emails across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet against their target frequency is worth escalating on its own, even when the rest of the account looks healthy.
 
 ![An example client stakeholder map showing each contact, their role, a decision-maker flag and a target contact frequency.](client-onboarding-stakeholder-map-example.png)
 
@@ -66,7 +69,7 @@ This is client onboarding in its most literal sense: effective onboarding turns 
 
 Two findings from the same benchmark data are worth building into this stage directly. First, the AM cadence that separates top and bottom-performing accounts isn't a different style of conversation, it's more of the same one: 1.84x more calls per year and 1.47x more emails, with identical portfolio size, identical email-to-call ratio and identical talk-time share. The account team that shows up more often, in the same way, outperforms the one looking for a cleverer approach.
 
-Second, the client satisfaction score most teams treat as an outcome is often a measurement artefact. Where CSAT is actually measured, top and bottom-performing accounts score identically at 7.1 out of 10. The difference is that top accounts get measured roughly three times more often (41 times a year against 14). If your 60-day baseline is the first time you've checked in on sentiment since kickoff, you're not behind on performance, you're behind on measurement, and that's the easier problem to fix first, especially when measuring success depends on checking often, not just checking well.
+Second, the client satisfaction score most teams treat as an outcome is often a measurement artefact. Where CSAT is actually measured, top and bottom-performing accounts score identically at 7.1 out of 10. The difference is that top accounts get measured roughly three times more often (41 against 14 CSAT measurements a year). If your 60-day baseline is the first time you've checked in on sentiment since kickoff, you're not behind on performance, you're behind on measurement, and that's the easier problem to fix first, especially when measuring success depends on checking often, not just checking well.
 
 ## Days 61-90: the first QBR and the handover to steady-state
 
@@ -97,7 +100,7 @@ The following is an illustrative composite, built from the pattern above rather 
 
 **Day 28.** The 30-day check-in confirms scope is holding. One success criterion (reporting cadence) is behind; the client agrees a revised date rather than being surprised by it later.
 
-**Day 52.** The finance stakeholder, added on day 1, goes quiet for five weeks. The gap gets flagged and closed with a direct email before it reaches the six-week threshold the benchmark data treats as a warning sign.
+**Day 52.** The finance stakeholder, added on day 1, goes quiet well past the agreed contact frequency. The gap gets flagged against the contact target and closed with a direct email.
 
 **Day 70.** The first QBR runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
 
@@ -169,7 +172,7 @@ Track three things from day 1, not day 90, or there's no baseline for continuous
 
 - **Feedback at key moments.** Use short check-ins at milestones like week one and day 30 for gathering feedback, then collect feedback to spot friction and refine the process.
 
-On the first measure, the research backs up a pattern worth knowing before you panic at an early risk log: across a sample of struggling accounts, about 69% had surfaced a warning sign in conversation at least once before things went wrong, and about 38% surfaced the same warning sign repeatedly across multiple periods. Struggling accounts are rarely silent. A Search Lab COO put the operating version of this plainly: "We're trying to be proactive in predicting which clients might be a churn risk" (COO, Agency Client D). A risk log with nothing in it after 60 days is usually a sign nobody's listening closely enough yet, not a sign the account is fine.
+On the first measure, the research backs up a pattern worth knowing before you panic at an early risk log: across a sample of struggling accounts, about 38% (10 of 26) had surfaced the same warning sign repeatedly across multiple periods before things went wrong. This is a small sample of 26, so treat it as a pattern to watch, not a rule. Struggling accounts are rarely silent. A COO at one agency client put the operating version of this plainly: "We're trying to be proactive in predicting which clients might be a churn risk" (COO, Agency Client D). A risk log with nothing in it after 60 days is usually a sign nobody's listening closely enough yet, not a sign the account is fine.
 
 ## What to automate, and what must stay human
 
@@ -202,17 +205,8 @@ That last pattern is common enough to be worth naming on its own. Teams that rel
 **What is a client onboarding workflow?**
 A client onboarding workflow is the entire client onboarding process mapped from the first interaction through kickoff, delivery setup, and handover into steady-state account management. It should be documented in a client onboarding checklist so each step is clear, repeatable, and easy to improve over time.
 
-**What is client onboarding?**
-Client onboarding is the part of the client onboarding process that helps clients start getting value from your service quickly after the sale so they see value quickly and build confidence early. It also includes ongoing support as part of onboarding, rather than treating it as a separate phase.
-
-**What are the steps in a client onboarding process?**
-The steps in a client onboarding process should move new clients from kickoff through setup, alignment, proactive updates, and review. A smooth onboarding experience depends on doing those steps in order so clients stay informed and confident from the start.
-
 **What are the client onboarding process steps a team should document?**
 Document the essentials: goals and success criteria, scope, timeline and milestones, stakeholders and owners, communication cadence, required inputs and approvals, risks and dependencies, key decisions, and next steps. Also include any onboarding materials clients should access, plus the training materials they may need, so shared documentation supports a seamless onboarding experience.
-
-**What is a client onboarding process, specifically for agencies?**
-Client onboarding is important for agencies because it aligns goals, approval paths, boundaries, and ways of working early, which reduces miscommunication and scope creep. A solid onboarding process helps foster trust and creates the foundation for a successful relationship.
 
 **How long should the client onboarding process take?**
 It varies by client, but the goal is a smooth experience across the first 30, 60, and 90 days rather than rushing onboarding new accounts. That staged approach helps get the relationship started on the right foot.
@@ -229,7 +223,7 @@ Treat that as a signal to align, not to force a yes. Use clear communication ear
 Evaluate success against the metrics agreed at the start, how consistently your team stays in touch with decision-makers, and the client feedback you collect. That gives you a clear view of whether onboarding is meeting expectations, while valuable feedback also helps refine the process over time.
 
 **Can parts of the client onboarding process be automated?**
-Yes—teams can automate reminders, document collection, and project management updates to keep work moving, but judgement-heavy moments should stay human. Used well, project management and automation support the relationship rather than replace it.
+Yes, teams can automate reminders, document collection, and project management updates to keep work moving, but judgement-heavy moments should stay human. Used well, project management and automation support the relationship rather than replace it.
 
 ---
 

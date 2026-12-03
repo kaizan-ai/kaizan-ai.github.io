@@ -1,6 +1,7 @@
 ---
 title: "Client Experience Touchpoints: What Are They and How Can You Optimise Them?"
 meta_title: Client Experience Touchpoints: How to Improve Them
+author: James Caples, Client Success Manager
 date: 2023-07-04
 category: POV
 topic: client-health
@@ -29,13 +30,13 @@ A touchpoint refers to the various interactions and points of contact that a cli
 
 Optimising client experience touchpoints is crucial for building positive relationships with clients, increasing client satisfaction, and fostering long-term loyalty. On a deeper level, touchpoints are an opportunity for you to influence clients and prospective clients. A chance to share information, offer guidance, create a positive impression, or even drive them towards a purchase of your services.
 
-The client journey isn’t just the time that a client spends using your services. It’s their whole experience, or client journey, from becoming aware of a need you can fulfil through to making a purchase and beyond. Each touchpoint your company has along that journey presents an opportunity to make a positive impression on the client; every interaction point touchpoint serves as a chance to shape perception, drive purchases, and build loyalty.
+The client journey isn’t just the time that a client spends using your services. It’s their whole experience, or client journey, from becoming aware of a need you can fulfil through to making a purchase and beyond. Each touchpoint your company has along that journey presents an opportunity to make a positive impression on the client; every touchpoint serves as a chance to shape perception, drive purchases, and build loyalty.
 
 A company should therefore aim to optimise its touchpoints for the best possible client experience. This can be done by ensuring that touchpoints are convenient, easy to use, meet client needs, and provide value to the client.
 
 ## Examples of Client and Digital Touchpoints
 
-Every time and place that a client might interact with your company across multiple channels is a touchpoint, whether or not you’re active in the moment. Touchpoints include digital touchpoints and physical touchpoints such as:
+Every time and place that a client might interact with your company across multiple channels is a touchpoint, whether or not you’re active in the moment. Touchpoints include digital and personal touchpoints such as:
 
 - Website
 
@@ -57,7 +58,7 @@ Every time and place that a client might interact with your company across multi
 
 Every one of these interactions has the potential to do good or harm to your relationship with the client. Whether they’re reading an article by your CEO, scrolling through your Instagram profile, or talking to one of your support team, the client will adjust or affirm their opinion of you. If you don’t shape these touchpoints, then you leave that impression out of your control.
 
-## How to Approach Client Touchpoint Optimization
+## How to Approach Client Touchpoint Optimisation
 
 If you want to optimise client experience touchpoints, there are a few key things you can do:
 
@@ -83,7 +84,7 @@ Good design is about getting out of your own head and putting yourself in your c
 
 This means making it easy for them to find the information they need, providing multiple ways for them to contact you, and offering a positive and helpful client service experience that helps meet client needs.
 
-When your touchpoints are clients-centric, it will show in the way your clients interact with your brand. If they are satisfied, then you’re getting it right. If they seem frustrated, then it’s time to make a change.
+When your touchpoints are client-centric, it will show in the way your clients interact with your brand. If they are satisfied, then you’re getting it right. If they seem frustrated, then it’s time to make a change.
 
 ## Use data and client feedback to improve your touchpoints
 
@@ -93,9 +94,9 @@ By listening to them.
 
 Actively seek client feedback at different touchpoints to understand their pain points and satisfaction levels. Use this feedback to improve your offering and services continually. This doesn’t mean recording every conversation and asking for feedback at every turn, it means using the information you have to hear the things that clients aren’t saying, as well as what they are sharing.
 
-Data can be a valuable tool for improving your client experience touchpoints. Keep track of client interactions with your brand to better understand client behavior. Use analytics to identify areas for improvement, including friction at specific stages; which touchpoints do they complain about or praise? Which ones do they complete and which do they give up on? Which do they interact with just before giving up on your services or before purchasing an upgrade? That helps you make informed decisions.
+Data can be a valuable tool for improving your client experience touchpoints. Keep track of client interactions with your brand to better understand client behaviour. Use analytics to identify areas for improvement, including friction at specific stages; which touchpoints do they complain about or praise? Which ones do they complete and which do they give up on? Which do they interact with just before giving up on your services or before purchasing an upgrade? That helps you make informed decisions.
 
-Use these insights to optimize touchpoints and improve the overall client experience. Even if your touchpoints please clients, you need to keep finding ways to do better, as your competitors will be trying to outcompete you. The only way to stay on top is to repeatedly provide the best possible experience through a process of continuous improvement.
+Use these insights to optimise touchpoints and improve the overall client experience. Even if your touchpoints please clients, you need to keep finding ways to do better, as your competitors will be trying to outcompete you. The only way to stay on top is to repeatedly provide the best possible experience through a process of continuous improvement.
 
 Optimising client experience touchpoints is essential to creating a positive client experience. By keeping these tips in mind, you can make sure your touchpoints improve the way clients perceive your brand.
 

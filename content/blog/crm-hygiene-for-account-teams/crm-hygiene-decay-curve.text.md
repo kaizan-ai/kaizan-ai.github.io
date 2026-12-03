@@ -8,4 +8,4 @@ Share of a CRM field still accurate, over twelve months with nobody actively clo
 
 The shaded band is the range, not one confident line.
 
-Illustrative. Outside estimates vary from roughly 20% to 70% a year: directional, not precise.
+Illustrative. Outside estimates vary from roughly 22% to 70% a year: directional, not precise.

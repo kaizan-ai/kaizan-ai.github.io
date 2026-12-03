@@ -1,5 +1,6 @@
 ---
 title: "How to Use AI Without Sounding Like AI"
+author: James Caples, Client Success Manager
 date: 2026-09-09
 category: POV
 topic: ai-for-client-service
@@ -69,7 +70,7 @@ A few habits keep the quality high.
 
 **Tell it what to read.** "Use the positioning doc and the last two calls with this client" works better than "write this in our voice."
 
-**Check the source when output looks wrong.** Nine times out of ten the model read an old document rather than the current one. That is a quick fix rather than a rewrite.
+**Check the source when output looks wrong.** Often the model has read an old document rather than the current one. That is a quick fix rather than a rewrite.
 
 **Correct the document, not the draft.** If several drafts get your positioning slightly wrong, the document is wrong. Fixing the output each time hides the problem.
 

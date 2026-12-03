@@ -1,25 +1,27 @@
 ---
 title: Client Retention Software For Agencies And Service Firms, With The Tools Compared
 date: 2026-11-05
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Client retention software for agencies and service firms: five tools compared, what each costs, and what client attrition costs you if you do nothing.
 cover: client-retention-software-four-types.png
+cover_alt: "Four cards comparing types of client retention software: enterprise CS and retention platforms, conversation-based client intelligence, survey or NPS tools and CRM health-score add-ons."
 draft: false
 tags: [client retention, retention software, client success, client attrition, agencies]
 meta_title: "Client Retention Software for Agencies: 5 Tools Compared"
 meta_description: "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and client attrition cost."
 keywords: [client retention software, client retention software for agencies, client retention management software, attrition prediction, Gainsight alternatives, ChurnZero, Totango, Planhat]
-date_modified: 2026-11-05
+date_modified: 2026-12-03
+update_note: Statistics and sources rechecked
 meta_author: James Caples
 ---
 
-Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a retainer renewal is in danger. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.
+Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a retainer renewal is in danger. If you lead client service, the practical question is which of your clients are at risk this quarter and what your team should do before the renewal conversation. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.
 
 **What you need to know before you buy:**
 
-- Five kinds of tool compete for the phrase "client retention software," and most were built for B2B SaaS, not for firms that sell people's time.
+- Four types of tool compete for the phrase "client retention software," and most were built for B2B SaaS, not for firms that sell people's time.
 - Gainsight, ChurnZero, Totango and Planhat price per user seat and read product usage data. If your clients don't log into a product, there's little for them to read.
 - Kaizan prices per client rather than per seat, and reads the relationship itself: emails, calls, meetings, Slack, automatically.
 - Quiet accounts are not safe accounts. Kaizan's own benchmark data found that accounts which go on to grow actually surface 2.2x more risk signals than accounts that quietly leave.
@@ -79,15 +81,15 @@ A scoring field bolted onto HubSpot or Salesforce. Cheap, because it's a feature
 
 ![See a risk alert land before the QBR, not after it](video.mp4)
 
-### The Monthly RAG Spreadsheet Problem
+### Why Your Monthly RAG Spreadsheet Misses Risk
 
-Most support teams still run health as a red-amber-green spreadsheet, filled in once a month by the account lead for day-to-day account monitoring. It's backward-looking by design: it reports how an account felt a few weeks ago, filtered through whoever filled it in that day, and it's usually optimistic, because nobody wants to be the one marking their own account red in front of leadership.
+Most account teams still run health as a red-amber-green spreadsheet, filled in once a month by the account lead for day-to-day account monitoring. It's backward-looking by design: it reports how an account felt a few weeks ago, filtered through whoever filled it in that day, and it's usually optimistic, because nobody wants to be the one marking their own account red in front of leadership.
 
 ### The Relationship Lives In Inboxes And Calls, Not In Fields
 
-A CRM only knows what someone typed into it. Agency account teams run most of a relationship through email, calls and meetings that never get logged anywhere structured, leaving teams without a reliable record of client communications across those channels. One agency found that roughly half of its account managers' client updates and notes simply never made it into the system of record at all, which means any health score built on that data is reading half the relationship, at best.
+A CRM only knows what someone typed into it. Agency account teams run most of a relationship through email, calls and meetings that never get logged anywhere structured, leaving teams without a reliable record of client communications across those channels. Any health score built only on what people log is reading part of the relationship, at best.
 
-### Context Leaves When An Account Director Leaves
+### What Your Team Knows Leaves When An Account Director Leaves
 
 When an account director moves on, whatever they knew about a client, the politics, the history, the thing that nearly ended the relationship two retainer renewals ago, usually leaves with them. A spreadsheet captures a status. It doesn't capture the context behind it.
 
@@ -95,7 +97,7 @@ When an account director moves on, whatever they knew about a client, the politi
 
 The most counterintuitive finding in Kaizan's own benchmark research directly undercuts how most teams read a quiet account. Accounts in the top decile for client satisfaction and revenue growth actually surface **2.2x more risk phrases** in their conversations per year than accounts in the bottom decile (15.3 vs 6.9 risk mentions per account, annualised). The healthiest relationships are not the quietest ones; they're the ones where problems get raised and dealt with in the open. A silent risk register on an active account is a warning sign, not a green light, and missed warning signs are often what lead to client attrition.
 
-That pattern holds even inside accounts that are already struggling: roughly 38% of accounts that went on to leave had the **same** risk theme recur across multiple review periods before anyone acted on it. The warning was rarely a single comment. It was the same comment, ignored twice. So teams need to analyse client feedback in ongoing conversations, and read client sentiment over time, not just count silent periods.
+That pattern holds even inside accounts that are already struggling: in a small sample of 26 struggling accounts, 38% (10 of 26) had the **same** risk theme recur across multiple review periods before anyone acted on it. The warning was rarely a single comment. It was the same comment, ignored twice. So teams need to analyse client feedback in ongoing conversations, and read client sentiment over time, not just count silent periods.
 
 **Source: Kaizan,** [**The Client Service Benchmark 2026**](https://kaizan.ai/resources/white-paper/)**, Finding 07 (the Risk Paradox) and Finding 06.**
 
@@ -149,7 +151,7 @@ The most CRM-adjacent of the four, pitched as a unified client platform spanning
 
 ### Kaizan
 
-Built specifically for agencies, consultancies and other professional-services firms running client relationships over email, calls and meetings rather than a logged-in product, Kaizan helps **boost client retention** by turning conversational signals into structured, searchable account memory automatically. The AI Assistant joins calls across Teams, Zoom and Google Meet and turns them into structured, searchable memory automatically; the Client Health Model (branded CARE) scores every relationship against what Kaizan calls The Evidence-Based Client Health Standard, covering client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, with **individual behaviour** reflected only through stakeholder activity and engagement patterns visible in conversations rather than a single opaque score. AI Helpers act on what the model finds and help strengthen **client engagement** by prompting timely follow-up: flagging a stakeholder who's gone quiet, drafting a re-engagement note, surfacing a scope-expansion signal a client raised in passing. **Best for:** agencies, consultancies and client-service teams of roughly 150 to 10,000 employees, and smaller firms in the right situation. **Standout feature:** pricing by client rather than by seat, so a lean team covering many retainer accounts isn't penalised for having a small headcount. **Limitations:** no in-product usage telemetry, deliberately, because for most agency clients that data simply doesn't exist to capture. **Verdict:** the clearest fit on this list for a firm whose clients are relationships, not logins.
+Built specifically for agencies, consultancies and other professional-services firms running client relationships over email, calls and meetings rather than a logged-in product, Kaizan helps **boost client retention** by turning conversational signals into structured, searchable account memory automatically. The AI Assistant joins calls across Teams, Zoom and Google Meet and turns them into structured, searchable memory automatically; the Client Health Model (branded CARE) scores every relationship against CARE, covering client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, with **individual behaviour** reflected only through stakeholder activity and engagement patterns visible in conversations rather than a single opaque score. AI Helpers act on what the model finds and help strengthen **client engagement** by prompting timely follow-up: flagging a stakeholder who's gone quiet, drafting a re-engagement note, surfacing a scope-expansion signal a client raised in passing. **Best for:** agencies, consultancies and client-service teams of roughly 150 to 10,000 employees, and smaller firms in the right situation. **Standout feature:** pricing by client rather than by seat, so a lean team covering many retainer accounts isn't penalised for having a small headcount. **Limitations:** no in-product usage telemetry, deliberately, because for most agency clients that data simply doesn't exist to capture. **Verdict:** the clearest fit on this list for a firm whose clients are relationships, not logins.
 
 **Disclosure: Kaizan publishes this guide and is one of the five tools reviewed. The scoring criteria and every other vendor's pricing and features were checked independently against public sources, set out in the next section.**
 
@@ -162,7 +164,7 @@ Kaizan publishes this guide and is one of the five tools scored. Pricing for Gai
 ## How To Choose Client Retention Software In Seven Steps
 
 1. **Start from the actual problem, not the feature list.** Write down, in one sentence, what you don't know today. For most Heads of Client Service it's some version of: we only find out a client is unhappy when they tell us.
-2. **Map what you already have.** CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-reference. Also check how **client retention software integrate** with the systems already in place and whether data can flow across them.
+2. **Map what you already have.** CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-references. Also check how **client retention software integrate** with the systems already in place and whether data can flow across them.
 3. **Count clients, not seats.** A per-seat tool can look cheap for a five-person team running 300 self-serve accounts and expensive for a 40-person team running 25 retainer clients. Model the number that actually matters for your pricing structure before comparing sticker prices.
 4. **Separate automatic capture from manual logging.** A tool that depends on an account manager typing in a health score is reporting opinion dressed up as data, and automated capture usually gives a clearer view of **client experience** than manual logging alone. One agency found that roughly half of its account updates never made it into the system of record at all. Ask every vendor, directly, what share of the data behind their score is captured automatically versus typed in by hand.
 5. **Pilot on five real accounts for 14 days before buying anything.** Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it.
@@ -184,13 +186,13 @@ The pricing models in this category differ more than the sticker prices do. Four
 
 ### What Attrition Actually Costs A Service Firm
 
-Retainer-based agencies run roughly 18% annual client attrition on average, against roughly 42% for project-based firms, and the gap widens as agencies grow; top-performing retainer shops hold client attrition to 8–10%. Professional-services firms overall retain around 84% of clients in a typical year. A firm running 20% annual attrition on a $10 million client portfolio is putting $2 million of revenue at risk every single year, and high attrition erodes client lifetime value while making growth from the existing client base harder, before any software changes that number; retaining existing clients is usually cheaper than replacing them with new clients.
+Retainer-based agencies run roughly 18% annual client attrition on average, against roughly 42% for project-based firms, and the gap widens as agencies grow; top-performing retainer shops hold client attrition to 8–10%. Professional-services firms overall retain around [79% of clients in a typical year (First Page Sage, November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/). A firm running 20% annual attrition on a $10 million client portfolio is putting $2 million of revenue at risk every single year, and high attrition erodes client lifetime value while making growth from the existing client base harder, before any software changes that number; retaining existing clients is usually cheaper than replacing them with new clients.
 
 ### A Worked Example, Using Kaizan's Own Published ROI Model
 
-Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting upsell, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
+Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
 
-| Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via upsell | Capacity recovered |
+| Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via scope expansion | Capacity recovered |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 employees | 20 | 40 | £426,240/yr | £162,000 | £115,200 | £149,040 (+2.9 FTE) |
 | 1,000 employees | 133 | 267 | £2,841,426/yr | £1,081,350 | £768,960 | £991,116 (+19.2 FTE) |
@@ -228,7 +230,9 @@ Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.
 
 **Will this replace our RAG spreadsheet?** Yes, that's the point of it. A RAG spreadsheet is a monthly snapshot filled in by hand; a conversation-based platform updates continuously from the communications already happening, catching the same risks weeks earlier and without relying on someone remembering to fill in a cell.
 
-**What is the return on this?** Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes." — MD and Chief Client Officer, Agency Client B. Across the Kaizan portfolio, clients see 26%+ average revenue growth per client.
+**What is the return on this?** Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes." — MD and Chief Client Officer, Agency Client B.
+
+**Head of Client Service?** The fastest test is a 14-day pilot on five of your own accounts. [Book a demo](https://kaizan.ai/pricing/) to see which of your clients are at risk before the next renewal conversation.
 
 ## Sources
 

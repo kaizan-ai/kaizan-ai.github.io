@@ -1,14 +1,12 @@
 ---
 title: The Future of Client Service
 date: 2026-11-16
-author: Glen Calvert
+author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
 layout: feature
 hero: hero.jpg
 dek: What if AI agents helped you achieve more for every client?
-signoff: Glen Calvert | CEO
-signoff_photo: glen.jpg
 excerpt: The future of client relationship management is agents that deliver each client’s objectives and maximise your revenue and margin.
 meta_description: The future of client relationship management is agents that deliver each client’s objectives and maximise your revenue and margin.
 cover: cover.jpg

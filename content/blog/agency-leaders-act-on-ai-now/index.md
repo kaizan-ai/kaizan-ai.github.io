@@ -2,16 +2,16 @@
 title: Agency leaders who don’t move now will be managing the fallout later
 meta_title: Agency Leaders: Act Now or Manage the Fallout
 date: 2026-05-20
-author: Lia
+author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
-excerpt: Alex Beddoe, who leads biddable media at Transmission, on how AI is changing agency work and why waiting will cost leaders later.
+excerpt: Alex Beddoe, Head of Biddable Media at Transmission, on how AI is changing agency work and why waiting will cost leaders later.
 cover: img-1.png
 draft: false
 tags: [client-relationship, media, artificial-intelligence, ai, b2b-marketing]
 ---
 
-Alex Beddoe leads biddable media at Transmission, a global B2B agency with clients across technology, manufacturing, and professional services. We sat down with him to talk about how AI is changing the way agencies work, what genuine client relationships look like, and why visibility across your book of business matters more than ever.
+Alex Beddoe, Head of Biddable Media at Transmission,  a global B2B agency with clients across technology, manufacturing, and professional services. We sat down with him to talk about how AI is changing the way agencies work, what genuine client relationships look like, and why visibility across your book of business matters more than ever.
 
 Here’s what he had to say.
 
@@ -22,11 +22,15 @@ Prefer to hear it in Alex's own words? Watch the full interview on YouTube.
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/zrNlCRB28UU" target="_blank" rel="noopener">Watch the full video →</a>
 
 
-**Agencies that don’t adopt AI in the next 6 months won’t survive**
+**“Agencies that don’t adopt AI in the next 6 months won’t survive”: Alex’s view, May 2026**
 
 Alex doesn’t soften the message. For him, AI adoption isn’t a competitive advantage right now. It’s a baseline.
 
+<!-- permission pending: Alex Beddoe quotes are not in Cleared Quotes; AI-5 anonymisation decision with Maria -->
+
 > “AI underpins everything we do and fuels our abilities and our services to be much more successful. I don’t think agencies that don’t adopt AI in the next 6 months will survive.”
+
+This is Alex’s view as published on 20 May 2026, and it is his opinion rather than a forecast.
 
 This isn’t about replacing people. Alex is clear about that. The shift he’s describing is more structural: humans move into strategy, and AI handles execution and processing. Teams become directors of output rather than producers of it.
 
@@ -60,7 +64,7 @@ Alex manages a wide book of clients. Keeping a genuine read across all of them, 
 
 > “Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have a much greater visibility into what’s going on on a day-to-day basis, and I understand a much greater level of depth without the subjectivity of what my teams or even our clients are telling me.”
 
-This is the shift that Kaizan enables. Not just a dashboard, but a genuine source of truth. Leaders like Alex can see what’s actually happening across their client base and act on it, rather than working from a filtered version of reality.
+This is the kind of visibility Kaizan is built to give. Leaders like Alex can see what is happening across their client base, rather than working only from what teams or clients report upward.
 
 **What this means for agency leaders**
 

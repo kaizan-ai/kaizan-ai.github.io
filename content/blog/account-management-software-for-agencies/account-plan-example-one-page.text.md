@@ -22,4 +22,4 @@ Agency Client A · mid-market industrial B2B · retainer since 2023
 2. Re-engage CMO directly before the retainer renewal conversation.
 3. Scope the paid social opportunity properly rather than letting it stay a comment.
 
-Anonymised from a real agency account.
+Illustrative example.

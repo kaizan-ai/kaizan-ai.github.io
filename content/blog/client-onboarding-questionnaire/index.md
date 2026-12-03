@@ -2,13 +2,16 @@
 title: "Client Onboarding Questionnaire: 40 Questions for New Agency Clients"
 meta_title: "Client Onboarding Questionnaire: 40 Questions"
 date: 2026-11-10
-author: James Caples
+author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A 40-question client onboarding questionnaire for agencies, with a reason for every question, a filled example, and variants for creative and consulting firms.
 cover: onboarding-stakeholder-map.png
+date_modified: 2026-12-03
+update_note: Wording and sources rechecked
 draft: false
 tags: [client onboarding, onboarding questionnaire, new client onboarding, stakeholder map, agencies, account management]
+brand: false
 ---
 
 A client onboarding questionnaire is a structured set of questions an agency sends a new client before or during kickoff, covering goals, stakeholders, brand, working style and reporting. This one has 40 questions in seven groups, with a filled example beside each blank and variants for marketing, creative and consulting firms.
@@ -17,7 +20,7 @@ Most onboarding questionnaires online stop at 15 questions, because anything lon
 
 ## What's in it
 
-- **40 questions** across seven groups: company and commercial context, goals and success metrics, stakeholders and decision-making, brand and positioning, working style and communication, reporting and measurement, and risk and history. Send it within 48 hours of contract signing and before kickoff, with a brief note on the purpose—understanding the client's business, needs, and expectations, setting expectations early—and how long it should take so people can complete it in a timely manner.
+- **40 questions** across seven groups: company and commercial context, goals and success metrics, stakeholders and decision-making, brand and positioning, working style and communication, reporting and measurement, and risk and history. Send it within 48 hours of contract signing and before kickoff, with a brief note on the purpose, understanding the client's business, needs, and expectations, setting expectations early, and how long it should take so people can complete it in a timely manner.
 - **A reason for every question**, so you know what a good answer unlocks and what a missing one puts at risk.
 - **A filled, anonymised example** from a mid-sized agency's engagement, so you can see what a completed row looks like next to the blank.
 - **Three variants**: the default set below works for most marketing and advertising agencies as written; a creative-agency variant and a consulting-firm variant swap out six of the questions (Group 4) for ones suited to brand work and advisory engagements.
@@ -181,7 +184,7 @@ Notice what this example does: it names a number (blended CAC), a reporting cade
 
 ### How to keep it current without manual updating
 
-The honest limitation of any static questionnaire, Word doc or Google Form included, is that the answers are only ever as current as the day someone filled them in. A stakeholder listed in question 13 moves teams in month four. A decision-maker named in question 15 goes quiet for six weeks and nobody updates the file.
+The honest limitation of any static questionnaire, Word doc or Google Form included, is that the answers are only ever as current as the day someone filled them in. A stakeholder listed in question 13 moves teams in month four. A decision-maker named in question 15 goes quiet and nobody updates the file.
 
 This is the specific gap a [client success platform](https://www.kaizan.ai/us/) is built to close rather than a static document. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In Kaizan's Evidence-Based Client Health Standard, this maps to the Activity with Stakeholders dimension, specifically Key Stakeholder Coverage against target: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
 

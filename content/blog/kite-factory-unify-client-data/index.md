@@ -2,16 +2,18 @@
 title: How The Kite Factory Uses AI to Unify Client Data and Improve Operational Visibility
 meta_title: The Kite Factory: Unifying Client Data with AI
 date: 2026-05-18
-author: Lia
+author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Gabriella Krite of The Kite Factory shares how AI helps her team unify fragmented client data, improve visibility and create accountability.
 cover: img-1.png
 draft: false
+date_modified: 2026-12-03
+update_note: "Job title corrected"
 tags: [client-success, advertising, artificial-intelligence, client-relationship, operations-management]
 ---
 
-**Gabriella Krite, Managing Partner of Operations at The Kite Factory, shares how AI is helping her team unify fragmented client data, improve visibility, and create accountability across client relationships.**
+**Gabriella Krite, Managing Partner, Operations at The Kite Factory, shares how AI is helping her team unify fragmented client data, improve visibility, and create accountability across client relationships. For anyone running operations at a service business, this is what a single view of every client looks like in practice.**
 
 ## Watch the full conversation
 

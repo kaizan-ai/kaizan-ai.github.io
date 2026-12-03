@@ -1,5 +1,6 @@
 ---
 title: How to Create a Client Advisory Board
+author: James Caples, Client Success Manager
 date: 2023-06-13
 category: POV
 topic: playbooks-and-templates
@@ -8,7 +9,7 @@ cover: img-1.png
 draft: false
 ---
 
-A client advisory board (CAB) is a group of clients that a company consults to provide feedback and advice on its services and strategy. CABs are usually composed of senior executives from a variety of companies and industries. They may also include VIP users or strategic clients.
+A client advisory board (CAB) is a group of clients that a company consults to provide feedback and advice on its services and strategy. CABs are usually composed of senior executives from a variety of companies and industries. They may also include VIP clients or strategic clients.
 
 In this article, we’ll discuss:
 
@@ -66,7 +67,7 @@ Clients who feel valued and appreciated are more likely to be loyal to a company
 
 ## Increased Client Satisfaction
 
-One of the biggest challenges for any company, and one of the best way to generate success, is by identifying and resolving causes of dissatisfaction. Satisfied clients are more likely to remain as clients and to recommend the company to others.
+One of the biggest challenges for any company, and one of the best ways to generate success, is by identifying and resolving causes of dissatisfaction. Satisfied clients are more likely to remain as clients and to recommend the company to others.
 
 A client advisory board can help a company identify areas where clients are dissatisfied and make changes to improve satisfaction. It’s common for clients to have things they’re dissatisfied with but which they’re wary of raising, or to be unsure how to feed back to the company. A CAB is the ideal forum to bring up these issues.
 
@@ -82,7 +83,7 @@ This can give a company insights into its market that it might not otherwise hav
 
 ## Improved Decision Making
 
-The input from a client advisory board can help companies make better decisions about their services and strategies. Because the board gives the company a different perspectives on its own performance and its clients’ needs, it will better understand what is working and what will satisfy clients. Executives can even seek opinions from clients on specific topics, to see which products, services, and marketing approaches are likely to work best.
+The input from a client advisory board can help companies make better decisions about their services and strategies. Because the board gives the company different perspectives on its own performance and its clients’ needs, it will better understand what is working and what will satisfy clients. Executives can even seek opinions from clients on specific topics, to see which services and marketing approaches are likely to work best.
 
 ## Enhanced Competitiveness
 
@@ -92,7 +93,7 @@ Part of this competitive edge is about the ability to adapt more quickly and eas
 
 ## Increased Profitability
 
-This effort feeds into the bottom line. Client success is all about improving client relationships and satisfaction, and a CAB takes this to the executive level. It can help you gain insights into your clients’ needs and preferences, build stronger relationships with key clients, and foster loyalty, which can all lead increased sales and profitability.
+This effort feeds into the bottom line. Client success is all about improving client relationships and satisfaction, and a CAB takes this to the executive level. It can help you gain insights into your clients’ needs and preferences, build stronger relationships with key clients, and foster loyalty, which can all lead to increased sales and profitability.
 
 ## How to Create a CAB
 
@@ -140,7 +141,7 @@ Also send out agendas in advance. All board members know what to expect and can 
 
 ## Taking Minutes
 
-Make sure that someone has responsibility for taking minutes during the meeting and distributing them afterwards. If the meeting takes place online then it may be possible to record it using a tool such as [Kaizan ](https://kaizan.ai)which can record and summarise a call transcript. These types of technology can also ensure accurate minutes are captured during a meeting and a follow-up summary with action items is created ready to send to participants. Minutes are invaluable as a record of any decisions made and a reference to look back on before the next meeting.
+Make sure that someone has responsibility for taking minutes during the meeting and distributing them afterwards. If the meeting takes place online then it may be possible to capture it with a platform such as [Kaizan](https://kaizan.ai/), which remembers every client conversation across calls and email, then points to the next action. That record can help ensure accurate minutes are captured and a follow-up summary with action items is ready to send to participants. Minutes are invaluable as a record of any decisions made and a reference to look back on before the next meeting.
 
 ## Following Up
 
