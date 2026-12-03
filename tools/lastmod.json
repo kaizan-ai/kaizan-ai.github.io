@@ -1,27 +1,27 @@
 {
  "/": {
-  "h": "26c2be49ccba",
-  "d": "2026-12-02"
+  "h": "b2944af354cc",
+  "d": "2026-12-03"
  },
  "/blog/": {
-  "h": "07cc1f680a6c",
-  "d": "2026-12-02"
+  "h": "1bb955f28bce",
+  "d": "2026-12-03"
  },
  "/blog/agency-profitability/": {
-  "h": "7d3087d45c1e",
-  "d": "2026-12-02"
+  "h": "7d882a039bc6",
+  "d": "2026-12-03"
  },
  "/blog/ai-for-client-service/": {
-  "h": "15e4118f7b6a",
-  "d": "2026-12-02"
+  "h": "20dc559f077f",
+  "d": "2026-12-03"
  },
  "/blog/client-health/": {
-  "h": "153328a6dd73",
-  "d": "2026-12-02"
+  "h": "262c9e1d281c",
+  "d": "2026-12-03"
  },
  "/blog/client-software/": {
-  "h": "440859dc7823",
-  "d": "2026-12-02"
+  "h": "648e977ba0d2",
+  "d": "2026-12-03"
  },
  "/blog/client-software/kite-factory-unify-client-data/": {
   "h": "b445afd03e54",
@@ -36,12 +36,16 @@
   "d": "2026-12-02"
  },
  "/blog/playbooks-and-templates/": {
-  "h": "bcb3f7312ff4",
-  "d": "2026-12-02"
+  "h": "deebe96563ce",
+  "d": "2026-12-03"
+ },
+ "/blog/playbooks-and-templates/what-is-a-qbr/": {
+  "h": "f4c3063829e0",
+  "d": "2026-12-03"
  },
  "/blog/qa/": {
-  "h": "c52fdfee0604",
-  "d": "2026-12-02"
+  "h": "dba2db7cac1e",
+  "d": "2026-12-03"
  },
  "/case-studies/": {
   "h": "f8c606875ecf",
@@ -128,28 +132,28 @@
   "d": "2026-12-02"
  },
  "/us/": {
-  "h": "88c226704f94",
-  "d": "2026-12-02"
+  "h": "b354f9337590",
+  "d": "2026-12-03"
  },
  "/us/blog/": {
-  "h": "e6b4f5de6573",
-  "d": "2026-12-02"
+  "h": "bbfb4ffa8927",
+  "d": "2026-12-03"
  },
  "/us/blog/agency-profitability/": {
-  "h": "088f05be7143",
-  "d": "2026-12-02"
+  "h": "5c94c135ec0d",
+  "d": "2026-12-03"
  },
  "/us/blog/ai-for-client-service/": {
-  "h": "7351521cd02e",
-  "d": "2026-12-02"
+  "h": "48c81c46f3f1",
+  "d": "2026-12-03"
  },
  "/us/blog/client-health/": {
-  "h": "ef90b37b9961",
-  "d": "2026-12-02"
+  "h": "b8a99d628b30",
+  "d": "2026-12-03"
  },
  "/us/blog/client-software/": {
-  "h": "84f4972cd0eb",
-  "d": "2026-12-02"
+  "h": "bec2b29ebc34",
+  "d": "2026-12-03"
  },
  "/us/blog/client-software/kite-factory-unify-client-data/": {
   "h": "07853268bdf3",
@@ -164,12 +168,16 @@
   "d": "2026-12-02"
  },
  "/us/blog/playbooks-and-templates/": {
-  "h": "4e746d32fc9c",
-  "d": "2026-12-02"
+  "h": "5846585ac47f",
+  "d": "2026-12-03"
+ },
+ "/us/blog/playbooks-and-templates/what-is-a-qbr/": {
+  "h": "8e3be7357f3d",
+  "d": "2026-12-03"
  },
  "/us/blog/qa/": {
-  "h": "f9aecd0d6e5d",
-  "d": "2026-12-02"
+  "h": "64baade626ec",
+  "d": "2026-12-03"
  },
  "/us/case-studies/": {
   "h": "5a8627ad9a3e",
