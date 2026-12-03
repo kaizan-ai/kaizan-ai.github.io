@@ -5,10 +5,11 @@ category: POV
 topic: ai-for-client-service
 excerpt: Azerion is a leading digital entertainment and media platform that scales the distribution, consumption and monetisation of digital gaming and entertainment content. As a…
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading Digital Entertainment and Media Platform, Azerion, Discusses Implementing AI Operationally"
 draft: false
 author: James Caples, Client Success Manager
 schema: true
-date_modified: 2026-10-09
+date_modified: 2026-12-02
 meta_title: Azerion on Implementing AI in Client Services
 meta_description: Colleen McDonough of Azerion talks to Kaizan CEO Glen Calvert about using AI operationally, improving client-facing teams and advice for rolling out AI.
 ---
@@ -19,7 +20,7 @@ Part of Azerion’s journey to providing their Client Services teams with consis
 
 Kaizan is a client success platform powered by AI, built to help firms protect and grow revenue from the clients they already have. CEO and Co-Founder of Kaizan, [Glen Calvert,](https://www.linkedin.com/in/glencalvert/) caught up with [Colleen McDonough](https://www.linkedin.com/in/colleen-mcdonough-67129132/), then Director of Client Services for Azerion (North America), to discuss more. Titles are as at the time of the interview in August 2024.
 
-**Q. Kaizan is laser focused on supporting organisations with integrating AI into their operations and how they engage with clients. AI first client service teams demonstrate they value technology and strategically think about how to win. How is Azerion approaching the use of AI within its operations and value proposition?**
+## Key takeaways
 
 A. Azerion is strategically integrating AI into its operations and enhancing its value proposition through several key initiatives. Our operations leverage Smart Bidding to predict the optimal pricing for Azerion SSP bids, achieving the desired win rate. We have also implemented URL Classification, utilising Generative AI, Large Language Models (LLM), and advanced transformer techniques to categorise content from URLs into precise, actionable segments. Additionally, we auto-optimise creative weights to estimate click probabilities and select the best creative for CTR. Our Lookalike Modelling improves reach and conversion by identifying users with similar behavioural traits using Support Vector Machines (SVM). Finally, our AI-driven insights help us understand user engagement patterns, allowing us to develop strategies to enhance user retention and provide superior customer service.
 
@@ -27,10 +28,12 @@ A. Azerion is strategically integrating AI into its operations and enhancing its
 
 A. I’ve seen client-facing teams transform significantly with the integration of AI. For instance, AI-powered chatbots have revolutionised customer support by handling common inquiries instantly, which not only improves response times but also allows the rest of the team to concentrate on more complex problems. This leads to higher client satisfaction and better resource allocation. Also, AI’s ability to analyse vast amounts of data provides client-facing teams with valuable insights, enabling data-driven decision-making. Whether it’s through analysing client feedback or uncovering trends, AI ensures that teams can continuously improve their service and overall client experience.
 
-**Q. The data is crucial, it’s about triangulating what is happening from multiple sources and bringing all that data together to make educated and informed decisions. What do you expect to see in the future in how AI will affect your industry and company?**
+## Q. The data is crucial, it’s about triangulating what is happening from multiple sources and bringing all that data together to make educated and informed decisions. What do you expect to see in the future in how AI will affect your industry and company?
 
 A. AI will continue to revolutionise the digital marketing industry as well as Azerion. By leveraging AI, the digital marketing industry will see unprecedented levels of personalisation and innovation. For Azerion, AI will not only improve user engagement and retention but also improve operational efficiency which will help drive strategic growth.
 
-**Q. Kaizan has seen success with the digital marketing industry because it naturally understands the need for personalisation and innovation to succeed. It’s part of our DNA to help those teams with client retention through the deployment of Kaizan. Any advice for other teams looking to deploy AI across their organisation?**
+## Q. Kaizan has seen success with the digital marketing industry because it naturally understands the need for personalisation and innovation to succeed. It’s part of our DNA to help those teams with client retention through the deployment of Kaizan. Any advice for other teams looking to deploy AI across their organisation?
 
 A. Deploying AI across an organisation can be a transformative journey, but it requires careful planning, execution, and ongoing management. First, make sure to identify your business goals using AI and make sure that those goals are aligned with your overall strategy. Second, focus on establishing ethical guidelines and policies for using AI by addressing issues like data privacy and transparency. Finally, define KPIs to measure the success of the AI initiatives and keep all stakeholders informed about the AI projects.
+
+For more on this topic, read our guide to [intelligent automation for client services](https://kaizan.ai/blog/ai-for-client-service/ai-automation-for-client-services/), explore more [client stories](https://kaizan.ai/case-studies/) and see how [Kaizan’s client success software](https://kaizan.ai/product/) works. Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).

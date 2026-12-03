@@ -95,7 +95,7 @@ A number is only worth having if it changes what you do. CARE is built to drive 
 
 Kaizan, the client success platform, gives you programmatic access to your unified client data through our API and MCP server, creating a client intelligence layer that powers downstream workflows, so your own agents, BI tools, and workflows can build on the unified picture we assemble from across your stack.
 
-CARE changes what flows through those pipes.
+CARE changes what flows through those pipes. If the difference between an API and MCP is new to you, [MCP vs API, in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) explains it without the jargon.
 
 Before, an API call returned data; transcripts, contacts, activity, raw signal. Useful, but it left the hardest part to you, *turning interaction data into a judgment about relationship health and feeding that into downstream processes.* Now the same endpoints return **client intelligence.** Your agents don’t query raw comms and try to reason about whether an account is at risk; they query CARE and get a calibrated, continuously-updated answer.
 

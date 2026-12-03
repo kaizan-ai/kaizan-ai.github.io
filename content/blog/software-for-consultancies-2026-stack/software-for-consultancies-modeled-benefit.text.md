@@ -5,7 +5,7 @@
 - **Capacity recovered:** $1.0M (admin hours returned)
 - **Modelled benefit:** $3.4M (gross, before platform cost)
 
-**Platform cost:** Price on quote. Subtract it to get net.
+**Platform cost:** not included. Talk to us for a price built on your own figures.
 
 **Inputs**
 - 60 clients at £250,000 each

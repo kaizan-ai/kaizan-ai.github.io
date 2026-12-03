@@ -17,7 +17,7 @@ update_note: Quotes anonymised and statistics rechecked
 meta_author: James Caples
 ---
 
-Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship.
+Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship. This guide is the hub for the rest of our [client software guides](https://kaizan.ai/blog/client-software/), including [software for consultancies](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) and [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 **Client success tools** are the software that captures, scores, acts on and reports what's actually happening inside a client relationship: the calls, the emails, the quiet stakeholder, the risk nobody wrote down. This guide sorts the market into four jobs, compares 25 tools against each one, and gives you a way to choose that starts with your problem, not a vendor's feature list.
 
@@ -74,7 +74,7 @@ A spreadsheet is free, familiar, and fine for a handful of clients. It breaks fo
 
 **The monthly RAG spreadsheet is backward-looking.** Someone sits down once a month, recalls the last four weeks from memory, and colours a cell. By the time it's amber, the client has usually already raised the issue, or decided not to.
 
-**The relationship lives across conversations and systems, not just CRM fields.** A CRM logs the deal. It does not hold the relevant client data from calls, emails, support threads, and billing history, like the budget freeze mentioned three weeks ago or the decision-maker who hasn't replied to anything in a month. [Agency Client](https://kaizan.ai/product/), a Head of Client Service at a mid-sized digital agency, put it plainly in a persona interview: half of the updates and notes from client calls never get logged anywhere at all.
+**The relationship lives across conversations and systems, not just CRM fields.** A CRM logs the deal (see [what CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)). It does not hold the relevant client data from calls, emails, support threads, and billing history, like the budget freeze mentioned three weeks ago or the decision-maker who hasn't replied to anything in a month. A Head of Client Service at a mid-sized digital agency put it plainly in a persona interview, and it is the gap [Kaizan's conversation capture](https://kaizan.ai/product/) is built to close: half of the updates and notes from client calls never get logged anywhere at all.
 
 **When an account director leaves, the context leaves with them.** Nobody else was on every call. The replacement starts from zero, and the client notices.
 
@@ -86,9 +86,9 @@ This isn't a hypothetical. In Kaizan's 2026 benchmark of 1 million-plus calls an
 
 Not every feature on a vendor's homepage earns its place. Here's what to check for, lane by lane.
 
-- **Automatic capture, not manual entry.** If logging a call depends on someone remembering to do it, it won't happen consistently. The [Head of Client Service persona evidence](https://kaizan.ai/for/client-service-director/) is blunt on this: teams that rely on manual logging lose roughly half their updates.
+- **Automatic capture, not manual entry.** If logging a call depends on someone remembering to do it, it won't happen consistently. The [research behind Kaizan's Head of Client Service page](https://kaizan.ai/for/client-service-director/) is blunt on this: teams that rely on manual logging lose roughly half their updates.
 - **A health score with a defined method**, not a single number nobody can explain. Ask what it's built from and whether you can see the inputs.
-- **Alerting that reaches people where they already work** — Slack, Teams, email — rather than a dashboard nobody opens.
+- **Alerting that reaches people where they already work** (Slack, Teams, email) rather than a dashboard nobody opens.
 - **A portfolio view for leadership**: which accounts need attention this week, not a report compiled after the fact.
 - **Integrations with your actual stack**: Salesforce or HubSpot for the CRM layer, Slack or Teams for chat, Zoom, Google Meet or Microsoft Teams for calls, Google Drive, Notion or SharePoint for documents, your project tool (Asana, Jira, monday, ClickUp) for work tracking, and billing systems where revenue and retainer renewal data sits.
 - **Permissions that match your org chart.** Who can see what, by account and by team, matters more once you're past about 50 clients.
@@ -119,14 +119,14 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 
 | Tool | Best for | Pricing model | Real limitation |
 | --- | --- | --- | --- |
-| **Gainsight** | Large SaaS client success orgs | Quote-based; typically five figures a year and up | Built for product-usage data; often treated as the **best client success platform** for enterprise needs, but weaker on conversation-driven signals that dominate services relationships |
-| **ChurnZero** | Mid-market SaaS wanting attrition prediction | Quote-based | Same SaaS-usage bias as Gainsight; less suited to agencies where the signal is in calls and email, not product logs |
+| **Gainsight** | Large software client success orgs | Quote-based; typically five figures a year and up | Built for product-usage data; often treated as the **best client success platform** for enterprise needs, but weaker on conversation-driven signals that dominate services relationships |
+| **ChurnZero** | Mid-market software wanting attrition prediction | Quote-based | Same software-usage bias as Gainsight; less suited to agencies where the signal is in calls and email, not product logs |
 | **Totango** | Enterprise CS teams tracking adoption journeys | Quote-based | Steep setup; strongest where there's a product to instrument, less so for pure services firms |
 | **Planhat** | CS teams wanting a flexible data model | Quote-based | Flexibility means more configuration work before it's useful |
-| **Vitally** | Mid-market SaaS teams | Starts around $600/month for small teams, scales up | SaaS-first design; conversation capture for agencies is not the core use case |
+| **Vitally** | Mid-market software teams | Starts around $600/month for small teams, scales up | Software-first design; conversation capture for agencies is not the core use case |
 | **ClientSuccess** | Straightforward CS management for smaller teams | Quote-based; pricing may vary by seats and by **client account** | Lighter feature set than Gainsight-tier platforms |
 | **Custify** | SMB to mid-market CS teams | Quote-based | Smaller ecosystem of integrations than the category leaders |
-| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Kaizan is priced by number of clients. Price on quote. [Full pricing](https://kaizan.ai/pricing/) | Priced per client, not per seat, which suits firms where many people touch one account but is a different model to budget for than a per-seat tool |
+| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. [Full pricing](https://kaizan.ai/pricing/) | Priced per client, not per seat, which suits firms where many people touch one account but is a different model to budget for than a per-seat tool |
 
 ### Act And Automate: Turning A Score Into A Task
 
@@ -152,6 +152,8 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 
 ## How We Assessed These Tools
 
+If you are comparing the enterprise platforms specifically, [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/) covers six options for service firms, and [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/) goes deeper on the score-and-health lane.
+
 Pricing and feature claims above were checked against each vendor's own published pricing and product pages in November 2026. Where a vendor publishes no price, it's marked quote-based rather than estimated. This list was compiled and reviewed by Kaizan's content team, which includes people who have run client service functions at agencies; Kaizan appears in the comparison with its positioning disclosed, not hidden. Pricing changes often in this category: re-check before you commit.
 
 ## Client Success Automation: What To Automate First
@@ -161,7 +163,7 @@ Pricing and feature claims above were checked against each vendor's own publishe
 1. **Call and email capture.** This should be fully automatic from day one. If a human has to remember to log something, it won't happen consistently enough to build a health score on top of it.
 2. **Internal summaries and recaps.** Low risk, because nothing client-facing goes out unreviewed. This is where most teams should start.
 3. **Risk and opportunity flagging.** Surfacing a quiet stakeholder or a mentioned budget concern to a human, who decides what to do next. This is also where teams can identify scope expansion opportunities before they are missed. Still no client-facing output yet.
-4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed. Kaizan's own quality bar for this, confirmed internally, requires at least 80% of drafted outputs to be accepted without edits before a capability ships to every account.
+4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed.
 5. **QBR and account brief prep.** Compiling the deck or the brief from real conversation history, reviewed before the meeting, not generated live in it.
 
 What should stay human, at every stage: the decision to escalate a relationship, the judgement call in a difficult conversation, and anything going to a client that hasn't been read by a person first. Automation should clear the admin around those moments and help teams anticipate client needs sooner, not replace the moments themselves.
@@ -190,22 +192,22 @@ Kaizan is built for firms with somewhere between 150 and 10,000 employees, where
 
 ## What Client Success Tools Cost
 
-Pricing in this category runs across three models, and they don't compare cleanly without converting to a common unit because vendors may price by seats, feature depth, or client volume.
+Pricing in this category runs across three models (the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/) guide compares cost in more detail), and they don't compare cleanly without converting to a common unit because vendors may price by seats, feature depth, or client volume.
 
 | Band | What's typical | Example |
 | --- | --- | --- |
 | Free to low-cost capture tools | $0 to $20 per seat/month | Fireflies, Otter, Fathom free tiers |
 | Mid-market CS platforms | Quote-based, often $600 to a few thousand dollars a month for smaller teams | Vitally, Custify, ClientSuccess |
 | Enterprise CS platforms | Quote-based, typically five figures a year and up | Gainsight, Totango |
-| Per-client platforms for services firms | Priced by number of clients, unlimited users. Price on quote. | Kaizan |
+| Per-client platforms for services firms | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | Kaizan |
 
 ![Monthly cost of a per-seat tool rising with headcount beside a flat per-client price.](client-service-tech-stack-per-seat-vs-per-client.png)
 
-Kaizan is priced by number of clients, with no additional cost as the team using it grows. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
+Kaizan is priced per client under management, with unlimited users, so the cost does not rise as the team using it grows. Talk to us for a price built on your own figures. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
 
 ## Which Software Fits Which Size Of Firm
 
-- **10-person team, under 15 clients:** CRM plus a free capture tool is usually enough, especially for SaaS companies with simpler early-stage needs. Spend the budget on getting into the habit of logging things consistently before buying a platform.
+- **10-person team, under 15 clients:** CRM plus a free capture tool is usually enough, especially for software companies with simpler early-stage needs. Spend the budget on getting into the habit of logging things consistently before buying a platform.
 - **30 to 80 people, 20 to 75 clients:** this is where a dedicated client success layer earns its cost, because the spreadsheet has started lying and a dedicated account director is likely covering 8 to 15 relationships alone.
 - **150 to 500 people, 50 to 200-plus clients across several offices:** a portfolio-level platform with multi-team segmentation becomes close to essential, because no single leader can hold that many relationships in view.
 - **500 to 10,000 people, enterprise portfolios:** custom integrations, per-practice calibration and SSO become the deciding factors as much as the core scoring feature, and larger firms often need more custom integration work to connect different tools around complex account structures.
@@ -234,7 +236,7 @@ A fair counter-example, if you're building the case for change internally: this 
 
 ## Frequently Asked Questions
 
-**What is the best account management software for agencies?** There isn't a single best account management software for every agency, because the right one depends on the job you're missing: capture, system of record, scoring, or automation. For agencies specifically, where the signal lives in calls and email rather than product usage data, a platform built to manage the client journey in conversation-driven relationships (like Kaizan) tends to fit better than a SaaS-first CS tool built around usage logs.
+**What is the best account management software for agencies?** There isn't a single best account management software for every agency, because the right one depends on the job you're missing: capture, system of record, scoring, or automation. For agencies specifically, where the signal lives in calls and email rather than product usage data, a platform built to manage the client journey in conversation-driven relationships (like Kaizan) tends to fit better than a software-first CS tool built around usage logs.
 
 **What is client success automation, and which workflows should we automate first?** Client success automation means using software to handle the repeatable admin around a client relationship: capturing calls, drafting follow-ups, updating the CRM, flagging risk. Start with capture and internal summaries, since nothing client-facing goes out unreviewed, and only automate drafted client-facing emails once you've confirmed accuracy on internal-only tasks first, with the goal of improving client retention as well as reducing admin.
 
@@ -242,7 +244,7 @@ A fair counter-example, if you're building the case for change internally: this 
 
 **Do we need a client success CRM, a spreadsheet or a platform?** At around 10 clients, a CRM and careful habits are usually enough. At around 50, most firms need a dedicated client success CRM or health-scoring layer because the spreadsheet can't keep pace. At around 200, a full platform with automatic capture and a portfolio view becomes close to essential, because no individual can track that many relationships manually, and it can support metrics like net revenue retention and gross revenue retention.
 
-**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced by number of clients with unlimited users, so the cost follows your client count rather than your headcount. Price on quote.
+**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.
 
 **Are there free client success tools?** Yes, for the capture lane specifically: Fireflies, Otter and Fathom all offer free tiers for call recording and transcription, and Looker Studio is free for building your own dashboards. None of these free tiers includes a health score, risk alerting or automated action on what they capture; that layer is where the paid tiers and dedicated platforms earn their cost.
 

@@ -7,10 +7,14 @@ category: POV
 topic: client-health
 excerpt: How businesses can use AI to measure client service levels and the leading indicators that affect client health.
 cover: img-1.png
+cover_alt: "Black Kaizan title card reading Measuring Client Health & Client Service Using AI, with Client Health and AI in yellow"
 draft: false
+author: James Caples
+meta_description: "How AI helps measure client service levels and client health, why client health matters and which leading indicators and metrics to track first."
+date_modified: 2026-12-02
 ---
 
-In this article, we’ll explore how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
+In this article, we’ll explore measuring client health with AI: how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
 
 ## Why is it important to measure Client Health?
 
@@ -34,9 +38,9 @@ There are a number of processes and technologies that businesses can use to meas
 
 A business may choose to focus on applying one or two of these whilst working with its clients or apply a combination of these. Either way, they will help to build a picture of client health and identify particular clients which require some additional focus.
 
-Let’s explore AI (Artificial Intelligence) in more detail to understand how it can be leveraged whilst working with clients.
+For real examples, read how NP Digital uses [early warning alerts](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and how teams can move [from reactive to proactive](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). See how teams apply this in practice in our [case studies](https://kaizan.ai/case-studies/). Let’s explore AI (Artificial Intelligence) in more detail to understand how it can be leveraged whilst working with clients.
 
-## What is AI?
+## How can AI be used to measure Client Service Levels and Client Health?
 
 Artificial Intelligence (AI) is a field of computer science that focuses on creating intelligent machines capable of mimicking human-like cognitive processes. The primary goal of AI is to enable machines to perceive, learn, reason, and act in ways that imitate human intelligence. Through algorithms and models, AI systems can process vast amounts of data, recognise patterns, make decisions, and continuously improve their performance over time. AI has significantly impacted the business world across various industries. Its applications have grown rapidly, changing how businesses operate and make decisions.
 
@@ -66,7 +70,9 @@ Generative AI offers a number of techniques that businesses can use to measure c
 
 ## Which Client Health Metrics should I track?
 
-Measuring client health metrics is crucial for businesses to assess the overall satisfaction and success of their clients. These metrics provide valuable insights into the relationship between the business and its clients, helping identify areas of improvement and potential risks. While the specific metrics to measure may vary depending on the nature of the business and its services, here are some essential client health metrics that businesses should consider:
+Start with client engagement, sentiment, decision-maker sentiment and coverage, account manager response time, stakeholder coverage, time on client and a red, amber or green status that works as a simple client health score. Treat them as your client success KPIs: together they show how healthy each relationship is and which clients need attention first.
+
+Measuring client health metrics is crucial for businesses to assess the overall satisfaction and success of their clients. These metrics provide valuable insights into the relationship between the business and its clients, helping identify areas of improvement and potential risks. Some teams call these customer success metrics, and the same measures double as customer success KPIs for the account team. While the specific metrics to measure may vary depending on the nature of the business and its services, here are some essential client health metrics that businesses should consider:
 
 - **Client Engagement:** Frequency of contact between the client service team and client team.
 
@@ -116,8 +122,12 @@ The definition of the MEDDIC acronym is:
 
 ## Final Thoughts
 
+When a metric shows a client going quiet, our guide to [re-engaging inactive clients](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/) shows what to do next.
+
 By integrating AI into the measurement of client health and client service, businesses can gain valuable insights that lead to data-driven decisions and targeted actions to improve client satisfaction, loyalty, and retention.
 
 However, it’s essential to ensure the accuracy and ethical use of AI tools, to regularly review and update AI models and strategies based on the latest developments and to follow data privacy and security considerations in order to protect client information and maintain trust.
 
 AI-driven insights should always be combined with human expertise to provide exceptional client service and to create a successful partnership between a business and its clients.
+
+Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).

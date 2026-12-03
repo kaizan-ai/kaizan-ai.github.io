@@ -19,12 +19,12 @@ Here’s what he had to say.
 
 ## Watch the full conversation
 
-Prefer to hear it in Adam's own words? Watch the full interview on YouTube.
+Prefer to hear it in Adam’s own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/wPO2Skl_k-8" target="_blank" rel="noopener">Watch the full video →</a>
 
 
-**Efficiency is the first thing to change**
+## Efficiency is the first thing to change
 
 Adam isn’t hedging on what AI means for agencies. The processes that have always been slow, manual, and resource-heavy are the first to shift.
 
@@ -32,7 +32,7 @@ Adam isn’t hedging on what AI means for agencies. The processes that have alwa
 
 Traditional businesses won’t disappear, he thinks. But they’ll become a smaller part of the landscape. The agencies that move on efficiency now won’t just save time. They’ll free up space to do the work that actually retains clients.
 
-**The sentiment that gets missed**
+## The sentiment that gets missed
 
 Adam’s view on client relationships cuts straight to the thing most agencies overlook.
 
@@ -40,7 +40,7 @@ Adam’s view on client relationships cuts straight to the thing most agencies o
 
 Meaningful connections aren’t built on check-ins and status updates. They’re built on actually understanding how a client feels about the work, the relationship, and the direction things are heading. Most agencies find out too late. The ones that don’t have a structural advantage.
 
-**What agencies can and can’t control**
+## What agencies can and can’t control
 
 As a media agency, PASHN operates within a constraint most client-side teams don’t face: they can’t influence the budgets they’re given. But Adam is clear about what they can control.
 
@@ -48,7 +48,7 @@ As a media agency, PASHN operates within a constraint most client-side teams don
 
 Retention isn’t only a relationship problem. It’s also a performance and perception problem. The agencies that keep clients are the ones that consistently demonstrate value and stay close enough to act when something shifts.
 
-**Visibility across teams**
+## Visibility across teams
 
 One of the practical changes Adam describes is how much easier it’s become for his team to stay across client accounts without it becoming a burden.
 
@@ -56,7 +56,7 @@ One of the practical changes Adam describes is how much easier it’s become for
 
 The meeting notes that would have been a nightmare to distribute and circulate are now a shared resource. The team spends less time getting up to speed and more time acting on what they know.
 
-**Acting on declining sentiment before it’s too late**
+## Acting on declining sentiment before it’s too late
 
 The moment that stands out most from Adam’s experience is a specific one. A client where sentiment was declining, and the team caught it in time.
 
@@ -64,7 +64,7 @@ The moment that stands out most from Adam’s experience is a specific one. A cl
 
 That framing matters. Client relationships don’t break down because of business problems alone. They break down because the human side of the relationship gets lost. Kaizan surfaces the signal early enough to respond to both.
 
-**The thing that has the biggest impact**
+## The thing that has the biggest impact
 
 When Adam is asked what’s made the biggest difference, his answer is time. But not in the way you might expect.
 
@@ -72,7 +72,7 @@ When Adam is asked what’s made the biggest difference, his answer is time. But
 
 Presence in meetings. Follow-through after them. Those are the two things that define how clients experience an agency relationship. Getting both right, consistently, is harder than it sounds.
 
-**What this means for agencies**
+## What this means for agencies
 
 Adam’s final word on Kaizan is characteristically direct. He’d recommend it to anyone in a broad agency. Just not to his immediate competitors.
 

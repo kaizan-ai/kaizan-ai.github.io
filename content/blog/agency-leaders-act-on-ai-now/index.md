@@ -7,6 +7,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: Alex Beddoe, Head of Biddable Media at Transmission, on how AI is changing agency work and why waiting will cost leaders later.
 cover: img-1.png
+cover_alt: "Alex Beddoe, Head of Biddable Media at Transmission, beside the headline 'Agency leaders who don’t move now will be managing the fallout later', with the Transmission and Kaizan logos."
 draft: false
 tags: [client-relationship, media, artificial-intelligence, ai, b2b-marketing]
 ---
@@ -15,9 +16,9 @@ Alex Beddoe, Head of Biddable Media at Transmission,  a global B2B agency with c
 
 Here’s what he had to say.
 
-## Watch the full conversation
+## Watch the full interview with Alex Beddoe
 
-Prefer to hear it in Alex's own words? Watch the full interview on YouTube.
+Prefer to hear it in Alex’s own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/zrNlCRB28UU" target="_blank" rel="noopener">Watch the full video →</a>
 
@@ -34,7 +35,7 @@ This is Alex’s view as published on 20 May 2026, and it is his opinion rather 
 
 This isn’t about replacing people. Alex is clear about that. The shift he’s describing is more structural: humans move into strategy, and AI handles execution and processing. Teams become directors of output rather than producers of it.
 
-**Effective, not just efficient**
+## Effective, not just efficient
 
 One of the more honest things Alex says is that AI isn’t saving him time. At least not yet.
 
@@ -42,7 +43,7 @@ One of the more honest things Alex says is that AI isn’t saving him time. At l
 
 It’s a distinction worth sitting with. AI is raising the quality of his team’s output before it’s reducing the hours. The time savings will come as agent-to-agent interactions mature. But right now, the value is in doing better work, not just faster work.
 
-**The hardest part of client work right now**
+## The hardest part of client work right now
 
 Alex identifies the pace of innovation as the biggest operational challenge facing agency teams today.
 
@@ -50,7 +51,7 @@ Alex identifies the pace of innovation as the biggest operational challenge faci
 
 The silo problem is real. When technology arrives from multiple directions simultaneously, and each team manages it separately, the client ends up with disconnected outputs rather than a coherent strategy. The agency’s value is in the join-up, not just the tools.
 
-**Happy doesn’t mean satisfied**
+## Happy doesn’t mean satisfied
 
 Perhaps the sharpest observation Alex makes is about client relationships. Specifically, the gap between a client who says they’re happy and a client who’s genuinely engaged.
 
@@ -58,7 +59,7 @@ Perhaps the sharpest observation Alex makes is about client relationships. Speci
 
 Comfort is not loyalty. A client who’s not complaining isn’t necessarily a client who’s retained. The best agency relationships are the ones where challenge is built into the dynamic.
 
-**Visibility changes everything**
+## Visibility changes everything
 
 Alex manages a wide book of clients. Keeping a genuine read across all of them, without relying purely on what teams or clients report upward, was a real limitation.
 
@@ -66,7 +67,7 @@ Alex manages a wide book of clients. Keeping a genuine read across all of them, 
 
 This is the kind of visibility Kaizan is built to give. Leaders like Alex can see what is happening across their client base, rather than working only from what teams or clients report upward.
 
-**What this means for agency leaders**
+## What this means for agency leaders
 
 The thread running through everything Alex says is this: the agency model is not collapsing. It’s sharpening. The teams that survive will be the ones that move into strategy, use AI as infrastructure rather than novelty, and build client relationships that go beyond comfortable.
 

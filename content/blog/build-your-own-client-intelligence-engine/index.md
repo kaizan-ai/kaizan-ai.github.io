@@ -8,6 +8,7 @@ excerpt: Fourteen systems, the order to build them in and the failure mode of ea
 cover: cover.png
 draft: false
 tags: [client intelligence, build vs buy, ai engineering, evaluation, open spec]
+date_modified: 2026-12-02
 ---
 
 We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: **good. Go and build it.** Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.
@@ -19,7 +20,7 @@ This is written for the head of AI who has just been asked "can we build this?" 
 | | Estimate | What it means |
 |---|---|---|
 | **Scope** | 14 systems | Not fourteen features. Fourteen systems, each with its own on-call rota. |
-| **Time to parity** | 18–24 months | To something an account lead trusts without checking the transcript. |
+| **Time to parity** | 18–24 months (illustrative) | To something an account lead trusts without checking the transcript. |
 | **Team** | 8–12 people | Backend, data, ML, applied research, plus a compliance owner who is not a volunteer. |
 | **Hardest part** | Evaluation | Not inference. Inference is the easy half and the half everyone scopes. |
 | **Ongoing cost** | Permanent | Platforms change without notice. Nothing here is ever "done". |
@@ -474,6 +475,8 @@ Which model you call is one box of fourteen (§5), and the easiest one to swap. 
 A team that has built and run large-scale systems at companies such as Meta, and has already been through each of the fourteen failure modes in this guide. Tool capture is already running at breadth: nearly 1,000 tools supported through Nango and Composio, so a new client's stack is connected rather than custom-built. That experience is the difference between a build that reaches parity in 18–24 months and one that discovers the right-hand picture at month six.
 
 ## How this usually goes when it goes wrong
+
+**Illustrative example:** the timeline and the coverage figure below are an illustration of a typical pattern, not measured data from a named programme.
 
 Almost nobody fails at this in month three. The demo works in month three. That is the problem. Internal builds die slowly, in a pattern consistent enough to be worth writing down. If you recognise your own programme in the middle of this list, you still have time.
 

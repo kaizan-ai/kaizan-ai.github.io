@@ -198,7 +198,7 @@
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
       "applicationCategory": "Keep",
-      "description": "Best for: Client health, risk and growth. Client intelligence platform; priced by number of clients.",
+      "description": "Best for: Client health, risk and growth. Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
       "url": "@@ROOT@@/product/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -227,7 +227,7 @@
           "name": "How much does software for a consultancy cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan is priced by number of clients, with unlimited users. Price on quote.",
+            "text": "Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan is priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -254,7 +254,7 @@
           "name": "How long does it take to roll out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. Kaizan goes live the same day through OAuth, and its free 14-day pilot delivers client health scores and findings by day 14.",
+            "text": "It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day pilot delivers client health scores and findings by day 14.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -409,8 +409,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -544,7 +543,7 @@
         "@@ROOT@@/security/",
         "@@ROOT@@/product/",
         "@@ROOT@@/pricing/",
-        "@@ROOT@@/blog/how-np-digital-uses-ai-to-strengthen-client-relationships-and-drive/"
+        "@@ROOT@@/blog/client-health/np-digital-ai-client-retention/"
       ],
       "mentions": [
         {
@@ -634,8 +633,8 @@
       "@id": "@@PAGE@@#img-4",
       "url": "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-cost-25-50-100-clients.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-cost-25-50-100-clients.png",
-      "caption": "Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that per-client pricing is on quote.",
-      "description": "Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that per-client pricing is on quote.",
+      "caption": "Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that Kaizan is priced per client under management.",
+      "description": "Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that Kaizan is priced per client under management.",
       "inLanguage": "@@LANG@@"
     },
     {

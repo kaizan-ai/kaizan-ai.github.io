@@ -9,6 +9,9 @@ cover: how-to-automate-client-onboarding-flow.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 draft: false
+date_modified: 2026-12-02
+howto: "The client onboarding automation workflow, step by step"
+howto_section: "The client onboarding automation workflow, step by step"
 tags: [client onboarding, automation, workflow, agencies, professional services, playbook]
 brand: false
 ---
@@ -56,7 +59,7 @@ The signed contract, not the handshake or the Slack message, should be what star
 
 **Owner:** Account manager or a dedicated onboarding coordinator. **Time:** Sent within minutes. Most clients return it within 48 to 72 hours with one automated reminder.
 
-A branded intake form (Typeform, Content Snare, or your CRM's native forms) starts document collection before the kickoff call and collects what you need: stakeholder names and roles, the billing contact, brand assets, platform logins, and anything specific to the service line. Route the submission straight into the client folder, notify the account team automatically, and use automated reminders for incomplete submissions.
+A [branded intake form](/blog/playbooks-and-templates/client-onboarding-questionnaire/) (Typeform, Content Snare, or your CRM's native forms) starts document collection before the kickoff call and collects what you need: stakeholder names and roles, the billing contact, brand assets, platform logins, and anything specific to the service line. Route the submission straight into the client folder, notify the account team automatically, and use automated reminders for incomplete submissions.
 
 **Welcome message to send with the form:**
 
@@ -116,7 +119,7 @@ Automation tools are usually what teams combine across these seven steps.
 | 4. Access | Provision logins, folders and channels | Zapier or Make for folder creation and document management, Slack or Teams channel templates |
 | 5. Scope | Confirm scope against the contract | PandaDoc, Ignition |
 | 6. Internal kickoff | Populate the project board from a template | Asana, ClickUp, Monday |
-| 7. Health check | Track relationship health from day one | [Kaizan](https://www.kaizan.ai/us/product/), calendar automation for the 30/60/90 review cadence |
+| 7. Health check | Track relationship health from day one | [Kaizan](https://kaizan.ai/product/), calendar automation for the 30/60/90 review cadence |
 
 No single tool does all seven. Most firms connect two or three Existing tools with Zapier or Make, and those handoffs often need to move data between the CRM and Other systems. That is usually faster than buying a dedicated onboarding stack, though a Dedicated tool can make sense when security, permissions, and compliance need tighter control. If onboarding is the only thing you're automating, start there before you shop for a dedicated onboarding platform.
 
@@ -142,7 +145,7 @@ Where it broke down in an earlier, pre-automation version of this same agency: a
 
 **Welcome and intake email:** welcome message:
 
-> Welcome to [agency]. We're looking forward to getting started. This email helps create a seamless experience for new clients, so to make sure your kickoff call is useful rather than a fact-finding mission, please complete this short form before then: [link]. We'll also need access to [platforms] so our team can start day one with full visibility. If you can grant access by [date], we'll be ready to go.
+> Welcome to [agency]. We're looking forward to getting started. This email helps create a smooth experience for new clients, so to make sure your kickoff call is useful rather than a fact-finding mission, please complete this short form before then: [link]. We'll also need access to [platforms] so our team can start day one with full visibility. If you can grant access by [date], we'll be ready to go.
 
 **Access request follow-up (sent automatically at 48 hours):** as part of automated communication):
 
@@ -177,7 +180,7 @@ For scale, Gainsight (January 2025) reports that client-facing teams spend more 
 
 **Automating a process you haven't fixed yet.** Automation locks in whatever you had, including the parts that were broken. Map the real workflow first, run the process manually twice, write down what actually happens, not what the org chart says happens, then build automated workflows from that.
 
-**One workflow for every client.** A $2,000-a-month client and a $50,000-a-month key account do not need the same onboarding sequence. Branch the workflow by account tier or complexity, even if it's just a simple fork at step one, and expect some segments to need new workflows over time rather than one static setup.
+**One workflow for every client.** A $2,000-a-month client and a $50,000-a-month key account do not need the same onboarding sequence. Branch the workflow [by account tier](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/) or complexity, even if it's just a simple fork at step one, and expect some segments to need new workflows over time rather than one static setup.
 
 **No single owner.** When onboarding tasks stall across sales, operations, or compliance, someone needs to see it and act, not assume someone else is on it. Every step in this guide has a named owner for exactly this reason.
 

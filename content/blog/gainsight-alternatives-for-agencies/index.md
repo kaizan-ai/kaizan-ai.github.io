@@ -5,7 +5,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: client-software
-excerpt: Gainsight is built for SaaS usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.
+excerpt: Gainsight is built for product usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.
 cover: gainsight-alternatives-side-by-side.png
 cover_alt: "Table comparing Gainsight, Totango, ChurnZero, Vitally, Planhat and Kaizan on the data each captures, who maintains it and time to value."
 draft: false
@@ -23,7 +23,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 - Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are all built around product usage telemetry: logins, feature adoption, in-app events. Planhat is the closest to agency-friendly, but still assumes a data warehouse behind it. Agencies and professional services firms rarely have that data, so the health signal lives in conversations instead.
 - Totango rebranded to Odie in September 2026, replacing a three-product lineup with two products. PricingSaaS reports starting prices of $500 a month (about £374) and $1,500 a month (about £1,121), converted at 1.3381 (22 July 2026).
 - None of these five platforms publish full list pricing. Buyer-reported figures below come from third-party cost trackers, not vendor list prices, range widely, and should be re-verified with each vendor before they go into a business case.
-- Kaizan prices per client covered rather than per seat, from £99 per client per month with a 10-client minimum, and unlimited users on every tier.
+- Kaizan prices per client covered rather than per seat. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
 - A 14-day free pilot on your own data answers "will my team actually use this" before anyone signs anything.
 
 ## The short answer
@@ -49,11 +49,11 @@ Totango rebranded to Odie in September 2026, replacing a three-product, contact-
 
 ### ChurnZero
 
-ChurnZero is a real-time customer success platform built specifically for subscription businesses. Its strength is in-app engagement: health scores combine usage data with support and billing signals, and the platform can trigger in-product messages, not just internal alerts, when a client's behaviour changes. That makes it a strong fit for product-led SaaS companies running tech-touch CS at scale, and a poor fit for a firm that has no in-app surface to message through.
+ChurnZero is a real-time customer success platform built specifically for subscription businesses. Its strength is in-app engagement: health scores combine usage data with support and billing signals, and the platform can trigger in-product messages, not just internal alerts, when a client's behaviour changes. That makes it a strong fit for product-led software companies running tech-touch CS at scale, and a poor fit for a firm that has no in-app surface to message through.
 
 ### Vitally
 
-Vitally is a modern, mid-market customer success platform that consistently reviews well on UX against Gainsight and Totango. It layers a client 360 view, health scores, NPS tracking and account manager-facing project management (a lightweight take on "what should I do about this account today") on top of the same usage-and-support-data model as the rest of this group. It fits a SaaS client success team that wants Gainsight-style functionality without Gainsight-style configuration overhead.
+Vitally is a modern, mid-market customer success platform that consistently reviews well on UX against Gainsight and Totango. It layers a client 360 view, health scores, NPS tracking and account manager-facing project management (a lightweight take on "what should I do about this account today") on top of the same usage-and-support-data model as the rest of this group. It fits a software-company client success team that wants Gainsight-style functionality without Gainsight-style configuration overhead.
 
 ### Planhat
 
@@ -65,9 +65,9 @@ Kaizan is a client success platform built for marketing, advertising and other p
 
 ## Why "enterprise client success platform" doesn't quite fit an agency
 
-Every platform above was designed for the same buyer: a SaaS company with a product, a login screen, and a stream of usage events to score against. Gainsight's health scores, Totango's SuccessBLOCs, ChurnZero's in-app triggers and Vitally's client 360 all assume that data exists. An agency or professional services firm doesn't have it. There's no feature-adoption curve for a media plan, no login frequency for a PR retainer. The signal that tells you a client relationship is working, or isn't, is sitting in a call transcript, an email thread, or the tone of a Slack message, not in a product database.
+Every platform above was designed for the same buyer: a software company with a product, a login screen, and a stream of usage events to score against. Gainsight's health scores, Totango's SuccessBLOCs, ChurnZero's in-app triggers and Vitally's client 360 all assume that data exists. An agency or professional services firm doesn't have it. There's no feature-adoption curve for a media plan, no login frequency for a PR retainer. The signal that tells you a client relationship is working, or isn't, is sitting in a call transcript, an email thread, or the tone of a Slack message, not in a product database.
 
-That's the real reason "Gainsight for agencies" searches so often end in disappointment. It isn't that Gainsight is a bad product. It's that the whole category was built to answer a different question (is this account using the product enough to renew?) than the one an agency actually needs answered (is this relationship healthy enough to survive the next retainer renewal conversation?).
+That's the real reason "Gainsight for agencies" searches so often end in disappointment. (For the same argument across the whole category, see our comparison of [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).) It isn't that Gainsight is a bad product. It's that the whole category was built to answer a different question (is this account using the product enough to renew?) than the one an agency actually needs answered (is this relationship healthy enough to survive the next retainer renewal conversation?).
 
 One COO at a performance marketing agency put it plainly when discussing what their account teams actually run on day to day: "We realised we weren't allowed to access our own data for anything other than [our analytics tool's] dashboarding solution," she told her Kaizan team, describing the workaround her data team had built just to ask basic questions of their own client data, a pattern of general-purpose dashboards that don't speak the language of account management: client, stakeholder, risk phrase, decision-maker, not event, feature, session. This isn't unique to one firm. It's the default state of an agency's data stack, and it's exactly the gap a usage-telemetry platform can't close.
 
@@ -85,7 +85,7 @@ The practical consequence shows up in the research. [RSW/US 2024 New Year Outloo
 | Reporting | Deep, configurable dashboards; steep learning curve | Pre-built SuccessBLOCs dashboards | In-app and CS dashboards | Clean, modern dashboards | Combined commercial and CS dashboards | Portfolio view plus per-client dashboards, built for account teams, not CS Ops |
 | Integrations | Salesforce, SAP, product analytics, broad marketplace | Salesforce, HubSpot, Slack, Zendesk, Intercom | CRM, billing, in-app messaging | Salesforce, HubSpot, Stripe, Segment, Snowflake | CRM, finance systems, data warehouses | Google and Microsoft calendar and email, Slack, Teams, Zoom, Salesforce, HubSpot, [MCP](https://www.kaizan.ai/integrations/) |
 | Price model | Per seat | Per seat / flat platform fee since the Odie rebrand | Per seat | Custom, typically per seat | Platform fee plus per-client rate | Per client covered, unlimited users |
-| Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Live the same day via OAuth; a 14-day free pilot on your own data |
+| Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free pilot on your own data |
 
 The pattern across every row: all five enterprise options need a working data pipeline before they tell you anything, though Planhat comes closest to agency-friendly. Kaizan needs a calendar and an inbox.
 
@@ -107,7 +107,7 @@ Totango's modular SuccessBLOCs were always meant to get a client success team li
 
 Totango's client attrition prevention runs on its Client Health Score system, which blends engagement data, usage patterns and account-specific criteria into a single risk score, then triggers SuccessBLOCs playbooks (renewal sequences, expansion outreach, re-engagement campaigns) when that score moves. The Unison AI engine, built from Totango's 2024 acquisition of Parative AI, layers predictive client attrition and expansion modelling on top. It's a capable system for a product-led business with usage data to feed it. For an agency whose "client attrition signal" is a client going quiet on email for three weeks, there's no usage pattern to analyse, so the prevention engine has nothing to run on.
 
-### ChurnZero: wins for product-led SaaS, breaks for anyone without an in-app surface
+### ChurnZero: wins for product-led software companies, breaks for anyone without an in-app surface
 
 ChurnZero's distinguishing feature, in-app engagement messaging triggered directly by health-score changes, is only useful to a business with a product surface to message through. An agency delivering a media plan or a brand campaign has no equivalent. ChurnZero is a strong, purpose-built tool; it's simply solving a different company's problem.
 
@@ -123,11 +123,11 @@ Planhat's combined CS, CRM and PSA data model is the closest fit to how a profes
 
 Kaizan wins specifically where the health signal lives in calls, emails and meetings rather than product usage, where the team has no dedicated CS Ops function to run an enterprise platform, and where firms want every user covered without a per-seat bill. [CARE](https://www.kaizan.ai/product/#health-model) scores client satisfaction, stakeholder activity, relationship strength and expansion opportunities directly from those conversations, which is why one client put it simply: "I never felt so much in control of our clients as I do now" (Head of International Client Team, Agency Client B).
 
-Honestly, choose one of the platforms above instead when the business in question is a SaaS company with meaningful product telemetry, an existing CS Ops team built to run playbook automation, and hundreds or thousands of seat-based accounts where usage data genuinely predicts renewal risk. Kaizan isn't built to ingest product event streams or run in-app engagement campaigns, and it won't pretend to.
+Honestly, choose one of the platforms above instead when the business in question is a software company with meaningful product telemetry, an existing CS Ops team built to run playbook automation, and hundreds or thousands of seat-based accounts where usage data genuinely predicts renewal risk. Kaizan isn't built to ingest product event streams or run in-app engagement campaigns, and it won't pretend to.
 
 ## Do you need both?
 
-For most agencies and professional services firms, no. The two categories are solving different problems, and running both usually means paying twice to answer the same question in two different places. The exception is a firm with a genuine product arm alongside its services business, for example an agency that also sells a SaaS measurement tool to the same client base. In that case, a usage-telemetry platform can sit under the product relationship while Kaizan covers the service relationship, as long as someone owns the handoff between the two so a client doesn't get two conflicting health scores.
+For most agencies and professional services firms, no. The two categories solve different problems: one scores product usage, the other scores relationship health from conversations. Running both usually means paying twice to answer the same question in two different places, with two scores that can disagree. The exception is a firm with a genuine product arm alongside its services business, for example an agency that also sells a software measurement tool to the same client base. In that case, a usage-telemetry platform can sit under the product relationship while Kaizan covers the service relationship, as long as someone owns the handoff between the two so a client doesn't get two conflicting health scores. How each tool sits alongside the CRM, calendar and delivery systems is mapped in our guide to the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
 
 One objection comes up consistently from operations leaders evaluating a change like this: will it replace the monthly RAG spreadsheet, or just add another tool next to it. The honest answer is that a platform only replaces the spreadsheet if it's actually faster to check than the spreadsheet was to update, which is the real adoption test, not a feature comparison.
 
@@ -152,10 +152,10 @@ Take a representative professional services firm: around 150 employees, an accou
 |  | Enterprise platform (Gainsight-equivalent) | Kaizan |
 | --- | --- | --- |
 | Price model | Per seat, licensed to the CS/account team using it | Per client covered, unlimited users across the business |
-| Year 1 cost (estimated) | Roughly $25,000–$45,000, based on 5–8 licensed seats at $100–350/user/month plus implementation | £47,520 (40 clients × £99/client/month, Starter tier) |
+| Year 1 cost (estimated) | Roughly $25,000–$45,000, based on 5–8 licensed seats at $1,200 to $4,200 per user per year (Vendr transaction data, 102 deals) plus implementation | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. |
 | Admin required | Part-time to 1 FTE to configure and maintain health scores | None dedicated; captured automatically from calendars and inboxes |
-| Time to first useful output | 4–8 weeks of implementation and data modelling | Same day for calendar connection; a 14-day free pilot validates value before any contract |
-| 3-year estimated total | Roughly $75,000–$135,000, before any admin headcount cost | Roughly £142,560, flat, no added admin cost |
+| Time to first useful output | 4–8 weeks of implementation and data modelling | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free pilot validates value before any contract |
+| 3-year estimated total | Roughly $75,000–$135,000, before any admin headcount cost | Flat per-client pricing, no added admin cost. Talk to us for a price built on your own figures. |
 
 ![Three-year cost comparison for a 150-person professional services firm with 40 clients: an enterprise per-seat platform versus Kaizan priced per client.](gainsight-alternatives-three-year-cost.png)
 
@@ -177,13 +177,13 @@ Gainsight implementations typically take four to eight weeks and need part-time 
 Choose Gainsight, Totango, ChurnZero, Vitally or Planhat when the business has meaningful product usage data, a CS Ops function to run playbook automation, and hundreds or more seat-based accounts. Choose Kaizan when the health signal lives in calls, emails and meetings rather than product usage, which is the normal case for agencies and professional services firms.
 
 **Can we use both?**
-Only where a firm runs a genuine product business alongside its services business and needs separate health scores for each. For most agencies, running both means paying twice to answer the same question twice.
+Only where a firm runs a genuine product business alongside its services business and needs separate health scores for each. For most agencies, running both means paying twice to answer the same question twice, in two places, with two scores that can disagree about the same client.
 
 **What does switching from an enterprise platform involve?**
 Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, piloting on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.
 
 **Where is Kaizan the wrong choice?**
-For a SaaS company with real product telemetry, an existing CS Ops team, and a large seat-based account base where usage data genuinely predicts renewal risk, one of the enterprise platforms above is the better fit.
+For a software company with real product telemetry, an existing CS Ops team, and a large seat-based account base where usage data genuinely predicts renewal risk, one of the enterprise platforms above is the better fit. Kaizan does not ingest product event streams or run in-app engagement campaigns.
 
 ---
 

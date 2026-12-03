@@ -1,0 +1,80 @@
+{
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Kaizan's 2026 benchmark compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-top-vs-bottom-cohort.png",
+        "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-self-scoring.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@ROOT@@/blog/#blog"
+      },
+      "datePublished": "2026-11-10",
+      "dateModified": "2026-12-02",
+      "articleSection": "Client health",
+      "inLanguage": "@@LANG@@",
+      "keywords": "onboarding metrics, client retention, benchmark, client health, account management, client attrition",
+      "associatedMedia": [
+        {
+          "@id": "@@PAGE@@#img-1"
+        },
+        {
+          "@id": "@@PAGE@@#img-2"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "@@TITLE@@",
+      "description": "Kaizan's 2026 benchmark compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "mainEntity": {
+        "@id": "@@PAGE@@#article"
+      },
+      "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "Blog",
+      "@id": "@@ROOT@@/blog/#blog",
+      "name": "Kaizan blog",
+      "url": "@@ROOT@@/blog/",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-1",
+      "url": "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-top-vs-bottom-cohort.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-top-vs-bottom-cohort.png",
+      "caption": "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts.",
+      "description": "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts.",
+      "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "@@PAGE@@#img-2",
+      "url": "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-self-scoring.png",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/onboarding-metrics-first-year-retention/client-onboarding-metrics-self-scoring.png",
+      "caption": "Self-scoring scorecard for onboarding metrics, showing how to score each metric 0, 1 or 2 against the bottom and top cohort levels.",
+      "description": "Self-scoring scorecard for onboarding metrics, showing how to score each metric 0, 1 or 2 against the bottom and top cohort levels.",
+      "inLanguage": "@@LANG@@"
+    }
+  ]
+}

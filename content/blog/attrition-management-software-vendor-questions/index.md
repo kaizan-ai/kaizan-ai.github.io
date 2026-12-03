@@ -23,6 +23,7 @@ Almost half of marketers, 45%, name a lack of proactivity as the top reason they
 
 A Chief Operating Officer at one agency client described the shift this way:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "We're trying to be proactive in predicting which clients might be a churn risk. And Kaizan is a huge part of helping to identify that."
 >
 > — COO, Agency Client A
@@ -56,6 +57,7 @@ Where conversation-data models break, including Kaizan's own: they need a reason
 
 A second agency leader described the practical effect of moving from gut feel to a conversation-scored view:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 >
 > — MD and Chief Client Officer, Agency Client B
@@ -78,6 +80,7 @@ These are the questions worth asking every vendor on a shortlist, including attr
 2. **Does the model need the client to do anything?** Usage-data tools need the client logging in. Conversation-data tools need the team's own calls and emails to be captured, which usually means a meeting bot or email integration, not client participation.
 3. **Is the signal observed or self-reported?** A survey score is an opinion a client chose to give you, often when they were already unhappy enough to say so, or too polite to. A conversation signal is something the team actually said or heard. One client, reflecting on the shift, put it plainly:
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
 > — Head of International Client Team, Agency Client C

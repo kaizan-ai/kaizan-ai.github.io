@@ -36,6 +36,6 @@ We exist to provide the best outcomes for our clients and route data and models 
 
 Two things sit at the core of Kaizan, our client success platform: CARE, the predictive model for client relationships, and the client memory that decides what you and your agents should do next on each client. The architecture learns from anonymous data sets. Patterns, not identities. For example, if client satisfaction drops across several clients at once, CARE can pick up that this could be a pattern applicable to all clients. That's what lets us ship a client memory that works on day one rather than making every company start from zero. But the intelligence built inside your walls, your conversations, your CARE scores, your corrections, stays inside your walls. We don't train models on your data. Your corrections make your Kaizan smarter, not someone else's product.
 
-> Unify it. Customise it. Trust us not to touch it. Delete it whenever you want.
+> Unify it. Customise it. Trust us not to touch it.
 
 The companies that win the next decade are the ones whose learning compounds privately. Who collect tacit knowledge about their clients, their domain and their workflows to compound their IP. Your client intelligence is your alpha. Our job is to sharpen it and hand you the edge.

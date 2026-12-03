@@ -9,6 +9,7 @@ cover: client-onboarding-three-lane-timeline.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, client tiers, onboarding strategy, account management, segmentation, client success]
 brand: false
 ---
@@ -29,7 +30,7 @@ Most onboarding guides describe one process and assume every new client deserves
 
 Tiering only pays for itself once a book is large enough that treating every client identically costs you somewhere. As a rough guide: once a firm is running more than about 15-20 live client relationships with a visible spread in account value, whether that's measured in revenue, growth potential or strategic weight, single-process onboarding starts failing in one of two directions. Either the flagship accounts get a generic checklist that undersells the relationship, or the same one-size process gets stretched across very different account types and leaves new clients with a poor fit while the account team runs out of hours before the quarter ends.
 
-Below that line, tiering is premature. A firm with a handful of concurrent clients doesn't need three tracks; it needs one good track, applied consistently, which is the subject of our guide to the client onboarding process as a 30-60-90 day plan. Tiering is a refinement on top of a working process, not a substitute for having one.
+Below that line, tiering is premature. A firm with a handful of concurrent clients doesn't need three tracks; it needs one good track, applied consistently, which is the subject of our guide to the client onboarding process as a [30-60-90 day plan](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/). Tiering is a refinement on top of a working process, not a substitute for having one.
 
 The other precondition is that service or pricing tiers already exist somewhere in the business: in the commercial model, the account team's own informal rules about who gets senior attention, or the CARE-based portfolio view most teams eventually build for ongoing account management (what we call the predictive model for client relationships). If those distinctions exist for how you serve a client after onboarding, the honest move is to carry the same distinctions through the sales process handoff and into the first 90 days for a smoother transition, rather than starting every relationship identically and only diverging later.
 
@@ -67,7 +68,7 @@ The tier-by-stage matrix below is the artefact to agree before anything else get
 | --- | --- | --- | --- |
 | Days 1-30 | Senior kickoff, full stakeholder map built, weekly check-ins begin | Templated kickoff call, stakeholder list drafted, bi-weekly check-ins begin | Automated welcome sequence, shared plan document, one check-in scheduled |
 | Days 31-60 | Weekly check-ins continue, mid-point risk review with the account director | Bi-weekly check-ins continue, stakeholder list reviewed once | Day-30 check-in happens; account moves to standard cadence |
-| Days 61-90 | Fortnightly check-ins, 90-day business review presented live by the account director | Day-90 review sent as a written summary | Day-90 milestone folds into the first regular account catch-up, no separate review |
+| Days 61-90 | Check-ins every two weeks, 90-day business review presented live by the account director | Day-90 review sent as a written summary | Day-90 milestone folds into the first regular account catch-up, no separate review |
 
 ![A matrix of the three onboarding tiers by stage: Tier 1 strategic, Tier 2 core and Tier 3 standard across days 1-30, 31-60 and 61-90.](client-onboarding-strategy-by-tier-matrix.png)
 
@@ -148,7 +149,7 @@ The baseline to set before you start: your current onboarding completion rate an
 
 **Keep human, and scale by tier:** who delivers the kickoff and the 90-day review; stakeholder mapping itself, which an automated contact import can seed but shouldn't finish, since the judgement about who actually holds influence versus who simply has a title doesn't come from a CRM field; gathering feedback on a client's tone in the first 30 days, and stepping in with personalised support when the signals show friction, exactly the kind of signal associated with first-year retention and isn't yet reliably automatable; and the decision to escalate or slow down, since a system can flag that a decision-maker has gone quiet for two weeks, but a person still has to decide what that means for this specific relationship.
 
-Tier 3 is where the automation-to-human ratio should be most aggressive. If an account manager is spending meaningful personal time hand-holding a Tier 3 kickoff, the templated track has failed, and the fix is a better template, not more hours.
+Tier 3 is where the [automation-to-human ratio](/blog/playbooks-and-templates/how-to-automate-client-onboarding/) should be most aggressive. If an account manager is spending meaningful personal time hand-holding a Tier 3 kickoff, the templated track has failed, and the fix is a better template, not more hours.
 
 ## Pitfalls
 
@@ -189,4 +190,4 @@ Tiering the first 90 days only works if the tiers themselves are agreed before a
 
 Once clients are onboarded, the harder question starts: after the first 90 days, does every account team actually have the visibility it needs across the full portfolio, by tier, to support client success without waiting for a client to raise it? That's the problem Kaizan is built to solve, scoring every relationship with the predictive model for client relationships and surfacing the next action before a renewal conversation goes wrong, not after.
 
-[Book a demo with Kaizan](https://www.kaizan.ai/us/) to see how client intelligence picks up where tiered onboarding leaves off.
+[Book a demo with Kaizan](https://kaizan.ai/) to see how client intelligence picks up where tiered onboarding leaves off.

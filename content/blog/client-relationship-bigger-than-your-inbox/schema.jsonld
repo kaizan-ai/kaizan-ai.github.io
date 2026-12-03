@@ -66,8 +66,34 @@
     },
     {
       "@type": "Person",
-      "@id": "https://kaizan.ai/#lia-grant",
-      "name": "Lia Grant"
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "jobTitle": "Client Success Manager",
+      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
     },
     {
       "@type": "BlogPosting",
@@ -81,7 +107,7 @@
       "description": "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early.",
       "abstract": "Your client does not just talk to you.",
       "author": {
-        "@id": "https://kaizan.ai/#lia-grant"
+        "@id": "https://kaizan.ai/#james-caples"
       },
       "publisher": {
         "@id": "https://kaizan.ai/#organization"

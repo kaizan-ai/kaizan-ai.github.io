@@ -303,6 +303,8 @@ _LOGOS = {
     'Dock': 'dock.svg', 'ChatGPT': 'chatgpt.svg', 'Claude': 'claude.svg', 'Gemini': 'gemini.png',
     'Microsoft Teams': 'microsoft-teams.svg', 'Zoom': 'zoom.svg', 'Gmail': 'gmail.svg',
     'Outlook': 'outlook.svg', 'Google Drive': 'google-drive.svg', 'SharePoint': 'sharepoint.svg',
+    'Microsoft Copilot': 'microsoft-copilot.svg',
+    'Custify': 'custify.png', 'Survicate': 'survicate.png',
 }
 
 
@@ -344,6 +346,9 @@ def _tables(html: str) -> str:
     """Logos in the first column and header row; flag the Kaizan row and column."""
     def table(m):
         t = m.group(0)
+        # Accessibility: header cells need text and a scope (axe: empty-table-header, td-has-header).
+        t = re.sub(r'<th(\s[^>]*)?>\s*</th>', lambda c: f'<th{c.group(1) or ""}><span class="kz-sr-only">Item</span></th>', t)
+        t = re.sub(r'<th(?=[\s>])(?![^>]*\bscope=)', '<th scope="col"', t)
         t = re.sub(r'(<tr>\s*<td[^>]*>)(.*?)(</td>)', lambda c: c.group(1) + _logo_cell(c.group(2)) + c.group(3), t, flags=re.S)
         t = re.sub(r'(<th[^>]*>)(.*?)(</th>)', lambda c: c.group(1) + _logo_cell(c.group(2)) + c.group(3), t, flags=re.S)
         t = re.sub(r'<tr>(\s*<td[^>]*><span class="kz-tl"><img[^>]*kaizan-icon)', r'<tr class="kz-row-kaizan">\1', t)
@@ -451,6 +456,8 @@ def _lead_parts(head: str, rest: str, loose: bool):
     explanation then starts with a capital."""
     rest = rest.strip()
     if re.search(r'[.?!:]$', head):
+        if head.lower().startswith('video summary'):
+            return head, rest  # keep the colon on the video-summary label
         return head.rstrip(':.'), rest  # headings carry no full stop, like the run-on ones
     if not (loose or re.match(r'[,;—–]', rest)) or len(head.split()) < 2:
         return None
@@ -583,6 +590,15 @@ def _videos(html: str, slug: str) -> str:
                        if poster.is_file() else '')
         label = alt.group(1) if alt else ''
         kicker = title.group(1) if title else 'See it in Kaizan'
+        # A silent or demo video can carry a visible text alternative: <name>-summary.md beside it.
+        summary_f = CONTENT_DIR / slug / f'{name}-summary.md'
+        summary_html, described = '', ''
+        if summary_f.is_file():
+            summary_html = ('<div class="kz-video-summary" id="%s-summary"><p class="kz-video-summary-h">'
+                            '<strong>Video summary</strong></p>%s</div>'
+                            % (name, str(markdown2.markdown(summary_f.read_text(encoding='utf-8').strip(),
+                                                            extras=MARKDOWN_EXTRAS))))
+            described = f' aria-describedby="{name}-summary"'
         head = (f'<figcaption class="kz-video-head"><span class="kz-video-kicker">{kicker}</span>'
                 f'<strong>{label}</strong></figcaption>') if label else ''
         link = ('<a class="kz-video-link" href="../../../demo/">See it on your own clients '
@@ -592,17 +608,24 @@ def _videos(html: str, slug: str) -> str:
             head = f'<figcaption class="kz-video-head"><strong>{label}</strong></figcaption>' if label else ''
             return (f'<figure class="kz-post-video kz-film" id="{name}">{head}<div class="kz-film-frame">'
                     f'<video src="{src}"{poster_attr} playsinline controls controlslist="nodownload noplaybackrate" '
-                    f'disablepictureinpicture preload="metadata" aria-label="{label}"></video>'
+                    f'disablepictureinpicture preload="metadata" aria-label="{label}"{described}></video>'
                     '<button class="kz-film-play" type="button" aria-label="Play the film with sound">'
                     '<span class="kz-film-play-ic" aria-hidden="true"></span><span>Play with sound</span></button>'
-                    f'</div>{link}</figure>')
+                    f'</div>{link}{summary_html}</figure>')
         return (f'<figure class="kz-post-video">{head}<video src="{src}"{poster_attr} muted loop playsinline '
-                f'controls controlslist="nodownload noplaybackrate" disablepictureinpicture preload="metadata" data-play-inview data-play-resume aria-label="{label}"></video>'
-                f'{link}</figure>')
+                f'controls controlslist="nodownload noplaybackrate" disablepictureinpicture preload="metadata" data-play-inview data-play-resume aria-label="{label}"{described}></video>'
+                f'{link}{summary_html}</figure>')
     return re.sub(r'<p>\s*<img\b[^>]*src="([^"]+\.mp4[^"]*)"[^>]*>\s*</p>', vid, html)
 
 
 def md_to_html(body_md: str, slug: str) -> str:
+    # Editorial markers such as <!-- permission pending: ... --> stay in the source only.
+    body_md = re.sub(r'<!--\s*permission pending.*?-->\n?', '', body_md, flags=re.S)
+    # Internal review notes (VERIFY / ADD STAT / TODO) must never ship. Strip them, then fail
+    # the build if any survive (e.g. a malformed, unterminated comment).
+    body_md = re.sub(r'[ \t]*<!--\s*(?:VERIFY|ADD STAT|TODO)\b.*?-->[ \t]*\n?', '', body_md, flags=re.S | re.I)
+    if re.search(r'<!--\s*(?:VERIFY|ADD STAT|TODO)\b', body_md, re.I):
+        raise SystemExit(f"[blog] {slug}: internal VERIFY/ADD STAT/TODO comment would reach the output")
     html = markdown2.markdown(body_md, extras=MARKDOWN_EXTRAS)
     html = re.sub(r'<img\b[^>]*>', lambda m: _rewrite_img(m, slug), html)
     html = _videos(str(html), slug)
@@ -681,6 +704,8 @@ def load_posts(include_drafts: bool = False) -> list:
             brand=meta.get('brand', True) is not False,
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
+            howto=str(meta.get('howto', '')),
+            howto_section=str(meta.get('howto_section', '')),
             schema_nodes=_load_schema_nodes(md_path.parent),
             author=meta.get('author', 'Kaizan'),
             category=category,
@@ -694,8 +719,10 @@ def load_posts(include_drafts: bool = False) -> list:
             # for the section headed `closing`.
             layout=str(meta.get('layout', '')),
             hero=str(meta.get('hero', '')),
+            hero_alt=str(meta.get('hero_alt', '')),
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
+            cover_alt=str(meta.get('cover_alt', '')),
             signoff=str(meta.get('signoff', '')),
             signoff_photo=str(meta.get('signoff_photo', '')),
             words=len(re.findall(r'\w+', body_md)),

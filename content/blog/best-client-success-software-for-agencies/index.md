@@ -9,6 +9,7 @@ excerpt: No single client success software fits every agency. Compare Kaizan, Ga
 cover: best-client-success-software-side-by-side.png
 draft: false
 tags: [client success software, client success platform, agencies, professional services, gainsight, software comparison]
+date_modified: 2026-12-02
 ---
 
 **The short answer:** there is no single best client success software for every agency. Gainsight and Totango were built for SaaS renewal teams managing product seats, not retainers. Vitally and ClientSuccess launch faster but are thinner on agency workflows like scope and billable hours. Kaizan is the one built from the ground up for client service teams at agencies and professional services firms.
@@ -245,6 +246,9 @@ A client success platform is the wrong choice when your main need is a help desk
 
 **How much does client success software cost for an agency?**
 Judge spend against revenue retention, not just seat count, because the cheaper option is not better if it weakens retainer renewals or limits scope expansion in existing accounts. Features like advanced analytics push the price up, but only justify the premium if your team will use the reporting to improve client experience and retention.
+
+**Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?**
+Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.
 
 
 Related guides: [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/), [AgencyAnalytics alternatives](https://kaizan.ai/blog/client-software/agencyanalytics-alternatives/), [attrition management software vendor questions](https://kaizan.ai/blog/client-software/attrition-management-software-vendor-questions/) for retention buyers, [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/) and [how to build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/) for build-versus-buy readers. See [pricing](https://kaizan.ai/pricing/) for Kaizan.

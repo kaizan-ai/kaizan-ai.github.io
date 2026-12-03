@@ -1,5 +1,5 @@
 ---
-title: "CRM For Service Business: What CRMs Miss About Client Relationships"
+title: "CRM for Service Businesses: What CRMs Miss About Client Relationships"
 date: 2026-11-05
 author: James Caples, Client Success Manager
 category: POV
@@ -29,7 +29,7 @@ For a Head of Ops or COO, that is an operations problem as much as a sales one: 
 - You do not need to replace Salesforce or HubSpot to fix this. Client health scoring can sit alongside the CRM you already run, so leadership still has one place to look.
 - Account managers are not the problem. About 35 to 40% of an account handler's job is now admin, by one agency's own chief client officer's estimate, which leaves little time to fill in everything a CRM field expects.
 
-Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why.
+Some teams search for this as CRM account management, hoping to find one system that handles both the deal and the ongoing account relationship. The honest answer is that no CRM, however well configured, was built to do both well, and the rest of this guide explains why. If you are choosing between tools, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/); if you run an agency, the [CRM for advertising agencies](https://kaizan.ai/blog/client-software/crm-for-advertising-agencies/) guide covers the objects that matter there.
 
 ## What Client Relationship Management (CRM) For A Service Business Is Actually Built To Do
 
@@ -63,7 +63,7 @@ And an agency's head of international client teams described the problem from th
 
 > "You can get very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
-> — Head of International Client Team, Agency Client B
+> — Head of International Client Team, Agency Client D
 
 Both quotes describe the same structural issue. A CRM, like a manual status report, depends on a human choosing to surface a signal. The signal usually exists. It is usually sitting in an inbox or a call recording. It almost never makes the trip into a CRM field, because nothing requires it to.
 
@@ -73,7 +73,7 @@ It is tempting to read all of this as an uptake issue for service teams: get acc
 
 > "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship-driven conversations."
 >
-> — MD and Chief Client Officer, Agency Client C
+> — MD and Chief Client Officer, Agency Client B
 
 With that much of the week already gone to admin, a CRM field competing for the same few minutes against an actual client conversation will lose, every time, and it should. The fix is not more discipline. It is removing the requirement that a human manually transcribe a conversation into a system before anyone can see it.
 
@@ -113,6 +113,8 @@ If you already run a CRM for a service business, the fix for many small business
 
 ![Client health scores, written straight back into your CRM](video.mp4)
 
+**Video summary:** the clip shows a client health score written back onto a CRM record, with the risk flag linking to the call or email behind it, as described in the steps below.
+
 Here is what that looks like in practice, based on [Kaizan's published integration behaviour](https://kaizan.ai/integrations/) with the two CRMs most service businesses run:
 
 1. **Connect the CRM by OAuth.** Kaizan connects to HubSpot and Salesforce and reads existing records, so it fits alongside your existing tools.
@@ -125,7 +127,7 @@ What this does not require is choosing between tools. The CRM keeps its job as t
 
 ## Why Account Managers Don't Update The CRM
 
-It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages. The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
+It is worth separating two different failures that get blamed on the same cause. One is a genuine CRM hygiene problem, duplicate contacts, dead fields, stale deal stages (see [CRM hygiene for account teams](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/) for the routine that fixes it). The other, bigger one is that account managers are not withholding information out of carelessness. They are triaging between keeping client service work moving in real time and updating a CRM field that keeps a dashboard accurate, and the client-facing task wins.
 
 The pattern shows up directly in how account managers describe their own week. One commercial leader building an internal CRM for his team told us account managers were not consistently maintaining the data his project depended on, not from a lack of will but because nothing about the system made that update feel necessary at the time it mattered. Another agency's chief client officer put a number on the same pressure: with 35 to 40% of an account handler's time already gone to admin, a non-essential CRM update is one of the first things to slip.
 
@@ -156,7 +158,7 @@ Kaizan's [pricing page](https://kaizan.ai/pricing/) has a calculator that models
 
 The size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
 
-Kaizan is priced by number of clients. Price on quote.
+Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
 
 ## How To Close The Gap Without Replacing Your CRM
 
@@ -187,4 +189,4 @@ Closing this gap on an existing CRM for a service business takes six steps, in t
 
 **Will the team actually use it?** That is the real uptake risk with any system layered onto a CRM, and it is worth testing before committing to anything. A layer that still requires manual entry gets treated exactly like the CRM fields it was meant to fix: ignored under pressure. The honest test is whether the health score updates itself from conversations that already happen, fits current business processes, or whether it just adds another field for someone to fill in.
 
-If you want to see what a health score written back to your own CRM record looks like, [book a demo](https://kaizan.ai/).
+If you want to see what a health score written back to your own CRM record looks like, [book a demo](https://kaizan.ai/pricing/).

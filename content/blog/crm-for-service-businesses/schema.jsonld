@@ -87,8 +87,8 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "CRM for Service Businesses: What a CRM Misses About Clients",
-      "description": "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it.",
+      "name": "CRM for Service Businesses: What CRMs Miss About Client Relationships",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -151,8 +151,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -187,7 +186,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "A CRM stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring without replacing it.",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
       "abstract": "A CRM for a service business stores contacts, deals, and activity logs. It was built to run a sales pipeline, not to hold a client relationship. The emails, calls, and meetings where a relationship actually lives mostly never reach a CRM field, which is how a team can keep a clean CRM and still get blindsided by a client who leaves.",
       "image": [
         "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/crm-vs-client-success-platform-ownership.png"
@@ -252,7 +251,10 @@
         "@@ROOT@@/blog/client-software/client-relationship-bigger-than-your-inbox/",
         "@@ROOT@@/integrations/",
         "@@ROOT@@/product/#health-model",
-        "@@ROOT@@/pricing/"
+        "@@ROOT@@/pricing/",
+        "@@ROOT@@/blog/client-software/crm-for-advertising-agencies/",
+        "@@ROOT@@/blog/client-software/crm-hygiene-for-account-teams/",
+        "@@ROOT@@/blog/client-software/client-management-software-for-agencies/"
       ],
       "associatedMedia": [
         {
@@ -260,6 +262,9 @@
         },
         {
           "@id": "@@PAGE@@#img-3"
+        },
+        {
+          "@id": "@@PAGE@@#video"
         }
       ]
     },
@@ -289,6 +294,19 @@
       "caption": "Venn diagram: CRM software is a small part of client relationship management.",
       "description": "Venn diagram: CRM software is a small part of client relationship management.",
       "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "Client health scores, written straight back into your CRM",
+      "description": "A client health score written back onto a CRM record, with the risk flag linking to the call or email behind it.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video-poster.jpg",
+      "uploadDate": "2026-11-05",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video.mp4",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      }
     }
   ]
 }

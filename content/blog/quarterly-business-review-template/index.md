@@ -8,6 +8,9 @@ excerpt: How to structure and fill in a quarterly business review for an agency:
 date_modified: 2026-12-03
 update_note: FAQ added and statistics rechecked
 draft: false
+date_modified: 2026-12-02
+howto: "How to use the QBR template, step by step"
+howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
 brand: false
 ---
@@ -65,7 +68,7 @@ Every action needs an owner and a date, not a general sense of direction. Leave 
 
 ## Common mistakes when filling in a QBR template
 
-**Treating it as a status read-out.** The moment a quarterly business review becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
+**Treating it as a status read-out.** The moment a [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/) becomes a recap of deliverables, it reads to the client as a vendor update, not a partnership conversation, when it should drive clear decisions about what changes next.
 
 **Filling it in from memory the night before.** This is how a stakeholder map ends up optimistic, a risk register ends up empty, and a number ends up three weeks stale. If prep starts the evening before the meeting, it started too late; preparation starts earlier so the review can focus on the right evidence.
 
@@ -81,7 +84,7 @@ The honest version of most QBR prep is an account lead scrolling back through th
 
 ![Your quarterly business review presentation and QBR slides, compiled from client conversations automatically](video.mp4)
 
-That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
+That's the mechanism behind the note on the health snapshot slide above. If your team runs Kaizan, the relationship health boxes, the stakeholder coverage table and the risk register in this template don't need rebuilding from scratch every quarter: they reflect what [Kaizan's AI Assistant](https://kaizan.ai/product/#ai-assistant) has already captured from every call, email and chat on the account, continuously, not just in the week before a review, and these tools keep the presentation current without manual rebuilding. One agency's MD and Chief Client Officer, Agency Client B, put it plainly when describing the same shift in a different report built the same way:
 
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 
@@ -119,4 +122,4 @@ Treating it as a status read-out, filling it in from memory the night before, sk
 
 ---
 
-If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://www.kaizan.ai/us/).
+If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://kaizan.ai/).

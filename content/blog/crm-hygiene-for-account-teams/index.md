@@ -37,7 +37,7 @@ The instinct when a CRM goes stale is to blame the data: duplicate contacts, dea
 
 ### The data decay curve, with a caveat
 
-Industry estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, claim decay as high as 60-70% a year, with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
+Industry estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, put decay as high as 70% a year (Landbase, 9 April 2026), with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
 
 ![A decay curve showing how CRM data accuracy falls over time, with the range of published estimates from roughly 22% to 70% a year.](crm-hygiene-decay-curve.png)
 
@@ -90,7 +90,7 @@ Each step names an owner and a realistic time, because a step nobody owns does n
 
 **Owner:** Head of Ops / COO. **Time:** 30 minutes, once.
 
-Pick the five or six fields from the list above that actually matter for your team, not every field the CRM technically has. Write down, in one sentence each, what "accurate" means for each one: a stakeholder record is accurate if the named contact is still in that role and still the right person to reach; a risk flag is accurate if it would match what the account team would say out loud if asked today.
+Pick the five or six fields from the list above that actually matter for your team (for agencies with several brands per client, the [five CRM objects agencies need](https://kaizan.ai/blog/client-software/crm-for-advertising-agencies/) show where those fields live), not every field the CRM technically has. Write down, in one sentence each, what "accurate" means for each one: a stakeholder record is accurate if the named contact is still in that role and still the right person to reach; a risk flag is accurate if it would match what the account team would say out loud if asked today.
 
 **Script to use in the kickoff:** "We are not trying to make the CRM perfect. We are agreeing on the five fields that actually change how we run this business, so we know what we're protecting."
 
@@ -141,6 +141,8 @@ Pick a cadence, monthly is typical, and a small set of numbers to check: percent
 **Failure mode:** Reviewing the scorecard without a next action attached. A number that goes unaddressed for two cycles in a row stops being read at all.
 
 ![Your CRM, updated from client calls with no typing](video.mp4)
+
+**Video summary:** the clip shows a CRM record updating from client calls without anyone typing, which is the automatic capture described in step 4. For a real-world example of unifying scattered client data, read how [The Kite Factory unified its client data](https://kaizan.ai/blog/client-software/kite-factory-unify-client-data/).
 
 ## A worked example, end to end
 
@@ -222,7 +224,7 @@ Track a small scorecard over time: duplicate rate, field fill rate, response tim
 For a practical framework, the scorecard in step 6 is a good place to start.
 
 **What tasks should I automate to improve CRM hygiene?**
-Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual.
+Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual. Keep judgement calls, such as whether to escalate a risk, with a named human.
 
 It should flag incomplete records before they affect reporting or follow-up.
 
@@ -234,7 +236,7 @@ Adoption usually improves when the CRM helps people do their job faster, not whe
 It also improves when teams are not stuck correcting inaccurate data by hand. That reduces the hidden drag of dirty CRM data on day-to-day work, so the system feels useful rather than frustrating.
 
 **Is CRM hygiene the same as CRM data quality?**
-They're used interchangeably in most conversations, and for the purposes of this guide, treat them the same. Where some teams draw a line, data quality refers to the state of the records at a point in time, while hygiene refers to the ongoing practice of keeping them that way. The practice is the harder problem, which is why this guide is built around behaviour and ownership rather than a one-time cleanup.
+They are used interchangeably in most conversations, and for this guide you can treat them as the same thing. Where teams draw a line, data quality is the state of the records at a point in time, while hygiene is the ongoing practice of keeping them that way. The practice is the harder problem, which is why this guide is built around behaviour and ownership rather than a one-time cleanup.
 
 ---
 

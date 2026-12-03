@@ -10,6 +10,9 @@ cover: qbr-agenda-45-minute-timeline.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 draft: false
+date_modified: 2026-12-02
+howto: "The 45-minute run of show, step by step"
+howto_section: "The 45-minute run of show, step by step"
 tags: [qbr, quarterly business review, qbr agenda, client reviews, account management, client service]
 brand: false
 ---
@@ -18,7 +21,7 @@ A quarterly business review format only earns its place on the calendar if it su
 
 > **The quarterly business review format that works for most agency accounts runs 45 minutes:** a 4-minute headline, 14 minutes on value delivered against goals, 10 minutes on risks and stakeholder coverage, 8 minutes on next-quarter commitments, and a close that locks owners, dates and the next review date before anyone leaves the room.
 
-This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](https://www.kaizan.ai/us/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
+This builds on the five components of a QBR and the 30-minute version covered in [what a QBR actually is](/blog/playbooks-and-templates/what-is-a-qbr/). If you haven't settled that question yet, start there. Everything below assumes you already know why you're running the meeting and need the format itself: the minute-by-minute agenda, who speaks when, the exact wording to use, and what to do when a step goes wrong.
 
 **Key takeaways**
 
@@ -29,7 +32,7 @@ This builds on the five components of a QBR and the 30-minute version covered in
 
 ## When the 45-minute format fits, and when it doesn't
 
-Not every account needs this exact shape. Use the 45-minute quarterly business review format when an account has grown past one deliverables list but hasn't yet earned the executive-level time of a full Executive Business Review. In practice, that's most mid-tier retained accounts: big enough that a status email isn't enough, not yet big enough to justify 60 to 90 minutes of a client's VP's calendar every quarter.
+Not every account needs this exact shape. Use the 45-minute quarterly business review format when an account has grown past one deliverables list but hasn't yet earned the executive-level time of a full [Executive Business Review](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/). In practice, that's most mid-tier retained accounts: big enough that a status email isn't enough, not yet big enough to justify 60 to 90 minutes of a client's VP's calendar every quarter.
 
 Stretch to 60 minutes for your top-tier accounts, where the stakes and the stakeholder count both justify the extra time. Compress to 20 minutes for your smallest retained accounts, where a 45-minute format would be over-serving the relationship relative to its size. The mistake isn't picking the wrong number of minutes. It's running one format for every account out of habit, rather than matching the format to the account's business goals and client needs for the quarter.
 
@@ -240,4 +243,4 @@ Automate the prep: pulling history, checking stakeholder contact recency, and su
 
 ---
 
-If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://www.kaizan.ai/us/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.
+If you want to see what this format looks like built from your own accounts' real call and email history, not a template, [book a demo](https://kaizan.ai/). Automation helps teams deliver QBRs at scale as a business grows, while human judgement is still needed for strategic calls. It also supports future growth by helping teams maintain alignment between reviews.

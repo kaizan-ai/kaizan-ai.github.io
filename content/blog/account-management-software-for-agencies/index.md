@@ -154,6 +154,8 @@ This list mixes four categories on purpose: general CRMs with account features, 
 
 **Can account management software integrate with existing tools?** Yes, account management software integrates with email, calendar, CRM and finance tools so account data moves between the systems your team already relies on. Check that it can see where conversations already happen: email, calendar, video calls, and Slack or Teams. A tool that cannot will work from partial information.
 
+**Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?** Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.
+
 ## Related Reading
 
 If you are choosing between tool types, start with our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/). For the client-facing side, see [client collaboration software and portals](https://kaizan.ai/blog/client-software/client-collaboration-software-for-agencies/). For what happens after the deal closes, read about [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). See how Kaizan works in the [product overview](https://kaizan.ai/product/), check [pricing](https://kaizan.ai/pricing/), or read what [account managers](https://kaizan.ai/for/account-manager/) get from it.

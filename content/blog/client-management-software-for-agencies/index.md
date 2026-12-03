@@ -99,6 +99,7 @@ A spreadsheet and a CRM share one weakness. Both hold what someone remembered to
 
 ![Monthly RAG spreadsheet with stale cells beside a ranked client portfolio with trends and evidence.](client-management-software-spreadsheet-vs-portfolio.png)
 
+<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 The Friday RAG update is a snapshot of opinion, built by hand, looking backward. A head of client service described her health tracker as a Google Sheet her team updates every month, and called the process manual. Another said the sheet is always lagging behind when it comes to issues.
 
 The cost is [proactivity](https://kaizan.ai/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/). In the RSW/US 2024 New Year Outlook Report, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.

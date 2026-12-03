@@ -1,0 +1,125 @@
+{
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "@@PAGE@@#webpage",
+      "url": "@@PAGE@@",
+      "name": "How The Kite Factory Uses AI to Unify Client Data and Improve Operational Visibility",
+      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "https://kaizan.ai/#website"
+      },
+      "breadcrumb": {
+        "@id": "@@PAGE@@#breadcrumb"
+      },
+      "author": {
+        "@id": "https://kaizan.ai/#james-caples"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "h1 ~ p:first-of-type"
+        ]
+      },
+      "video": {
+        "@id": "@@PAGE@@#video"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "@@PAGE@@#article",
+      "mainEntityOfPage": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "url": "@@PAGE@@",
+      "headline": "@@TITLE@@",
+      "name": "@@TITLE@@",
+      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "image": [
+        "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png"
+      ],
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      },
+      "datePublished": "2026-05-18",
+      "articleSection": "Client software"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "@@PAGE@@#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Kaizan",
+          "item": "@@ROOT@@/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "@@ROOT@@/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Client software",
+          "item": "@@ROOT@@/blog/client-software/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "@@TITLE@@",
+          "item": "@@PAGE@@"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kaizan.ai/#james-caples",
+      "name": "James Caples",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "worksFor": {
+        "@id": "https://kaizan.ai/#organization"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "London",
+          "addressCountry": "GB"
+        }
+      },
+      "knowsAbout": [
+        "Client success",
+        "Client health scoring",
+        "Client management",
+        "Account management"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/james-caples/"
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "Gabriella Krite on unifying client data at The Kite Factory",
+      "description": "Gabriella Krite, Managing Partner of Operations at The Kite Factory, explains how client data became fragmented across teams, tools and individuals as the agency grew, and how Kaizan gave her team one view of every client.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png",
+      "uploadDate": "2026-05-18",
+      "embedUrl": "https://www.youtube.com/embed/z0F95dq25o4",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      }
+    }
+  ]
+}

@@ -66,7 +66,17 @@ Kaizan's 2026 Client Service Benchmark, built from an anonymised dataset of real
 
 ## What client data to track against each object
 
-Once the five objects exist, each one needs its own short field list. This isn't exhaustive, and an agency should drop anything it won't actually keep current or keep accurate as client data for reporting and follow-up, but it's the starting set we'd build from.
+Once the five objects exist, each one needs its own short field list. Keeping those fields accurate is its own routine, covered in [CRM hygiene for account teams](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/). This isn't exhaustive, and an agency should drop anything it won't actually keep current or keep accurate as client data for reporting and follow-up, but it's the starting set we'd build from.
+
+| Object | Fields to track |
+| --- | --- |
+| Client | Name and legal entity; master contract type, end date and notice period; total annual value; senior agency sponsor; rolled-up health status |
+| Brand | Name linked to its Client; services in scope; annual budget; brand-level renewal date; brand health status; agency-side and client-side leads |
+| Campaign | Name linked to its Brand; flight dates; channel and deliverables; budget; status; outcome summary |
+| Stakeholder | Name, title and email; role type; date of last contact; agency-side relationship owner; engagement notes |
+| Renewal | Contract it attaches to; renewal date and notice period; named owner; stage or probability; key risks |
+
+The detail behind each row follows.
 
 **Client fields**
 
@@ -126,13 +136,13 @@ The third is tracking the renewal at the right object. A master contract renewal
 
 > For me, it's a relationship builder. I've been doing this for 30 years. I'm a pick up the phone, I'm gonna come and see you kind of person. And we don't live in that world anymore.
 >
-> — MD and Chief Client Officer, Agency Client C (full-service advertising agency)
+> — MD and Chief Client Officer, Agency Client B (full-service advertising agency)
 
 The fields in a CRM don't build that relationship. They just need to be structured so the team can see where it's thinning before a renewal date forces the conversation.
 
 ## How to build this CRM solution in Salesforce or HubSpot
 
-Most agencies already have crm software and crm tools in place, usually Salesforce or HubSpot CRM. The fix here isn't new software. It's a different object structure inside the CRM already paid for.
+Most agencies already have CRM software in place, usually Salesforce or HubSpot CRM, and if you are still comparing options, our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) sorts the tools by type. The fix here isn't new software. It's a different object structure inside the CRM already paid for.
 
 **In Salesforce.** Salesforce is a CRM platform with configurable crm features that suit this model well. Check how many custom objects your edition allows before you commit to the model. Build Brand as a custom object with a lookup to Account (Client). Build Campaign as a custom object related to Brand, or repurpose Salesforce's native Campaign object if the team already uses it for attribution and marketing automation workflows. Model Stakeholder as Contact records joined to Brand and Campaign through a junction object carrying a Role picklist, so one person can sit on several brands without duplicating their record. Track Renewal as an Opportunity record type attached to Brand or Account, with a required Owner field and its own Close Date, kept separate from any other renewal on the account.
 
@@ -156,7 +166,7 @@ If you want to see how that signal layer would sit on your own client, brand and
 ## Frequently asked questions
 
 **What should an advertising agency track in its CRM beyond deals?**
-A good agency CRM should track client data at the client, brand, campaign, stakeholder, and renewal levels, not just deals.
+An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to.
 
 
 

@@ -270,7 +270,7 @@
       "@id": "@@PAGE@@#tool-gainsight",
       "name": "Gainsight",
       "applicationCategory": "Score and health",
-      "description": "Best for: Large SaaS client success orgs",
+      "description": "Best for: Large software client success orgs",
       "url": "https://www.gainsight.com/"
     },
     {
@@ -278,7 +278,7 @@
       "@id": "@@PAGE@@#tool-churnzero",
       "name": "ChurnZero",
       "applicationCategory": "Score and health",
-      "description": "Best for: Mid-market SaaS wanting churn prediction",
+      "description": "Best for: Mid-market software wanting churn prediction",
       "url": "https://churnzero.com/"
     },
     {
@@ -302,7 +302,7 @@
       "@id": "@@PAGE@@#tool-vitally",
       "name": "Vitally",
       "applicationCategory": "Score and health",
-      "description": "Best for: Mid-market SaaS teams",
+      "description": "Best for: Mid-market software teams",
       "url": "https://www.vitally.io/"
     },
     {
@@ -326,7 +326,7 @@
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
       "applicationCategory": "Score and health",
-      "description": "Best for: Agencies, consultancies and professional services firms running many client relationships across dispersed teams. Client intelligence platform; priced by number of clients.",
+      "description": "Best for: Agencies, consultancies and professional services firms running many client relationships across dispersed teams. Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
       "url": "@@ROOT@@/product/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -426,7 +426,7 @@
           "name": "What is the best account management software for agencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There isn't a single best account management software for every agency, because the right one depends on the job you're missing: capture, system of record, scoring, or automation. For agencies specifically, where the signal lives in calls and email rather than product usage data, a platform built to manage the client journey in conversation-driven relationships (like Kaizan) tends to fit better than a SaaS-first CS tool built around usage logs.",
+            "text": "There isn't a single best account management software for every agency, because the right one depends on the job you're missing: capture, system of record, scoring, or automation. For agencies specifically, where the signal lives in calls and email rather than product usage data, a platform built to manage the client journey in conversation-driven relationships (like Kaizan) tends to fit better than a software-first CS tool built around usage logs.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -462,7 +462,7 @@
           "name": "How much do client success tools cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced by number of clients with unlimited users, so the cost follows your client count rather than your headcount. Price on quote.",
+            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -622,8 +622,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -852,6 +851,19 @@
       "caption": "Five-step 30-day plan for moving off the RAG spreadsheet.",
       "description": "Five-step 30-day plan for moving off the RAG spreadsheet.",
       "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "From client call to health score to follow-up, with no admin in between",
+      "description": "A short walkthrough of how a client call becomes a health score and a suggested follow-up automatically, with no manual logging in between.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/client-service-tech-stack/video-poster.jpg",
+      "uploadDate": "2026-11-05",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/client-service-tech-stack/video.mp4",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      }
     }
   ]
 }

@@ -17,17 +17,24 @@ date_modified: 2026-12-03
 
 **A Group Account Director at Gravity Global says tools like Kaizan help client teams spot the quiet signals of a slipping relationship early, back up instinct with data, cut manual admin, and protect the time for the human work that keeps clients close.**
 
-When a client relationship goes quiet, you rarely see it coming.
+When a client relationship [goes quiet](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), you rarely see it coming.
 
 We recently sat down with a Group Account Director at Gravity Global to talk about what running client relationships actually looks like right now for account directors, account managers, and other client services professionals managing multiple accounts: the pressure, the risks, and where the right tools genuinely help.
 
 The conversation covers the client relationship challenges that tend to stay hidden until they affect retention, how AI can surface early signs of disengagement, what client health scoring and post-call recaps add to onboarding and team alignment, and why the best systems support human relationships rather than replace them. If you only take one idea away, make it this one: the relationships that hurt you most are usually the ones you stopped noticing.
 
+**Key takeaways**
+
+- Client relationships rarely break in one moment; they erode through lower engagement and vaguer feedback.
+- Data confirms the instinct of experienced account directors and reminds them what to do next.
+- Post-call recaps let a colleague who missed the meeting step straight into action.
+
 ## Watch the full conversation
 
 Prefer to hear the full conversation? Watch the full interview on YouTube.
 
-<a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/iEmMPkblbs8?si=3RlKsQe-YM_zKZu2" target="_blank" rel="noopener">Watch the full video →</a>
+<div class="kz-yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/iEmMPkblbs8" title="How Gravity Global Uses AI to Strengthen Client Relationships" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="kz-yt-link"><a href="https://www.youtube.com/watch?v=iEmMPkblbs8" target="_blank" rel="noopener">Watch it on YouTube</a></p>
 
 ## More with less, without dropping the human part
 
@@ -103,6 +110,30 @@ We asked her to describe Kaizan in three words. She could not quite stop at thre
 >
 > — Group Account Director, Agency Client A
 
-That is the version of AI worth building toward for client services teams in the industry: something that supports a more dynamic client team while keeping a consistent team from start to finish, not something that quietly replaces the human relationship, but something that protects it. It catches the signals you would have missed, confirms the instincts you already trust, and gives you back the time and clarity to do the strategic, human work that protects room for growth and innovation and keeps clients close.
+That is the version of AI worth building. It supports the client team, keeps the relationship human, and gives people back the time for strategic work. It catches the signals you would have missed and confirms the instincts you already trust.
 
 In a world of more with less, that is what stops a relationship from going quiet before you ever see it coming.
+
+**Related reading:** [how another agency caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and the [client health playbook](https://kaizan.ai/resources/client-health-playbook/).
+
+## Frequently asked questions
+
+### What is client drift?
+
+Client drift is the gradual erosion of a client relationship. Ada Cavalmoretti of Gravity Global describes engagement dipping, feedback turning vague and the partnership becoming more transactional, so slowly that teams often notice only once it is well advanced and they are already on the back foot.
+
+### How can account teams spot a client relationship slipping early?
+
+Ada looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's client memory of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
+
+### Why use data when account directors already have good instincts?
+
+Experienced account directors can usually feel when something is off, but a full book of clients is hard to hold in your head. Ada finds data sharpens and confirms instinct, and reminds her what needs doing next. Sometimes, she says, having it confirmed is as useful as knowing it.
+
+### How do post-call recaps help when you miss a meeting?
+
+When a diary clash means Ada cannot attend, she opens the recap to get up to speed on what was said, the actions and the next steps, then steps straight into action. She does not need to set up another call for a colleague to brief her.
+
+### How does client health scoring with CARE help account teams?
+
+Ada checks the CARE score to see how a client is doing, whether anything has changed and what she can do to improve it. A score only earns its place if it prompts an action, and she says it also helps surface both risk and growth opportunities.

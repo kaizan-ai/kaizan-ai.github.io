@@ -364,7 +364,7 @@
         "client tracking",
         "SuiteDash",
         "Clinked",
-        "Copilot",
+        "Assembly (formerly Copilot)",
         "Moxo"
       ],
       "wordCount": 3924,
@@ -451,6 +451,11 @@
           "@type": "CreativeWork",
           "url": "https://agiled.app/statistics/client-retention-statistics",
           "name": "First Page Sage via Agiled"
+        },
+        {
+          "@type": "CreativeWork",
+          "url": "https://assembly.com/updates/copilot-is-now-assembly",
+          "name": "Assembly: Copilot is now Assembly"
         }
       ],
       "relatedLink": [

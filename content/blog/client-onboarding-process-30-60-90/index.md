@@ -6,10 +6,12 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A client onboarding process maps a new account from signed contract to steady-state delivery across 30, 60 and 90 days. Steps, owners, scripts and a worked example.
+meta_description: "A client onboarding process maps a new account from signed contract to steady-state delivery in 30, 60 and 90 days. Owners, scripts and a worked example."
 cover: client-onboarding-process-30-60-90-timeline.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 draft: false
+date_modified: 2026-12-02
 tags: [client onboarding, onboarding process, 30-60-90 plan, agencies, stakeholder mapping, client success]
 brand: false
 ---
@@ -96,13 +98,13 @@ The following is an illustrative composite, built from the pattern above rather 
 
 **Day 6.** The stakeholder map goes out: 4 contacts, 2 flagged as decision-makers, contact frequency targets set at every 2 weeks for the budget holder and monthly for the rest.
 
-**Day 18.** The Account Manager spots a competitor's product launch relevant to the client's category and raises it unprompted on the next call, two weeks ahead of the 60-day target for proactive market intelligence.
+**Day 18.** [The Account Manager](/for/account-manager/) spots a competitor's product launch relevant to the client's category and raises it unprompted on the next call, two weeks ahead of the 60-day target for proactive market intelligence.
 
 **Day 28.** The 30-day check-in confirms scope is holding. One success criterion (reporting cadence) is behind; the client agrees a revised date rather than being surprised by it later.
 
 **Day 52.** The finance stakeholder, added on day 1, goes quiet well past the agreed contact frequency. The gap gets flagged against the contact target and closed with a direct email.
 
-**Day 70.** The first QBR runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
+**Day 70.** [The first QBR](/blog/playbooks-and-templates/qbr-agenda-and-format/) runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
 
 **Day 90.** The account moves to steady-state with a named owner, a confirmed cadence, and a written note on what nearly went wrong (the undocumented in-person review promise) for the next onboarding to support continuous improvement.
 
@@ -178,9 +180,9 @@ On the first measure, the research backs up a pattern worth knowing before you p
 
 Use automation tools to automate the capture, not the relationship.
 
-**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://www.kaizan.ai/us/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
+**Safe to automate:** meeting notes and follow-up drafts via an [AI Assistant](https://kaizan.ai/product/), the stakeholder map populating itself from who's actually on calls and emails, reminders and automated emails when a client completes a step or when a decision-maker goes quiet past target, and the account brief pulling forward into the QBR deck automatically instead of being rebuilt from scratch; once the account brief or kickoff outputs are logged, you can also assign tasks with deadlines through the same workflow.
 
-**Keep human:** the kickoff call itself, the judgement call on whether a client's silence is fine or a risk, and the actual QBR conversation.
+**Keep human:** the kickoff call itself, the judgement call on whether a client's silence is fine or a risk, and the [actual QBR conversation](/blog/playbooks-and-templates/what-is-a-qbr/).
 
 The case for automating capture specifically, rather than leaving it to whoever remembers, comes through clearly in how practitioners describe the alternative. A Senior Client Partner at one agency client described the shift: "I immediately found it incredibly useful, initially because I was so used to frantically scribbling notes in meetings. So the fact that that part was taken away from me was really useful" (Senior Client Partner, Agency Client B). And on handing off an account mid-relationship, a Managing Partner at another agency client pointed to the time saved when a senior person doesn't have to sit through a whole call to get what they need: "Senior team time that's saved by not having to be on every call. You just jump in and watch that 30-second clip rather than have to be on the whole thing to still get the same outcome" (Managing Partner, Agency Client A). That's the test worth applying to any part of this plan: if a human has to remember to do it, it will eventually get skipped; if a system captures it automatically and a human decides what to do about it, it holds up.
 
@@ -206,7 +208,7 @@ That last pattern is common enough to be worth naming on its own. Teams that rel
 A client onboarding workflow is the entire client onboarding process mapped from the first interaction through kickoff, delivery setup, and handover into steady-state account management. It should be documented in a client onboarding checklist so each step is clear, repeatable, and easy to improve over time.
 
 **What are the client onboarding process steps a team should document?**
-Document the essentials: goals and success criteria, scope, timeline and milestones, stakeholders and owners, communication cadence, required inputs and approvals, risks and dependencies, key decisions, and next steps. Also include any onboarding materials clients should access, plus the training materials they may need, so shared documentation supports a seamless onboarding experience.
+Document the essentials: goals and success criteria, scope, timeline and milestones, stakeholders and owners, communication cadence, required inputs and approvals, risks and dependencies, key decisions, and next steps. Also include any onboarding materials clients should access, plus the training materials they may need, so shared documentation supports a smooth onboarding experience.
 
 **How long should the client onboarding process take?**
 It varies by client, but the goal is a smooth experience across the first 30, 60, and 90 days rather than rushing onboarding new accounts. That staged approach helps get the relationship started on the right foot.
@@ -227,4 +229,4 @@ Yes, teams can automate reminders, document collection, and project management u
 
 ---
 
-If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://kaizan.ai/).

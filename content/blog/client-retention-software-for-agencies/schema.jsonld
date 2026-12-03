@@ -81,7 +81,7 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "description": "Client intelligence platform; priced by number of clients."
+      "description": "Client success platform; priced per client under management."
     },
     {
       "@type": "FAQPage",
@@ -97,7 +97,7 @@
           "name": "What is the best client retention management software for agencies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For agencies and other service firms, it's whichever tool scores relationship health from real conversations rather than product usage, since most agency clients never log into a product. Of the tools compared here, Kaizan is built specifically for that case; the other four were built for B2B SaaS.",
+            "text": "For agencies and other service firms, it's whichever tool scores relationship health from real conversations rather than product usage, since most agency clients never log into a product. Of the tools compared here, Kaizan is built specifically for that case; the other four were built for B2B software.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -124,7 +124,7 @@
           "name": "How much does client retention software cost, and what does client attrition cost us?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan is priced by number of clients. Price on quote. Set either against the cost of client attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.",
+            "text": "Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan: priced per client under management, with unlimited users. Talk to us for a price built on your own figures. Set either against the cost of client attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -133,7 +133,7 @@
           "name": "Is there free client retention software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data with no card required, which is the closest equivalent to testing before committing.",
+            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data which is the closest equivalent to testing before committing.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -306,8 +306,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "jobTitle": "Client Success Manager",
-      "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -419,12 +418,6 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://forge.so/agency-benchmarks",
-          "name": "forge.so",
-          "description": "Agency Benchmarks Report 2026: Margin, Growth, Retention & More"
-        },
-        {
-          "@type": "CreativeWork",
           "url": "https://focus-digital.co/average-marketing-agency-churn/",
           "name": "focus-digital.co",
           "description": "Average Marketing Agency Churn: 2026 Report"
@@ -448,15 +441,15 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://oliv.ai/blog/gainsight-pricing-cost-per-user",
-          "name": "oliv.ai",
-          "description": "Gainsight pricing and cost per user 2026"
+          "url": "https://www.vendr.com/marketplace/gainsight",
+          "name": "vendr.com",
+          "description": "Gainsight pricing, Vendr transaction data (102 deals)"
         },
         {
           "@type": "CreativeWork",
           "url": "https://fungies.io/?p=40846",
           "name": "fungies.io",
-          "description": "10 Best Client Success Software for SaaS in 2026"
+          "description": "10 Best Client Success Software for software in 2026"
         }
       ],
       "relatedLink": [
@@ -516,6 +509,19 @@
       "caption": "Modelled annual benefit of retention software at 150, 1,000 and 10,000 employees, split into three sources.",
       "description": "Modelled annual benefit of retention software at 150, 1,000 and 10,000 employees, split into three sources.",
       "inLanguage": "@@LANG@@"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "See a risk alert land before the QBR, not after it",
+      "description": "A short walkthrough of a risk alert reaching an account team ahead of a quarterly business review, rather than after it, using conversation signals from email, calls and meetings.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/client-retention-software-for-agencies/video-poster.jpg",
+      "uploadDate": "2026-11-05",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/client-retention-software-for-agencies/video.mp4",
+      "inLanguage": "@@LANG@@",
+      "isPartOf": {
+        "@id": "@@PAGE@@#webpage"
+      }
     }
   ]
 }

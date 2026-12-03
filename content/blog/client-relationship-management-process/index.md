@@ -6,10 +6,14 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk and renew.
+meta_description: "A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk, renew."
 cover: client-relationship-management-process-seven-steps.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 draft: false
+date_modified: 2026-12-02
+howto: "The client relationship management process in seven steps"
+howto_section: "The client relationship management process in seven steps"
 tags: [client relationship management, crm process, client relationships, account management, renewals, playbook]
 brand: false
 ---
@@ -120,7 +124,7 @@ Define what counts as a risk signal in advance, so nobody has to decide in the m
 >
 > — Chief Operating Officer, Agency Client D
 
-The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. The gap usually isn't a missing signal. It's a signal nobody was watching for.
+The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. <!-- ADD STAT: source needed --> The gap usually isn't a missing signal. It's a signal nobody was watching for.
 
 **Script to copy**, the client-facing message that gets ahead of a problem rather than reacting to it:
 
@@ -171,7 +175,7 @@ Review these four numbers at the same monthly cadence as Step 5, so the process 
 >
 > — MD and Chief Client Officer, Agency Client A
 
-**Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for more seamless data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
+**Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for smoother data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
 
 **Keep human:** deciding whether and how to escalate a risk, approving anything before it reaches the client, how to open a difficult renewal conversation, and when to push back on scope. These decisions depend on context a system can surface but shouldn't make unsupervised.
 
@@ -233,4 +237,4 @@ Yes. The standard five-step process (generate, convert, retain, upsell, support)
 
 ---
 
-If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](https://www.kaizan.ai/us/).
+If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](https://kaizan.ai/).
