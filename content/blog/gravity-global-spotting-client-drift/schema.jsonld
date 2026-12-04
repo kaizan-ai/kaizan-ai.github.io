@@ -9,7 +9,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Gravity Global’s Ada Cavalmoretti on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
+      "description": "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
       "image": [
         "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png"
       ],
@@ -26,16 +26,10 @@
       "keywords": "client relationship, artificial intelligence, advertising, client retention, account management",
       "about": [
         {
-          "@id": "@@PAGE@@#a"
-        },
-        {
           "@id": "@@PAGE@@#gravity-global"
         }
       ],
       "mentions": [
-        {
-          "@id": "@@PAGE@@#a"
-        },
         {
           "@id": "@@PAGE@@#gravity-global"
         }
@@ -50,15 +44,6 @@
       }
     },
     {
-      "@type": "Person",
-      "@id": "@@PAGE@@#a",
-      "name": "Ada Cavalmoretti",
-      "jobTitle": "Group Account Director",
-      "worksFor": {
-        "@id": "@@PAGE@@#gravity-global"
-      }
-    },
-    {
       "@type": "Organization",
       "@id": "@@PAGE@@#gravity-global",
       "name": "Gravity Global"
@@ -68,8 +53,8 @@
       "@id": "@@PAGE@@#img-1",
       "url": "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/gravity-global-spotting-client-drift/cover.png",
-      "caption": "Title card with a portrait of Ada Cavalmoretti, Group Account Director, and the Gravity logo, beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late.",
-      "description": "Title card with a portrait of Ada Cavalmoretti, Group Account Director, and the Gravity logo, beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late.",
+      "caption": "Title card beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late.",
+      "description": "Title card beside the title How Gravity Global Uses AI to See a Client Relationship Slipping Before It Is Too Late.",
       "inLanguage": "@@LANG@@"
     },
     {
@@ -77,7 +62,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "Gravity Global’s Ada Cavalmoretti on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
+      "description": "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -100,7 +85,7 @@
       "@type": "VideoObject",
       "@id": "@@PAGE@@#video",
       "name": "How Gravity Global Uses AI to Strengthen Client Relationships",
-      "description": "Gravity Global’s Ada Cavalmoretti on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
+      "description": "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time.",
       "thumbnailUrl": "https://i.ytimg.com/vi/iEmMPkblbs8/hqdefault.jpg",
       "uploadDate": "2026-07-03",
       "duration": "PT4M30S",

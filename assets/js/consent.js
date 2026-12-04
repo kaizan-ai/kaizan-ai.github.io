@@ -1,4 +1,4 @@
-/* Kaizan — cookie consent pop-up (centred modal).
+/* Kaizan - cookie consent pop-up (centred modal).
    Markup lives in tools/build.py (cookie_consent_html, emitted by page_foot
    on every page); styles are the .cb-* rules in assets/css/site.css. This
    file wires up the dialog's behavior and syncs consent to our trackers.
@@ -6,12 +6,12 @@
    GTM itself always loads (see gtm_head_snippet() in tools/build.py, which
    also sets Google Consent Mode v2 defaults to "denied"). This file calls
    gtag('consent', 'update', …) once a visitor chooses, mapped from our
-   categories to Google's signals — Statistics → analytics_storage,
+   categories to Google's signals - Statistics → analytics_storage,
    Marketing → ad_storage/ad_user_data/ad_personalization, Preferences →
    functionality_storage/personalization_storage. Whether GTM's own
    third-party tags (HubSpot, LinkedIn, ads pixels) actually respect that is
    down to "Additional Consent Checks" configured per tag inside the GTM
-   container itself — outside this repo.
+   container itself - outside this repo.
    HubSpot's own direct tracking script (not routed through GTM) still loads
    only once "Marketing" is allowed, since that one we fully control here;
    the Meta Pixel (loadMetaPixel) is gated the same way.
@@ -122,8 +122,7 @@
   }
 
   // The card is non-modal (docked to the bottom, page stays usable), so it
-  // only takes focus when the visitor asked for it via "Cookie settings" —
-  // not when it appears on its own on a first visit.
+  // only takes focus when the visitor asked for it via "Cookie settings" - // not when it appears on its own on a first visit.
   function open(tab, focus) {
     var saved = read() || {};
     switches.forEach(function (s) { s.checked = !!saved[s.dataset.cat]; });   // all OFF by default

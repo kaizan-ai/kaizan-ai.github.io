@@ -4,7 +4,7 @@ date: 2026-11-05
 author: James Caples, Client Success Manager
 category: POV
 topic: client-software
-excerpt: A guide to agency software sorted by the eight jobs a stack has to cover, from first pitch to retainer renewal, with tools compared and costs modelled by headcount.
+excerpt: Agency tools sorted by the eight jobs a stack has to cover, from first pitch to renewal, with tools compared and costs modelled by headcount.
 cover: agency-software-stack-eight-jobs.png
 draft: false
 tags: [agency software, software stack, client management, psa, client intelligence, client retention]
@@ -13,11 +13,14 @@ meta_description: "The 2026 agency tools stack across eight jobs, from new busin
 keywords: [agency software stack, agency tools, digital agency software, software for creative agencies, all-in-one agency software, agency tech stack, marketing agency tools, PSA software]
 date_modified: 2026-11-05
 meta_author: James Caples
+youtube: K7fq48PjFLQ
+video_title: "Agency Software Stack 2026: The Client Success Layer"
+video_duration: PT48S
 ---
 
 A digital agency needs software across eight jobs: new business and CRM, onboarding, project and delivery management, creative production and review, time and resourcing, finance and invoicing, client reporting, and client intelligence for retention. Most agencies run six to ten tools covering these jobs, not one platform that does everything.
 
-This guide sorts the agency software market by the job each tool does, from the first pitch to the retainer renewal conversation, so you can find the gap in your own stack instead of reading another flat top-10 list. We've mapped the tools by lifecycle stage, built a cost comparison by headcount, and been explicit about where even the best all-in-one suites stop.
+This guide sorts digital agency software and other agency tools by the job each one does, from the first pitch to the retainer renewal conversation, so you can find the gap in your own stack instead of reading another flat top-10 list. We've mapped the tools by lifecycle stage, built a cost comparison by headcount, and been explicit about where even the best all-in-one suites stop.
 
 **Key takeaways**
 
@@ -63,7 +66,7 @@ Almost every agency we talk to starts the same way: a CRM for new business, a pr
 
 **Context leaves when an account director leaves.** A head of operations at another agency client described her team's reality this way: project management had quietly become the job, when it should have been planning the work and running the relationship. New hires had to rebuild client context from scratch because none of it lived anywhere durable.
 
-**Nobody can evidence which clients are at risk, until the client raises it first.** By the time a client emails to say they're reviewing the relationship, the spreadsheet has already failed at its one job. In the RSW/US 2024 New Year Outlook Report, a survey of agency new-business and marketing decision-makers, 45% cited an agency's lack of proactivity as their top reason for conducting a review. A stack with no early-warning layer only ever finds out after the client has decided.
+**Nobody can evidence which clients are at risk, until the client raises it first.** By the time a client emails to say they're reviewing the relationship, the spreadsheet has already failed at its one job. In the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/), a survey of agency new-business and marketing decision-makers, 45% cited an agency's lack of proactivity as their top reason for conducting a review. A stack with no early-warning layer only ever finds out after the client has decided.
 
 **Tools get added, never retired.** An executive director at a research and insights agency we spoke with described a familiar pattern: a forecast here, a CRM there, and a scattering of spreadsheets and systems that don't really talk to each other, each claiming to be the record for something. Nobody owns the decision to kill the old one when a new one gets bought, so the stack only ever grows.
 
@@ -123,7 +126,7 @@ What matters: a reporting platform that consolidates marketing data from multipl
 
 The job: know whether a relationship is strengthening or slipping, across every account, before the client has to tell you.
 
-This is the job every other category in this list leaves open. A CRM records deals. A project tool records tasks. Neither one tells you that a decision-maker has gone quiet for six weeks, or that sentiment on a call dipped before the client said anything explicit. This is where client intelligence or client success software sits: it helps keep clients informed, supports stronger client communication, and, in the best setups, can consolidate client data from the CRM, project tool, and communication channels rather than creating another silo. It's covered in full further down.
+This is the job every other category in this list leaves open. A CRM records deals. A project tool records tasks. Neither one tells you that a decision-maker has gone quiet for six weeks, or that sentiment on a call dipped before the client said anything explicit. This is where client intelligence or [client retention software for agencies](/blog/client-software/client-retention-software-for-agencies/) sits: it helps keep clients informed, supports stronger client communication, and, in the best setups, can consolidate client data from the CRM, project tool, and communication channels rather than creating another silo. It's covered in full further down.
 
 ### Underneath All Eight: Communications And The AI Layer
 
@@ -171,7 +174,7 @@ The all-in-one versus best-of-breed question has a third option that comes up co
 
 ## Software For Creative Agencies: What's Actually Different
 
-Most generic "agency software" advice is written with a media or digital-marketing agency in mind: campaigns, retainers, reporting dashboards. Software for creative agencies has to solve two problems that list rarely covers.
+Most generic "agency software" advice is written with a media or digital-marketing agency in mind: campaigns, retainers, reporting dashboards. Software for marketing agencies tends to centre on reporting and campaign tools, while software for creative agencies has to solve two problems that list rarely covers.
 
 **A real review and approval layer, not shared folders and comment threads.** Google Drive and Dropbox get used for creative storage at a huge share of agencies by default, and both fail the moment feedback needs to land on a specific frame of a video or a specific element of a layout rather than "page 3, looks a bit off." Dedicated proofing tools (Ziflow for document-heavy review, Krock.io for video and animation) exist specifically to put feedback where the asset is, with a version history that survives more than two rounds of revisions.
 
@@ -181,7 +184,7 @@ Most generic "agency software" advice is written with a media or digital-marketi
 
 ## Digital Agency Client Management: Where Should Client Data Actually Live?
 
-This is the question that comes up in nearly every stack audit we're part of, and almost nobody has a clean answer. By the time an agency has a CRM, a project tool, and a few years of email history, the real problem is how to manage client context across systems: three systems are all quietly convinced they're the record of truth for the same client, and none of them actually is.
+This is the question that comes up in nearly every stack audit we're part of (see also our guide to [client management software for agencies](/blog/client-software/client-management-software-for-agencies/)), and almost nobody has a clean answer. By the time an agency has a CRM, a project tool, and a few years of email history, the real problem in digital agency client management is how to manage client context across systems: three systems are all quietly convinced they're the record of truth for the same client, and none of them actually is.
 
 ![Three-lane data ownership: CRM owns deals, project tool owns delivery, client intelligence owns conversations.](agency-software-stack-data-ownership.png)
 
@@ -199,7 +202,7 @@ One head of client service we spoke with described this exact gap directly: her 
 
 ![Tools compared in the agency software stack guide.](agency-software-stack-tool-strip.png)
 
-We're not ranking one flat top-12 list of agency tools here; we're comparing categories, and if you're searching for marketing agency tools, a stack is eight different jobs, with the strongest tool in one job often irrelevant to another. Agencies also tend to shortlist differently depending on whether they are digital agencies, a social media agency, or another service model. Here's how the market breaks down by category, with pricing checked against each vendor's published pricing in November 2026 unless noted otherwise.
+We're not ranking one flat top-12 list of agency tools here; we're comparing categories, and if you're searching for software for marketing agencies or other marketing agency tools, a stack is eight different jobs, with the strongest tool in one job often irrelevant to another. Agencies also tend to shortlist differently depending on whether they are digital agencies, a social media agency, or another service model. Here's how the market breaks down by category, with pricing checked against each vendor's published pricing in November 2026 unless noted otherwise.
 
 | Category | Who to shortlist | Starting price | Where it breaks down |
 | --- | --- | --- | --- |
@@ -214,7 +217,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 ### CRM And New Business: HubSpot, Salesforce, Pipedrive
 
-**HubSpot** is the default for marketing-focused agencies, largely because its CRM is genuinely free and good at the basics: contacts, deals, email tracking, though agencies that want lead nurturing may also care about its marketing automation features. The trap most buyers' guides flag is HubSpot's upsell into its Marketing Hub for email marketing and landing pages, which most agencies don't need since they're usually running campaigns for clients, not for themselves. For what a CRM does not cover after the deal closes, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/).
+**HubSpot** (see also [CRM for advertising agencies](/blog/client-software/crm-for-advertising-agencies/)) is the default for marketing-focused agencies and the usual starting point for software for marketing agencies, largely because its CRM is genuinely free and good at the basics: contacts, deals, email tracking, though agencies that want lead nurturing may also care about its marketing automation features. The trap most buyers' guides flag is HubSpot's upsell into its Marketing Hub for email marketing and landing pages, which most agencies don't need since they're usually running campaigns for clients, not for themselves. For what a CRM does not cover after the deal closes, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/).
 
 **Salesforce** shows up at the larger end of the market, 500-plus-person firms and holding-company agencies, where its depth of customisation and existing enterprise relationships outweigh its steeper setup cost and learning curve.
 
@@ -250,7 +253,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 **AgencyAnalytics** is purpose-built for agency client reporting specifically: a reporting platform agencies use to turn data into client-ready reports, with automated data pulls from the ad platforms and analytics tools agencies actually run, plus white-labelled client-facing dashboards that save time by automating recurring views across clients. If you are weighing it up, read our [AgencyAnalytics alternatives](https://kaizan.ai/blog/client-software/agencyanalytics-alternatives/) guide, and see [client collaboration software](https://kaizan.ai/blog/client-software/client-collaboration-software-for-agencies/) for the portal side of client reporting.
 
-**Databox and Google Looker Studio** offer more general-purpose dashboarding, pulling from multiple marketing platforms and ad sources to centralise reporting—Looker Studio free, Databox with a wider range of pre-built integrations—at the cost of more setup work to get an agency-specific report looking client-ready.
+**Databox and Google Looker Studio** offer more general-purpose dashboarding, pulling from multiple marketing platforms and ad sources to centralise reporting - Looker Studio free, Databox with a wider range of pre-built integrations - at the cost of more setup work to get an agency-specific report looking client-ready.
 
 ### All-In-One PSA Platforms: Scoro, Productive, Function Point, Workamajig
 
@@ -266,11 +269,11 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 
 Every category above runs the business of doing the work. None of them is built to answer the question that decides whether an account renews: is this relationship actually healthy, and would anyone know before the client said something? We compare the options in [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
 
-Kaizan is a [client success platform](https://kaizan.ai/) built specifically for marketing, advertising and professional services firms with 150 to 10,000 employees (it can work for smaller firms in the right situation, but that's the range it's built for). Rather than running delivery or holding the sales pipeline, it reads from the tools that already do: it connects to [HubSpot, Salesforce, Microsoft Teams, Slack, Gmail, Outlook, Google Drive, SharePoint, Zoom, Google Meet, Jira, Asana, ClickUp, monday.com, Wrike and Notion](https://kaizan.ai/integrations/), turning every call, email and message into a single, permissioned, always-current memory for each client that helps keep clients informed and protects client relationships.
+Kaizan is a [client success software](https://kaizan.ai/) built specifically for marketing, advertising and professional services firms with 150 to 10,000+ employees (it can work for smaller firms in the right situation, but that's the range it's built for). Rather than running delivery or holding the sales pipeline, it reads from the tools that already do: it connects to [HubSpot, Salesforce, Microsoft Teams, Slack, Gmail, Outlook, Google Drive, SharePoint, Zoom, Google Meet, Jira, Asana, ClickUp, monday.com, Wrike and Notion](https://kaizan.ai/integrations/), turning every call, email and message into a single, permissioned, always-current memory for each client that helps keep clients informed and protects client relationships.
 
 That memory gets scored by CARE, the predictive model for client relationships, across four dimensions: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities. The result is a health score on every account, tracked over time, with early alerts for the warning signs a RAG spreadsheet only catches after the fact: a sentiment dip or a fall in activity with stakeholders.
 
-Gabriella Krite, Managing Partner, Operations, The Kite Factory, described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale her team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
+A Managing Partner, Operations, at Agency Client K described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale the team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
 
 Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a free 14-day pilot on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
 

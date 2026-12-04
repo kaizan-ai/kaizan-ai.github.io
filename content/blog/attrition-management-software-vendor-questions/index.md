@@ -1,21 +1,24 @@
 ---
-title: "Attrition Management Software: What to Ask Vendors About Data and Models"
-meta_title: "Attrition Management Software: What to Ask Vendors"
+title: "Churn Management Software: What to Ask Vendors About Attrition Data and Models"
+meta_title: "Churn Management Software: What to Ask Vendors"
 date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: client-software
-excerpt: Attrition management software splits into usage-data and conversation-data models. See which fits your firm and the twelve questions to ask every vendor.
+excerpt: Churn management software (attrition management) splits into usage-data and conversation-data models. See which fits your firm and 12 vendor questions.
 cover: attrition-management-vendor-questions-twelve.png
 draft: false
 tags: [attrition prediction, attrition management software, vendor evaluation, conversation data, data security, client health]
+youtube: zK9PrLbwagY
+video_title: "Churn Prediction Software: Can It Explain Why a Score Dropped?"
+video_duration: PT44S
 ---
 
-Attrition management software scores the risk that a client leaves, but two different kinds of model hide under that label. Usage-data models watch what a client does inside a product: logins, features, seats. Conversation-data models watch what a client says in calls, emails and chat. Ask any vendor which one they built, before you ask about price.
+Attrition management software, also called churn management software, scores the risk that a client leaves, but two different kinds of model hide under that label. Usage-data models watch what a client does inside a product: logins, features, seats. Conversation-data models watch what a client says in calls, emails and chat. Ask any vendor which one they built, before you ask about price.
 
-## The two kinds of attrition prediction software, hiding under one label
+## The Two Kinds Of Churn Management Software, Hiding Under One Label
 
-Almost half of marketers, 45%, name a lack of proactivity as the top reason they put an agency or service firm under review ([RSW/US, 2024 New Year Outlook Report](https://www.rswus.com/)). Client attrition prediction software exists to close that gap: score the relationship before the client decides to leave, not after, so teams can predict client attrition and reduce client attrition. But "attrition prediction" describes two genuinely different products, built for two genuinely different businesses.
+Almost half of marketers, 45%, name a lack of proactivity as the top reason they put an agency or service firm under review ([2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/)). Client attrition prediction software, the core of any churn management software, exists to close that gap: score the relationship before the client decides to leave, not after, so teams can predict client attrition and reduce client attrition. But "attrition prediction" describes two genuinely different products, built for two genuinely different businesses.
 
 **Usage-data models** were built for product-led SaaS. They score risk from what a client does inside a piece of software: logins, feature adoption, seat utilisation, support ticket volume, NPS surveys, using client behaviour and client data as the basis for the score. Gainsight, ChurnZero, Totango and similar tools sit in this category. The model works because the product generates a constant stream of behavioural exhaust, and that exhaust is a reasonable proxy for how the relationship is going.
 
@@ -23,10 +26,9 @@ Almost half of marketers, 45%, name a lack of proactivity as the top reason they
 
 A Chief Operating Officer at one agency client described the shift this way:
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "We're trying to be proactive in predicting which clients might be a churn risk. And Kaizan is a huge part of helping to identify that."
 >
-> — COO, Agency Client A
+> \- COO, Agency Client H
 
 The table below is the fast version of this whole article. Everything after it is detail.
 
@@ -51,26 +53,25 @@ Where they break: a services business has no usage layer to watch. An agency, a 
 
 ### Choose a conversation-data model when the relationship is the product
 
-Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of over a million calls and ten million emails across its client portfolio, struggling accounts were rarely silent about it. In a small sample of 26 struggling accounts, close to four in ten (10 of 26) raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/resources/white-paper/)). The signal was there. Nobody was scoring it.
+Conversation-data models earn their keep in exactly the situation usage-data models cannot reach: a team that talks to clients rather than shipping them software. The evidence in favour of this approach is stronger than most buyers expect. In Kaizan's analysis of 11M+ client conversations across its client portfolio, struggling accounts were rarely silent about it. In a small sample of 26 struggling accounts, close to four in ten (10 of 26) raised the same warning sign repeatedly, across multiple periods, in ordinary conversation, creating an early way to identify clients at risk and track overall client health before the relationship broke down ([The Client Service Benchmark 2026, Finding 06](https://kaizan.ai/resources/white-paper/)). The signal was there. Nobody was scoring it.
 
 Where conversation-data models break, including Kaizan's own: they need a reasonable volume of calls, emails and messages to work from. A client relationship run almost entirely through a third party, or one with very little recorded communication, gives the model thin material. And no conversation-data model replaces judgement entirely. The output is a score and the evidence behind it, which supports client health monitoring rather than replacing team judgement, not a verdict; a team still has to read the risk and decide what to do about it.
 
 A second agency leader described the practical effect of moving from gut feel to a conversation-scored view:
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 >
-> — MD and Chief Client Officer, Agency Client B
+> \- MD and Chief Client Officer, Agency Client B
 
 ## Do you need both?
 
-Most firms need exactly one. The overlap case is narrower than vendors in this space like to suggest, but it is real: a company that sells software with genuine usage telemetry and also runs a high-touch services or implementation team alongside it. A platform business with embedded client success teams managing ongoing client relationships is the clearest example. There, a usage-data model can watch the product side, and a conversation-data model can watch the relationship side, and the two answer different questions about the same account, with a dedicated client success platform sometimes sitting alongside attrition prediction rather than replacing it.
+Most firms need exactly one churn management software model, not two. The overlap case is narrower than vendors in this space like to suggest, but it is real: a company that sells software with genuine usage telemetry and also runs a high-touch services or implementation team alongside it. A platform business with embedded client success teams managing ongoing client relationships is the clearest example. There, a usage-data model can watch the product side, and a conversation-data model can watch the relationship side, and the two answer different questions about the same account, with dedicated client success software sometimes sitting alongside attrition prediction rather than replacing it.
 
 For a pure services business, running both is rarely worth the cost. A usage-data model with no usage to score will return a flat or meaningless signal, and a second tool is a second thing for the account team to check, log into and trust. If your firm's clients do not use a shared product, the usage-data half of a "run both" stack is dead weight.
 
-## The question list: what to ask any attrition prediction vendor
+## The Question List: What To Ask Any Churn Management Software Vendor
 
-These are the questions worth asking every vendor on a shortlist, including attrition management platform and client attrition software options, though the main focus here is still prediction vendors. A vendor that dodges three or more of these is telling you something.
+These are the questions worth asking every vendor on a shortlist, including churn management software, attrition management platform and client attrition software options, though the main focus here is still prediction vendors. A vendor that dodges three or more of these is telling you something.
 
 ![Twelve attrition prediction vendor questions grouped into three sets: on the data, on the model, and on data handling and governance.](attrition-management-vendor-questions-twelve.png)
 
@@ -80,10 +81,9 @@ These are the questions worth asking every vendor on a shortlist, including attr
 2. **Does the model need the client to do anything?** Usage-data tools need the client logging in. Conversation-data tools need the team's own calls and emails to be captured, which usually means a meeting bot or email integration, not client participation.
 3. **Is the signal observed or self-reported?** A survey score is an opinion a client chose to give you, often when they were already unhappy enough to say so, or too polite to. A conversation signal is something the team actually said or heard. One client, reflecting on the shift, put it plainly:
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 > "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
-> — Head of International Client Team, Agency Client C
+> \- Head of International Client Development, Agency Client I
 
 4. **Does a quiet account score as safe, or as a blind spot?** This is the single best question to separate a well-built model from a naive one. Kaizan's own portfolio data shows the opposite of what intuition suggests: the strongest accounts surface roughly twice as many risk mentions as the weakest ones, 15.3 against 6.9 per account per year ([The Client Service Benchmark 2026, Finding 07, the Risk Paradox](https://kaizan.ai/resources/white-paper/)). A healthy, well-covered relationship generates more conversation for risk to show up in. A model that reads silence as a green light has the logic backward; ask the vendor directly how their model treats it.
 
@@ -120,7 +120,7 @@ A 14-day pilot on your own data, before any commercial conversation, is the fast
 
 ## How we approached this
 
-The category split (usage-data versus conversation-data attrition models) reflects how attrition prediction tools are actually built and marketed as of November 2026, checked against vendor sites and product documentation at the time of writing. The Kaizan-specific figures and quotes are sourced from Kaizan's own published materials: [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (analysis of over a million calls and ten million emails across Kaizan's client portfolio, anonymised, 12-month period), the [security and trust centre](https://kaizan.ai/security/), and the [product page](https://kaizan.ai/product/). Client quotes are used with the anonymity level each speaker's company agreed to. Pricing is confirmed current as of November 2026; recheck before relying on it, since vendor pricing changes without much notice in this category.
+The category split (usage-data versus conversation-data attrition models) reflects how attrition prediction tools are actually built and marketed as of November 2026, checked against vendor sites and product documentation at the time of writing. The Kaizan-specific figures and quotes are sourced from Kaizan's own published materials: [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (analysis of 11M+ client conversations across Kaizan's client portfolio, anonymised, 12-month period), the [security and trust centre](https://kaizan.ai/security/), and the [product page](https://kaizan.ai/product/). Client quotes are used with the anonymity level each speaker's company agreed to. Pricing is confirmed current as of November 2026; recheck before relying on it, since vendor pricing changes without much notice in this category.
 
 ## Frequently asked questions
 

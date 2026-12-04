@@ -7,4 +7,4 @@
 
 **Lighter strip: report and feedback.** Report and survey. Qualtrics, AgencyAnalytics, Looker Studio.
 
-Kaizan captures, scores and acts, and writes back to the CRM.
+Kaizan captures, scores and acts, alongside the CRM.

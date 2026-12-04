@@ -141,6 +141,28 @@ Together, consistent, client-centric touchpoints form the core of a client exper
 
 Using client data gives businesses a better understanding of changing client preferences and expectations over time, so they can stay attuned to these shifts and adapt their strategies accordingly. By providing a seamless and delightful experience at every touchpoint, you can strengthen client engagement, foster strong, long-lasting relationships with your clients and support business success.
 
+## Client Experience Touchpoints FAQs
+
+### What Is A Client Experience Touchpoint?
+
+A client experience touchpoint is any interaction or point of contact a client has with your business, from first awareness to ongoing support. Touchpoints can be physical or digital.
+
+### What Are Examples Of Client Touchpoints?
+
+Examples include your website, blogs, social channels, emails and newsletters, referrals, sales calls and service demos, self-service sign-ups, onboarding and ongoing client support. Every one of them can help or harm the relationship.
+
+### How Do You Optimise Client Touchpoints?
+
+Make touchpoints consistent, pay attention to the details, design them around the client, and use data and client feedback to keep improving them. Consistency covers messaging, branding and service quality across every channel.
+
+### Why Should You Optimise Client Touchpoints?
+
+Optimising touchpoints improves client satisfaction, builds loyalty, reduces client attrition, lifts conversion rates and raises brand awareness. Positive experiences also make clients less likely to switch to a competitor. Our guide to [re-engaging inactive clients](/blog/playbooks-and-templates/re-engage-inactive-clients/) covers what to do when a client has already gone quiet.
+
+### How Do You Know Which Touchpoints Need Attention?
+
+Listen to clients and track their interactions with your brand. Look at which touchpoints they complain about or praise, which they complete, and which they give up on.
+
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

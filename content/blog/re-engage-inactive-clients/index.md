@@ -98,7 +98,7 @@ Every technique above is more effective the earlier you use it. Re-engaging a cl
 
 That is the hard part. Disengagement hides in the pattern across many small interactions: the slowing replies, the cooling tone, the meetings that stop getting booked. Across a full book of clients, no team spots that by memory, especially when some have simply lost interest rather than just becoming unresponsive. It surfaces far too late, usually when a renewal is already in doubt.
 
-This is exactly what a client success platform is built to catch. When the signals from every client conversation, engagement, sentiment, responsiveness, are captured and tracked automatically, teams can identify inactive ones earlier and focus on the right accounts before a client cooling off shows up as a missed renewal. You get to re-engage while it is still a conversation, not a rescue. Kaizan is designed to surface that drift early, so your team can act on the quiet client before quiet becomes gone.
+This is exactly what client success software is built to catch. When the signals from every client conversation, engagement, sentiment, responsiveness, are captured and tracked automatically, teams can identify inactive ones earlier and focus on the right accounts before a client cooling off shows up as a missed renewal. You get to re-engage while it is still a conversation, not a rescue. Kaizan is designed to surface that drift early, so your team can act on the quiet client before quiet becomes gone.
 
 ## Getting started
 
@@ -107,5 +107,27 @@ If you want a fast win, pull your list of clients who have gone quiet in the las
 For example, start with a short email to inactive subscribers, then follow up with a tailored note for high-value accounts that still do not respond.
 
 Then fix the system behind it. The teams that rarely lose clients to silence are not better at writing re-engagement emails. They are better at noticing the silence early enough that the email still works, and choosing the right channels before that window closes.
+
+## Re-Engage Inactive Clients FAQs
+
+### What Does An Inactive Client Look Like?
+
+An inactive client disengages rather than complains. Replies slow down or stop, meetings are postponed and not rebooked, they stop asking questions, and fewer people from their side attend calls.
+
+### How Do You Re-Engage An Inactive Client?
+
+Work out why they went quiet, lead with value rather than a check-in, make it easy to respond, and reach the right person. Escalate the approach rather than the frequency, and know when to ask the direct question.
+
+### What Should A Re-Engagement Email Say?
+
+Keep it short and specific, with one easy next step and value before the ask. The guide gives three starting structures: the value-first re-open, the message to a client who has gone dark, and the re-introduction.
+
+### How Do You Win Back Lost Clients?
+
+Treat it as a fresh conversation informed by history. Acknowledge honestly why they left, lead with what has changed, and respect the answer. Timing matters, so reach out when a relevant change gives you a genuine reason.
+
+### How Can You Catch Disengagement Earlier?
+
+Track signals such as engagement, sentiment and responsiveness across every client conversation. [Client success software](/client-success-software/) captures these automatically, so teams can act while it is still a conversation rather than a rescue. You can also [segment your quiet clients](/blog/playbooks-and-templates/client-segmentation/) before outreach.
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

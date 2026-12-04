@@ -94,4 +94,26 @@ The final judgement stays with you. Connected properly, AI gets you an accurate 
 
 AI sounds like AI when the internet is all it has to work from. Connect it to your files, your emails and your client history, and the output starts to sound like your business, because it is finally based on it.
 
+## Using AI Without Sounding Like AI FAQs
+
+### Why Does AI Writing Sound Generic?
+
+The model does not know anything about you. It has not read your positioning, your team's writing style or what you agreed on the last client call. With no specific information, it falls back on general information, which gives you an average of everything published on the subject.
+
+### What Is MCP?
+
+MCP stands for Model Context Protocol. It is a standard way of connecting an AI model to the tools you already use, so it can read information from them while it works. The model itself does not change, but it knows more before it starts writing. See [MCP versus API in plain English](/blog/client-software/mcp-vs-api-in-plain-english/) for more.
+
+### Which Connections Matter Most For Better AI Writing?
+
+Three sources cover most of the gap: your files, your emails and your client history. Files hold your standards, your sent emails show how you actually write, and client history holds context that is impossible to keep in your head across a portfolio of clients.
+
+### How Do You Set Up AI To Write In Your Voice?
+
+Tell the model what to read, such as the positioning document and the last two calls with the client. Keep one current version of every document, and correct the document rather than each draft. Start with read access only, so it can read before it sends, publishes or updates anything.
+
+### Where Does Connecting AI To Your Tools Not Help?
+
+An out-of-date document produces confidently out-of-date output, and connecting too many tools makes it harder for the model to find the right one. It also cannot use standards that were never written down. The final judgement stays with you.
+
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

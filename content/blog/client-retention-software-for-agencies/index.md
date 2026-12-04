@@ -6,7 +6,7 @@ category: POV
 topic: client-software
 excerpt: Client retention software for agencies and service firms: five tools compared, what each costs, and what client attrition costs you if you do nothing.
 cover: client-retention-software-four-types.png
-cover_alt: "Four cards comparing types of client retention software: enterprise CS and retention platforms, conversation-based client intelligence, survey or NPS tools and CRM health-score add-ons."
+cover_alt: "Four cards comparing types of client retention software: enterprise CS and retention softwares, conversation-based client intelligence, survey or NPS tools and CRM health-score add-ons."
 draft: false
 tags: [client retention, retention software, client success, client attrition, agencies]
 meta_title: "Client Retention Software for Agencies: 5 Tools Compared"
@@ -15,6 +15,9 @@ keywords: [client retention software, client retention software for agencies, cl
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
 meta_author: James Caples
+youtube: kjXvOX8FVwQ
+video_title: "Customer Retention Software: Catching a Risk Before the QBR"
+video_duration: PT43S
 ---
 
 Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a retainer renewal is in danger. If you lead client service, the practical question is which of your clients are at risk this quarter and what your team should do before the renewal conversation. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.
@@ -31,7 +34,7 @@ Client retention software is any platform built to keep the clients a business a
 
 Client retention software is built to answer one question, on repeat: which clients are we at risk of losing, and what should we do about it today. A CRM answers a different question: who do we know, and what have we sold them, because it is primarily built for client relationship management while retention software focuses on signals that help reduce client attrition. A CRM is a system of record for contacts and deals. Retention software is a system of signal, usually sitting on top of or beside a CRM rather than replacing it.
 
-The confusion is real because the same product gets sold under three or four names (client success platform, retention platform, attrition-prevention platform, client health platform) by vendors chasing different keywords. Strip the marketing away and there are really two underlying designs, both used to improve client retention depending on whether they track product usage or conversations:
+The confusion is real because the same product gets sold under three or four names (client success software, retention software, attrition-prevention software, client health platform) by vendors chasing different keywords. Strip the marketing away and there are really two underlying designs, both used to improve client retention depending on whether they track product usage or conversations:
 
 - **Product-usage platforms.** Built to watch what a user does inside a piece of software: logins, feature adoption, support tickets, in-app events. This is the Gainsight, ChurnZero, Totango and Planhat model.
 - **Conversation platforms.** Built to watch what gets said: emails, calls, meetings, chat messages. This is where Kaizan sits.
@@ -50,11 +53,11 @@ For a service firm, retention in practice means protecting client relationships 
 
 Four types of tool answer to this keyword. Only one was built around conversations rather than product data, and different client retention tools support different retention strategies depending on the business model. For a wider ranking, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
 
-### Enterprise client success and retention platforms
+### Enterprise client success and retention softwares
 
-Gainsight, ChurnZero, Totango and Planhat. Built for B2B software companies with a product people log into, these platforms are designed for client success teams managing account health through product usage, support tickets and in-app events. Some teams also use predictive analytics and client health scores to identify accounts at risk. Priced per user seat. Strongest when the business being served genuinely has product usage to read. If you are weighing these tools against something built for agencies, read [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/).
+Gainsight, ChurnZero, Totango and Planhat. Of all the client retention solutions on the market, these are the heaviest to configure. Built for B2B software companies with a product people log into, these platforms are designed for client success teams managing account health through product usage, support tickets and in-app events. Some teams also use predictive analytics and client health scores to identify accounts at risk. Priced per user seat. Strongest when the business being served genuinely has product usage to read. If you are weighing these tools against something built for agencies, read [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/).
 
-### Conversation-based client success platforms
+### Conversation-based client success software
 
 Kaizan. Built for agencies, consultancies and other firms that sell people's time rather than product seats. It helps client teams monitor client health from emails, calls, meetings and chat messages, captured automatically rather than logged by hand. It includes unlimited users. This kind of software helps retain clients by surfacing risk in relationship-led accounts.
 
@@ -68,10 +71,12 @@ A scoring field bolted onto HubSpot or Salesforce. Cheap, because it's a feature
 
 ### Which type you need: a 60-second decision table
 
+Treat these as client retention solutions for different problems, not a ranking.
+
 | If this is your problem | The type you need |
 | --- | --- |
-| We lose clients with no warning, and our RAG spreadsheet is already out of date by the time anyone reads it | Conversation-based client success platform (Kaizan) |
-| We run a large self-serve or usage-metered client base and need to score in-product activity by tracking client behaviour | Enterprise CS/retention platform (Gainsight, ChurnZero, Totango, Planhat) |
+| We lose clients with no warning, and our RAG spreadsheet is already out of date by the time anyone reads it | Conversation-based client success software (Kaizan) |
+| We run a large self-serve or usage-metered client base and need to score in-product activity by tracking client behaviour | Enterprise CS/retention software (Gainsight, ChurnZero, Totango, Planhat) |
 | We just want a read on how happy clients are, twice a year, nothing more | A survey or NPS tool |
 | We want one more field on the CRM we already run, not another system | A CRM health-score add-on |
 
@@ -113,7 +118,7 @@ That pattern holds even inside accounts that are already struggling: in a small 
 
 **Integrations with the tools the team already uses.** Gmail, Outlook, Teams, Zoom, Slack, and the CRM already in place. A tool should fit the **existing tech stack**, because one that requires a second place to log things will get used for a month and then quietly abandoned.
 
-**Permissions and security that would survive a client's own security review.** SOC 2 Type II, data residency options, zero-retention policies on foundation model training, and per-account access controls. For firms handling client data under NDA, this isn't optional.
+**Permissions and security that would survive a client's own security review.** SOC 2 Type II, UK-only data residency for Kaizan's own software (some third-party providers store their data in the U.S. or Europe), zero-retention policies on foundation model training, and per-account access controls. For firms handling client data under NDA, this isn't optional.
 
 **AI features worth paying for, and the ones that aren't.** Worth paying for: **AI-powered** help with spotting risk, surfacing signals from real client activity, drafting a follow-up from the actual conversation, and flagging a stakeholder who's gone quiet before a retainer renewal. Not worth paying for: a chatbot bolted onto an existing dashboard with nothing new to say, or a sentiment score with no way to see the evidence behind it.
 
@@ -143,7 +148,7 @@ Positioned around real-time engagement and proactive attrition-fighting for mid-
 
 ### Totango
 
-A modular client success platform aimed at growing software teams that want to start with foundational health-scoring, engagement tracking, and automated workflows for lifecycle programmes as teams grow. **Best for:** earlier-stage software companies building out a CS function for the first time. **Standout feature:** lower cost of entry than Gainsight or ChurnZero for a first CS platform. **Limitations:** still built around usage and lifecycle programmes rather than conversation capture. **Verdict:** worth a look only if the buyer is a software business, not a service firm.
+Modular client success software aimed at growing software teams that want to start with foundational health-scoring, engagement tracking, and automated workflows for lifecycle programmes as teams grow. **Best for:** earlier-stage software companies building out a CS function for the first time. **Standout feature:** lower cost of entry than Gainsight or ChurnZero for a first CS platform. **Limitations:** still built around usage and lifecycle programmes rather than conversation capture. **Verdict:** worth a look only if the buyer is a software business, not a service firm.
 
 ### Planhat
 
@@ -151,7 +156,7 @@ The most CRM-adjacent of the four, pitched as a unified client platform spanning
 
 ### Kaizan
 
-Built specifically for agencies, consultancies and other professional-services firms running client relationships over email, calls and meetings rather than a logged-in product, Kaizan helps **boost client retention** by turning conversational signals into structured, searchable account memory automatically. The AI Assistant joins calls across Teams, Zoom and Google Meet and turns them into structured, searchable memory automatically; the Client Health Model (branded CARE) scores every relationship against CARE, covering client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, with **individual behaviour** reflected only through stakeholder activity and engagement patterns visible in conversations rather than a single opaque score. AI Helpers act on what the model finds and help strengthen **client engagement** by prompting timely follow-up: flagging a stakeholder who's gone quiet, drafting a re-engagement note, surfacing a scope-expansion signal a client raised in passing. **Best for:** agencies, consultancies and client-service teams of roughly 150 to 10,000 employees, and smaller firms in the right situation. **Standout feature:** pricing by client rather than by seat, so a lean team covering many retainer accounts isn't penalised for having a small headcount. **Limitations:** no in-product usage telemetry, deliberately, because for most agency clients that data simply doesn't exist to capture. **Verdict:** the clearest fit on this list for a firm whose clients are relationships, not logins.
+Built specifically for agencies, consultancies and other professional-services firms running client relationships over email, calls and meetings rather than a logged-in product, Kaizan helps **boost client retention** by turning conversational signals into structured, searchable account memory automatically. The AI Assistant joins calls across Teams, Zoom and Google Meet and turns them into structured, searchable memory automatically; the Client Health Model (branded CARE) scores every relationship against CARE, covering client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, with **individual behaviour** reflected only through stakeholder activity and engagement patterns visible in conversations rather than a single opaque score. AI Helpers act on what the model finds and help strengthen **client engagement** by prompting timely follow-up: flagging a stakeholder who's gone quiet, drafting a re-engagement note, surfacing a scope-expansion signal a client raised in passing. **Best for:** agencies, consultancies and client-service teams of roughly 150 to 10,000+ employees, and smaller firms in the right situation. **Standout feature:** pricing by client rather than by seat, so a lean team covering many retainer accounts isn't penalised for having a small headcount. **Limitations:** no in-product usage telemetry, deliberately, because for most agency clients that data simply doesn't exist to capture. **Verdict:** the clearest fit on this list for a firm whose clients are relationships, not logins.
 
 **Disclosure: Kaizan publishes this guide and is one of the five tools reviewed. The scoring criteria and every other vendor's pricing and features were checked independently against public sources, set out in the next section.**
 
@@ -170,11 +175,11 @@ Kaizan publishes this guide and is one of the five tools scored. Pricing for Gai
 5. **Pilot on five real accounts for 14 days before buying anything.** Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it.
 6. **Check what each person on the buying committee needs to see.** A Head of Client Service wants the spreadsheet replaced, with evidence they can defend upward, while different **client teams** may need different views of account risk and relationship health. As one COO at a professional-services firm in Kaizan's own client base put it:
 
-> "We're trying to be proactive in predicting which clients might be a churn risk, and [the platform] is a huge part of helping to identify that." — COO, Agency Client A
+> "We're trying to be proactive in predicting which clients might be a churn risk, and [the platform] is a huge part of helping to identify that." - COO, Agency Client H
 
 A CEO or CFO wants a different answer. As one agency's senior leadership team framed it when evaluating a client health platform:
 
-> "I just want to know, is my revenue at risk? Client health is a very big indicator for hitting those revenue numbers, and that's what I need to know." — Senior leadership, Agency Client C
+> "I just want to know, is my revenue at risk? Client health is a very big indicator for hitting those revenue numbers, and that's what I need to know." - Senior leadership, Agency Client C
 
 7. **Score the shortlist against the same five criteria, then date your own evaluation.** None of this is static. Pricing, features and even category definitions shift every few months; put a date on the comparison you build so it's clear when it was last checked, and remember the goal is to choose the **right client retention software** for your needs, not just the most feature-rich option.
 
@@ -210,7 +215,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 **A 200+ person firm or multi-office network.** Portfolio-level reporting across several account directors and offices becomes the deciding requirement. This is also the point where Gainsight-style enterprise platforms genuinely get evaluated alongside Kaizan, and the one question that settles it is simple: does the client at the other end of the relationship log into a product, or do they talk to a person. Consultancies running a [PSA and CRM alongside client retention software](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) face the same question. One Kite Factory client, running 65 client accounts with 45 active at any one time, described the shift plainly:
 
-> "We have 65 clients, 45 which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels, that helps us shortcut some of the stuff we've done manually." — James Smith, CEO, The Kite Factory
+> "We have 65 clients, 45 which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels, that helps us shortcut some of the stuff we've done manually." - James Smith, CEO, The Kite Factory
 
 ## FAQs
 
@@ -230,7 +235,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 **Will this replace our RAG spreadsheet?** Yes, that's the point of it. A RAG spreadsheet is a monthly snapshot filled in by hand; a conversation-based platform updates continuously from the communications already happening, catching the same risks weeks earlier and without relying on someone remembering to fill in a cell.
 
-**What is the return on this?** Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes." — MD and Chief Client Officer, Agency Client B.
+**What is the return on this?** Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes." - MD and Chief Client Officer, Agency Client B.
 
 **Head of Client Service?** The fastest test is a 14-day pilot on five of your own accounts. [Book a demo](https://kaizan.ai/pricing/) to see which of your clients are at risk before the next renewal conversation.
 

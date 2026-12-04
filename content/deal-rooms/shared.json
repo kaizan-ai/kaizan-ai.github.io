@@ -31,46 +31,34 @@
   },
   "caseStudyPeople": {
     "ceo": {
-      "name": "Brandon Smith",
-      "title": "Managing Director",
-      "company": "NP Digital",
-      "photo": "../../assets/img/deal-room/brandon-smith.jpg",
-      "logo": "../../assets/img/deal-room/logo-np-digital.png"
+      "name": "Managing Director, Agency Client G",
+      "title": "",
+      "company": ""
     },
     "ops": {
-      "name": "Gabriella Krite",
-      "title": "Managing Partner, Operations",
-      "company": "The Kite Factory",
-      "photo": "../../assets/img/deal-room/gabriella-krite.jpg",
-      "logo": "../../assets/img/deal-room/logo-kite-factory.png"
+      "name": "Managing Partner, Operations, Agency Client K",
+      "title": "",
+      "company": ""
     },
     "ai": {
-      "name": "Corin Ward",
-      "title": "Head of AI",
-      "company": "Tradedoubler",
-      "photo": "../../assets/img/deal-room/corin-ward.jpg",
-      "logo": "../../assets/img/deal-room/logo-tradedoubler.png"
+      "name": "Director of AI, Agency Client O",
+      "title": "",
+      "company": ""
     },
     "cs": {
-      "name": "Derek Grant",
-      "title": "VP Operations & General Manager UK/US",
-      "company": "Tradedoubler",
-      "photo": "../../assets/img/deal-room/derek-grant.jpg",
-      "logo": "../../assets/img/deal-room/logo-tradedoubler.png"
+      "name": "Vice President Operations, Agency Client J",
+      "title": "",
+      "company": ""
     },
     "am": {
-      "name": "Fiona Skilton",
-      "title": "Client Service Director",
-      "company": "Collective Content",
-      "photo": "../../assets/img/deal-room/fiona-skilton.jpg",
-      "logo": "../../assets/img/deal-room/logo-collective-content.png"
+      "name": "Client Services Director, Agency Client L",
+      "title": "",
+      "company": ""
     },
     "sm": {
-      "name": "Alex Beddoe",
-      "title": "Head of Biddable Media",
-      "company": "Transmission",
-      "photo": "../../assets/img/deal-room/alex-beddoe.jpg",
-      "logo": "../../assets/img/deal-room/logo-transmission.png"
+      "name": "Head of Biddable Media, Agency Client N",
+      "title": "",
+      "company": ""
     }
   },
   "map": [

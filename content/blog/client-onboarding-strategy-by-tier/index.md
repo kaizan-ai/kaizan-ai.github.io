@@ -5,7 +5,7 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: Run three onboarding tracks instead of one, sized to what each account is worth: strategic, core and standard, each with its own owner, timeline and automation.
-meta_description: "Run three client onboarding tracks sized to account value: strategic, core and standard, each with its own owner, timeline and automation."
+meta_description: "A client onboarding strategy by tier: three tracks sized to account value (strategic, core, standard), each with its own owner, timeline and automation."
 cover: client-onboarding-three-lane-timeline.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -17,7 +17,7 @@ brand: false
 
 *A client onboarding strategy by tier runs three onboarding tracks instead of one, sized to what each account is worth: a high-touch track for strategic accounts, a guided track for the core book, and a standard, templated track for the rest. The tier decides who owns onboarding, how long it runs, and what's automated versus handled by a person.*
 
-Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In the RSW/US 2024 New Year Outlook Report, 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
+Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/), 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
 
 **Key takeaways**
 
@@ -27,9 +27,9 @@ Most onboarding guides describe one process and assume every new client deserves
 - Professional services firms retain about 79% of clients a year (First Page Sage, November 2026), which means losing roughly one account in five annually before any intervention.
 - Catching risk and growth signals early is the argument for spending differently across tiers rather than equally.
 
-## When to tier onboarding, and when not to
+## When to Tier Your Client Onboarding Strategy, and When Not To
 
-Tiering only pays for itself once a book is large enough that treating every client identically costs you somewhere. As a rough guide: once a firm is running more than about 15-20 live client relationships with a visible spread in account value, whether that's measured in revenue, growth potential or strategic weight, single-process onboarding starts failing in one of two directions. Either the flagship accounts get a generic checklist that undersells the relationship, or the same one-size process gets stretched across very different account types and leaves new clients with a poor fit while the account team runs out of hours before the quarter ends.
+A tiered client onboarding strategy only pays for itself once a book is large enough that treating every client identically costs you somewhere. As a rough guide: once a firm is running more than about 15-20 live client relationships with a visible spread in account value, whether that's measured in revenue, growth potential or strategic weight, single-process onboarding starts failing in one of two directions. Either the flagship accounts get a generic checklist that undersells the relationship, or the same one-size process gets stretched across very different account types and leaves new clients with a poor fit while the account team runs out of hours before the quarter ends.
 
 Below that line, tiering is premature. A firm with a handful of concurrent clients doesn't need three tracks; it needs one good track, applied consistently, which is the subject of our guide to the client onboarding process as a [30-60-90 day plan](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/). Tiering is a refinement on top of a working process, not a substitute for having one.
 
@@ -99,7 +99,7 @@ A 40-person digital agency wins a $400,000 retainer, its third-largest account b
 
 > "The other thing we'd look at it for is senior team time that's saved by not having to be on every call, and you just jump in and watch that 30-second clip rather than have to be on the whole thing to still get the same outcome."
 >
-> — Managing Partner, Agency Client A
+> \- Managing Partner, Agency Client A
 
 The senior check-in doesn't require the account director's full attention on every call; it requires their presence and a fast way to catch up on what they missed, which is a cadence problem to solve, not a time-cost to absorb in full.
 
@@ -107,7 +107,7 @@ The senior check-in doesn't require the account director's full attention on eve
 
 > "For me, it's a relationship builder. I've been doing this for 30 years. I'm a pick-up-the-phone, I'm-gonna-come-and-see-you kind of person, and we don't live in that world anymore."
 >
-> — MD and Chief Client Officer, Agency Client B
+> \- MD and Chief Client Officer, Agency Client B
 
 Where it broke down in an earlier, untiered version of this same account type: the senior partner was looped in only for the kickoff call, then handed fully to a mid-level account manager by day 10. By day 60, the client's finance stakeholder, never personally met by anyone senior, raised a budget concern that had been building for three weeks. Nobody above account-manager level knew until the client escalated it. The failure mode wasn't a missed task. It was an unstaffed relationship at exactly the tier that couldn't afford one.
 
@@ -142,7 +142,7 @@ A few measures worth tracking, with key performance indicators tied to the four 
 - **How often you're actually measuring satisfaction.** Teams should measure client satisfaction during onboarding, not just later in the relationship. The same dataset found that when CSAT is measured, top and bottom cohorts score identically; the real gap is frequency, with top accounts measured roughly 2.9x more often (41 versus 14 CSAT measurements a year). A Tier 1 account with no satisfaction check-in before day 60 isn't being managed at the tier it was sold.
 - **Don't mistake a quiet risk log for a safe account.** The same benchmark's "Risk Paradox" finding: top-performing accounts actually surface about 2.2x more risk phrases in conversation than lower-performing ones (15.3 vs 6.9). Silence on a newly onboarded Tier 1 account is a signal to check in harder, not a sign everything is fine.
 
-The baseline to set before you start: your current onboarding completion rate and time to first win today, by tier, measured before you introduce the new tracks. We weren't able to source published data isolating onboarding completion rate as its own metric for this guide, since Kaizan's own platform operates across the full relationship rather than owning the onboarding phase specifically, so this baseline has to come from your own current process. Track it at day 30, 60 and 90 for one full quarter before judging whether the tiered version moved it.
+The baseline to set before you start: your current onboarding completion rate and time to first win today, by tier, measured before you introduce the new tracks. We weren't able to source published data isolating onboarding completion rate as its own metric for this guide, since Kaizan's own software operates across the full relationship rather than owning the onboarding phase specifically, so this baseline has to come from your own current process. Track it at day 30, 60 and 90 for one full quarter before judging whether the tiered version moved it.
 
 ## What to automate and what must stay human
 

@@ -10,7 +10,7 @@ cover_alt: "Five cards showing the five jobs of a consultancy software stack: wi
 draft: false
 tags: [consultancy software, client success, psa, tech stack, client retention]
 meta_title: "Software for Consultancies 2026: 12 Tools by Job to Be Done"
-meta_description: "The 2026 consultancy software stack across five jobs: win, plan, deliver, bill, keep. 12 tools compared, with cost at 25, 50 and 100 clients."
+meta_description: "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients."
 keywords: [software for consultancy, software for consultancy firms, consulting software, professional services management software, PSA software, consultancy tech stack, client success for consultancies]
 date_modified: 2026-12-03
 update_note: "Statistics, quotes and sources rechecked"
@@ -29,7 +29,7 @@ Software for consultancy firms covers five jobs: winning work, planning and staf
 
 ## What Software For Consultancy Firms Is, And What It Is Not
 
-Software for consultancy firms is consulting software, or management software for consultants, used to run the cycle from first meeting to retainer renewal. It is not one product. Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category. For the wider picture across every kind of client-service team, see the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
+Software for consultancy firms is consulting software, or management software for consultants, used to run the cycle from first meeting to retainer renewal. It is not one product. Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category. Professional services management software covers the middle jobs, so software for consultants that stops there leaves the fifth job, keeping clients, on a spreadsheet. For the wider picture across every kind of client-service team, see the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
 
 This guide sorts the market by the job each tool does, so you can match your problem to a type before you compare vendors. I wrote it for CEOs and CFOs who sign off the spend, and for COOs who carry the rollout. If you are the CEO or CFO, the question to take away is which clients are at risk, what the evidence is, and what protecting that revenue costs.
 
@@ -49,7 +49,7 @@ Here is the stack map, with key features grouped by the jobs each tool supports.
 | Plan | Resource and capacity planning | Float |
 | Deliver | Work and project management | monday.com |
 | Bill | PSA, time tracking and invoicing | Productive, Scoro, Kantata, Deltek Vantagepoint, Accelo, Harvest |
-| Keep | Client success platform | Planhat, Kaizan |
+| Keep | Client success software | Planhat, Kaizan |
 
 ### Win Work: CRMs And Proposal Tools
 
@@ -67,20 +67,20 @@ Work management tools run tasks, timelines and approvals as a project management
 
 This is the largest group and the one most associated with software for consultants, often functioning as accounting software for project-based firms. It splits into full suites (Kantata, Deltek Vantagepoint, Scoro, Productive, Accelo) and lighter time and invoicing tools (Harvest). Suites tie time to budgets and margin, while adding expense tracking, expense management, billable hours, and connected financial data for clearer profitability. Lighter tools capture hours and send invoices.
 
-### Keep: Client Success Platforms
+### Keep: Client Success Software
 
-A client success platform captures client conversations, scores relationship health and tells your team what to do next. Planhat and Kaizan sit here. The category is newer in professional services, and it is the job most consultancies cover least. For a closer look at the retention tools in this job, read [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and for enterprise-platform alternatives see [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/).
+Client success software captures client conversations, scores relationship health and tells your team what to do next. Planhat and Kaizan sit here. The category is newer in professional services, and it is the job most consultancies cover least. For a closer look at the retention tools in this job, read [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and for enterprise-platform alternatives see [Gainsight alternatives for agencies](https://kaizan.ai/blog/client-software/gainsight-alternatives-for-agencies/).
 
 ### Which Type Do You Need? A 60-Second Decision Table
 
 | If this is true... | You have a gap in... | Start with |
 | --- | --- | --- |
-| We lose clients and learn about it at retainer renewal | Keep | Client success platform |
+| We lose clients and learn about it at retainer renewal | Keep | Client success software |
 | Pipeline lives in spreadsheets and inboxes | Win work | CRM |
 | Consultants are double-booked or idle | Plan | Resource planning or PSA |
 | Projects run late and over budget | Deliver | Work management or PSA |
 | We bill late or leak hours | Bill | PSA or time tracking |
-| The board asks which clients are at risk and we guess | Keep | Client success platform |
+| The board asks which clients are at risk and we guess | Keep | Client success software |
 
 ![Decision guide matching consultancy problems to the type of software that fixes them.](software-for-consultancies-decision-guide.png)
 
@@ -94,7 +94,6 @@ Account teams rate every client red, amber or green once a month. The rating ref
 
 ![Before and after view of a monthly RAG spreadsheet replaced by an evidence-based client portfolio.](software-for-consultancies-spreadsheet-vs-portfolio.png)
 
-<!-- permission pending -->
 
 > "monthly rag reports... They rely often on people's memory."
 >
@@ -118,13 +117,11 @@ The same dataset shows how uneven coverage is. The top quartile of account manag
 
 Revenue in a consultancy concentrates. Leaders know it, and they cannot see it moving.
 
-<!-- permission pending -->
 
 > "We rely on about 20 global accounts really to drive most of our revenue."
 >
 > Executive, Agency Client C
 
-<!-- permission pending -->
 
 > "600 clients, but there's only 50. Really, who I'm kind of really concerned about."
 >
@@ -156,7 +153,7 @@ An alert without an action is noise. Good alerts name the account, the signal (s
 
 ### Reporting And Portfolio View
 
-Leadership needs one page: revenue at risk, scope expansion in flight, which accounts need attention this week. A PSA gives you a financial portfolio view, with financial reporting that helps finance teams see changes in real time instead of waiting for month-end. A client success platform gives you a relationship portfolio view. You need both, and the connected reporting should support project profitability and profitability reporting, not just portfolio summaries.
+Leadership needs one page: revenue at risk, scope expansion in flight, which accounts need attention this week. A PSA gives you a financial portfolio view, with financial reporting that helps finance teams see changes in real time instead of waiting for month-end. Client success software gives you a relationship portfolio view. You need both, and the connected reporting should support project profitability and profitability reporting, not just portfolio summaries.
 
 ### Integrations
 
@@ -164,7 +161,7 @@ A new tool earns a place by connecting to the ones you run. Check HubSpot, Sales
 
 ### Permissions And Security: Engagement-Level Access
 
-Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any pilot which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, and SSO with SCIM. Ask Kaizan for its current security position ([security](https://kaizan.ai/security/)).
+Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any pilot which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, and SSO with SCIM. Ask Kaizan for its current security position ([security](https://kaizan.ai/security/)). Kaizan's own software holds data in the UK only. Some third-party providers store their data in the U.S. or Europe.
 
 ### AI Features Worth Paying For, And The Gimmicks
 
@@ -191,7 +188,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### HubSpot
 
-**What it is:** a CRM with marketing, sales and service hubs. **Best for:** firms that want one pipeline and a free starting point. **Pricing:** per seat, with a free CRM tier. **Limitation:** contact and deal data stays only as good as what people enter. **Verdict:** the right default for winning work. It sits beside a client success platform, and Kaizan syncs with it.
+**What it is:** a CRM with marketing, sales and service hubs. **Best for:** firms that want one pipeline and a free starting point. **Pricing:** per seat, with a free CRM tier. **Limitation:** contact and deal data stays only as good as what people enter. **Verdict:** the right default for winning work. It sits beside client success software, and Kaizan syncs with it.
 
 ### Salesforce
 
@@ -235,7 +232,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Kaizan
 
-**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for falling sentiment and recurring risks, a revenue-at-risk view across the portfolio, agents that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** unlimited users; [get a quote](https://kaizan.ai/pricing/). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is built around the question "which clients are at risk and why."
+**What it is:** client success software for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams clear next actions: agents act automatically, and any written draft is approved by a person before it is sent. **Best for:** consultancies, agencies and professional services firms of 150 to 10,000+ employees that run many high-touch client relationships. **Standout features:** early warnings for falling sentiment and recurring risks, a revenue-at-risk view across the portfolio, agents that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** unlimited users; [get a quote](https://kaizan.ai/pricing/). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is built around the question "which clients are at risk and why."
 
 See the [product page](https://kaizan.ai/product/) for how Kaizan works.
 
@@ -275,22 +272,22 @@ This table shows how a per-seat tool scales. It uses made-up inputs, so it illus
 
 ![Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, ](software-for-consultancies-cost-25-50-100-clients.png)
 
-Read the table this way. The two models measure different things. A per-seat tool costs less because it does a narrower job. The right test for a client success platform is what it protects.
+Read the table this way. The two models measure different things. A per-seat tool costs less because it does a narrower job. The right test for client success software is what it protects.
 
 ### A Worked Example: A 200-Person Consultancy
 
-I rebuilt Kaizan's ROI method, using Expected mode. The inputs are assumptions, not client data: 200 employees, 100 client-facing staff, 60 clients, £250,000 average annual revenue per client, and 16% attrition. The 16% attrition rate is an assumption, set below the roughly 21% implied by the First Page Sage benchmark above, to stay conservative. USD figures are converted at 1.3381 USD per GBP, a mid-market rate dated 22 July 2026; update it to today's rate before you budget.
+I rebuilt Kaizan's ROI method, using Expected mode. The inputs are assumptions, not client data: 200 employees, 100 client-facing staff, 60 clients, £250,000 average annual revenue per client, and 16% attrition. The 16% attrition rate is an assumption, set below the roughly 21% implied by the First Page Sage benchmark above, to stay conservative.
 
-| Line | Method | Annual value (GBP) | Annual value (USD, at 1.3381 on 22 July 2026) |
-| --- | --- | --- | --- |
-| Portfolio value | 60 clients x £250,000 | £15,000,000 | about $20.1M |
-| Revenue at risk | 16% attrition | £2,400,000 | about $3.2M |
-| Revenue protected | 45% of revenue at risk (modelled assumption) | £1,080,000 | about $1.4M |
-| Scope expansion surfaced | 8% pool, 60% counted | £720,000 | about $1.0M |
-| Capacity recovered | 100 people x 9 admin hours, 60% returned, 46 weeks, £30 an hour | £745,200 | about $1.0M |
-| **Modelled benefit (illustrative, not a forecast)** |  | **£2,545,200** | **about $3.4M** |
+| Line | Method | Annual value (GBP) |
+| --- | --- | --- |
+| Portfolio value | 60 clients x £250,000 | £15,000,000 |
+| Revenue at risk | 16% attrition | £2,400,000 |
+| Revenue protected | 45% of revenue at risk (modelled assumption) | £1,080,000 |
+| Scope expansion surfaced | 8% pool, 60% counted | £720,000 |
+| Capacity recovered | 100 people x 9 admin hours, 60% returned, 46 weeks, £30 an hour | £745,200 |
+| **Modelled benefit (illustrative, not a forecast)** |  | **£2,545,200** |
 
-Platform cost: not included. Subtract your own platform cost to get net.
+Software cost: not included. Subtract your own software cost to get net.
 
 This is a model, not a forecast, and no one has published hard data on outcomes at your firm. Run the same method with your own numbers.
 
@@ -310,11 +307,10 @@ This is a model, not a forecast, and no one has published hard data on outcomes 
 
 Three firms describe the shift in their own words.
 
-<!-- permission pending -->
 
 > "We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave."
 >
-> Managing Director, Agency Client D
+> Managing Director, Agency Client G
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
@@ -350,7 +346,7 @@ It depends on the type. CRMs and time trackers typically go live in days but nee
 
 ### What Is The Return On This?
 
-Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about $3.4 million in annual benefit before platform cost. Treat it as a model, not a forecast. Run the method with your own numbers.
+Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about £2.5 million in annual benefit before software cost. Treat it as a model, not a forecast. Run the method with your own numbers.
 
 ### Will The Team Actually Use It?
 

@@ -1,5 +1,5 @@
 /* ============================================================================
-   Kaizan · ROI Calculator — vanilla JS (no framework, no build step)
+   Kaizan · ROI Calculator - vanilla JS (no framework, no build step)
    Mirrors the validated working model. British English, GBP.
    Live recompute on every input. Net-gain headline never gated.
 
@@ -378,7 +378,7 @@
   }
   // One-click direct download: build a real PDF with jsPDF and save it (no
   // print dialog). Falls back to the print method if jsPDF didn't load.
-  // NB: jsPDF's standard fonts are Latin-1 only — avoid glyphs like "→" here.
+  // NB: jsPDF's standard fonts are Latin-1 only - avoid glyphs like "→" here.
   function downloadBreakdown() {
     var JsPDF = window.jspdf && window.jspdf.jsPDF;
     if (!JsPDF) { printBreakdownFallback(); return; }

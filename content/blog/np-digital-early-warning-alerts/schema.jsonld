@@ -8,19 +8,16 @@
     },
     {
       "@type": "Person",
-      "@id": "@@PAGE@@#brandon-smith",
-      "name": "Brandon Smith",
-      "jobTitle": "Managing Director",
-      "worksFor": {
-        "@id": "@@PAGE@@#np-digital"
-      }
+      "@id": "@@PAGE@@#agency-client-g",
+      "name": "Managing Director, Agency Client G",
+      "jobTitle": "Managing Director"
     },
     {
       "@type": "Quotation",
       "@id": "@@PAGE@@#quote-1",
       "text": "There are conversations taking place across so many platforms that we don't really have visibility over the health of a client.",
       "creator": {
-        "@id": "@@PAGE@@#brandon-smith"
+        "@id": "@@PAGE@@#agency-client-g"
       },
       "inLanguage": "@@LANG@@"
     },
@@ -29,7 +26,7 @@
       "@id": "@@PAGE@@#quote-2",
       "text": "We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave.",
       "creator": {
-        "@id": "@@PAGE@@#brandon-smith"
+        "@id": "@@PAGE@@#agency-client-g"
       },
       "inLanguage": "@@LANG@@"
     },
@@ -38,7 +35,7 @@
       "@id": "@@PAGE@@#quote-3",
       "text": "We see AI as critical to the future of our business, not just across client servicing, but across every facet of the business.",
       "creator": {
-        "@id": "@@PAGE@@#brandon-smith"
+        "@id": "@@PAGE@@#agency-client-g"
       },
       "inLanguage": "@@LANG@@"
     },
@@ -47,7 +44,7 @@
       "@id": "@@PAGE@@#quote-4",
       "text": "Client retention is one of the key areas. The ability to identify where we've got high-risk clients or an opportunity to get things back on track.",
       "creator": {
-        "@id": "@@PAGE@@#brandon-smith"
+        "@id": "@@PAGE@@#agency-client-g"
       },
       "inLanguage": "@@LANG@@"
     },
@@ -56,7 +53,7 @@
       "@id": "@@PAGE@@#quote-5",
       "text": "This gives time back to the teams to focus on strategy, and that's the most important thing in a healthy client relationship.",
       "creator": {
-        "@id": "@@PAGE@@#brandon-smith"
+        "@id": "@@PAGE@@#agency-client-g"
       },
       "inLanguage": "@@LANG@@"
     },
@@ -175,7 +172,7 @@
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
       "description": "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving some managers up to 8 hours a month.",
-      "abstract": "NP Digital's Brandon Smith, Managing Director, on why the clients who leave rarely leave without warning, and what changed once his team could see the warning.",
+      "abstract": "A Managing Director at a global performance marketing agency on why the clients who leave rarely leave without warning, and what changed once the team could see the warning.",
       "image": [
         "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card-social.png"
       ],
@@ -246,7 +243,7 @@
           "@id": "@@PAGE@@#np-digital"
         },
         {
-          "@id": "@@PAGE@@#brandon-smith"
+          "@id": "@@PAGE@@#agency-client-g"
         },
         {
           "@type": "WebPage",
@@ -270,8 +267,8 @@
       "@id": "@@PAGE@@#img-1",
       "url": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card-social.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card-social.png",
-      "caption": "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
-      "description": "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
+      "caption": "Quote card from a Managing Director, Agency Client G: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
+      "description": "Quote card from a Managing Director, Agency Client G: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”",
       "inLanguage": "@@LANG@@"
     },
     {
@@ -279,8 +276,8 @@
       "@id": "@@PAGE@@#img-2",
       "url": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/np-digital-early-warning-alerts/np-digital-early-warning-quote-card.png",
-      "caption": "Quote from Brandon Smith, Managing Director at NP Digital, on spotting high-risk clients before they leave.",
-      "description": "Quote from Brandon Smith, Managing Director at NP Digital, on spotting high-risk clients before they leave.",
+      "caption": "Quote from a Managing Director, Agency Client G, on spotting high-risk clients before they leave.",
+      "description": "Quote from a Managing Director, Agency Client G, on spotting high-risk clients before they leave.",
       "inLanguage": "@@LANG@@"
     },
     {

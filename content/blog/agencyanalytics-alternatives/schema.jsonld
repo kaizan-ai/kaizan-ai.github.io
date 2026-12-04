@@ -177,7 +177,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Alternative to Agency Analytics: Relationship Intelligence",
-      "description": "Honest AgencyAnalytics alternatives with current pricing, plus the relationship intelligence layer that catches what reporting dashboards cannot.",
+      "description": "The right alternative to AgencyAnalytics, compared with current pricing, plus the relationship intelligence layer reporting dashboards lack.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -276,7 +276,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Honest AgencyAnalytics alternatives with current pricing, plus the relationship intelligence layer that catches what reporting dashboards cannot.",
+      "description": "The right alternative to AgencyAnalytics, compared with current pricing, plus the relationship intelligence layer reporting dashboards lack.",
       "abstract": "AgencyAnalytics is a client reporting dashboard, not a relationship health tool. If you are searching for an alternative to AgencyAnalytics because you simply want another reporting dashboard, Databox, Swydo, DashThis, Whatagraph and Looker Studio are real alternatives to AgencyAnalytics, compared below with current pricing. If you are here because a dashboard looked fine three weeks before a client gave notice, the dashboard was not broken. It was never built to see that. This guide covers both: honest reporting-tool alternatives, and the relationship intelligence layer that catches what reporting cannot.",
       "author": {
         "@id": "https://kaizan.ai/#james-caples"

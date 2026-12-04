@@ -1,5 +1,5 @@
 /* ================================================================
-   White paper landing — interactions + HubSpot submission
+   White paper landing - interactions + HubSpot submission
 ================================================================ */
 
 (function () {

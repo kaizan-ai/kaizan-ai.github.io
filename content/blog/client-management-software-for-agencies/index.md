@@ -46,7 +46,7 @@ The scale is real. Kaizan's own client base describes its typical daily user as 
 
 ## The Five Types Of Client Management Software
 
-Software for client management is not one category. It is five, and each does a different job. Pick the type first. Pick the tool second.
+Software for client management is not one category. It is five, and each does a different job. Pick the type first. Pick the tool second. Software for client management that suits a five-person team rarely suits a fifty-person one, so match the type to your size. Client service software, the type built to read the relationship itself, is the fifth type in the table below.
 
 | Type | The job it does | What it records | Tools in this guide | Where it stops |
 | --- | --- | --- | --- | --- |
@@ -99,10 +99,9 @@ A spreadsheet and a CRM share one weakness. Both hold what someone remembered to
 
 ![Monthly RAG spreadsheet with stale cells beside a ranked client portfolio with trends and evidence.](client-management-software-spreadsheet-vs-portfolio.png)
 
-<!-- permission pending: written permission for this testimonial is unconfirmed; do not remove or anonymise until Maria decides -->
 The Friday RAG update is a snapshot of opinion, built by hand, looking backward. A head of client service described her health tracker as a Google Sheet her team updates every month, and called the process manual. Another said the sheet is always lagging behind when it comes to issues.
 
-The cost is [proactivity](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). In the RSW/US 2024 New Year Outlook Report, [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
+The cost is [proactivity](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). In the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/), [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
 
 Surveys have the same flaw. In Kaizan's 2026 benchmark, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/resources/white-paper/). The satisfaction gap most reports cite is a measurement gap.
 
@@ -112,7 +111,7 @@ Client information [scatters across email, chat, meeting tools and spreadsheets]
 
 > "Our emails delete after 60 days. So something I really like is, what did my clients say about this test result?"
 >
-> — Senior Growth Director, Agency Client A
+> \- Senior Growth Director, Agency Client A
 
 Client tracking that depends on manual entry breaks at the first busy week.
 
@@ -122,17 +121,17 @@ A client's history and key client records sit in the heads of the people who ser
 
 > "I'm excited at the prospect of somebody else remembering things for me."
 >
-> — Senior leader at a large global agency, Agency Client B
+> \- Senior leader at a large global agency, Agency Client B
 
 She also named the limit of any human memory: "I can't know the 20 different conversations that are happening on one client before I go and meet with that client."
 
 ### Which Clients Are At Risk, And Why Nobody Can Answer With Evidence
 
-Leaders get a view filtered through the account manager. A Head of International Client Team explained the gap:
+Leaders get a view filtered through the account manager. A Head of International Client Development explained the gap:
 
 > "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
-> — Head of International Client Team, Agency Client C
+> \- Head of International Client Development, Agency Client I
 
 The warnings exist. In Kaizan's 2026 benchmark, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/resources/white-paper/). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
 
@@ -152,7 +151,7 @@ The job: remove manual logging. A Managing Director and Chief Client Officer put
 
 > "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship driven conversations."
 >
-> — MD and Chief Client Officer, Agency Client D
+> \- MD and Chief Client Officer, Agency Client D
 
 Check which sources the tool captures on its own: [meetings, email and chat](https://kaizan.ai/faq/). If a source needs a person to paste it in, expect gaps.
 
@@ -166,11 +165,11 @@ The job: stop clients chasing your team for files and approvals. If that is your
 
 ### Client Management Workflow And Automation
 
-A client management workflow is the repeatable sequence of client management processes from onboarding to meeting prep, recap, action tracking, QBR and renewal. Use workflow automation to automate tasks such as recaps, agendas, follow-ups and CRM updates, cutting repetitive tasks and other routine tasks. Keep the relationship decisions human. A Head of International Client Team described the discipline this adds:
+A client management workflow is the repeatable sequence of client management processes from onboarding to meeting prep, recap, action tracking, QBR and renewal. Use workflow automation to automate tasks such as recaps, agendas, follow-ups and CRM updates, cutting repetitive tasks and other routine tasks. Keep the relationship decisions human. A Head of International Client Development described the discipline this adds:
 
 > "Before you have a meeting, you send them an agenda. Afterwards you send them actions and summaries. We never did that before, more or less, unless it was a very important meeting."
 >
-> — Head of International Client Team, Agency Client C
+> \- Head of International Client Development, Agency Client I
 
 ### Health Scoring And Early Risk Alerts
 
@@ -178,7 +177,7 @@ This is the layer a CRM cannot supply. [Measuring client health with AI](https:/
 
 > "You're relying on human error and you're relying on them not looking at things with rose coloured glasses. Kaizan is impartial and will say, hey, look guys, this guy's not happy."
 >
-> — COO, Agency Client E
+> \- COO, Agency Client E
 
 A score without evidence is an opinion. Insist on the quote or message behind every flag.
 
@@ -196,11 +195,11 @@ Clients ask first. Kaizan's [data policy](https://kaizan.ai/blog/client-software
 
 ### AI Features Worth Paying For, And The Gimmicks
 
-Worth paying for: drafts grounded in client memory, meeting prep, risk alerts with source quotes, next actions you can approve or decline, and [API or MCP access](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) so your own AI tools read the same client memory. Gimmicks: summaries with no client context, scores with no evidence, and a chatbot that cannot cite its source. A COO who uses Kaizan drew the line this way:
+Worth paying for: drafts grounded in client memory, meeting prep, risk alerts with source quotes, agents that act automatically, with written drafts approved by a person before they are sent, and [API or MCP access](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) so your own AI tools read the same client memory. Gimmicks: summaries with no client context, scores with no evidence, and a chatbot that cannot cite its source. A COO who uses Kaizan drew the line this way:
 
 > "The note taker is great and it's better than a lot of the other ones. But all of the additional stuff is the value for us. It's what it does with the notes, but it's not the notes themselves."
 >
-> — COO, Agency Client E
+> \- COO, Agency Client E
 
 ## The 12 Best Client Management Software Tools For Agencies In 2026
 
@@ -215,7 +214,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 | Teamwork.com | Agency operations (PSA) | Agencies that track budgets, hours and margin | Per user. Free plan. Paid from about $9.99 per month | Time, budget and resource tracking built in | Tracks delivery, not the relationship |
 | Productive | Agency operations (PSA) | Agencies that plan resources and budgets | Per user. About $9 to $32 per month, sources vary | Budgeting, time and expenses built in | Tracks delivery, not the relationship |
 | Scoro | Agency operations (PSA) | Firms that want quote-to-cash in one tool | Per user. $19.90 to $59.90 per month, 5-user minimum reported | Quotes, projects and billing in one | Five-user minimum reported. Tracks delivery, not the relationship |
-| SuiteDash | Client portal | Small firms that want a white-label portal | Flat rate. $19, $49 or $99 per month, unlimited users | Zoom, WordPress, PayPal | Shows work to clients. Does not score health |
+| SuiteDash | Client portal | Small firms that want a white-label portal | Flat rate. Starting at $19.00 flat rate per month, unlimited users | Zoom, WordPress, PayPal | Shows work to clients. Does not score health |
 | Moxo | Client portal | Regulated firms with approval workflows | Pricing on request, unlimited seats | Structured workflows and approvals | Pricing not published |
 | Kaizan | Client success software | Agencies and professional services firms with many stakeholders per client | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | [CRM, email, calendar, meeting, chat and work tools](https://kaizan.ai/integrations/) | Needs conversation data. Annual contract only |
 | Planhat | Client success software | B2B SaaS client success teams | Quote-based, by client account count | Confirm the connector list with the vendor | Built around SaaS client lifecycles |
@@ -251,7 +250,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### SuiteDash
 
-**What it is:** a flat-rate portal that bundles a CRM, projects, invoicing and white-label client logins, with client communication handled inside the portal. **Best for:** small firms that want clients to log in to a branded space. **Standout:** unlimited users and unlimited contacts on every plan. **Pricing:**[$19, $49 or $99 per month, or $180, $480 and $960 per year](https://agiled.app/blog/suitedash-review), with no free plan and a 14-day trial. **Limits:** it shows your work to clients. It does not score how they feel about it. **Agency verdict:** the cheapest way to fix file chasing. Not a way to find at-risk clients.
+**What it is:** a flat-rate portal that bundles a CRM, projects, invoicing and white-label client logins, with client communication handled inside the portal. **Best for:** small firms that want clients to log in to a branded space. **Standout:** unlimited users and unlimited contacts on every plan. **Pricing:** [Starting at $19.00 flat rate per month](https://www.softwareadvice.com/project-management/suitedash-profile/), with no free plan and a 14-day trial. **Limits:** it shows your work to clients. It does not score how they feel about it. **Agency verdict:** the cheapest way to fix file chasing. Not a way to find at-risk clients.
 
 ### Moxo
 
@@ -299,7 +298,7 @@ The biggest adoption risk is a tool that asks account managers to type more. Ask
 
 > "We didn't realise that there was a problem of the throughput of connecting everything together and having a searchable place to go for each client. We didn't realise we needed it, but once we had it, we were like, oh my God, we were missing the boat."
 >
-> — COO, Agency Client E
+> \- COO, Agency Client E
 
 ### 5. Pilot On Five Accounts For 14 Days
 
@@ -322,7 +321,7 @@ Client management software costs from $0 to more than $100,000 a year. The price
 | Pricing model | Tools | List price | What pushes the price up |
 | --- | --- | --- | --- |
 | Per seat | HubSpot, Salesforce, Zoho CRM, monday CRM, Teamwork.com, Productive, Scoro, Airtable | $9 to $175 per user per month | Headcount, onboarding fees ($1,500 and $3,500 reported on HubSpot tiers), add-ons, seat minimums |
-| Flat rate | SuiteDash, Moxo | $19 to $99 per month (SuiteDash). Pricing on request (Moxo) | Storage and automation tiers |
+| Flat rate | SuiteDash, Moxo | Starting at $19.00 flat rate per month (SuiteDash). Pricing on request (Moxo) | Storage and automation tiers |
 | Per client or account | Kaizan, Planhat | Quote-based (Planhat). Get a quote (Kaizan) | Client count, annual contract, implementation |
 
 ### Cost At 25, 50 And 100 Clients
@@ -368,7 +367,7 @@ The right stack changes with size, because the main constraint changes.
 | 50 people | Clients outnumber what one head of client service can hold, and resourcing and margin need tracking | A CRM (HubSpot, Zoho CRM or monday CRM) plus a PSA (Teamwork.com, Productive or Scoro) | A client leaves without warning: add client success software |
 | 200 people | Dispersed teams, many stakeholders per client, and a board that asks for retention evidence | A CRM as the system of record (Salesforce or HubSpot Professional), a PSA, and client success software | Your own AI tools need client context: connect them through API or MCP |
 
-Kaizan serves firms of 200 to 10,000 people, so it belongs in the 200-person row. Below that size, spend on the CRM and the PSA first. Planhat fits the 200-person row only if you sell software rather than retainers.
+Kaizan serves firms of 150 to 10,000+ employees, so it belongs in the 200-person row. Below that size, spend on the CRM and the PSA first. Planhat fits the 200-person row only if you sell software rather than retainers.
 
 At 200 people, no one holds the portfolio in their head. That is the point where a record built from conversations pays for itself.
 
@@ -391,7 +390,7 @@ Measure one number before and after: the minutes it takes to answer "what is goi
 
 ### What To Automate And What Must Stay Human
 
-Automate capture, recaps, agendas, follow-up drafts and CRM updates. Keep the call with the client, the judgement about a risk and the decision to escalate with a person. A tool that proposes a next action should let your team approve or decline it.
+Automate capture, recaps, agendas, follow-up drafts and CRM updates. Keep the call with the client, the judgement about a risk and the decision to escalate with a person. Where a tool drafts something written for a client, a person should approve it before it is sent.
 
 ### Common Pitfalls
 
@@ -404,23 +403,23 @@ Automate capture, recaps, agendas, follow-up drafts and CRM updates. Keep the ca
 
 These are the words of agency leaders who run Kaizan. They describe what changed in how they see and act on client risk.
 
-A Head of International Client Team described the shift in visibility:
+A Head of International Client Development described the shift in visibility:
 
 > "I have a pretty good view now of what is happening on our clients everywhere and can spot things when things are not working as expected or when things are going really well, in a much earlier way."
 >
-> — Head of International Client Team, Agency Client C
+> \- Head of International Client Development, Agency Client I
 
 A COO described how it changed risk work:
 
 > "We're trying to be proactive in predicting which clients might be a churn risk. And Kaizan is a huge part of helping to identify that."
 >
-> — COO, Agency Client E
+> \- COO, Agency Client H
 
 An MD and Chief Client Officer described what it did to a report:
 
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 >
-> — MD and Chief Client Officer, Agency Client D
+> \- MD and Chief Client Officer, Agency Client D
 
 James Smith, CEO of The Kite Factory, described the time saved after each call: "It'll take me 15 seconds to read through a summary and be like, actually, what's the sentiment of that meeting? What's happened? What are the key takeouts? It means I can save half an hour, an hour of my time."
 
@@ -430,7 +429,7 @@ Client success software depends on conversation data. When a client blocks that 
 
 > "The follow up looked so odd." The account had "very, very limited contact," and she "almost wanted to say, okay, don't even look at Care for this."
 >
-> — Growth Director, Agency Client F
+> \- Growth Director, Agency Client F
 
 A Senior Client Partner described the same limit from the other side. For the one client who will not let his team use it, he goes back to scribbling notes, and it costs him time and stress.
 
@@ -452,7 +451,7 @@ A client management programme is the set of habits and software an agency uses t
 
 ### What Is The Best Client Service Software For Agencies?
 
-Client service software for agencies should capture client conversations automatically, score relationship health with evidence and show leaders which clients are at risk. Kaizan and Planhat sit in this type. Kaizan is built for agencies and professional services firms of 200 to 10,000 people. Planhat is built for B2B SaaS.
+Client service software for agencies should capture client conversations automatically, score relationship health with evidence and show leaders which clients are at risk. Kaizan and Planhat sit in this type. Kaizan is built for agencies and professional services firms of 150 to 10,000+ employees. Planhat is built for B2B SaaS.
 
 ### What Is A Client Management Workflow?
 
@@ -491,7 +490,7 @@ Client dashboard software shows the state of a client on one screen, for your te
 ### Sources
 
 - Kaizan FAQ and benchmark: [FAQ](https://kaizan.ai/faq/), [Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/)
-- RSW/US 2024 New Year Outlook: [press release](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry)
+- 2024 RSW/US New Year Outlook Report: [press release](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry)
 - Client retention benchmarks: [Agiled statistics](https://agiled.app/statistics/client-retention-statistics), [Pushleads benchmarks](https://pushleads.com/agency-growth-blueprint/marketing-agency-growth-benchmarks/)
 - HubSpot pricing: [SaaSworthy](https://www.saasworthy.com/blog/hubspot-crm-pricing)
 - Salesforce pricing: [meetergo](https://meetergo.com/en/magazine/salesforce-starter-suite-pricing)
@@ -500,7 +499,7 @@ Client dashboard software shows the state of a client on one screen, for your te
 - Teamwork.com pricing: [CostBench](https://costbench.com/software/agency-project-management/teamwork-agency/)
 - Productive pricing: [G2](https://www.g2.com/products/productive/reviews?page=4)
 - Scoro pricing: [Agiled](https://agiled.app/blog/scoro-pricing)
-- SuiteDash pricing: [Agiled](https://agiled.app/blog/suitedash-review)
+- SuiteDash pricing: [Software Advice](https://www.softwareadvice.com/project-management/suitedash-profile/)
 - Clinked pricing: [Rework](https://resources.rework.com/tools/client-portal/best-suitedash-alternatives)
 - Planhat pricing: [Vendr](https://www.vendr.com/marketplace/planhat)
 - Airtable pricing: [Layer3 Labs](https://www.layer3labs.io/guides/airtable-pricing-guide)

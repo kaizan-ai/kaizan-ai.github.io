@@ -131,6 +131,28 @@ However, it’s essential to ensure the accuracy and ethical use of AI tools, to
 
 AI-driven insights should always be combined with human expertise to provide exceptional client service and to create a successful partnership between a business and its clients.
 
+## Measuring Client Health With AI FAQs
+
+### Why Is It Important To Measure Client Health?
+
+Client health works as an early warning system for issues that could affect the relationship. Measuring it lets a business address problems before they escalate. Satisfied clients are also more likely to stay and refer others.
+
+### How Can AI Measure Client Health?
+
+AI can analyse client satisfaction, sentiment, attrition risk, segmentation, calls and topics of interest. These signals act as leading indicators of client health. They help teams act before a client leaves.
+
+### Which Client Health Metrics Should I Track?
+
+Start with client engagement, sentiment, decision maker sentiment and coverage, account manager response time, stakeholder coverage, time on client and a red, amber or green status. Together they show how healthy each relationship is and which clients need attention first.
+
+### What Is A RAG Status In Client Health?
+
+A RAG status is a traffic light system that shows the overall health of each client as red, amber or green. It is determined by factors such as client engagement, sentiment, engagement with decision makers and stakeholder coverage.
+
+### What Should I Do When A Metric Shows A Client Going Quiet?
+
+Follow a structured re-engagement approach. Our guide to [re-engaging inactive clients](/blog/playbooks-and-templates/re-engage-inactive-clients/) shows what to do next. See also how teams move [from reactive to proactive](/blog/client-health/from-reactive-to-proactive-client-teams/).
+
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

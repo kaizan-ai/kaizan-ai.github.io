@@ -98,13 +98,13 @@ You can run a first pass on this in an afternoon. Making it stick takes a little
 
 6. **Review on a cadence.** Clients move. A client can climb from long tail to strategic in two quarters, or slide from healthy to at risk in two weeks. Re-segment quarterly at least, and let health signals move a client between segments in close to real time, because this is an ongoing process.
 
-## The role of a client success platform in segmentation
+## The role of client success software in segmentation
 
 The hard part of segmentation is rarely the model. It is using regular analysis to keep the inputs accurate and current across an entire book of clients, from current clients to the broader client base, rather than treating it as a one-off review.
 
 Revenue numbers are simple to pull. The customer success metrics that actually shape retention and growth, engagement, sentiment, client feedback, the strength of a relationship, the risks surfacing in conversations, are buried in the day to day interactions your team is already having. That is exactly the data that goes uncaptured, or gets written down in someone's notes and never seen again, even though it should be shaping personalised experiences through live insight.
 
-This is where a client success platform changes the exercise. When the health and engagement signals from every client conversation are captured and structured automatically, segmentation stops being a quarterly manual project and becomes a live view of your book. Clients move between segments as the relationship actually changes, not months later when someone gets round to updating the spreadsheet. Kaizan is built for exactly this: turning the interactions across your client relationships into the client intelligence that helps teams master client segmentation and decide which accounts to protect, which to grow, and which are quietly at risk, including service recommendations or actions for distinct client groups.
+This is where client success software changes the exercise. When the health and engagement signals from every client conversation are captured and structured automatically, segmentation stops being a quarterly manual project and becomes a live view of your book. Clients move between segments as the relationship actually changes, not months later when someone gets round to updating the spreadsheet. Kaizan is built for exactly this: turning the interactions across your client relationships into the client intelligence that helps teams master client segmentation and decide which accounts to protect, which to grow, and which are quietly at risk, including service recommendations or actions for distinct client groups.
 
 ## Common client segmentation mistakes
 
@@ -119,5 +119,31 @@ This is where a client success platform changes the exercise. When the health an
 If you have never formally segmented your clients, start simple. Plot your accounts on current value against growth potential, group them into four, and give each group a clear service model. For example, you might separate low-value/low-growth accounts from high-value/high-growth ones. That alone will tell you where your team's time is going versus where it should go.
 
 The step that separates a segmentation that sticks from one that gathers dust is the data, because it helps agencies and other businesses tailor service and marketing to specific requirements. Unlike market segmentation, which looks outward, client segmentation focuses on current clients. The moment your segments depend on signals you can only gather by hand, they start to decay. Ground them in the intelligence already flowing through your client relationships, and segmentation becomes something your team lives by rather than a slide they revisit once a year.
+
+## Client Segmentation FAQs
+
+### What Is Client Segmentation?
+
+Client segmentation groups clients into distinct groups based on shared characteristics, so you can serve each group with the right level of attention, service model and commercial focus. Characteristics might include revenue, growth potential, lifecycle stage or health.
+
+### What Are The Main Client Segmentation Models?
+
+The main models are value or tier based, value versus potential, lifecycle stage, health or risk based, and needs or behaviour based segmentation. Most mature teams lead with value or potential to set the service tier, then layer health on top to manage risk. For tiering in practice, see [client onboarding strategy by tier](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/).
+
+### How Do You Segment Clients Step By Step?
+
+Decide what the segmentation is for, choose two or three dimensions, gather the data, build three to five segments, assign a service model to each, and review on a cadence. Re-segment quarterly at least.
+
+### How Many Client Segments Should You Have?
+
+Aim for three to five. Fewer and the groups are too blunt to act on. More and your team cannot hold a distinct service model in mind for each one.
+
+### What Are Common Client Segmentation Mistakes?
+
+The common mistakes are segmenting on revenue alone, creating too many segments, having no service model behind the segments, setting it and forgetting it, and relying on gut feel for soft variables like potential and health.
+
+### How Does Client Segmentation Help Re-Engage Inactive Clients?
+
+Segmenting clients who have gone quiet lets you prioritise the ones you can least afford to lose. See our guide to [re-engaging inactive clients](/blog/playbooks-and-templates/re-engage-inactive-clients/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

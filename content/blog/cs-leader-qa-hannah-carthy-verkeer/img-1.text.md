@@ -1,3 +1,3 @@
-**How Verkeer Uses AI to Deliver More Consistent Client Experiences**
+**How a Digital Marketing Agency Uses AI to Deliver More Consistent Client Experiences**
 
-Hannah Carthy, Managing Partner, Verkeer
+Managing Partner, Agency Client Q

@@ -178,6 +178,28 @@ Creating a feedback loop can help you ensure that your stakeholder management st
 
 Stakeholder mapping is one part of [strategic client management](https://kaizan.ai/blog/playbooks-and-templates/key-principles-in-strategic-client-management/), and it is a critical process that businesses should undertake to manage their client relationships successfully. By identifying and analysing key stakeholders, businesses can tailor their services to address stakeholder needs, improve stakeholder engagement, support strategic planning, mitigate potential risks, and contribute to stronger project outcomes and the success of their projects or businesses.
 
+## Stakeholder Mapping FAQs
+
+### What Is Stakeholder Mapping?
+
+Stakeholder mapping identifies the people and groups who can affect or be affected by your work. It rates their influence and interest so you know how to engage each one. For client teams, it helps you manage relationships, prioritise clients and develop better engagement strategies.
+
+### Why Is Stakeholder Mapping Important for Client Relationships?
+
+It helps businesses build trust, open up communication and manage expectations. It also shows which clients have the most impact, such as those who generate the highest revenue or could bring other clients. Without it, you may fail to understand what a client needs from you.
+
+### How Do You Create a Stakeholder Map?
+
+You map stakeholders in eight steps: define them, identify their interests, categorise them, rate their influence, plot them on an influence-and-interest grid, develop a management strategy, implement it and monitor the relationships. Categorising clients by service, commercial value or contract status is a good start, and our guide to [client segmentation](/blog/playbooks-and-templates/client-segmentation/) covers this in more detail.
+
+### What Is an Influence and Interest Grid?
+
+It is a two-dimensional grid with influence on one axis and interest on the other. You plot each stakeholder on it, which sorts them into groups that are easy to prioritise. High-influence, high-interest clients sit in the top-right quadrant and deserve the most time and effort.
+
+### How Often Should You Review a Stakeholder Map?
+
+Review it regularly, because clients move around the grid as relationships evolve. Client success software can help by showing stakeholder coverage, sentiment and date of last contact from your emails and calls. See how it works in our [client success software](/client-success-software/) overview.
+
 If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

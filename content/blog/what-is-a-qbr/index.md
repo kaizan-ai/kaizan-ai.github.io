@@ -5,7 +5,7 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A QBR is a structured client review of value against goals. Learn what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show.
-meta_description: "A QBR is a structured client review of value against goals. See what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
+meta_description: "What is a QBR? A structured client review of value against goals. See the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
 cover: qbr-cycle-diagram.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -13,15 +13,18 @@ draft: false
 date_modified: 2026-12-02
 tags: [qbr, quarterly business review, client success, agency, ebr]
 brand: false
+youtube: fT0dKyEQL8Q
+video_title: "What Is a QBR? A Sample Agency QBR, Start to Finish"
+video_duration: PT49S
 ---
 
-A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
+So, what is a QBR? A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
 
-That covers the dictionary answer. The rest of this guide covers what actually makes a QBR worth running: what belongs on the agenda, how it differs from [an EBR or an MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/), what one looks like when it works on a real account, how to measure whether yours are working, and a [30-minute run of show](/blog/playbooks-and-templates/qbr-agenda-and-format/) you can use this quarter.
+That covers the dictionary answer, and it is the short version for anyone who asks to have a QBR defined in one line (a QBR define search usually wants exactly this). The rest of this guide covers what actually makes a QBR worth running: what belongs on the agenda, how it differs from [an EBR or an MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/), what one looks like when it works on a real account, how to measure whether yours are working, and a [30-minute run of show](/blog/playbooks-and-templates/qbr-agenda-and-format/) you can use this quarter.
 
 This is written for Heads of Client Service running a book of retained accounts, not for SaaS teams running product-adoption reviews. The shape of a QBR, the stakes behind it, and the questions worth asking change when the relationship is a service, not a licence.
 
-The same three letters also get used for two other meetings worth ruling out first. A sales QBR reviews pipeline, quota and win rates with a sales team, not a client relationship. An internal QBR is how a leadership team reviews its own department's numbers, shared between colleagues rather than with a client. This guide covers neither. It covers the external, client-facing QBR: the one an account team runs with the client itself.
+The QBR meaning in business shifts with context, because the same three letters also get used for two other meetings worth ruling out first. A sales QBR reviews pipeline, quota and win rates with a sales team, not a client relationship. An internal QBR is how a leadership team reviews its own department's numbers, shared between colleagues rather than with a client. This guide covers neither. It covers the external, client-facing QBR: the one an account team runs with the client itself.
 
 **Key takeaways**
 
@@ -39,11 +42,11 @@ A QBR is not an admin task you owe a client. It is one of the few guaranteed mom
 
 The stakes are real. The accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build that trust and improve client satisfaction before problems escalate.
 
-Kaizan's own benchmark data, drawn from over a million client service calls and ten million emails across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
+Kaizan's own benchmark data, drawn from 11M+ client conversations across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
 
 The same research found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. In a small sample of 26 accounts that later struggled, about 38% (10 of 26) had raised the same concern more than once before anyone treated it as a risk. A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
 
-## The components of the QBR process
+## What Is a QBR Made Of? The Components of the QBR Process
 
 ![The QBR cycle: five components that every quarterly business review needs, from goals and value delivered to risks, stakeholders and next-period priorities.](qbr-cycle-diagram.png)
 
@@ -59,7 +62,7 @@ The single biggest difference between a QBR that lands and one that doesn't is w
 
 > "The Client 360 gives us an at-a-glance view of what's going on in our clients' worlds. We can then come up with ideas off the back of that. Previously, we were having to do lots of desk research, and that took an awfully long time."
 >
-> — Client Services Director, Agency Client B
+> \- Client Services Director, Agency Client B
 
 Pulling that context together manually, call by call and email by email, is exactly the prep work that turns a QBR into a scramble the night before.
 
@@ -75,7 +78,7 @@ A QBR is the natural moment to check who's actually in the room, on both sides, 
 
 > "Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have much greater visibility into what's going on day-to-day, without the subjectivity of what my teams or even our clients are telling me."
 >
-> — Head of Biddable Media, Agency Client A
+> \- Head of Biddable Media, Agency Client N
 
 Kaizan's benchmark data shows the client-to-team contact ratio holds remarkably steady across strong and weak accounts, at roughly nine client stakeholders per internal team member either way. What differs is scale: the strongest accounts simply run more of everything, roughly 1.7 times more client stakeholders engaged and nearly three times more client-initiated contact. The fix for a thin relationship usually isn't a different shape. It's more of the right kind of contact, and a QBR is one of the few moments that guarantees it.
 
@@ -97,7 +100,7 @@ Close every QBR with action plans that set clear expectations, owners, and dates
 
 A few distinctions worth stating plainly. An EBR is not just a QBR with more senior people invited. It runs less often, covers strategic direction rather than quarterly detail, and exists specifically to build the case for renewal at the executive level, which is why some teams run one QBR a quarter and one EBR a year with the same account. An MBR is internal-facing far more often than external: it's how a leadership team reviews its own department's numbers, not how an agency reviews a client relationship, though some agencies run a lightweight MBR-style check-in with a client between QBRs. A renewal call is a commercial negotiation, not a relationship review, and walking into one without the evidence from your last few QBRs is how teams end up negotiating from a position of hope rather than a position of proof. And a weekly status update is not a QBR run more often. It's a different job: tracking tasks, not reviewing a relationship, while qbrs serve to align strategic discussion with operational review.
 
-If you only remember one distinction from this table: the word people reach for most often when they actually mean QBR, in a business context, is simply "business review," with the cadence attached as a modifier. A QBR defined in one sentence is a quarterly version of that review. An agency running them monthly for its biggest accounts hasn't invented a new thing. It's just named the cadence honestly.
+If you only remember one distinction from this table: the word people reach for most often when they actually mean QBR, in a business context, is simply "business review," (the plain QBR meaning business teams usually want) with the cadence attached as a modifier. A QBR defined in one sentence is a quarterly version of that review. An agency running them monthly for its biggest accounts hasn't invented a new thing. It's just named the cadence honestly.
 
 ## How a QBR works in practice: one worked example
 
@@ -119,7 +122,7 @@ That pattern shows up outside the composite example too. A VP Client Growth at a
 
 > "When you're having a call with NBC and you want to know what they pitched three months ago, that's what saves us the most time. We couldn't do that before."
 >
-> — VP Client Growth, Agency Client C
+> \- VP Client Growth, Agency Client C
 
 ## How to measure QBR performance metrics to see if your QBRs are actually working
 
@@ -173,7 +176,7 @@ A strong agenda doesn't guarantee attendance, and a QBR nobody senior shows up t
 
 > "I use the sentiment tracking a lot in our weekly agency growth meetings to track sentiment. It's really, really invaluable."
 >
-> — Senior Client Partner, Agency Client A
+> \- Senior Client Partner, Agency Client A
 
 A QBR that's the only moment anyone looks at the relationship all quarter is starting from a cold read every time. Regular touchpoints improve communication, create room for feedback, and keep everyone aligned between QBRs. One that sits on top of a lighter weekly or monthly habit starts from context instead.
 
@@ -189,7 +192,7 @@ A QBR that's the only moment anyone looks at the relationship all quarter is sta
 
 > "We're trying to be proactive in predicting which clients might be a churn risk."
 >
-> — Chief Operating Officer, Agency Client B
+> \- Chief Operating Officer, Agency Client H
 
 A QBR without the actual decision-maker in the room is trying to do that work blind.
 
@@ -207,6 +210,8 @@ A QBR without the actual decision-maker in the room is trying to do that work bl
 ## QBR glossary: quick definitions
 
 ![QBR glossary cards: quick definitions of EBR, MBR, RAG status, stakeholder map, executive sponsor, action item, growth opportunity and single-threading.](qbr-glossary-cards.png)
+
+If you searched for the QBR meaning in business, or asked what is QBR in business terms, these short definitions cover the terms that come up around it.
 
 - **EBR (Executive Business Review).** A strategic, executive-level review, usually annual or semi-annual, focused on business impact and the renewal case rather than quarterly detail.
 - **MBR (Monthly Business Review).** A monthly, usually internal, operational review of metrics and delivery.

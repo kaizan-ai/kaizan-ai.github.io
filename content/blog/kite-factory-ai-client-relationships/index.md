@@ -12,8 +12,8 @@ draft: false
 date_modified: 2026-12-03
 update_note: Quotes anonymised and wording updated
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
-meta_description: "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams."
-cover_alt: "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
+meta_description: "A Managing Partner for Strategy at The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams."
+cover_alt: "Title card beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
 date_modified: 2026-12-02
 ---
 
@@ -23,7 +23,7 @@ The Kite Factory is a relationship-driven media agency where success depends on 
 
 But truly understanding clients goes beyond what is explicitly said. It requires capturing tone, sentiment, and subtle cues within conversations.
 
-In this case study, a Managing Partner for Strategy explains how Kaizan AI helps his team better understand clients, identify risks earlier, and continuously improve how they engage with clients.
+In this case study, a Managing Partner for Strategy explains how Kaizan AI helps the team better understand clients, identify risks earlier, and continuously improve how they engage with clients.
 
 ## Watch the full conversation
 
@@ -46,19 +46,19 @@ Client relationships are built on understanding.
 
 > "We need to understand what drives clients, what pressures they're under, and what goals they're trying to achieve."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 However, much of that understanding comes from subtle signals in conversations.
 
 > "It can be very easy to miss a subtle cue… but that could be critical."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 During meetings, teams are often balancing listening, note-taking, and leading the conversation. As a result, important signals can be missed. And when communication happens over email, tone and sentiment are lost entirely.
 
 > "On emails, you don't get that sense of tone or sentiment."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 ## The solution: capturing sentiment at scale
 
@@ -66,7 +66,7 @@ Kaizan enables The Kite Factory to capture and analyse client sentiment across e
 
 > "Here are the key beats from the call… the sentiment… the actions to take next."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 This creates a more accurate and consistent understanding of client needs.
 
@@ -76,7 +76,7 @@ One of the most powerful benefits is the ability to review and improve client in
 
 > "You're so focused on presenting… you can't take in every reaction."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 By reviewing what Kaizan has captured from each conversation, teams can:
 
@@ -90,13 +90,13 @@ By analysing sentiment and communication patterns, Kaizan helps teams [identify 
 
 > "It helps us confirm that what we heard is what was said."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 This allows teams to act with greater confidence and respond proactively.
 
 > "It has helped us spot opportunities and stop risks sooner."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 ## Strengthening client relationships
 
@@ -113,6 +113,6 @@ Since implementing Kaizan, The Kite Factory has transformed how it understands a
 
 > "We always thought we were good at client relationships, but this takes it to the next level. It's a game changer."
 >
-> — Managing Partner for Strategy, Agency Client A
+> \- Managing Partner for Strategy, Agency Client T
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

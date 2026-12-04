@@ -4,7 +4,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: client-software
-excerpt: An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.
+excerpt: For CRM advertising work, an agency needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields and how to build it.
 cover: crm-for-advertising-agencies-entity-diagram.png
 cover_alt: "Hierarchy diagram of a client, its brands and their campaigns, with stakeholders and renewals shown cutting across the hierarchy."
 draft: false
@@ -13,11 +13,11 @@ update_note: "Statistics, quotes and Salesforce limits rechecked"
 tags: [crm, advertising agencies, salesforce, hubspot, renewals, stakeholder mapping]
 ---
 
-A standard CRM assumes one deal closes one account. An advertising agency account rarely works that way: one client can own several brands, each brand runs its own campaigns, and each campaign carries its own stakeholders and renewal date.
+A standard CRM assumes one deal closes one account. An advertising agency account rarely works that way, which is why CRM advertising set-ups need more structure: one client can own several brands, each brand runs its own campaigns, and each campaign carries its own stakeholders and renewal date.
 
 If you run operations or carry the numbers (a Head of Ops or COO), this is the data model that lets you see what each client is worth and when each renewal falls due. This guide sets out the five objects an agency CRM needs beyond the standard account, contact and deal: client, brand, campaign, stakeholder and renewal. It covers the fields that belong to each, the fields most associated with a renewal, how to build the model in Salesforce or HubSpot, and what still won't fit in a CRM no matter how it's configured.
 
-## Why the standard CRM data model breaks for advertising agencies
+## Why The Standard Data Model Breaks For CRM Advertising
 
 Every CRM, out of the box, is built around three objects: an Account (the company), a Contact (a person at that company), and a Deal or Opportunity (what's being sold, with one owner and one close date). That model holds up fine for a business selling one product to one buyer on one timeline.
 
@@ -27,7 +27,7 @@ This isn't theoretical. We've watched it happen inside a real account-management
 
 The fix isn't a better CRM. It's a different data model sitting inside the one the agency already has.
 
-## The five objects an agency CRM actually needs
+## The Five Objects An Agency CRM Actually Needs
 
 A CRM system stops being useful the moment it only has room for three objects. An advertising agency needs five, each with its own owner and its own fields.
 
@@ -45,7 +45,7 @@ A CRM system stops being useful the moment it only has room for three objects. A
 
 | Object | Sits under | Relationship | A field this object needs that the others don't |
 | --- | --- | --- | --- |
-| Client | — | has many Brands | Master contract end date |
+| Client | - | has many Brands | Master contract end date |
 | Brand | Client | has many Campaigns | Annual brand budget; brand-level renewal date, where it applies |
 | Campaign | Brand | tags many Stakeholders | Flight dates, channel, deliverables |
 | Stakeholder | Brand and/or Campaign | tagged across many objects | Role type, date of last contact |
@@ -64,7 +64,7 @@ In practice, one client record unfolds like this:
 
 Kaizan's 2026 Client Service Benchmark, built from an anonymised dataset of real account activity, found the strongest-performing accounts actively engage an average of 242 client stakeholders, against 142 on the weakest accounts, while holding the same ratio of roughly nine client contacts for every person on the agency team ([Kaizan Client Service Benchmark 2026](https://www.kaizan.ai/resources/white-paper/)). Collapse 242 people into one flat Contacts list under a single Account record and nobody can tell which brand or campaign any of them belongs to. That's usually the point where stakeholder mapping in the CRM platform stops being trusted and starts living in someone's personal notes instead, which means lost client data and weaker client engagement.
 
-## What client data to track against each object
+## What Client Data To Track Against Each Object
 
 Once the five objects exist, each one needs its own short field list. Keeping those fields accurate is its own routine, covered in [CRM hygiene for account teams](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/). This isn't exhaustive, and an agency should drop anything it won't actually keep current or keep accurate as client data for reporting and follow-up, but it's the starting set we'd build from.
 
@@ -124,7 +124,7 @@ The detail behind each row follows.
 - Stage or probability within the sales pipeline
 - Key risks logged against it, including blockers in the sales process
 
-## The fields most associated with a renewal in the client journey
+## The Fields Most Associated With A Renewal In The Client Journey
 
 Of every field across the five objects above, three are the most useful key performance indicators for judging whether a renewal is likely to happen.
 
@@ -136,13 +136,13 @@ The third is tracking the renewal at the right object. A master contract renewal
 
 > For me, it's a relationship builder. I've been doing this for 30 years. I'm a pick up the phone, I'm gonna come and see you kind of person. And we don't live in that world anymore.
 >
-> — MD and Chief Client Officer, Agency Client B (full-service advertising agency)
+> \- MD and Chief Client Officer, Agency Client B (full-service advertising agency)
 
 The fields in a CRM don't build that relationship. They just need to be structured so the team can see where it's thinning before a renewal date forces the conversation.
 
-## How to build this CRM solution in Salesforce or HubSpot
+## How To Build This CRM Solution In Salesforce Or HubSpot
 
-Most agencies already have CRM software in place, usually Salesforce or HubSpot CRM, and if you are still comparing options, our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) sorts the tools by type. The fix here isn't new software. It's a different object structure inside the CRM already paid for.
+For most CRM advertising teams, the CRM software is already in place, usually Salesforce or HubSpot CRM, and if you are still comparing options, our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) sorts the tools by type. The fix here isn't new software. It's a different object structure inside the CRM already paid for.
 
 **In Salesforce.** Salesforce is a CRM platform with configurable crm features that suit this model well. Check how many custom objects your edition allows before you commit to the model. Build Brand as a custom object with a lookup to Account (Client). Build Campaign as a custom object related to Brand, or repurpose Salesforce's native Campaign object if the team already uses it for attribution and marketing automation workflows. Model Stakeholder as Contact records joined to Brand and Campaign through a junction object carrying a Role picklist, so one person can sit on several brands without duplicating their record. Track Renewal as an Opportunity record type attached to Brand or Account, with a required Owner field and its own Close Date, kept separate from any other renewal on the account.
 
@@ -151,19 +151,19 @@ Most agencies already have CRM software in place, usually Salesforce or HubSpot 
 
 Whichever platform the agency runs, one decision matters more than any field name: which object level owns the renewal, client or brand. A master contract renewal and a single brand's statement-of-work renewal are different events with different notice periods, and this is usually where a renewal gets missed. Confirm the exact object and property limits against the agency's own Salesforce or HubSpot edition before committing to a rollout timeline, since both platforms revise these limits from time to time. Kaizan connects natively to both platforms, reading the CRM records this guide describes and turning them into client insights rather than asking a team to maintain a second copy of them ([see integrations](https://www.kaizan.ai/integrations/)).
 
-## What still won't fit in a CRM, and where it belongs
+## What Still Won't Fit In A CRM, And Where It Belongs
 
-A CRM is a system of record: client relationship management software, or a crm solution, that stores what a person decided to type in. It was never built to capture what happened: the call where a brand manager mentioned a reorganisation, the email thread where procurement asked about pricing before anyone flagged it internally, or a stakeholder's tone cooling before a QBR.
+In CRM advertising work as elsewhere, a CRM is a system of record: client relationship management software, or a crm solution, that stores what a person decided to type in. It was never built to capture what happened: the call where a brand manager mentioned a reorganisation, the email thread where procurement asked about pricing before anyone flagged it internally, or a stakeholder's tone cooling before a QBR.
 
 Those signals show whether the five objects above are about to change, and while a CRM may offer client analytics, a renewal probability field only moves because a person updated it, usually after the fact.
 
-This is the layer a CRM alone doesn't reach, and it's also where the data behind this guide's field lists should come from if an agency wants it populated automatically rather than typed in by an account director on a Friday afternoon. Client success platforms capture client conversations and turn them into a relationship health signal. Kaizan's [CARE](https://www.kaizan.ai/product/#health-model), the predictive model for client relationships, sits on top of the CRM rather than replacing it, while automation tools can support cleaner data capture and follow-up: the client, brand, campaign, stakeholder and renewal structure stays the system of record, while the signal layer surfaces which stakeholder has gone quiet, which brand's renewal risk is climbing, and who on the account team needs to make a call this week.
+This is the layer a CRM alone doesn't reach, and it's also where the data behind this guide's field lists should come from if an agency wants it populated automatically rather than typed in by an account director on a Friday afternoon. Client success software capture client conversations and turn them into a relationship health signal. Kaizan's [CARE](https://www.kaizan.ai/product/#health-model), the predictive model for client relationships, sits on top of the CRM rather than replacing it, while automation tools can support cleaner data capture and follow-up: the client, brand, campaign, stakeholder and renewal structure stays the system of record, while the signal layer surfaces which stakeholder has gone quiet, which brand's renewal risk is climbing, and who on the account team needs to make a call this week.
 
 An agency doesn't need to rip out Salesforce or HubSpot to get this. It needs the CRM holding the right five objects, and something reading the conversations that happen around them to support business growth.
 
 If you want to see how that signal layer would sit on your own client, brand and renewal structure, [book a demo](https://www.kaizan.ai/pricing/).
 
-## Frequently asked questions
+## Frequently Asked Questions
 
 **What should an advertising agency track in its CRM beyond deals?**
 An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to.

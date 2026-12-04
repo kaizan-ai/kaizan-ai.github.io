@@ -20,7 +20,7 @@ from pathlib import Path
 from textwrap import dedent
 from urllib.parse import quote
 
-import blog  # tools/blog.py — Markdown blog pipeline (loads content/blog/*/index.md)
+import blog  # tools/blog.py - Markdown blog pipeline (loads content/blog/*/index.md)
 
 
 # ─────────────────────────────────────────────────────────────────────
@@ -51,7 +51,7 @@ NAV = [
 ]
 
 # ─────────────────────────────────────────────────────────────────────
-# DEMO BOOKING — anti-bot interstitial.
+# DEMO BOOKING - anti-bot interstitial.
 # "Book a demo" buttons across the site point at /demo/ (see render_demo)
 # rather than the raw booking link, so crawlers can't harvest the booking
 # URL and hammer the calendar. /demo/ shows a Cloudflare Turnstile
@@ -59,7 +59,7 @@ NAV = [
 # calendar URL and redirect. CALENDAR_URL never appears as a plain href in the
 # generated HTML.
 #
-# UK and /us/ each book via their own Calendly link (rep-specific — UK is
+# UK and /us/ each book via their own Calendly link (rep-specific - UK is
 # Glen, US is Ray); /us/'s is US_CALENDAR_URL, substituted in by
 # build_us_locale().
 #
@@ -95,17 +95,17 @@ RESOURCES_MENU = [
 
 # Client-logo marquee. Each entry is a dict with name + filename in
 # assets/img/clients/. Add or remove entries here to update the homepage
-# marquee — the build picks them up automatically.
+# marquee - the build picks them up automatically.
 CLIENT_LOGOS = [
     # A few clients lead in, then the US clients (US market push) land around the
-    # middle — so US prospects catch familiar logos once they've scrolled to the
+    # middle - so US prospects catch familiar logos once they've scrolled to the
     # band, rather than the US set scrolling past before they get there.
     dict(name='The Kite Factory',         file='the-kite-factory.png'),
     dict(name='Scale Digital',            file='scale-digital.png'),
     dict(name='Tradedoubler',             file='tradedoubler.png', h=38),
     dict(name='Open Partners',            file='open-partners.svg'),
     dict(name='Verkeer',                  file='verkeer.png'),
-    # US clients — order as supplied.
+    # US clients - order as supplied.
     dict(name='Gravity Global',           file='gravity-global.svg'),
     dict(name='Transmission',             file='transmission.png'),
     dict(name='Acceleration Partners',    file='acceleration-partners.png', h=58),
@@ -129,7 +129,7 @@ CLIENT_LOGOS = [
 INTEGRATIONS = ['Salesforce', 'Gmail', 'Slack', 'Google Calendar',
                 'Teams', 'Zoom', 'Outlook', 'Notion', 'Asana']
 
-# Acme Creative — the dummy customer used in product mocks
+# Acme Creative - the dummy customer used in product mocks
 ACME = dict(name='Acme Creative', arr='£1.2M ARR', health=87, delta='+12',
             csat=8.4, escalations='−30%')
 
@@ -138,7 +138,7 @@ QUOTES = [
     dict(q='Kaizan provides a view of the real-time sentiment and service levels across our clients.',
          name='Mark Raymond', role='Co-founder', co='Anything Is Possible', tone='warm'),
     dict(q='Our clients expect us to innovate, and they’ve been excited about our use of Kaizan.',
-         name='Gabriella Krite', role='Head of Operations', co='The Kite Factory', tone='sand'),
+         name='Gabriella Krite', role='Managing Partner, Operations', co='The Kite Factory', tone='sand'),
     dict(q='We’ve seen the sentiment of every client go up.',
          name='Hannah Carthy', role='MD', co='Verkeer', tone='olive'),
     dict(q='Kaizan is now fundamental to the team and managing client relationships.',
@@ -221,8 +221,8 @@ PERSONAS = {
              "overnight and surfaces the next best action per client, so you start the day with "
              "the handful of things that actually matter - not fifteen tabs."),
             ('Does it sync with HubSpot / Salesforce so I’m not double-entering?',
-             "Kaizan reads from and writes back into HubSpot and Salesforce, so contacts, "
-             "activity, notes and next-step fields stay current without manual data entry. If "
+             "Kaizan connects to HubSpot and Salesforce and reads your existing records, so contacts, "
+             "activity and notes stay current without manual data entry. If "
              "your CRM isn't on the list, the API covers anything not natively integrated."),
         ],
         cta='See Kaizan for account managers.',
@@ -312,7 +312,7 @@ PERSONAS = {
     'leadership': dict(
         eyebrow='FOR · SENIOR LEADERSHIP / DIRECTOR',
         meta_title='AI Client Intelligence for Senior Leaders',
-        meta_description='See where each client can grow and catch risks early. Kaizan turns every meeting and signal into intelligence senior leaders use to plan growth and renewals.',
+        meta_description='See where each client can grow and catch risks early. Kaizan turns every meeting and signal into intelligence leaders use to plan growth and renewals.',
         schema=True,
         role='senior leaders',
         role_cap='Senior Leaders',
@@ -384,7 +384,7 @@ PERSONAS = {
              "change management. Unlimited users, so you don't ration access while "
              "you scale."),
         ],
-        cta='See Kaizan AI platform for senior leadership.',
+        cta='See Kaizan client success software for senior leadership.',
     ),
 
     'head-of-ai': dict(
@@ -408,7 +408,7 @@ PERSONAS = {
         quote_cta_href='blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/',
         love=[
             ('Your client memory, in the AI tools you already use.',
-             "Kaizan is a client intelligence platform that unifies every meeting, email, "
+             "Kaizan is client success software that unifies every meeting, email, "
              "decision, and signal into queryable context via MCP from Claude, ChatGPT, or "
              "whatever model your org has standardised on, helping client service teams "
              "strengthen client relationships without replacing existing tools."),
@@ -416,11 +416,11 @@ PERSONAS = {
              "The API gives client teams a full data layer to build custom client-facing products and "
              "internal workflows - without rebuilding the ingestion and unification work yourselves."),
             ('Enterprise-grade controls.',
-             "SSO/SAML, custom retention, data residency - the controls procurement asks about, "
+             "SSO/SAML, custom retention, UK-only data residency - the controls procurement asks about, "
              "available from day one."),
         ],
         love_h2='The things AI, Technology Leaders, and client success teams love.',
-        product_h2='The client intelligence platform layer your team would have to build - already built.',
+        product_h2='The client intelligence software layer your team would have to build - already built.',
         faq_h2='The client conversations and questions AI and technology leaders ask us.',
         products=[
             ('Kaizan API',
@@ -446,19 +446,18 @@ PERSONAS = {
              "We share the schema and example queries in a technical session so your team can "
              "scope what they'd build first."),
             ('What can teams actually build on top of the API - any examples?',
-             "The API is on every tier from Team upwards. Customers use it for internal copilots "
+             "API and MCP access is available on all plans. Customers use it for internal copilots "
              "that answer questions about a specific client, client-facing portals that pull live "
              "status, custom reporting into the BI tools they already run, and workflow "
              "automation across CRM, comms and project tools - anywhere the unified client data "
              "layer is useful."),
             ('Where is data stored, and what data residency options do you offer?',
-             "Data residency is available at Enterprise tier. We support deployments in the "
-             "regions our customers operate in; specifics depend on your tier and where your "
-             "clients sit, and are confirmed in contract."),
+             "Kaizan's data residency is UK only. Some third-party providers store their data "
+             "in the U.S. or Europe."),
             ('What’s your SOC 2 / ISO 27001 / GDPR posture?',
              "Kaizan is built for enterprise procurement and the controls security and "
-             "compliance teams expect - SSO/SAML, custom retention, and data residency at "
-             "Enterprise tier. We share the full posture, certifications and reports under NDA so "
+             "compliance teams expect - SSO/SAML, custom retention, and UK-only data residency. "
+             "We share the full posture, certifications and reports under NDA so "
              "your security review has what it needs."),
         ],
         cta='See Kaizan for heads of AI and client service teams.',
@@ -472,7 +471,7 @@ PERSONAS = {
         role='project managers',
         role_cap='Project Managers',
         h1=('Run the work.', "Don't chase it.", ''),
-        sub=("Kaizan is an AI platform for project managers, client success teams, account "
+        sub=("Kaizan is client success software for project managers, client success teams, account "
              "managers, and leaders in client-service firms who need one always-current place to "
              "track every project, status, action, and decision, with AI Helpers watching "
              "progress 24/7. This page shows how Kaizan gives teams a unified project view, "
@@ -504,7 +503,7 @@ PERSONAS = {
              "follow ups while you're in another meeting - your always-on associate."),
         ],
         love_h2='The things Project Managers love about AI helpers.',
-        product_h2="The PM's leverage with an AI platform: less chasing, more steering.",
+        product_h2="The PM's leverage with client success software: less chasing, more steering.",
         faq_h2='The questions project managers and client success teams ask us.',
         products=[
             ('Status drafter',
@@ -550,7 +549,7 @@ PERSONAS = {
         role='new business leaders',
         role_cap='New Business Leaders',
         h1=('', 'Pitch warmer.', ' Grow existing clients deliberately.'),
-        sub=("Kaizan is an AI-powered platform for new business leaders, account managers, client "
+        sub=("Kaizan is client success software for new business leaders, account managers, client "
              "service teams, and senior leaders who want to prepare better for pitches and grow "
              "existing clients without losing hours to research. It surfaces the intel, key "
              "moments, stakeholder context, market and competitor signals, and expansion "
@@ -685,7 +684,7 @@ PERSONAS = {
             ('Can I export raw data into our warehouse / BI tool?',
              "Raw data exports into the warehouse and BI tools your team already runs, so client "
              "interaction data sits next to your other operational metrics rather than in a "
-             "separate silo. The API is available from the Growth tier upwards if your stack "
+             "separate silo. API and MCP access is available on all plans if your stack "
              "needs something native."),
             ('What does Kaizan track out of the box vs. what we’d need to configure?',
              "Out of the box: time across calls, comms, meetings and notes; sentiment and stakeholder "
@@ -787,7 +786,7 @@ PERSONA_LIST = [
     ('strategy-creative-marketing','Strategy, Creative, Marketing'),
 ]
 
-# Case studies — full detail pages
+# Case studies - full detail pages
 CASE_DATA = {
     'verkeer': dict(
         co='Verkeer', kind='Dutch agency · 40 people', tone='olive',
@@ -873,7 +872,7 @@ CASE_DATA = {
     ),
 }
 
-# Insights cards (the design's editorial blog) — content-light placeholders.
+# Insights cards (the design's editorial blog) - content-light placeholders.
 def cover(a, b, glyph):
     """Return a data:image SVG cover with a 2-stop gradient and a glyph."""
     svg = (
@@ -916,7 +915,7 @@ INSIGHTS_POSTS = [
 ]
 
 # Blog posts now live as Markdown at content/blog/<slug>/index.md and are loaded
-# by tools/blog.py (blog.load_posts()) in main() — no inline POSTS list.
+# by tools/blog.py (blog.load_posts()) in main() - no inline POSTS list.
 
 
 # ─────────────────────────────────────────────────────────────────────
@@ -938,7 +937,7 @@ def asset_v(rel: str) -> str:
 
     Returns "?v=<hash8>" if the file exists, or "" otherwise. Content-based
     (not mtime) so the value is identical across rebuilds and CI checkouts,
-    and changes exactly when the asset itself changes — browsers and the CDN
+    and changes exactly when the asset itself changes - browsers and the CDN
     refetch only then.
     """
     import hashlib
@@ -960,7 +959,7 @@ def gtm_head_snippet() -> str:
         read these signals automatically.
       - Third-party tags in this container (HubSpot, LinkedIn, ads pixels)
         only respect it if "Additional Consent Checks" is turned on for each
-        tag inside the GTM container itself — that's GTM-admin configuration,
+        tag inside the GTM container itself - that's GTM-admin configuration,
         not something this repo controls. See content/RUNBOOK or ask Claude
         for the setup checklist.
     consent.js calls gtag('consent', 'update', …) once a visitor chooses, and
@@ -1009,6 +1008,7 @@ LD_SAMEAS = [
     'https://www.instagram.com/kaizan_ai/',
     'https://www.youtube.com/@kaizan-ai',
     'https://www.linkedin.com/company/70937532/',
+    'https://www.crunchbase.com/organization/kaizan',
 ]
 
 
@@ -1040,7 +1040,13 @@ def ld_software(description: str, offers: list | None = None) -> dict:
     node = {'@type': 'SoftwareApplication', '@id': 'https://kaizan.ai/#software',
             'name': 'Kaizan', 'applicationCategory': 'BusinessApplication',
             'operatingSystem': 'Web', 'description': description,
-            'url': 'https://kaizan.ai/product/', 'publisher': {'@id': LD_ORG_ID}}
+            'url': 'https://kaizan.ai/product/', 'publisher': {'@id': LD_ORG_ID},
+            'applicationSubCategory': 'Client success software',
+            'audience': {'@type': 'BusinessAudience',
+                         'audienceType': 'Digital agencies, consultancies and professional services firms '
+                                         'with high-touch, ongoing client relationships',
+                         'numberOfEmployees': {'@type': 'QuantitativeValue', 'minValue': 150,
+                                               'description': '150 to 10,000+ employees'}}}
     if offers:
         node['offers'] = offers
     return node
@@ -1126,7 +1132,7 @@ def ld_post_faq(post: dict):
     pairs, inside = [], False
     for lvl, text, content in _heading_blocks(post.get('body', '')):
         if lvl == 2:
-            inside = bool(re.match(r'^(frequently asked questions|faqs?\b)', text, re.I))
+            inside = bool(re.match(r'^(frequently asked questions|faqs?\b)', text, re.I) or re.search(r'\b(frequently asked questions|faqs?)\s*$', text, re.I))
         elif inside and lvl == 3:
             # Rendered accordions put the answer in <div class="kz-faq-a">; take only that, so the "+"
             # toggle icon and any text after the last item (a closing CTA) stay out of the schema.
@@ -1138,8 +1144,48 @@ def ld_post_faq(post: dict):
             'mainEntity': ld_faq_entities(pairs)}
 
 
+VIDEO_UPLOAD_DATE = '2026-11-16'   # Maria confirmed: every video is dated 16 November 2026
+
+
+def video_ld(post: dict) -> dict | None:
+    """VideoObject for a post's YouTube video (frontmatter: youtube, video_title, video_description,
+    video_duration). The upload date is the confirmed 2026-11-16, not YouTube's."""
+    vid = post.get('youtube')
+    if not vid:
+        return None
+    node = {'@type': 'VideoObject', '@id': f"{LD_PAGE}#video",
+            'name': post.get('video_title') or post['title'],
+            'description': post.get('video_description') or post.get('excerpt') or post['title'],
+            'thumbnailUrl': [f'https://i.ytimg.com/vi/{vid}/maxresdefault.jpg'],
+            'uploadDate': VIDEO_UPLOAD_DATE,
+            'contentUrl': f'https://www.youtube.com/watch?v={vid}',
+            'embedUrl': f'https://www.youtube-nocookie.com/embed/{vid}',
+            'inLanguage': LD_LANG, 'publisher': {'@id': LD_ORG_ID}}
+    if post.get('video_duration'):
+        node['duration'] = post['video_duration']
+    return node
+
+
+def youtube_embed(post: dict) -> str:
+    """Lazy-loaded YouTube embed (privacy-enhanced domain) placed at the top of the post body."""
+    vid = post.get('youtube')
+    if not vid:
+        return ''
+    title = post.get('video_title') or post['title']
+    return (f'<figure class="kz-post-yt" id="watch"><div class="kz-post-yt-frame">'
+            f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{E(title)}" loading="lazy" '
+            f'allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" '
+            f'allowfullscreen></iframe></div><figcaption>{E(title)}</figcaption></figure>')
+
+
 def blog_extra_ld(post: dict, nodes: list) -> list:
     """BreadcrumbList (unless hand-authored), plus HowTo / FAQPage derived from visible content."""
+    for n in nodes:   # every video on the site carries the confirmed upload date
+        if n.get('@type') == 'VideoObject':
+            n['uploadDate'] = VIDEO_UPLOAD_DATE
+    nodes = list(nodes)
+    if post.get('youtube') and not any(n.get('@id') == f"{LD_PAGE}#video" for n in nodes):
+        nodes.append(video_ld(post))
     have = {n.get('@type') for n in nodes}
     extra = []
     if 'BlogPosting' not in have and 'Article' not in have:
@@ -1249,7 +1295,7 @@ def page_head(title: str, depth: int, description: str = '', extra_head: str = '
 def cookie_consent_html() -> str:
     """Cookie consent dialog markup (Consent / Details / About tabs, per-
     category toggles). Behavior lives in assets/js/consent.js, styles in
-    assets/css/site.css (.cb-* rules) — both loaded by page_head() on every
+    assets/css/site.css (.cb-* rules) - both loaded by page_head() on every
     page, so this only needs to emit the dialog itself."""
     return '''
 <div class="cb-overlay" id="cb-overlay" hidden>
@@ -1337,9 +1383,7 @@ def page_foot() -> str:
 # one date for the whole site: update both here (ECB reference rate via frankfurter.dev).
 FX_USD_PER_GBP = 1.3019
 FX_RATE_DATE = '2 December 2026'
-FX_UK_POSTS = {'agencyanalytics-alternatives', 'best-client-success-software-for-agencies',
-               'build-your-own-client-intelligence-engine', 'client-collaboration-software-for-agencies',
-               'client-management-software-for-agencies'}
+FX_UK_POSTS = set()  # run 8: no currency conversion; competitor prices stay as published
 
 
 def _gbp_label(amount: float) -> str:
@@ -1399,6 +1443,8 @@ def uk_usd_to_gbp(html: str) -> str:
 def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> str:
     p = relpath(depth)
     items_html = []
+    if active == 'Blog':
+        active = 'Resources'   # the blog lives under Resources in the nav
     for label, target in NAV:
         # Personas dropdown: hover-triggered, single column, absolute URLs.
         if target == '__personas_dropdown__':
@@ -1419,7 +1465,7 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
         # Absolute paths (starting with /) bypass the depth prefix so e.g.
         # the Home link stays as "/" on every page.
         href = target if target.startswith('/') else p + target
-        cls = ' class="is-active"' if active == label else ''
+        cls = ' class="is-active" aria-current="page"' if active == label else ''
         if label == 'Product' and with_mega:
             # Simple hover dropdown listing PRODUCT_MENU (Overview, Integrations).
             # The full mega-menu below stays disabled until the other sub-pages
@@ -1436,7 +1482,7 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             # (and works on mobile, where the panel renders inline).
             items_html.append(f'''
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
-                <a class="{trigger_cls}" href="{E(href)}" aria-expanded="false" aria-haspopup="true">
+                <a class="{trigger_cls}" href="{E(href)}" aria-expanded="false" aria-haspopup="true"{' aria-current="page"' if active in ('Product', 'Integrations') else ''}>
                   Product <span class="kz-mega-caret">▾</span>
                 </a>
                 <div class="kz-mega-panel kz-drop-panel" role="menu">
@@ -1450,7 +1496,7 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
                 </a>
                 <div class="kz-mega-panel" role="menu">
                   <div>
-                    <a href="{p}product/" class="kz-mega-cta-row">Explore the Kaizan platform <span class="arrow"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-1px"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
+                    <a href="{p}product/" class="kz-mega-cta-row">Explore the Kaizan software <span class="arrow"><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-1px"><path d="M3 9L9 3M4 3h5v5"/></svg></span></a>
                     <div class="kz-mega-cols">
                       <div>
                         <div class="kz-mega-label">Applications</div>
@@ -1493,7 +1539,7 @@ def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> s
             # No href: the trigger only opens the dropdown (matches By role).
             items_html.append(f'''
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
-                <button type="button" class="{trigger_cls}" aria-expanded="false" aria-haspopup="true">
+                <button type="button" class="{trigger_cls}" aria-expanded="false" aria-haspopup="true"{' aria-current="page"' if active == label else ''}>
                   Resources <span class="kz-mega-caret">▾</span>
                 </button>
                 <div class="kz-mega-panel kz-drop-panel" role="menu">
@@ -1535,6 +1581,7 @@ def footer_html(depth: int) -> str:
                      # TODO: re-enable "Careers", "Insights", "Clients" once that content is ready.
                      # ('Careers', f'{p}careers/'),
                      ('Security', f'{p}security/'),
+                     ('Videos', f'{p}videos/'),
                      # ('Insights', f'{p}insights/'),
                      # ('Case studies', f'{p}case-studies/'),
                      ('FAQ', f'{p}faq/')]),
@@ -1596,7 +1643,7 @@ def footer_html(depth: int) -> str:
             <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="">
             <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan">
           </a>
-          <p class="blurb">Client super intelligence for professional services firms.</p>
+          <p class="blurb">Client success software for agencies, consultancies and professional services firms.</p>
           <p class="footer-address">Covent Garden, London · Madison Avenue, New York</p>
         </div>
         {''.join(cols_html)}
@@ -1659,12 +1706,49 @@ def marquee_html(items, depth: int = 0):
     )
     # Two identical runs + a -50% translate = a seamless loop that scrolls
     # through every logo before repeating. When motion is reduced the animation
-    # is off, so we hide run 2 and let run 1 wrap into a static grid — every
+    # is off, so we hide run 2 and let run 1 wrap into a static grid - every
     # logo stays visible without scrolling (see site.css).
     run = f'<div class="kz-mq-run">{one_run}</div>'
     return f'''<div class="kz-marquee" aria-hidden="true">
       <div class="kz-marquee-track">{run}{run}</div>
     </div>'''
+
+
+# Anonymised speakers (run 8). Source of truth: content/blog/ANONYMISATION-MAP.md.
+# Any quote from these people that is NOT a "Named cleared" row in the Notion
+# Cleared Quotes database is shown as "Job Title, Agency Client X". Names, photos,
+# company names and logos are never rendered for them.
+ANON_PEOPLE = {
+    'Brandon Smith':     ('Managing Director', 'G'),
+    'Greg Gifford':      ('Chief Operating Officer', 'H'),
+    'Derek Grant':       ('Vice President Operations', 'J'),
+    'Gabriella Krite':   ('Managing Partner, Operations', 'K'),
+    'Fiona Skilton':     ('Client Services Director', 'L'),
+    'Ada Cavalmoretti':  ('Group Account Director', 'M'),
+    'Alex Beddoe':       ('Head of Biddable Media', 'N'),
+    'Corin Ward':        ('Director of AI', 'O'),
+    'Adam Hopkinson':    ('Founder', 'P'),
+    'Hannah Carthy':     ('Managing Partner', 'Q'),
+    'Mark Raymond':      ('Co-founder', 'R'),
+}
+# Exact quotes that stay named (Named cleared in Cleared Quotes).
+CLEARED_QUOTES = (
+    'Kaizan provides a view of the real-time sentiment and service levels across our clients',
+    'Our clients expect us to innovate, and they’ve been excited about our use of Kaizan',
+    'We’ve seen the sentiment of every client go up',
+    'Kaizan really helps us focus in on those opportunities',
+)
+
+
+def anon_for(name, quote=None):
+    """(title, letter) when this speaker must be shown anonymised for this quote,
+    else None. A quote only stays named if it is on the cleared list."""
+    a = ANON_PEOPLE.get(name)
+    if not a:
+        return None
+    if quote and any(quote.replace("'", '’').startswith(c) for c in CLEARED_QUOTES):
+        return None
+    return a
 
 
 # Real headshots, keyed by full name. Drop a file in assets/img/people/
@@ -1686,7 +1770,19 @@ PEOPLE_PHOTOS = {
 }
 
 
-def portrait(name, role, co=None, tone='warm', size='', layout='', depth=0, photo=None):
+def portrait(name, role, co=None, tone='warm', size='', layout='', depth=0, photo=None, quote=None):
+    anon = anon_for(name, quote)
+    if anon:
+        title, letter = anon
+        cls = ['kz-portrait', f'tone-{tone}']
+        if size: cls.append(f'size-{size}')
+        if layout: cls.append(f'layout-{layout}')
+        return f'''<div class="{' '.join(cls)}">
+      <div class="avatar">{E(letter)}</div>
+      <div class="meta">
+        <div class="name">{E(title)}, Agency Client {E(letter)}</div>
+      </div>
+    </div>'''
     initials = ''.join(p[0] for p in name.split()[:2]).upper()
     cls = ['kz-portrait', f'tone-{tone}']
     if size: cls.append(f'size-{size}')
@@ -1723,7 +1819,7 @@ def _mock_chrome(url: str, label: str = 'DEMO · fictional data') -> str:
 
 
 def scene_assistant() -> str:
-    """Scene 01 — single workspace / client list."""
+    """Scene 01 - single workspace / client list."""
     # name, tier, comms, care, trend, ai_total, ai_auto, ai_pending, active
     rows = [
         ('Acme Creative',     'Annual',     32, '7.6', '+0.4',  18, 12, 6, True),
@@ -1783,7 +1879,7 @@ def scene_assistant() -> str:
 
 
 def scene_helpers() -> str:
-    """Scene 02 — AI Helpers acting on Acme."""
+    """Scene 02 - AI Helpers acting on Acme."""
     helpers = [
         ('K', 'Reply drafter',     'Drafted QBR follow-up to Sarah, adds three outcomes from yesterday\'s call.', '2 min ago'),
         ('K', 'Risk watcher',      'Mike has been quiet 21 days. Re-intro draft ready, CC\'d James.',                '14 min ago'),
@@ -1816,7 +1912,7 @@ def scene_helpers() -> str:
 
 
 def scene_care() -> str:
-    """Scene 03 — CARE radar + dimension scores."""
+    """Scene 03 - CARE radar + dimension scores."""
     dims = [
         ('C', 'Client sentiment',  '8.4', 84),
         ('A', 'Activity',          '7.2', 72),
@@ -1831,7 +1927,7 @@ def scene_care() -> str:
           <span class="kz-mock-bar-num">{E(score)}</span>
         </div>''' for k, name, score, pct in dims
     )
-    # Simple SVG radar — 4-axis polygon. Cleaner than 6 axes; fits aesthetic.
+    # Simple SVG radar - 4-axis polygon. Cleaner than 6 axes; fits aesthetic.
     radar_svg = '''<svg viewBox="-110 -110 220 220" class="kz-mock-radar">
       <!-- grid rings -->
       <polygon points="0,-100 100,0 0,100 -100,0" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
@@ -1870,17 +1966,17 @@ def scene_care() -> str:
 
 
 def scene_chatbot() -> str:
-    """Scene 04 — chatbot with citations."""
+    """Scene 04 - chatbot with citations."""
     user1 = "What's the renewal risk on Acme?"
     bot1_lines = [
         "Two flags worth a look this week:",
-        "• Mike (procurement) hasn’t replied in 21 days &mdash; usually 3.",
+        "• Mike (procurement) hasn’t replied in 21 days - usually 3.",
         "• Sentiment dipped 0.4 after the May 6 review.",
         "Otherwise activity and expansion signals stay healthy.",
     ]
     user2 = "Draft a re-intro to Mike."
     bot2_lines = [
-        "Drafted &mdash; tone matches your last 8 emails to procurement.",
+        "Drafted - tone matches your last 8 emails to procurement.",
         "Included the analytics add-on context from Tuesday’s call.",
     ]
     citations1 = ['Email · 21d ago', 'May 6 review', 'CARE A · 7.2']
@@ -1930,7 +2026,7 @@ SCENES = [scene_assistant, scene_helpers, scene_care, scene_chatbot]
 # ─────────────────────────────────────────────────────────────────────
 
 # ── 14-day free trial form (home hero) ───────────────────────────────
-# Mailchimp embedded form "Header — trial" (audience 1ea9163949). The inputs use
+# Mailchimp embedded form "Header - trial" (audience 1ea9163949). The inputs use
 # the audience's merge-field names; assets/js/trial-form.js submits via JSONP so
 # the visitor stays on the page, and fills the hidden UTM fields from the URL.
 TRIAL_MC_F_ID = '001aefe5f0'
@@ -1939,7 +2035,7 @@ TRIAL_MC_POST = ('https://kaizan.us6.list-manage.com/subscribe/post'
 TRIAL_MC_JSON = TRIAL_MC_POST.replace('/subscribe/post?', '/subscribe/post-json?')
 TRIAL_MC_HONEYPOT = 'b_b61e5cb1cebf0c30b44ebb455_1ea9163949'
 # Tag IDs Mailchimp should apply to every UK trial-form signup (audience 1ea9163949).
-# /us/ overrides this to its own tag IDs — see US_TRIAL_TAGS in build_us_locale().
+# /us/ overrides this to its own tag IDs - see US_TRIAL_TAGS in build_us_locale().
 TRIAL_MC_TAGS = '3789537,3789536'
 
 # Hidden attribution fields: (merge tag, URL query parameter that fills it).
@@ -2309,8 +2405,8 @@ def playbooks_sections_html() -> str:
     <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 72px;">
 
       <div style="flex: 1 1 440px; min-width: 320px; display: flex; flex-direction: column; gap: 24px;">
-        <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 500; color: #000000; letter-spacing: -0.01em;">Recommendations built on 3.9M client service data points</h2>
-        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4639; max-width: 46ch;">Kaizan learns from 3.9 million client service data points, so every suggestion is grounded in what actually works:</p>
+        <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 500; color: #000000; letter-spacing: -0.01em;">Recommendations built on 11M+ client conversations</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4639; max-width: 46ch;">Kaizan learns from 11M+ client conversations, so every suggestion is grounded in what actually works:</p>
         <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 4px;">
           <div style="display: flex; align-items: flex-start; gap: 12px;"><span style="flex: none; width: 22px; height: 22px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; margin-top: 1px;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span style="font-size: 16px; line-height: 1.5; color: #171511;">Forecast-based recommendations for every account</span></div>
           <div style="display: flex; align-items: flex-start; gap: 12px;"><span style="flex: none; width: 22px; height: 22px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; margin-top: 1px;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span style="font-size: 16px; line-height: 1.5; color: #171511;">Every client benchmarked against best-in-class teams</span></div>
@@ -2359,9 +2455,9 @@ def playbooks_sections_html() -> str:
               <button style="border: none; background: #FFB900; color: #171511; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 999px; display: flex; align-items: center; gap: 6px; cursor: default;"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1V11M1 6H11" stroke="#171511" stroke-width="1.8" stroke-linecap="round"></path></svg>New action</button>
             </div>
             <div style="display: flex; flex-direction: column; gap: 12px;">
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Draft renewal proposal — Acme Creative</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 70%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #D8A678; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">AC</div></div>
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Escalate CARE risk — Northwind</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 30%; height: 100%; background: #E8432B;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #2F5FE0; color: #FFFBF0; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">N</div></div>
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Prep QBR deck — Stark Industries</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 45%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">SI</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Draft renewal proposal - Acme Creative</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 70%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #D8A678; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">AC</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Escalate CARE risk - Northwind</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 30%; height: 100%; background: #E8432B;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #2F5FE0; color: #FFFBF0; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">N</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Prep QBR deck - Stark Industries</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 45%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">SI</div></div>
             </div>
           </div>
 
@@ -2462,7 +2558,7 @@ def playbooks_sections_html() -> str:
 
 
 def stats_band_html() -> str:
-    """Ported black stats band (6 metrics) — no icons/'avg.', bold yellow
+    """Ported black stats band (6 metrics) - no icons/'avg.', bold yellow
     numbers, original-weight title. Inherits the site font."""
     return '''<div class="kz-statsband" style="width: 100%; background: #000000; color: #FFFFFF; position: relative; overflow: hidden;">
   <section style="padding: 60px var(--kz-gutter); position: relative; z-index: 1;">
@@ -2508,8 +2604,8 @@ def stats_band_html() -> str:
 
         <div>
           <div>
-            <div style="font-size: 62px; font-weight: 800; color: #FFB900;">3.9M</div>
-            <div style="font-size: 18px; color: #ffffff; margin-top: 8px">Client service data points behind every recommendation</div>
+            <div style="font-size: 62px; font-weight: 800; color: #FFB900;">11M+</div>
+            <div style="font-size: 18px; color: #ffffff; margin-top: 8px">Client conversations behind every recommendation</div>
           </div>
         </div>
 
@@ -2578,7 +2674,7 @@ def render_home() -> str:
              name='Brandon Smith', role='Managing Director', co='NP Digital',
              blog='client-health/np-digital-ai-client-retention'),
     ]
-    # Blog post each persona is featured in — powers the card's "Read more" link.
+    # Blog post each persona is featured in - powers the card's "Read more" link.
     _persona_blog = {
         'Derek Grant': 'agency-profitability/tradedoubler-20-percent-efficiency-gain',
         'Fiona Skilton': 'client-health/from-reactive-to-proactive-client-teams',
@@ -2595,7 +2691,7 @@ def render_home() -> str:
         carousel_quotes.append(dict(q=_pp['quote_pull'], name=_n,
                                     role=_pp['quote_role'], co=_pp['quote_co'],
                                     blog=_persona_blog.get(_n)))
-    # Company logo per quote — shown on the card for credibility.
+    # Company logo per quote - shown on the card for credibility.
     company_logo = {
         'Gravity Global': 'gravity-global.svg', 'SearchLab': 'searchlab.png',
         'NP Digital': 'np-digital.png', 'Tradedoubler': 'tradedoubler.png',
@@ -2612,19 +2708,20 @@ def render_home() -> str:
     }
 
     def _qcard(cq):
-        logo = company_logo.get(cq['co'], '')
+        _anon = anon_for(cq['name'], cq['q'])
+        logo = '' if _anon else company_logo.get(cq['co'], '')
         h = logo_h.get(cq['co'], 52)
         inner = (f'<img class="kz-qcard-logo" '
                  f'src="assets/img/clients/{logo}" alt="{E(cq["co"])}">') if logo \
             else f'<span class="kz-qcard-co">{E(cq["co"])}</span>'
-        logo_html = f'<span class="kz-qcard-logobox">{inner}</span>'
+        logo_html = '' if _anon else f'<span class="kz-qcard-logobox">{inner}</span>'
         more = (f'<a class="kz-qcard-more" href="blog/{cq["blog"]}/" '
-                f'aria-label="Read more: {E(cq["co"])} customer story">Read more →</a>'
+                f'aria-label="Read more: {"customer" if _anon else E(cq["co"])} story">Read more →</a>'
                 if cq.get('blog') else '')
         return (f'<figure class="kz-qcard">'
                 f'{logo_html}'
                 f'<div class="kz-qcard-body"><q>{E(cq["q"])}</q></div>'
-                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0)}</figcaption>'
+                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, quote=cq["q"])}</figcaption>'
                 f'{more}'
                 f'</figure>')
 
@@ -2634,7 +2731,7 @@ def render_home() -> str:
         for i in range(len(carousel_quotes))
     )
 
-    # Headline outcome stats — bold cards above the quote carousel.
+    # Headline outcome stats - bold cards above the quote carousel.
     home_stats = [
         ('33%',  'Efficiency', 'Reduce the cost-to-serve each client'),
         ('2×',   'Capability', 'Create unique products, services & insights'),
@@ -2702,8 +2799,8 @@ def render_home() -> str:
             <div class="kz-why-icon kz-why-icon--red">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 3.5c-1.7 0-3 1.3-3 3 0 .3 0 .6.1.9A3 3 0 005 12.5c0 1.2.7 2.2 1.7 2.7-.1.3-.2.6-.2 1 0 1.7 1.3 3 3 3 .5 0 1-.1 1.4-.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.5 3.5c1.7 0 3 1.3 3 3 0 .3 0 .6-.1.9A3 3 0 0119 12.5c0 1.2-.7 2.2-1.7 2.7.1.3.2.6.2 1 0 1.7-1.3 3-3 3-.5 0-1-.1-1.4-.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11 4v15M13 4v15" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path></svg>
             </div>
-            <h3 class="kz-why-card-title">3.9M client service data points</h3>
-            <p class="kz-why-card-desc">Actions suggested are based on 3.9M client service data points.</p>
+            <h3 class="kz-why-card-title">11M+ client conversations</h3>
+            <p class="kz-why-card-desc">Actions suggested are based on 11M+ client conversations.</p>
           </div>
         </div>
       </div>
@@ -2760,12 +2857,12 @@ def render_home() -> str:
 
     {footer_html(0)}
     '''
-    _home_desc = ('Kaizan is an AI platform that unifies client meetings, emails and chats to score '
+    _home_desc = ('Kaizan is client success software that unifies client meetings, emails and chats to score '
                   'client health, flag risk early and surface expansion opportunities.')
     extra_head = (f'<script defer src="assets/js/trial-form.js'
                   f'{asset_v("assets/js/trial-form.js")}"></script>') + ld_script([
         ld_webpage('Kaizan: Grow Your Existing Clients, Spot Risks Before They Leave', _home_desc),
-        ld_software('AI-powered client service and account management platform that unifies client '
+        ld_software('client success software that unifies client '
                     'meetings, emails and chats, integrates with CRMs and other business systems, and '
                     'provides real-time client health scoring and insights to recommend next steps.'),
     ], ident='home')
@@ -2775,7 +2872,7 @@ def render_home() -> str:
 
 def _cs_stats_band_html() -> str:
     """Updated stats band (icon + 'avg.' label + white numbers) from the
-    design artifact's Section5-Stats — replaces stats_band_html()'s plain
+    design artifact's Section5-Stats - replaces stats_band_html()'s plain
     bold-yellow-number version for this page only."""
     stats = [
         ('<rect x="4" y="3" width="14" height="18" rx="2" stroke="#FFB900" stroke-width="1.8"/>'
@@ -2796,7 +2893,7 @@ def _cs_stats_band_html() -> str:
          'avg.', '33%', 'Lower cost to serve each client'),
         ('<path d="M8 21h8M12 17v4M6 4h12v3a6 6 0 01-12 0V4z" stroke="#FFB900" stroke-width="1.8" stroke-linejoin="round"/>'
          '<path d="M6 6H3a3 3 0 003 3M18 6h3a3 3 0 01-3 3" stroke="#FFB900" stroke-width="1.8" stroke-linecap="round"/>',
-         None, '3.9M', 'Client service data points behind every recommendation'),
+         None, '11M+', 'Client conversations behind every recommendation'),
     ]
 
     def _stat(icon, avg_label, num, desc):
@@ -2820,7 +2917,7 @@ def _cs_stats_band_html() -> str:
 
 
 def _cs_lets_talk_html() -> str:
-    """'Let's talk' closer — 3 benefit cards + a Book a demo CTA."""
+    """'Let's talk' closer - 3 benefit cards + a Book a demo CTA."""
     cards = [
         ('var(--kz-yellow)', '#FFFFFF', 'Protects the revenue you already have'),
         ('#7FB59E', '#FFFFFF', 'Gives your team their week back'),
@@ -2861,8 +2958,8 @@ def _cs_modules_html() -> str:
           </div>'''),
         ('AI Helpers', 'Specialist helpers working 24/7 on every client', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted &mdash; Acme Creative</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled &mdash; Northwind</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#8C8878;">Suggested: re-engage Stark Industries</span></div>
           </div>'''),
         ('Client Health Score', 'Relationship health on every account', '''
@@ -2883,9 +2980,9 @@ def _cs_modules_html() -> str:
           </div>'''),
         ('Risk Watcher', "Early warnings before a client leaves", '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Acme Creative &mdash; sentiment dropping</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#171511" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#171511" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Northwind &mdash; renewal in 14 days</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Stark Industries &mdash; champion left</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Acme Creative - sentiment dropping</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#171511" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#171511" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Northwind - renewal in 14 days</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Stark Industries - champion left</span></div>
           </div>'''),
         ('Expansion Scout', 'Upsell signals the moment they land', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;justify-content:center;gap:10px;">
@@ -2924,7 +3021,7 @@ def _cs_modules_html() -> str:
         ('Ask Kaizan', 'Ask anything about any client and get cited answers', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
             <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes &mdash; sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
+            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
           </div>'''),
         ('My Voice', 'Writes emails in your tone of voice', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
@@ -2969,7 +3066,7 @@ def _cs_modules_html() -> str:
 
 def _cs_integrations_faq_html() -> str:
     """'Works with the tools you already use' icon grid + an FAQ accordion.
-    The accordion uses native <details>/<summary> — no JS needed."""
+    The accordion uses native <details>/<summary> - no JS needed."""
     icons_html = '\n'.join(
         f'<div class="cs-int-icon"><div class="cs-int-icon-box">{INT_LOGOS.get(i["k"], "")}</div>'
         f'<div class="cs-int-icon-label">{E(i["name"])}</div></div>'
@@ -2994,8 +3091,8 @@ def _cs_integrations_faq_html() -> str:
          'opportunity and drafts a scoped pitch. Teams see an average 8% '
          'increase in their addressable upsell pool.'),
         ('What are the recommendations based on?',
-         "Kaizan's forecasts draw on 3.9 million points of client service "
-         "data, benchmarked against best-in-class client teams, plus the "
+         "Kaizan's forecasts draw on 11M+ client conversations, "
+         "benchmarked against best-in-class client teams, plus the "
          "conversations from your own accounts."),
     ]
     plus = ('<svg class="cs-faq-plus" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">'
@@ -3020,7 +3117,7 @@ def _cs_integrations_faq_html() -> str:
 
 
 def render_confirmation() -> str:
-    """/confirmation/ — where the 14-day trial form (home hero) sends the
+    """/confirmation/ - where the 14-day trial form (home hero) sends the
     visitor after a successful signup, instead of swapping the card in place.
     Mirrors the homepage hero exactly (trial_hero_copy_html / trial_form_html
     share their markup with render_home), but with the card already showing
@@ -3041,7 +3138,7 @@ def render_confirmation() -> str:
     {footer_html(1)}
     '''
     return page_head('Thanks for signing up', 1,
-                     "You're in — check your inbox for the next steps on your 14-day trial.",
+                     "You're in - check your inbox for the next steps on your 14-day trial.",
                      extra_head='<meta name="robots" content="noindex">') + body + page_foot()
 
 
@@ -3372,7 +3469,7 @@ def render_product() -> str:
     trust_items = [
         ('SOC 2 Type II', 'Independently audited. Report available under NDA.'),
         ('Zero retention', 'Your conversations never train foundation models.'),
-        ('EU + US residency', 'Pick your region. Data stays where you need it.'),
+        ('UK data residency', 'Kaizan\'s own software is UK only. Some third-party providers store their data in the U.S. or Europe.'),
         ('MCP + REST API', 'Wire Kaizan into your own agents and tools.'),
         ('SSO + SCIM', 'Okta, Azure AD, Google Workspace. Managed provisioning.'),
         ('Per-role access', 'Scoped by account, team or client. Never leaky.'),
@@ -3391,7 +3488,7 @@ def render_product() -> str:
     qcards = '\n'.join(
         f'<figure class="kz-qcard">'
         f'<div class="kz-qcard-body"><q>{E(qq["q"])}</q></div>'
-        f'<figcaption>{portrait(qq["name"], qq["role"], qq["co"], tone=qq.get("tone", "warm"), depth=1)}</figcaption>'
+        f'<figcaption>{portrait(qq["name"], qq["role"], qq["co"], tone=qq.get("tone", "warm"), depth=1, quote=qq["q"])}</figcaption>'
         f'</figure>'
         for qq in QUOTES
     )
@@ -3405,9 +3502,9 @@ def render_product() -> str:
 
     <!-- HERO -->
     <section class="kz-section-tight" id="product-hero">
-      <div class="kz-eyebrow">PRODUCT · CLIENT SUPER INTELLIGENCE</div>
+      <div class="kz-eyebrow">PRODUCT · CLIENT SUCCESS SOFTWARE</div>
       <h1 class="kz-h1 kz-h1-xl" style="margin-top:20px;max-width:1180px;">
-        One platform for <span class="kz-mark" style="white-space:nowrap">AI-first</span><br>
+        Client success software for <span class="kz-mark" style="white-space:nowrap">AI-first</span><br>
         client service teams.
       </h1>
       <div class="kz-product-hero-row">
@@ -3512,8 +3609,8 @@ def render_product() -> str:
         f'<script defer src="{p}assets/js/product.js{asset_v("assets/js/product.js")}"></script>'
     )
     return page_head('Product', 1,
-                     'AI Assistant, AI Helpers, the Client Health Model and Client News, '
-                     'one platform for AI-first client service teams.',
+                     'Client success software for agencies, consultancies and professional services: '
+                     'one client memory, CARE scores and clear next actions.',
                      extra_head=prod_head) + body + page_foot()
 
 
@@ -3524,9 +3621,12 @@ def render_persona(slug: str) -> str:
 
     # Hero quote card: optional circular headshot, the pull quote, attribution
     # block, and a "Read more" pill linking to the related customer story.
-    photo_file = PEOPLE_PHOTOS.get(p['quote_name'])
+    _anon = anon_for(p['quote_name'], p['quote_pull'])
+    photo_file = None if _anon else PEOPLE_PHOTOS.get(p['quote_name'])
     nudge_cls = ' is-nudge' if p.get('quote_nudge') else ''
-    if photo_file:
+    if _anon:
+        photo_html = f'<div class="photo is-placeholder">{E(_anon[1])}</div>'
+    elif photo_file:
         photo_html = (
             f'<img src="../../assets/img/people/{E(photo_file)}" alt="{E(p["quote_name"])}" '
             f'class="photo" loading="lazy">'
@@ -3536,7 +3636,7 @@ def render_persona(slug: str) -> str:
         photo_html = f'<div class="photo is-placeholder">{E(initials)}</div>'
 
     # Company logo in the quote attribution (falls back to the name when no logo
-    # file exists) — hyperlinked when quote_co_url is set. Heights mirror the
+    # file exists) - hyperlinked when quote_co_url is set. Heights mirror the
     # home quote cards so every mark reads at a proportionate size.
     co_logo = {c['name']: c['file'] for c in CLIENT_LOGOS}
     co_logo['PASHN'] = co_logo['PASHN Media Agency']
@@ -3544,14 +3644,14 @@ def render_persona(slug: str) -> str:
         'Collective Content': 36, 'Tradedoubler': 32, 'NP Digital': 40, 'Verkeer': 40,
         'PASHN': 28, 'The Kite Factory': 64, 'Transmission': 32,
     }
-    co_file = co_logo.get(p['quote_co'])
+    co_file = None if _anon else co_logo.get(p['quote_co'])
     # White-only logo files (made for dark backgrounds) are darkened to show on the white card.
     co_logo_dark = {'Collective Content'}
     co_cls = 'co-logo is-dark' if p['quote_co'] in co_logo_dark else 'co-logo'
     co_html = (f'<img class="{co_cls}" src="../../assets/img/clients/{E(co_file)}" '
                f'alt="{E(p["quote_co"])}" style="height:{co_logo_h.get(p["quote_co"], 36)}px">'
-               if co_file else E(p['quote_co']))
-    if p.get('quote_co_url'):
+               if co_file else ('' if _anon else E(p['quote_co'])))
+    if p.get('quote_co_url') and not _anon:
         co_html = f'<a href="{E(p["quote_co_url"])}">{co_html}</a>'
 
     # "Watch video" button: rendered only when a matching file exists at
@@ -3559,7 +3659,7 @@ def render_persona(slug: str) -> str:
     # (kz-video-lightbox) wired up in assets/js/site.js.
     name_slug = p['quote_name'].lower().replace(' ', '-')
     video_html = ''
-    for ext in ('mp4', 'webm'):
+    for ext in (() if _anon else ('mp4', 'webm')):
         f = ROOT / 'assets' / 'video' / 'people' / f'{name_slug}.{ext}'
         if f.exists():
             video_src = f'../../assets/video/people/{name_slug}.{ext}'
@@ -3603,7 +3703,7 @@ def render_persona(slug: str) -> str:
                         f'alt="{E(name)} product loop" loading="lazy">')
         return '<div class="frame-fill">GIF · product loop</div>'
 
-    # "How Kaizan helps" — tabbed showcase: the features as a clickable list on
+    # "How Kaizan helps" - tabbed showcase: the features as a clickable list on
     # the left, one large media stage on the right that swaps to match.
     # Each feature has its own colour (number, card shadow, progress bar and
     # the stage's shadow); the first uses the brand yellow.
@@ -3673,14 +3773,14 @@ def render_persona(slug: str) -> str:
           <div class="copy">
             <q>{E(p['quote_pull'])}</q>
             <div class="who">
-              <div class="name">{E(p['quote_name'])}</div>
-              <div class="role">{E(p['quote_role'])}</div>
+              <div class="name">{E(_anon[0] + ', Agency Client ' + _anon[1] if _anon else p['quote_name'])}</div>
+              {'' if _anon else '<div class="role">' + E(p['quote_role']) + '</div>'}
               <div class="co">{co_html}</div>
             </div>
           </div>
           <div class="actions-stack">
             {video_html}
-            <a class="read-more" href="{E(p['quote_cta_href'] if p['quote_cta_href'].startswith(('http://','https://','mailto:')) else '../../' + p['quote_cta_href'])}"{(' target="_blank" rel="noopener"' if p['quote_cta_href'].startswith(('http://','https://')) else '')}>{E(p['quote_cta'])}</a>
+            <a class="read-more" href="{E(p['quote_cta_href'] if p['quote_cta_href'].startswith(('http://','https://','mailto:')) else '../../' + p['quote_cta_href'])}"{(' target="_blank" rel="noopener"' if p['quote_cta_href'].startswith(('http://','https://')) else '')}>{E('Read the case study →' if _anon else p['quote_cta'])}</a>
           </div>
         </div>
       </div>
@@ -3749,7 +3849,7 @@ def render_persona(slug: str) -> str:
 
 def render_customers() -> str:
     cases = [
-        ('Anything Is Possible','Media agency · 80 people','146% NDR','warm',
+        ('Anything Is Possible','Media agency · 80 people','3.2h saved / AM / week','warm',
          'Kaizan is the account manager who never sleeps.','Mark Raymond','Co-founder', 'anything-is-possible'),
         ('Verkeer','Dutch agency · 40 people','2× QBR prep','olive',
          'We cut account review prep from 6 hours to 40 minutes.','Hannah Carthy','MD', 'verkeer'),
@@ -3761,14 +3861,14 @@ def render_customers() -> str:
 
     stats_html = '\n'.join(
         f'<div class="kz-stat-cell"><div class="num">{E(n)}</div><div class="lbl">{E(l)}</div></div>'
-        for n, l in [('146%','avg NDR'), ('60+','client-services teams'),
+        for n, l in [('60+','client-services teams'),
                      ('3.2h','saved per AM / week'), ('9 / 10','would recommend')]
     )
 
     feat = cases[0]
     feat_panel_stats = '\n'.join(
         f'<div><div class="v">{E(n)}</div><div class="l">{E(l.upper())}</div></div>'
-        for n, l in [('146%','NDR'), ('3.2h','saved / AM / week'), ('12','quarters running')]
+        for n, l in [('3.2h','saved / AM / week'), ('12','quarters running')]
     )
 
     other_cards = '\n'.join(
@@ -3780,7 +3880,7 @@ def render_customers() -> str:
           <div class="kind">{E(kind)}</div>
           <q>{E(q)}</q>
           <div class="foot">
-            {portrait(name, role, tone=tone, size='xs', depth=1)}
+            {portrait(name, role, tone=tone, size='xs', depth=1, quote=q)}
             <span class="read">Read case study →</span>
           </div>
         </a>''' for co, kind, metric, tone, q, name, role, slug in cases[1:]
@@ -3809,7 +3909,7 @@ def render_customers() -> str:
         <div class="stats">{feat_panel_stats}</div>
         <a class="read" href="#">Read the case study →</a>
       </div>
-      {portrait('Mark Raymond', 'Co-founder · AIP', tone='warm', size='2xl', layout='stacked', depth=1)}
+      {portrait('Mark Raymond', 'Co-founder · AIP', tone='warm', size='2xl', layout='stacked', depth=1, quote=feat[4])}
     </section>
 
     <!-- MORE STORIES -->
@@ -3859,7 +3959,7 @@ def render_case_study(slug: str) -> str:
         <h1 class="head">{E(c['headline'])}</h1>
         <div class="metric">{E(c['metric'].upper())}</div>
       </div>
-      {portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='2xl', layout='stacked', depth=2)}
+      {portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='2xl', layout='stacked', depth=2, quote=c['quote'])}
     </section>
 
     <!-- STATS -->
@@ -3869,7 +3969,7 @@ def render_case_study(slug: str) -> str:
     <section class="kz-case-body">
       <div class="pull">
         <q>{E(c['quote'])}</q>
-        <div class="kz-mt-md">{portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='sm', depth=2)}</div>
+        <div class="kz-mt-md">{portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='sm', depth=2, quote=c['quote'])}</div>
       </div>
       <div class="sections">{body_html}</div>
     </section>
@@ -4046,7 +4146,7 @@ def _blog_topic_nav(depth: int, active: str = '') -> str:
 
 
 def render_blog_index(posts: list) -> str:
-    """The public /blog/ landing — a card grid of all published posts (depth 1)."""
+    """The public /blog/ landing - a card grid of all published posts (depth 1)."""
     if posts:
         grid = _blog_cards(posts, 1)
     else:
@@ -4116,7 +4216,7 @@ def render_blog_feature(post: dict) -> str:
           {m.group(1).strip()}
           <div class="kz-feat-close-cta">
             <a class="kz-feat-btn kz-feat-btn-primary" href="{p}demo/">Book a demo</a>
-            <a class="kz-feat-btn" href="{p}product/">Explore the platform</a>
+            <a class="kz-feat-btn" href="{p}product/">Explore the software</a>
           </div>
         </section>'''
     secs = re.split(r'(?=<h2[ >])', body)
@@ -4144,7 +4244,7 @@ def render_blog_feature(post: dict) -> str:
     # Without a closing panel, the essay still ends on the booking buttons.
     cta = (f'<div class="kz-feat-close-cta kz-feat-end-cta">'
            f'<a class="kz-feat-btn kz-feat-btn-primary" href="{p}demo/">Book a demo</a>'
-           f'<a class="kz-feat-btn" href="{p}product/">Explore the platform</a></div>')
+           f'<a class="kz-feat-btn" href="{p}product/">Explore the software</a></div>')
     page = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-post kz-feature">
@@ -4205,7 +4305,7 @@ def post_body_with_anchors(body: str) -> str:
         return f'<{tag}{attrs}>{inner}</{tag}>'
 
     out = re.sub(r'<(h[23])\b([^>]*)>(.*?)</\1>', add_id, body, flags=re.S)
-    if len(h2s) >= 6 and not re.search(r'In this (guide|post)', out):
+    if len(h2s) >= 4 and not re.search(r'In this (guide|post)', out):
         items = ''.join(f'<li><a href="#{sid}">{title_case_heading_text(inner)}</a></li>' for sid, inner in h2s)
         toc = f'<nav class="kz-toc" aria-label="In this post"><p class="kz-toc-title">In this post</p><ol>{items}</ol></nav>'
         out = out.replace('<h2', toc + '<h2', 1) if '<h2' in out else out
@@ -4232,6 +4332,8 @@ def render_blog_post(post: dict) -> str:
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
         note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
         parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
+    if post.get('youtube'):
+        parts.append('<a class="kz-post-watch-link" href="#watch">Watch the video</a>')
     byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
     body = f'''
     {nav_html(3, active='Blog')}
@@ -4240,6 +4342,7 @@ def render_blog_post(post: dict) -> str:
         <h1 class="kz-post-title">{E(post['title'])}</h1>
         {byline}
         {hero}
+        {youtube_embed(post)}
         {post_body_with_anchors(post.get('body', '<p>(empty)</p>'))}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
       </div>
@@ -4273,6 +4376,8 @@ RESOURCES_HUB = [
      'Playbook', 'See client risk before it is too late: the habits of the best client teams, the CARE framework and a plan you can start today.'),
     ('Blog', 'blog/', '#FFD86B', '#FFE9A8', 'Bl',
      'Blog', 'Field notes, playbooks and product updates for client service and account teams.'),
+    ('Videos', 'videos/', '#FFD86B', '#FFE9A8', 'Vi',
+     'Videos', 'Short videos on client management, retention, QBRs, onboarding and churn prediction, each with its full guide.'),
     ('Case studies', 'case-studies/', '#FFB900', '#FFC933', 'Cs',
      'Case studies', 'How agencies and service firms use Kaizan to protect and grow client relationships.'),
     ('Knowledge Hub', 'knowledge-hub/', '#FFD86B', '#FFB900', 'KH',
@@ -4284,6 +4389,38 @@ RESOURCES_HUB = [
     ('Security', 'security/', '#FFB900', '#FFC933', 'Sec',
      'Trust and security', 'How Kaizan protects your client data.'),
 ]
+
+
+def render_videos(posts: list) -> str:
+    """/videos/ (depth 1): every post that has a YouTube video, with its thumbnail and a link to the guide."""
+    vids = sorted((x for x in posts if x.get('youtube')), key=lambda x: x['title'])
+    cards = '\n'.join(
+        f'''<a class="kz-insights-card" href="{relpath(1)}blog/{E(x['topic'])}/{E(x['slug'])}/">
+              <div class="cover" style="background-image:url('https://i.ytimg.com/vi/{E(x['youtube'])}/hqdefault.jpg');background-size:cover;background-position:center;"></div>
+              <div class="body">
+                <h3 class="title">{E(x.get('video_title') or x['title'])}</h3>
+                <p class="excerpt">{E(x.get('excerpt', ''))}</p>
+                <div class="meta">WATCH AND READ THE GUIDE</div>
+              </div>
+            </a>''' for x in vids)
+    body = f'''
+    {nav_html(1, active='Resources')}
+    <section class="kz-insights-hero">
+      <div class="kz-eyebrow">Videos · from the Kaizan team</div>
+      <h1 class="kz-h1 kz-h1-xl" style="margin:20px 0 0;max-width:1100px;">
+        Short videos on <span class="kz-mark kz-mark-tight">client success</span> software
+      </h1>
+      <p class="kz-lede" style="margin-top:22px;max-width:680px;">
+        Each video sits at the top of the guide it summarises. Pick one to watch it and read the full post.
+      </p>
+    </section>
+    <section class="kz-insights-grid"><div class="kz-insights-cards">{cards}</div></section>
+    {footer_html(1)}
+    {_wp_popup_html()}
+    '''
+    return page_head('Videos', 1,
+                     'Short videos on client management, retention, QBRs, onboarding and churn prediction, '
+                     'each with its full guide.', extra_head=resources_head(1)) + body + page_foot()
 
 
 def render_resources() -> str:
@@ -4382,7 +4519,7 @@ def render_client_health_playbook() -> str:
         f'<div style="border-top-color:{c}"><strong>{t}</strong><span>{d}</span></div>' for c, t, d in audience)
 
     stats = [('26', 'pages of playbook'), ('5', 'habits of the best teams'), ('4', 'CARE pillars'),
-             ('1M+', 'calls analysed, anonymised'), ('10M', 'emails analysed, anonymised')]
+             ('11M+', 'client conversations analysed, anonymised')]
     stats_html = '\n'.join(f'<div><b>{n}</b><span>{l}</span></div>' for n, l in stats)
 
     chart = '''<svg viewBox="0 0 720 340" role="img" aria-label="Chart: a status report stays flat at on track while underlying sentiment declines. The window opens at the first sign of drift and closes at the decision to leave.">
@@ -4413,7 +4550,7 @@ def render_client_health_playbook() -> str:
           <p class="pb-hero__sub">How teams that solved the problem did it, what the benchmark says separates slipping accounts from healthy ones, and a plan you can start today.</p>
           <ul class="pb-points">
             {point('#FFB900', 'Five habits of client teams that solved the problem, and the trap that catches each')}
-            {point('#06D6A0', 'Top and bottom accounts side by side, from more than 1M calls and 10M emails')}
+            {point('#06D6A0', 'Top and bottom accounts side by side, from 11M+ client conversations')}
             {point('#4CC9F0', 'CARE: four pillars for scoring client relationship health')}
             {point('#FF6B6B', 'A do-it-yourself plan for any account, using tools you already have')}
           </ul>
@@ -4454,7 +4591,7 @@ def render_client_health_playbook() -> str:
       <h2>Most teams learn a client is unhappy <span class="pb-hl">too late</span> to change the outcome.</h2>
       <p class="pb-lede">The cause is rarely a lack of care. It is how relationship health gets measured: monthly, from memory, one account manager at a time. Three numbers from the playbook.</p>
       <div class="pb-nums">
-        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', 'RSW/US, 2024 New Year Outlook')}
+        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', '2024 RSW/US New Year Outlook Report')}
         {number('#06D6A0', '2.2&times;', 'more risks logged by top accounts than bottom accounts: 15.3 against 6.9 a year.', 'A quiet risk register is the warning sign')}
         {number('#4CC9F0', '7.1', 'CSAT where measured, for top and bottom accounts alike. Top accounts are measured 41 times a year, bottom 14.', 'The CSAT gap is a measurement gap')}
       </div>
@@ -4506,7 +4643,7 @@ def render_client_health_playbook() -> str:
     </div></section>
 
     <div class="pb-sources"><div class="pb-in">
-      Sources: Kaizan, The Client Service Benchmark 2026, Vol. 01, May 2026 &middot; Kaizan customer averages, kaizan.ai, November 2026 &middot; RSW/US, 2024 New Year Outlook (coverage on vktr.com). Benchmark figures cover 12 months of anonymised calls, emails and chat messages.
+      Sources: Kaizan, The Client Service Benchmark 2026, Vol. 01, May 2026 &middot; Kaizan customer averages, kaizan.ai, November 2026 &middot; 2024 RSW/US New Year Outlook Report (coverage on vktr.com). Benchmark figures cover 12 months of anonymised calls, emails and chat messages.
     </div></div>
     </div>
     {footer_html(2)}
@@ -4543,7 +4680,7 @@ def render_about() -> str:
           Services is the largest sector of the modern economy. It&rsquo;s also the least instrumented.
           Most departments have an operating system of record. Manufacturing has ERP. Trading has Bloomberg.
           Finance has Xero. Engineering has Github. The multi-trillion-dollar industry of people who serve
-          clients for a living has a CRM &mdash; but a CRM is a sales and marketing tool. It was built to
+          clients for a living has a CRM - but a CRM is a sales and marketing tool. It was built to
           track the journey to a signature, not the years of work that come after it; delivering performance
           and value to the client, nurturing the relationship, delivering multiple projects globally, and
           becoming a true partner to that business. What this industry needs has never existed: an
@@ -4557,7 +4694,7 @@ def render_about() -> str:
 
         <p>
           A senior account director at a marketing agency in London runs six clients. Her job is to be the
-          domain expert in each &mdash; every campaign, every stakeholder, every promise made on every call.
+          domain expert in each - every campaign, every stakeholder, every promise made on every call.
           Instead, her Monday is spent reconstructing it from Slack, timesheets, and her inbox. By 11am
           she&rsquo;s on a call with a CMO firefighting an issue from last week, the full context of which
           she doesn&rsquo;t have. She works 60 hours &amp; does almost no actual client thinking.
@@ -4566,7 +4703,7 @@ def render_about() -> str:
         <p>
           The same director, on Kaizan, has her AI Assistant throughout the day taking care of the admin,
           updating systems and notifying her to info she needs to know about. With AI Helpers working on
-          every account 24/7 &mdash; suggesting ways to improve campaigns, tending to relationships that
+          every account 24/7 - suggesting ways to improve campaigns, tending to relationships that
           have gone quiet, and improving efficiency by cutting the manual chasing and synthesis work buried in signals from calls she wasn&rsquo;t on.
           By 7:30am her phone has a brief on every account and a pre-brief for the CMO call. Market intel
           is drafted and sent directly to her. She is, finally, the domain expert she was hired to be, across
@@ -4577,9 +4714,7 @@ def render_about() -> str:
         <p>
           That&rsquo;s one role. Now multiply it by every Account Manager, Client Service Manager,
           Chief Client Officer &amp; client delivery team in every company in the world that relies on
-          person-to-person client management. The judgement that used to live in human heads &mdash;
-          invisible to the company, unknowable to the client, &amp; impossible to compound &mdash;
-          finally has a home.
+          person-to-person client management. The judgement that used to live in human heads - invisible to the company, unknowable to the client, &amp; impossible to compound - finally has a home.
         </p>
 
         <p>
@@ -4603,7 +4738,7 @@ def render_about() -> str:
         </p>
 
         <p>
-          <strong>We&rsquo;re building Kaizan as the first client success AI platform for client service &amp; account
+          <strong>We&rsquo;re building Kaizan as the first client success software built for client service &amp; account
           management centric companies</strong>: an organisational brain with total knowledge of every client,
           every product and service, and what you should do next to scale and protect your clients. By unlocking the
           value held in communication interactions alongside docs, reports and system updates. And benchmarked
@@ -4651,7 +4786,7 @@ def render_about() -> str:
             who pushed back on pricing three quarters ago and the same person whose boss just changed on LinkedIn.
             It sees the shape of the account across
             <strong>Client satisfaction on the work being done, Activity with stakeholders, Relationship strength,
-            and Expansion opportunities &mdash; the CARE framework</strong> &mdash; which updates every second
+            and Expansion opportunities - the CARE framework</strong> - which updates every second
             and gives Agents better answers and context in which to act, whether that is between meetings or in each
             quarter&rsquo;s review and planning cycle.
           </p>
@@ -4665,7 +4800,7 @@ def render_about() -> str:
             People pointing and clicking UIs is evolving. The best account manager in any firm has never
             been the one with the best dashboard. The future is interacting with AI Helpers conversationally
             as they go off and complete tasks with context beyond what the person has ever had available to them.
-            Kaizan&rsquo;s AI Helpers don&rsquo;t just observe and report &mdash; they act and do the work.
+            Kaizan&rsquo;s AI Helpers don&rsquo;t just observe and report - they act and do the work.
             They surface a stakeholder gap, keep the stakeholder engaged, and draft the outreach. They prep the brief before the meeting and
             write the follow-up after it. They flag the account at risk, propose the intervention, and suggest practical steps to reduce that risk.
             <strong>Signal → Work → Completion</strong>, run continuously, so that human judgement is spent
@@ -4676,7 +4811,7 @@ def render_about() -> str:
 
         <div class="kz-essay-tech">
           <p>
-            The result is a platform that doesn&rsquo;t just store client data, it reasons about relationships,
+            The result is software that doesn&rsquo;t just store client data, it reasons about relationships,
             executes on the team&rsquo;s behalf, and gives you the ability to offer clients what they crave,
             that their account is being worked on 24/7 by an all-knowing team of Client Service Managers and
             their AI Helpers.
@@ -4695,7 +4830,7 @@ def render_about() -> str:
 
         <div class="kz-essay-sign-off">Glen</div>
         <p class="kz-about-name">The name is a play on the word kaizen, the Japanese idea of continuous improvement.
-          Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen, Kizen or Kaizenflow AI.</p>
+          Kaizan is client success software from Kaizan AI. It is not related to Kaizen, Kizen or Kaizenflow AI.</p>
       </div>
     </article>
 
@@ -4705,8 +4840,7 @@ def render_about() -> str:
         <div class="kz-eyebrow" style="color:rgba(10,10,10,.6);">If this resonates</div>
         <h2 class="head">Run a services business? Want to help us build this?</h2>
         <p class="sub">
-          The best conversations we have are with operators who already feel the problem in their bones &mdash;
-          and the best hires we&rsquo;ve made come from the same place.
+          The best conversations we have are with operators who already feel the problem in their bones - and the best hires we&rsquo;ve made come from the same place.
         </p>
         <div class="kz-flex" style="gap:12px;flex-wrap:wrap;">
           <a class="btn" href="/demo/">Book time with Glen →</a>
@@ -4735,7 +4869,7 @@ def render_about() -> str:
     {footer_html(1)}
     '''
     return page_head('Our Story: Intelligence for Client Service', 1,
-                     'Why Glen Calvert and Pravin Paratey founded Kaizan in London: a proactive system of intelligence for client service and account management teams.',
+                     'Why Glen Calvert and Pravin Paratey founded Kaizan in London: client success software for agencies, consultancies and professional services firms.',
                      extra_head=ld_script([
                          ld_webpage('About Kaizan',
                                     'Why Kaizan was founded: a proactive system of intelligence for client service and account management teams.',
@@ -4830,7 +4964,7 @@ JULY_OFFER_SCRIPT = '''
           var succ = document.getElementById('kz-success');
           if (succ) succ.style.display = 'block';
         } else {
-          var m = (data && data.msg) ? String(data.msg).replace(/^\\d+\\s*-\\s*/, '') : 'Something went wrong \\u2014 please try again.';
+          var m = (data && data.msg) ? String(data.msg).replace(/^\\d+\\s*-\\s*/, '') : 'Something went wrong \ - please try again.';
           show(m, false);
         }
       } finally {
@@ -4840,7 +4974,7 @@ JULY_OFFER_SCRIPT = '''
     };
     s = document.createElement('script');
     s.src = jsonUrl + '&' + params + '&c=' + cb;
-    s.onerror = function () { show('Network error \\u2014 please try again.', false); };
+    s.onerror = function () { show('Network error \ - please try again.', false); };
     document.body.appendChild(s);
   });
 })();
@@ -4849,7 +4983,7 @@ JULY_OFFER_SCRIPT = '''
 
 
 def render_july_offer() -> str:
-    """Campaign landing page: /marketing/july-offer/ — free iced-coffee offer.
+    """Campaign landing page: /marketing/july-offer/ - free iced-coffee offer.
 
     Collects email + role via a Mailchimp pop-up, which then reveals the offer
     code. Submitting the inline form opens the pop-up; the Mailchimp embed script
@@ -4858,7 +4992,7 @@ def render_july_offer() -> str:
         f'<option>{E(name)}</option>' for _, name in PERSONA_LIST
     ) + '\n                  <option>Other</option>'
     # Sun-ray burst wrapping the top-left corner of the heading (tapered rays,
-    # thick at the base, coming to a fine point — drawn as triangles).
+    # thick at the base, coming to a fine point - drawn as triangles).
     import math
     C, R_IN, R_OUT, W = 60, 22, 56, 0.5  # centre, inner gap, ray length, half base-width
     def ray(d):
@@ -4939,7 +5073,7 @@ def render_july_offer() -> str:
       <div class="july-step">
         <div><span class="july-badge">2</span><span class="july-steplabel">Step 02</span></div>
         <h3>Get your code</h3>
-        <p>We&rsquo;ll email you your code &mdash; show the email to the baristas at Kaffeine.</p>
+        <p>We&rsquo;ll email you your code - show the email to the baristas at Kaffeine.</p>
       </div>
       <div class="july-step">
         <div><span class="july-badge">3</span><span class="july-steplabel">Step 03</span></div>
@@ -4960,7 +5094,7 @@ def render_july_offer() -> str:
 
 
 # ─────────────────────────────────────────────────────────────────────
-# DARUMA — new-year 2027 gift campaign at /daruma/. Account directors and heads
+# DARUMA - new-year 2027 gift campaign at /daruma/. Account directors and heads
 # of client services request a Daruma doll for their desk, set one client goal
 # for 2027 and colour in the first eye. The insert card's QR links to #share.
 #
@@ -5292,7 +5426,7 @@ def render_daruma() -> str:
             f'<script defer src="{p}{js}{asset_v(js)}"></script>')
     return page_head('A Daruma for your 2027 client goal', 1,
                      'Request a free Daruma doll for your desk. Set one client goal for 2027, colour in '
-                     'the first eye, and the second when you hit it. UK addresses, posted in time for the new year.',
+                     'the first eye, and the second when you hit it. UK addresses only.',
                      extra_head=head) + body + page_foot()
 
 
@@ -5320,7 +5454,7 @@ def render_404() -> str:
 # ─────────────────────────────────────────────────────────────────────
 
 # Connector brand marks. Real SVG files live in assets/img/integrations/.
-# `kzapi` is the only inline mark (the featured Kaizan API tile — no real brand,
+# `kzapi` is the only inline mark (the featured Kaizan API tile - no real brand,
 # we draw it ourselves in brand black + yellow).
 def _int_img(filename: str, alt: str) -> str:
     return f'<img src="../assets/img/integrations/{filename}" alt="{E(alt)}" loading="lazy">'
@@ -5351,7 +5485,7 @@ INT_DATA = [
     dict(k='claude',    name='Claude',          cat='Model provider', why='Frontier reasoning powers CARE, briefings and reply drafts.'),
     dict(k='slack',     name='Slack',           cat='Conversations', why='Surface unanswered client messages and route them to an owner.'),
     dict(k='hubspot',   name='HubSpot',         cat='CRM',           why='Two-way sync: deals, contacts, notes, activity, custom properties.'),
-    dict(k='salesforce',name='Salesforce',      cat='CRM',           why='Bidirectional sync; CARE score writes back to the Account object.'),
+    dict(k='salesforce',name='Salesforce',      cat='CRM',           why='Connects to Salesforce and reads existing records; the CARE score stays in Kaizan.'),
     dict(k='gmeet',     name='Google Meet',     cat='Conversations', why='Recordings and transcripts ingested the moment a call ends.'),
     dict(k='gdrive',    name='Google Drive',    cat='Knowledge',     why='Briefs, decks and notes indexed and joined to the right account.'),
     dict(k='monday',    name='Monday',          cat='Delivery',      why='Project status and blockers feed into account health signals.'),
@@ -5419,7 +5553,7 @@ def render_integrations() -> str:
     <!-- STANDARD GRID -->
     <section class="kz-int-grid-section" id="int-standard">
       <div class="kz-int-grid-head">
-        <h2 class="kz-h2 kz-h2-lg">Standard client intelligence platform</h2>
+        <h2 class="kz-h2 kz-h2-lg">Standard client intelligence software</h2>
       </div>
       <div class="kz-int-grid">{tiles}</div>
     </section>
@@ -5457,7 +5591,7 @@ def render_integrations() -> str:
             Custom client service <span class="kz-mark kz-mark-tight">integrations</span>
           </h2>
           <p class="kz-lede" style="max-width:560px;">
-            Leverage Kaizan&rsquo;s forward deployed engineers to integrate your AI Helpers and AI platform
+            Leverage Kaizan&rsquo;s forward deployed engineers to integrate your AI Helpers and AI tools
             with your internal systems for client service teams and account managers, with a clear focus on
             workflow automation, more client intelligence, and autonomous client growth. These custom
             integrations are purpose-built to support those workflows and make connected data more valuable.
@@ -5476,7 +5610,7 @@ def render_integrations() -> str:
         <div>
           <div class="kz-eyebrow" style="color:rgba(10,10,10,.6);">DON&rsquo;T SEE YOUR TOOL?</div>
           <h3 class="head">We&rsquo;ll build it for design partners.</h3>
-          <p>If you&rsquo;re an enterprise and your stack includes a tool we don&rsquo;t support yet, tell us&mdash;we can support the way your company does its work,
+          <p>If you&rsquo;re an enterprise and your stack includes a tool we don&rsquo;t support yet, tell us - we can support the way your company does its work,
             including needs tied to a specific role or edge cases. We&rsquo;ve shipped two new connectors per quarter
             for the last year, a steady pace sustained over a long period.</p>
         </div>
@@ -5502,7 +5636,7 @@ def render_integrations() -> str:
     ])
     return page_head('Client Tool Integrations: Free Standard Set', 1,
                      'All standard Kaizan integrations are free: Teams, Slack, HubSpot, Salesforce, Google Meet and more '
-                     'unify client data, plus the Kaizan API and custom builds.',
+                     'unify client data, plus the API and custom builds.',
                      extra_head=ld + int_head) + body + page_foot()
 
 
@@ -5619,7 +5753,7 @@ ROI_CALCULATOR_SECTION = '''
             <span class="kzroi-net" data-roi="net">£0</span>
             <span class="kzroi-net-unit">/ yr</span>
           </div>
-          <div class="kzroi-custom-note kzroi-hidden" data-roi="custom-note">before platform cost: Enterprise pricing is bespoke</div>
+          <div class="kzroi-custom-note kzroi-hidden" data-roi="custom-note">before software cost: Enterprise pricing is bespoke</div>
         </div>
         <div class="kzroi-metrics" data-roi="metrics"><!-- metrics injected by JS --></div>
       </div>
@@ -6263,9 +6397,9 @@ def render_careers() -> str:
 FAQ_DATA = [
     ('About Kaizan', [
         ('What is Kaizan?',
-         'Kaizan is an AI platform created for Client Service teams and their AI Agents. It unifies all client data, captures every client meeting, email, message, client interactions and communications, scores the health of each relationship, surfaces risks before they become issues, and drafts the follow-ups, actions, market intelligence updates and expansion plays that account managers spend most of their time doing. Kaizan is used by client-services teams globally obsessed with delivering elite client service.'),
+         'Kaizan is client success software created for Client Service teams and their AI Agents. It unifies all client data, captures every client meeting, email, message, client interactions and communications, scores the health of each relationship, surfaces risks before they become issues, and drafts the follow-ups, actions, market intelligence updates and expansion plays that account managers spend most of their time doing. Kaizan is used by client-services teams globally obsessed with delivering elite client service.'),
         ('Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?',
-         'Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.'),
+         'Kaizan is client success software from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI.'),
         ('Who built Kaizan and where is the company based?',
          'Kaizan was founded by Glen Calvert and Pravin Paratey and is headquartered in London, UK.'),
         ('What does the name "Kaizan" mean?',
@@ -6273,9 +6407,9 @@ FAQ_DATA = [
     ]),
     ('Who Kaizan is for', [
         ('Who is Kaizan designed for?',
-         'Kaizan is designed for client-services teams: media agencies, creative agencies, consultancies, and other professional services firms with 150 to 10,000 employees. The typical buyer is a Managing Director, Head of Client Services, Chief Client Officer, or Head of AI. The typical daily user is an Account Director, Account Manager, or Client Success Manager who owns a portfolio of 6 to 25 client relationships.'),
+         'Kaizan is designed for client-services teams: media agencies, creative agencies, consultancies, and other professional services firms with 150 to 10,000+ employees. The typical buyer is a Managing Director, Head of Client Services, Chief Client Officer, or Head of AI. The typical daily user is an Account Director, Account Manager, or Client Success Manager who owns a portfolio of 6 to 25 client relationships.'),
         ('How big does my team need to be to get value from Kaizan?',
-         'Kaizan is built for companies with 150 to 10,000 employees, and is not designed for smaller firms. Larger companies typically start with 2 to 3 business units in parallel rather than one global rollout.'),
+         'Kaizan is built for companies with 150 to 10,000+ employees, and is not designed for smaller firms. Larger companies typically start with 2 to 3 business units in parallel rather than one global rollout.'),
         ('Is Kaizan a CRM replacement?',
          'No. Kaizan is not a CRM and does not aim to replace Salesforce, HubSpot, or Pipedrive. Kaizan sits alongside the CRM, listens to the actual conversations happening with clients, turns that data into structured information, and writes structured outputs (health scores, risks, action items, recap emails, QBR decks, and account activity updates) back into the CRM and the team’s document tools. Kaizan customers keep their CRM as the system of record and use Kaizan as the system of work. It helps teams add context from live client work into the CRM.'),
     ]),
@@ -6293,7 +6427,7 @@ FAQ_DATA = [
     ]),
     ('Integrations', [
         ('Which tools does Kaizan integrate with?',
-         'Kaizan has native integrations with: Salesforce, HubSpot, Pipedrive (CRM); Gmail, Outlook / Microsoft 365 (email); Google Calendar, Microsoft Outlook Calendar (calendar); Zoom, Google Meet, Microsoft Teams, Gong, Chorus, Fireflies, Otter (meetings and recordings); Slack, Microsoft Teams (chat); Google Drive, Notion, Confluence (documents); Linear, Jira, Asana (work tracking). Custom integrations are available on enterprise plans via Kaizan’s ingestion API.'),
+         'Kaizan has native integrations with: Salesforce, HubSpot, Pipedrive (CRM); Gmail, Outlook / Microsoft 365 (email); Google Calendar, Microsoft Outlook Calendar (calendar); Zoom, Google Meet, Microsoft Teams, Gong, Chorus, Fireflies, Otter (meetings and recordings); Slack, Microsoft Teams (chat); Google Drive, Notion, Confluence (documents); Linear, Jira, Asana (work tracking). Custom integrations are available via Kaizan’s ingestion API. API and MCP access is available on all plans.'),
         ('Does Kaizan have an API?',
          'Yes. Kaizan offers a REST API for ingesting custom data sources, exporting health scores and risks into internal dashboards, and triggering workflows in other systems. Webhooks are available for real-time events (new risk detected, health score change, meeting transcript ready).'),
     ]),
@@ -6301,13 +6435,13 @@ FAQ_DATA = [
         ('How do I get a quote for Kaizan?',
          'There are no limits to the number of seats or users. What each package includes is at kaizan.ai/pricing, and the team sends a quote built on your own figures.'),
         ('Is there a free trial?',
-         'Yes. Every engagement starts with a free 14-day pilot on your own client data, with no card and no commitment, so you can assess the ROI and value received.'),
+         'Yes. Every engagement starts with a free 14-day pilot on your own client data, with no card required and no commitment, so you can assess the ROI and value received.'),
         ('What is the typical contract length?',
          'Contracts are annual (12 months), with quarterly business reviews. Multi-year contracts (24 and 36 months) are common for enterprise clients. There is no month-to-month option.'),
     ]),
     ('Outcomes and benchmarks', [
         ('What kind of results do Kaizan clients see?',
-         'Across the active client base, Kaizan clients report a median 146% net dollar retention versus a sector benchmark of approximately 105% to 115%. Account managers report saving an average of 3.2 hours per week on reporting and follow-up work. Quarterly business review preparation drops from a typical 4 to 6 hours per account to 30 to 60 minutes. Client satisfaction scores (CSAT) typically move 12 to 20 points within the first two quarters of rollout.'),
+         'Account managers report saving an average of 3.2 hours per week on reporting and follow-up work. Quarterly business review preparation drops from a typical 4 to 6 hours per account to 30 to 60 minutes. Client satisfaction scores (CSAT) typically move 12 to 20 points within the first two quarters of rollout.'),
         ('What does a successful Kaizan rollout look like in the first 90 days?',
          'Day 1–14: integrations connected, last 90 days of history backfilled, CARE scores live for every account. Day 15–45: account managers using drafted recaps and follow-ups daily; first risks caught and saved, with AI Helpers taking actions automatically on follow-ups. Day 46–90: first QBR cycle run inside Kaizan; usage benchmarks and account-level outcomes, including engagement growth, reviewed with the Kaizan customer success team and a written 90-day report delivered.'),
     ]),
@@ -6411,7 +6545,7 @@ def render_faq() -> str:
 
 
 # ─────────────────────────────────────────────────────────────────────
-# CLIENT SERVICE HALL OF FAME — Kaizan Award winners, in their own words.
+# CLIENT SERVICE HALL OF FAME - Kaizan Award winners, in their own words.
 # /hall-of-fame/ lists the winners; each gets a profile at /hall-of-fame/<slug>/.
 # Add a winner by appending to HALL_OF_FAME. Only answered questions go in
 # `qa`; an answer is a string (paragraphs split on blank lines) or a list
@@ -7002,7 +7136,7 @@ def render_hall_of_fame_winner(w: dict) -> str:
 
 
 # ─────────────────────────────────────────────────────────────────────
-# KNOWLEDGE HUB  ("Straight answers on client success and AI" — Q&A base)
+# KNOWLEDGE HUB  ("Straight answers on client success and AI" - Q&A base)
 # ─────────────────────────────────────────────────────────────────────
 
 # Plain-language glossary / Q&A, grouped into topics. Each answer is written
@@ -7355,7 +7489,7 @@ def render_client_health_playbook_confirmation() -> str:
 
 
 def render_white_paper_confirmation() -> str:
-    """/white-paper-confirmation/ — where the CARE white paper lead form
+    """/white-paper-confirmation/ - where the CARE white paper lead form
     (assets/js/white-paper.js, on /resources/white-paper/) sends the visitor after a
     successful HubSpot submission, instead of showing the inline success
     state on the form itself."""
@@ -7385,7 +7519,7 @@ def render_white_paper_confirmation() -> str:
 
 
 # ─────────────────────────────────────────────────────────────────────
-# POLICIES — versioned legal documents (Privacy / Licence / Cookies).
+# POLICIES - versioned legal documents (Privacy / Licence / Cookies).
 # Source of truth: content/policies/<slug>/<YYYY-MM-DD>.html, one file per
 # version, filename = the date that version took effect. The newest file
 # becomes the live page at /<slug>/; every file also gets a dated archive
@@ -7542,7 +7676,7 @@ def write_redirects():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(render_redirect(new), encoding='utf-8')
         written += 1
-    print(f'  ({written} redirect stub(s) written, {skipped} skipped — real page exists)')
+    print(f'  ({written} redirect stub(s) written, {skipped} skipped - real page exists)')
     write_cloudflare_redirects(redirects)
 
 
@@ -7586,6 +7720,18 @@ BC_LOCALES = {
 }
 
 
+_BOOKING_MAILTO_RE = re.compile(
+    r'<a\b(?![^>]*data-book-call)([^>]*href="mailto:hello@kaizan\.ai[^"]*"[^>]*)>((?:(?!</a>).)*?\b(?:book|schedule)\b[^<]*?\b(?:demo|kickoff|call)\b(?:(?!</a>).)*?)</a>',
+    re.I | re.S)
+
+
+def mark_booking_mailtos(html: str) -> str:
+    """Plain mailto booking links ("Book a demo", "Book a kickoff call") open the same
+    "Book a call" popup as the buttons; the mailto stays as the no-JS fallback.
+    Contact links (address shown as text, nav "Contact") are left alone."""
+    return _BOOKING_MAILTO_RE.sub(lambda m: f'<a data-book-call {m.group(1)}>{m.group(2)}</a>', html)
+
+
 _BOOK_CALL_BLOCK_RE = re.compile(
     r'<div class="kz-bc" data-book-call-modal.*?<script defer src="/assets/(?:dist/)?js/book-call\.js[^"]*"></script>\n?',
     re.S)
@@ -7598,6 +7744,7 @@ def book_call_inject(html: str, locale: str) -> str:
     as source (e.g. resources/white-paper/) are re-processed on every build, so without this each
     build added another copy (the white paper page had 58) and the /us/ mirror kept the UK popup."""
     html = _BOOK_CALL_BLOCK_RE.sub('', html)
+    html = mark_booking_mailtos(html)
     return html.replace(
         '</body>',
         book_call_modal_html(locale) + '\n'
@@ -7684,7 +7831,7 @@ def book_call_modal_html(locale: str = 'us') -> str:
 
 
 def render_book_demo_confirmation() -> str:
-    """/book-demo-confirmation/ — where the "Book a call" popup sends the
+    """/book-demo-confirmation/ - where the "Book a call" popup sends the
     visitor after a successful submit. Built at the UK root (/book-demo-confirmation/) and mirrored
     into /us/ by build_us_locale()."""
     body = f'''
@@ -7876,7 +8023,7 @@ def _inject_default_schema(html: str, path: str) -> str:
     tm = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', html) if 'kz-policy' in html else None
     nodes = [ld_webpage(name, desc, _LD_KINDS.get(path, 'WebPage'),
                         dateModified=tm.group(1) if tm else None)]
-    if path == '/client-success-software/':
+    if path in ('/', '/client-success-software/'):
         nodes.append(ld_software(desc))
     return html.replace('</head>', ld_script(nodes) + '\n</head>', 1)
 
@@ -8127,7 +8274,7 @@ def build_us_locale():
     skip_top = {'us', 'room', 'dealroom', 'assets', 'node_modules', 'content', 'tools', '.git', '.github', '.claude'}
 
     def _safe(rel: Path) -> bool:
-        # Only real page paths — guards against stray/garbage files in the tree.
+        # Only real page paths - guards against stray/garbage files in the tree.
         return all(re.fullmatch(r'[A-Za-z0-9._-]+', part) for part in rel.parts)
 
     pages = [f for f in ROOT.rglob('*.html')
@@ -8183,8 +8330,8 @@ def build_us_locale():
                         f'rel="canonical" href="{SITE_ORIGIN}/us')
         us = us.replace(f'property="og:url" content="{SITE_ORIGIN}',
                         f'property="og:url" content="{SITE_ORIGIN}/us')
-        # About page CTA names the rep it books with — Glen on the UK link,
-        # Ray on the US one — so it stays accurate after the link swap above.
+        # About page CTA names the rep it books with - Glen on the UK link,
+        # Ray on the US one - so it stays accurate after the link swap above.
         us = us.replace('Book time with Glen →', 'Book a call')
         # US legal entity.
         us = us.replace('Kaizan Ltd.', 'Kaizan Inc.')
@@ -8195,7 +8342,7 @@ def build_us_locale():
         if path.startswith('/blog/'):
             us = us_dates(us_blog_links(us)).replace('<meta property="og:locale" content="en_GB">',
                                                       '<meta property="og:locale" content="en_US">')
-        # Homepage: drop TradeDoubler from the client-logo belt — the brand
+        # Homepage: drop TradeDoubler from the client-logo belt - the brand
         # isn't well known in the US, so it's stripped from the US marquee.
         if path == '/':
             us = re.sub(
@@ -8433,8 +8580,8 @@ def playbooks_sections_html() -> str:
     <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 72px;">
 
       <div style="flex: 1 1 440px; min-width: 320px; display: flex; flex-direction: column; gap: 24px;">
-        <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 500; color: #000000; letter-spacing: -0.01em;">Recommendations built on 3.9M client service data points</h2>
-        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4639; max-width: 46ch;">Kaizan learns from 3.9 million client service data points, so every suggestion is grounded in what actually works:</p>
+        <h2 style="margin: 0; font-size: 40px; line-height: 1.15; font-weight: 500; color: #000000; letter-spacing: -0.01em;">Recommendations built on 11M+ client conversations</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4639; max-width: 46ch;">Kaizan learns from 11M+ client conversations, so every suggestion is grounded in what actually works:</p>
         <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 4px;">
           <div style="display: flex; align-items: flex-start; gap: 12px;"><span style="flex: none; width: 22px; height: 22px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; margin-top: 1px;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span style="font-size: 16px; line-height: 1.5; color: #171511;">Forecast-based recommendations for every account</span></div>
           <div style="display: flex; align-items: flex-start; gap: 12px;"><span style="flex: none; width: 22px; height: 22px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; margin-top: 1px;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span style="font-size: 16px; line-height: 1.5; color: #171511;">Every client benchmarked against best-in-class teams</span></div>
@@ -8483,9 +8630,9 @@ def playbooks_sections_html() -> str:
               <button style="border: none; background: #FFB900; color: #171511; font-size: 14px; font-weight: 600; padding: 10px 16px; border-radius: 999px; display: flex; align-items: center; gap: 6px; cursor: default;"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1V11M1 6H11" stroke="#171511" stroke-width="1.8" stroke-linecap="round"></path></svg>New action</button>
             </div>
             <div style="display: flex; flex-direction: column; gap: 12px;">
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Draft renewal proposal — Acme Creative</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 70%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #D8A678; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">AC</div></div>
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Escalate CARE risk — Northwind</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 30%; height: 100%; background: #E8432B;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #2F5FE0; color: #FFFBF0; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">N</div></div>
-              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Prep QBR deck — Stark Industries</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 45%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">SI</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Draft renewal proposal - Acme Creative</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 70%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #D8A678; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">AC</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Escalate CARE risk - Northwind</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 30%; height: 100%; background: #E8432B;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #2F5FE0; color: #FFFBF0; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">N</div></div>
+              <div style="display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;"><svg width="12" height="16" viewBox="0 0 12 16" fill="none" style="flex: none;"><circle cx="2" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="2" cy="14" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="2" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="8" r="1.4" fill="#C9C4B4"></circle><circle cx="8" cy="14" r="1.4" fill="#C9C4B4"></circle></svg><div style="flex: 1; min-width: 0;"><div style="font-size: 14px; font-weight: 500; color: #171511; margin-bottom: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Prep QBR deck - Stark Industries</div><div style="height: 6px; border-radius: 999px; background: #EDE8DA; overflow: hidden;"><div style="width: 45%; height: 100%; background: #FFB900;"></div></div></div><div style="flex: none; width: 28px; height: 28px; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center;">SI</div></div>
             </div>
           </div>
 
@@ -8589,7 +8736,7 @@ def playbooks_sections_html() -> str:
 def _cs_hero_copy_html(depth: int, home: bool = False) -> str:
     """Hero-v2 headline/lede/CTA for the standalone /client-success-software/
     landing page. Ported from the homepage-redesign branch's
-    trial_hero_copy_html() under a new name — kept separate (rather than
+    trial_hero_copy_html() under a new name - kept separate (rather than
     overwriting the shared trial_hero_copy_html(), which render_home() and
     render_confirmation() still use) so the live homepage and its
     /confirmation/ page are completely untouched by this page."""
@@ -8597,14 +8744,15 @@ def _cs_hero_copy_html(depth: int, home: bool = False) -> str:
     # The homepage (a replica of this page) carries its own headline/lede;
     # the SEO landing page keeps the original copy.
     if home:
-        h1 = ('Kaizan does<br class="kz-hero-br"> the work that grows'
-              '<br class="kz-hero-br"> every client')
-        lede = ('Kaizan knows the client from every interaction, knows what great\n'
-                '            looks like, and does the work your team cannot get to.')
+        h1 = 'Protect and grow revenue from the clients you already have'
+        lede = ('Client success software for digital agencies, consultancies and professional services '
+                'firms with 150 to 10,000+ employees. One secure client memory, CARE relationship '
+                'scores and clear next actions for every account team, while improving margins.')
     else:
-        h1 = 'Turn client conversations into revenue'
-        lede = ('Kaizan turns every call, email and signal into the next\n'
-                '            best action so you keep every client and grow every account.')
+        h1 = 'Protect and grow revenue from the clients you already have'
+        lede = ('Client success software for digital agencies, consultancies and professional services '
+                'firms with 150 to 10,000+ employees. One secure client memory, CARE relationship '
+                'scores and clear next actions for every account team, while improving margins.')
     return f'''<div class="kz-hero-copy kz-hero-copy--v2">
         <div class="kz-hero-deco" aria-hidden="true">
           <div class="kz-hero-bubble kz-hero-bubble--blue"><span></span><span></span></div>
@@ -8630,7 +8778,7 @@ def _cs_hero_copy_html(depth: int, home: bool = False) -> str:
 
 def _cs_trial_form_html(depth: int) -> str:
     """Ported 14-day-trial form card (no TRIAL_SIGNAL_SVG/badge) for the
-    standalone landing page — see _cs_hero_copy_html() for why this is a
+    standalone landing page - see _cs_hero_copy_html() for why this is a
     separate function rather than a change to the shared trial_form_html()."""
     p = relpath(depth)
     heard = '\n'.join(f'<option value="{E(o)}">{E(o)}</option>' for o in TRIAL_HEARD_OPTIONS)
@@ -8712,7 +8860,7 @@ def _cs_trial_form_html(depth: int) -> str:
 
 def _cs_stats_band_html() -> str:
     """Updated stats band (icon + 'avg.' label + white numbers) from the
-    design artifact's Section5-Stats — replaces stats_band_html()'s plain
+    design artifact's Section5-Stats - replaces stats_band_html()'s plain
     bold-yellow-number version for this page only."""
     stats = [
         ('<rect x="4" y="3" width="14" height="18" rx="2" stroke="#FFB900" stroke-width="1.8"/>'
@@ -8733,7 +8881,7 @@ def _cs_stats_band_html() -> str:
          'avg.', '33%', 'Lower cost to serve each client'),
         ('<path d="M8 21h8M12 17v4M6 4h12v3a6 6 0 01-12 0V4z" stroke="#FFB900" stroke-width="1.8" stroke-linejoin="round"/>'
          '<path d="M6 6H3a3 3 0 003 3M18 6h3a3 3 0 01-3 3" stroke="#FFB900" stroke-width="1.8" stroke-linecap="round"/>',
-         None, '3.9M', 'Client service data points behind every recommendation'),
+         None, '11M+', 'Client conversations behind every recommendation'),
     ]
 
     def _stat(icon, avg_label, num, desc):
@@ -8757,7 +8905,7 @@ def _cs_stats_band_html() -> str:
 
 
 def _cs_lets_talk_html() -> str:
-    """'Let's talk' closer — 3 benefit cards + a Book a demo CTA."""
+    """'Let's talk' closer - 3 benefit cards + a Book a demo CTA."""
     cards = [
         ('var(--kz-yellow)', '#FFFFFF', 'Protects the revenue you already have'),
         ('#7FB59E', '#FFFFFF', 'Gives your team their week back'),
@@ -8798,8 +8946,8 @@ def _cs_modules_html() -> str:
           </div>'''),
         ('AI Helpers', 'Specialist helpers working 24/7 on every client', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted &mdash; Acme Creative</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled &mdash; Northwind</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#8C8878;">Suggested: re-engage Stark Industries</span></div>
           </div>'''),
         ('Client Health Score', 'Relationship health on every account', '''
@@ -8820,9 +8968,9 @@ def _cs_modules_html() -> str:
           </div>'''),
         ('Risk Watcher', "Early warnings before a client leaves", '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Acme Creative &mdash; sentiment dropping</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#171511" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#171511" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Northwind &mdash; renewal in 14 days</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Stark Industries &mdash; champion left</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Acme Creative - sentiment dropping</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#171511" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#171511" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Northwind - renewal in 14 days</span></div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Stark Industries - champion left</span></div>
           </div>'''),
         ('Expansion Scout', 'Upsell signals the moment they land', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;justify-content:center;gap:10px;">
@@ -8861,7 +9009,7 @@ def _cs_modules_html() -> str:
         ('Ask Kaizan', 'Ask anything about any client and get cited answers', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
             <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes &mdash; sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
+            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
           </div>'''),
         ('My Voice', 'Writes emails in your tone of voice', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
@@ -8923,7 +9071,7 @@ def _wp_inner_html() -> str:
         <div class="wp-strip__copy">
           <span class="wp-strip__badge"><i></i>The 2026 Client Service Report &middot; Free</span>
           <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of account teams</h2>
-          <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
+          <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 11M+ client conversations, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
           <div class="wp-strip__pages" aria-hidden="true">{pages}</div>
         </div>
         <form class="wp-strip__form" novalidate>
@@ -9040,7 +9188,7 @@ def _cs_ai_tools_html() -> str:
 
 def _cs_integrations_faq_html() -> str:
     """'Works with the tools you already use' icon grid + an FAQ accordion.
-    The accordion uses native <details>/<summary> — no JS needed."""
+    The accordion uses native <details>/<summary> - no JS needed."""
     icons_html = '\n'.join(
         f'<div class="cs-int-icon"><div class="cs-int-icon-box">{INT_LOGOS.get(i["k"], "")}</div>'
         f'<div class="cs-int-icon-label">{E(i["name"])}</div></div>'
@@ -9065,8 +9213,8 @@ def _cs_integrations_faq_html() -> str:
          'opportunity and drafts a scoped pitch. Teams see an average 8% '
          'increase in their addressable upsell pool.'),
         ('What are the recommendations based on?',
-         "Kaizan's forecasts draw on 3.9 million points of client service "
-         "data, benchmarked against best-in-class client teams, plus the "
+         "Kaizan's forecasts draw on 11M+ client conversations, "
+         "benchmarked against best-in-class client teams, plus the "
          "conversations from your own accounts."),
     ]
     plus = ('<svg class="cs-faq-plus" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">'
@@ -9099,7 +9247,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     """Standalone SEO landing page at /client-success-software/, targeting
     the "customer success software" search term with the same hero-v2 /
     playbooks / stats-band / testimonial design reviewed throughout this
-    project's homepage-redesign work (PR #85) — but built independently of
+    project's homepage-redesign work (PR #85) - but built independently of
     that still-WIP PR so it can ship on its own.
 
     Everything the design needs (new hero/why/playbooks/trial-card CSS, the
@@ -9156,20 +9304,21 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     }
 
     def _qcard(cq):
-        logo = company_logo.get(cq['co'], '')
+        _anon = anon_for(cq['name'], cq['q'])
+        logo = '' if _anon else company_logo.get(cq['co'], '')
         h = logo_h.get(cq['co'], 52)
         inner = (f'<img class="kz-qcard-logo" style="height:{h}px" '
                  f'src="assets/img/clients/{logo}" alt="{E(cq["co"])}">') if logo \
             else f'<span class="kz-qcard-co">{E(cq["co"])}</span>'
-        logo_html = f'<span class="kz-qcard-logobox">{inner}</span>'
+        logo_html = '' if _anon else f'<span class="kz-qcard-logobox">{inner}</span>'
         more = (f'<a class="kz-qcard-more" href="blog/{cq["blog"]}/" '
-                f'aria-label="Read more: {E(cq["co"])} customer story">Read more →</a>'
+                f'aria-label="Read more: {"customer" if _anon else E(cq["co"])} story">Read more →</a>'
                 if cq.get('blog') else '')
         return (f'<figure class="kz-qcard">'
                 f'{logo_html}'
                 f'<span class="kz-qcard-mark" aria-hidden="true">“</span>'
                 f'<q>{E(cq["q"])}</q>'
-                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0)}</figcaption>'
+                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, quote=cq["q"])}</figcaption>'
                 f'{more}'
                 f'</figure>')
 
@@ -9243,8 +9392,8 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
             <div class="kz-why-icon kz-why-icon--red">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 3.5c-1.7 0-3 1.3-3 3 0 .3 0 .6.1.9A3 3 0 005 12.5c0 1.2.7 2.2 1.7 2.7-.1.3-.2.6-.2 1 0 1.7 1.3 3 3 3 .5 0 1-.1 1.4-.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.5 3.5c1.7 0 3 1.3 3 3 0 .3 0 .6-.1.9A3 3 0 0119 12.5c0 1.2-.7 2.2-1.7 2.7.1.3.2.6.2 1 0 1.7-1.3 3-3 3-.5 0-1-.1-1.4-.4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11 4v15M13 4v15" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path></svg>
             </div>
-            <h3 class="kz-why-card-title">3.9M client service data points</h3>
-            <p class="kz-why-card-desc">Actions suggested are based on 3.9M client service data points.</p>
+            <h3 class="kz-why-card-title">11M+ client conversations</h3>
+            <p class="kz-why-card-desc">Actions suggested are based on 11M+ client conversations.</p>
           </div>
         </div>
       </div>
@@ -9808,25 +9957,24 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
 
     # The homepage (keep_nav) keeps the short brand title; /client-success-software/ is the
     # main commercial page and gets its own keyword-led title and description.
-    html = page_head('Client Success Software' if keep_nav else 'Client Success Software for Agencies', 0,
-                     'Kaizan is client success software that turns every call, email '
-                     'and signal into the next best action, with AI Helpers that grow '
-                     'client ROI and revenue.' if keep_nav else
-                     'Client success software for agencies, consultancies and professional services: '
-                     'CARE health scores, AI Helpers and next best actions on every client.',
+    html = page_head('Client Success Software for Professional Services' if keep_nav else 'Client Success Software for Professional Services', 0,
+                     'Client success software for digital agencies, consultancies and professional '
+                     'services firms with 150 to 10,000+ employees. Protect and grow client revenue.' if keep_nav else
+                     'Client success software for digital agencies, consultancies and professional services '
+                     'firms with 150 to 10,000+ employees. Protect and grow client revenue.',
                      extra_head=extra_head) + body + page_foot()
     # page_head(depth=0) writes every asset link (favicons, tokens.css,
     # site.css, site.js) as root-relative ("assets/..."), which is only
     # correct for a page living at the site root. This page is one folder
-    # down, so a <base> fixes every one of those links — it has to land
+    # down, so a <base> fixes every one of those links - it has to land
     # before page_head()'s own asset links, which is earlier than extra_head
     # gets injected, hence doing it here rather than via extra_head.
     html = html.replace(
-        '<title>Client Success Software · Kaizan</title>' if keep_nav else '<title>Client Success Software for Agencies · Kaizan</title>',
-        '<base href="/">\n        ' + ('<title>Client Success Software · Kaizan</title>' if keep_nav else '<title>Client Success Software for Agencies · Kaizan</title>'),
+        '<title>Client Success Software for Professional Services · Kaizan</title>' if keep_nav else '<title>Client Success Software for Professional Services · Kaizan</title>',
+        '<base href="/">\n        ' + ('<title>Client Success Software for Professional Services · Kaizan</title>' if keep_nav else '<title>Client Success Software for Professional Services · Kaizan</title>'),
         1,
     )
-    # Header logo (first occurrence only — not the footer's copy, further
+    # Header logo (first occurrence only - not the footer's copy, further
     # down the document) stops linking home on this page.
     if not keep_nav:
         html = re.sub(
@@ -9924,7 +10072,7 @@ def title_case_heading_text(inner: str) -> str:
     edits = {}
     for n, (i, m, before) in enumerate(items):
         pieces = re.split(r'(-)', m.group(0))
-        after_break = n == 0 or bool(re.search(r'[:?!\u2014\u2013]|&[mn]dash;|&#8212;', before))
+        after_break = n == 0 or bool(re.search(r'[:?! - \u2013]|&[mn]dash;| - ', before))
         out = []
         for k, piece in enumerate(pieces):
             force = (after_break and k == 0) or (n == last and k == len(pieces) - 1)
@@ -9955,6 +10103,36 @@ def title_case_all_headings():
         if new != html:
             f.write_text(new, encoding='utf-8'); n += 1
     print(f'  (Title Case headings applied on {n} page(s))')
+
+
+LOGO_ALT = {
+    'chatgpt': 'ChatGPT logo', 'claude': 'Claude logo', 'copilot': 'Microsoft Copilot logo',
+    'microsoft-copilot': 'Microsoft Copilot logo', 'salesforce': 'Salesforce logo', 'monday': 'monday.com logo',
+    'hubspot': 'HubSpot logo', 'zoho-crm': 'Zoho CRM logo', 'notion': 'Notion logo', 'looker': 'Looker Studio logo',
+    'airtable': 'Airtable logo', 'custify': 'Custify logo', 'zapier': 'Zapier logo', 'make': 'Make logo',
+    'clickup': 'ClickUp logo', 'asana': 'Asana logo', 'qualtrics': 'Qualtrics logo', 'survicate': 'Survicate logo',
+    'pipedrive': 'Pipedrive logo', 'google-drive': 'Google Drive logo',
+}
+_IMG_EMPTY_ALT = re.compile(r'<img\b(?![^>]*\baria-hidden)([^>]*?\bsrc="[^"]*?/([\w.-]+?)\.(?:svg|png)[^"]*"[^>]*?)\balt=""')
+
+
+def label_tool_logos():
+    """Third-party tool logos get alt text naming the company ("HubSpot logo"). Images that are
+    decorative on purpose (the icon beside the Kaizan wordmark, award coins, avatars beside a name)
+    keep an empty alt."""
+    skip = {'room', 'dealroom', 'assets', 'node_modules', 'content', 'tools', '.git', '.github', '.claude'}
+    n = 0
+    for f in ROOT.rglob('*.html'):
+        if f.relative_to(ROOT).parts[0] in skip:
+            continue
+        html = f.read_text(encoding='utf-8')
+        new = _IMG_EMPTY_ALT.sub(lambda m: m.group(0)[:-5] + f'alt="{LOGO_ALT[m.group(2)]}"' if m.group(2) in LOGO_ALT else m.group(0), html)
+        # The Kaizan icon on its own is the logo; beside the wordmark image it stays decorative.
+        new = re.sub(r'(<img\b[^>]*kaizan-icon\.png[^>]*?)\balt=""([^>]*>)(?!\s*<img[^>]*kaizan-logo)',
+                     r'\1alt="Kaizan logo"\2', new)
+        if new != html:
+            f.write_text(new, encoding='utf-8'); n += 1
+    print(f'  (tool logo alt text added on {n} page(s))')
 
 
 def minify_assets():
@@ -10015,7 +10193,7 @@ def main():
     # /customers/ renamed to /case-studies/ (old URLs are redirect stubs in tools/redirects.json).
     _remove_page(ROOT / 'customers')
     write(ROOT / 'case-studies' / 'index.html', render_customers())
-    # /insights/ retired — the blog now lives at /blog/. render_insights() kept
+    # /insights/ retired - the blog now lives at /blog/. render_insights() kept
     # for easy revert; the directory is removed so it doesn't serve stale content.
     _remove_page(ROOT / 'insights')
     write(ROOT / 'about' / 'index.html',        render_about())
@@ -10042,7 +10220,7 @@ def main():
     for slug in CASE_DATA:
         write(ROOT / 'case-studies' / slug / 'index.html', render_case_study(slug))
 
-    # Blog — Markdown posts from content/blog/<slug>/index.md (see tools/blog.py).
+    # Blog - Markdown posts from content/blog/<slug>/index.md (see tools/blog.py).
     # Drafts (draft: true) are excluded unless `python3 tools/build.py --drafts`.
     posts = blog.load_posts(include_drafts='--drafts' in sys.argv)
     # /blog/ and its images are fully generated from content/blog, so rebuild them from
@@ -10060,8 +10238,9 @@ def main():
     for post in posts:
         write(ROOT / 'blog' / post['topic'] / post['slug'] / 'index.html', render_blog_post(post))
     print(f'  ({len(posts)} blog post(s) built)')
+    write(ROOT / 'videos' / 'index.html', render_videos(posts))
 
-    # Policies — versioned legal documents from content/policies/ (see README there).
+    # Policies - versioned legal documents from content/policies/ (see README there).
     n_pol = 0
     for pol in POLICIES:
         versions = load_policy_versions(pol['slug'])
@@ -10132,6 +10311,7 @@ def main():
     print(f"  (deal rooms: {deal_rooms.build(include_drafts='--drafts' in sys.argv)} built → /room/ and top-level paths)")
 
     title_case_all_headings()
+    label_tool_logos()
     write_sitemap()
     write_llms_txt()
     minify_assets()

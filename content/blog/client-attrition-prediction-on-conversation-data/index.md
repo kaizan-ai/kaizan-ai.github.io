@@ -1,7 +1,7 @@
 ---
-title: "Client Attrition Prediction Software: How It Works on Conversation Data"
-meta_title: "Client Attrition Prediction Software: How It Works"
-meta_description: "Client attrition prediction software reads calls, emails and chat to flag at-risk retainers early. See how it works, how to measure it and how to start."
+title: "Client Churn Prediction Software: How Attrition Prediction Works on Conversation Data"
+meta_title: "Client Churn Prediction Software: How It Works"
+meta_description: "Client churn prediction software, or attrition prediction, reads calls, emails and chat to flag at-risk retainers early. See how it works and how to start."
 cover_alt: "Four-stage diagram of client attrition prediction: signal capture, feature extraction, the model, and alerting with a next action."
 date: 2026-11-10
 date_modified: 2026-12-03
@@ -9,14 +9,17 @@ update_note: Statistics and sources rechecked
 author: James Caples, Client Success Manager
 category: POV
 topic: client-health
-excerpt: Client attrition prediction software for services firms reads calls, emails and chat, not product logins. See how the pipeline works, how to measure it and how to start.
+excerpt: Client churn prediction software for services firms reads calls, emails and chat, not product logins. See how it works, how to measure it and how to start.
 cover: client-attrition-prediction-pipeline-diagram.png
 draft: false
 date_modified: 2026-12-02
 tags: [attrition prediction, conversation data, client health, predictive analytics, retention, professional services]
+youtube: JaRptiEo2u4
+video_title: "How Churn Prediction Works: One Account, Quiet Call to Risk Flag"
+video_duration: PT49S
 ---
 
-Client attrition prediction software scores the likelihood that a client relationship ends before the client says a word. On conversation data specifically, that means it reads what gets said on calls, in emails, and in chat threads, not what gets clicked inside a product. That distinction is the whole story for professional services firms, because there is no login screen to measure.
+Client attrition prediction software, also called client churn prediction software, scores the likelihood that a client relationship ends before the client says a word. On conversation data specifically, that means it reads what gets said on calls, in emails, and in chat threads, not what gets clicked inside a product. That distinction is the whole story for professional services firms, because there is no login screen to measure.
 
 **Who this is for:** heads of AI and technology weighing whether to build this in-house or buy it, and heads of client service who need the business case for an attrition model that actually fits how an agency or consultancy works.
 
@@ -27,28 +30,28 @@ Client attrition prediction software scores the likelihood that a client relatio
 - Struggling accounts tend to raise warning signs in conversation before they leave, so conversation data is where an early signal is most likely to show up.
 - An attrition model is only as good as the labels it trains on: retained, grown, and lost accounts, not just the accounts that left.
 
-## What is client attrition prediction software?
+## What Is Client Churn Prediction Software, Also Known As Attrition Prediction?
 
 Client attrition prediction software gives each client relationship a risk score, based on the patterns that came before past departures and retainer renewals. For agencies and consultancies it reads calls, emails and chat, because there are no product logins to measure. A useful tool also routes the score to an owner with a next step.
 
 Client attrition prediction software is a system that assigns a risk score to each client relationship, based on patterns that preceded past departures and past retainer renewals. It is a specific application of predictive analytics, applied to the question agencies and consultancies actually lose sleep over: which client leaves next, and is there still time to act.
 
-Most attrition prediction tools were built for subscription software, where the inputs are logins, feature usage, and support tickets. A client services relationship has none of that. What it has instead is a stream of calls, emails, and chat messages, so an attrition prediction model built for this world has to read conversation data, meaning the words said, who said them, how often, and in what tone.
+Most attrition prediction tools, and most churn prediction software, were built for subscription software, where the inputs are logins, feature usage, and support tickets. A client services relationship has none of that. What it has instead is a stream of calls, emails, and chat messages, so an attrition prediction model built for this world has to read conversation data, meaning the words said, who said them, how often, and in what tone.
 
-### Client attrition prediction and prevention
+### Client Churn Prediction And Prevention
 
-Prediction is the easy half of the phrase. A risk score with nowhere to go is a dashboard nobody opens. Client attrition prediction and prevention means the score triggers a recommended next step, such as a stakeholder to re-engage or an escalation to schedule, before the retainer renewal conversation starts. Software that only scores risk without routing it to an owner and an action is not doing the prevention half of the job.
+Prediction is the easy half of the phrase. A risk score with nowhere to go is a dashboard nobody opens. Client churn prediction and prevention, which this guide also calls attrition prediction and prevention, means the score triggers a recommended next step, such as a stakeholder to re-engage or an escalation to schedule, before the retainer renewal conversation starts. Software that only scores risk without routing it to an owner and an action is not doing the prevention half of the job.
 
-### Predictive analytics client attrition
+### Predictive Analytics For Client Churn And Attrition
 
-Predictive analytics is the broader discipline: using historical data to forecast a future outcome. Applied to client attrition, it means training a model on what retained, grown, and lost accounts looked like in the months before the outcome was known, then scoring live accounts against those same patterns. The predictive part only holds if the model is trained on outcomes that actually happened, not assumptions about what should predict client attrition.
+Predictive analytics is the broader discipline: using historical data to forecast a future outcome. Applied to client attrition (predictive analytics client churn work, in SaaS terms), it means training a model on what retained, grown, and lost accounts looked like in the months before the outcome was known, then scoring live accounts against those same patterns. The predictive part only holds if the model is trained on outcomes that actually happened, not assumptions about what should predict client attrition.
 
 ### Where to find client attrition prediction platforms
 
 Three places, with different strengths.
 
 - **Built into a client success or client health platform.** The client attrition score sits alongside a wider relationship health model, so a team sees the why behind the will-they-leave. Kaizan works this way: CARE, the predictive model for client relationships, scores every client relationship, and the risk read comes from the same conversation data as everything else the platform does.
-- **As a module inside a SaaS-focused client success platform**, such as Gainsight, Totango, or Vitally. Strong on product usage and support ticket signals, weaker on agency-style relationships where there is no product telemetry to read.
+- **As a churn prediction software module inside a SaaS-focused client success tool**, such as Gainsight, Totango, or Vitally. Strong on product usage and support ticket signals, weaker on agency-style relationships where there is no product telemetry to read.
 - **As a custom build**, usually a data science team working from CRM exports and call transcripts. Flexible, but it carries the full cost of ingestion, labelling, and maintenance that a platform already absorbs.
 
 If you are comparing vendors, [what to ask vendors about data and models](https://kaizan.ai/blog/client-software/attrition-management-software-vendor-questions/) sets out the questions to put to each one.
@@ -124,19 +127,19 @@ That silence was the flag, not a reassurance.
 
 > "We're trying to be proactive in predicting which clients might be a churn risk, and Kaizan is a huge part of helping to identify that."
 >
-> — Chief Operating Officer, Agency Client B
+> \- Chief Operating Officer, Agency Client H
 
 For another agency leader, the shift showed up directly in how long it took to answer the question leadership actually asks.
 
 > "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 >
-> — MD and Chief Client Officer, Agency Client C
+> \- MD and Chief Client Officer, Agency Client C
 
 And for a CEO running a portfolio of accounts across an agency group, the client attrition question was really a revenue question in disguise.
 
 > "I just want to know, is my revenue at risk? Client health is a very big indicator for hitting those revenue numbers. And that's what I need to know."
 >
-> — Senior leader, Agency Client D
+> \- Senior leader, Agency Client D
 
 The action that follows a flag like Agency Client A's is rarely dramatic. It is usually a specific stakeholder to re-engage, a senior contact to loop back in, or an honest conversation scheduled before the retainer renewal date forces one. The value of the prediction is entirely in how much runway it buys the account team to have that conversation on their own terms.
 
@@ -194,7 +197,7 @@ For a head of AI or technology taking this to a client security review, that las
 Prediction is the risk score. Prevention is what happens next: a recommended action, routed to an account owner, before the retainer renewal conversation starts. Software that only produces a score without a next step only does half the job.
 
 **What is predictive analytics for client attrition?**
-It is the practice of training a model on historical outcomes, meaning which accounts were retained, grown, or lost, and the conversation patterns that preceded each one, then applying those patterns to score live accounts.
+It is the practice, sometimes called predictive analytics client churn modelling, of training a model on historical outcomes, meaning which accounts were retained, grown, or lost, and the conversation patterns that preceded each one, then applying those patterns to score live accounts.
 
 **Where can you find client attrition prediction platforms?**
 Inside client success and client health platforms, where the score sits alongside a wider relationship model, as a module in SaaS-focused client success tools built for product usage data, or as a custom build on top of CRM exports and call transcripts.

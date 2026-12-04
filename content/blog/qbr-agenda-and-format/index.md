@@ -5,7 +5,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
-excerpt: A 45-minute QBR format with a named owner, script and failure mode for every step, built for Heads of Client Service running a full tier of accounts.
+excerpt: A 45-minute quarterly business review format with a named owner, script and failure mode for every step, for Heads of Client Service.
 cover: qbr-agenda-45-minute-timeline.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -30,7 +30,7 @@ This builds on the five components of a QBR and the 30-minute version covered in
 - The prep (Step 0) happens before the clock starts. A qbr format built from memory or a monthly spreadsheet misses exactly the signal a format built from the real call and email history catches.
 - Three numbers tell you whether the format is working: decision-maker attendance, action closure between reviews, and how often the meeting actually holds to 45 minutes.
 
-## When the 45-minute format fits, and when it doesn't
+## When the 45-Minute Quarterly Business Review Format Fits, and When It Doesn't
 
 Not every account needs this exact shape. Use the 45-minute quarterly business review format when an account has grown past one deliverables list but hasn't yet earned the executive-level time of a full [Executive Business Review](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/). In practice, that's most mid-tier retained accounts: big enough that a status email isn't enough, not yet big enough to justify 60 to 90 minutes of a client's VP's calendar every quarter.
 
@@ -68,7 +68,7 @@ An account lead at one agency we work with, Agency Client D, described exactly w
 
 > "When you're having a call with [a media partner] and you want to know what they pitched three months ago, that's what saves us the most time. We couldn't do that before."
 >
-> — Account Lead, Agency Client D
+> \- Account Lead, Agency Client D
 
 **Failure mode:** building the deck from memory or last month's RAG spreadsheet. This is the single most common reason a QBR repeats the same surface-level update every quarter: nobody went back through three months of calls and emails to find what actually changed.
 
@@ -169,11 +169,11 @@ Thanks for today. To confirm what we agreed:
 Next review: [date]. Flag anything before then, don't wait for the calendar.
 ```
 
-Sending an agenda before every meeting and a summary with named actions after it sounds obvious once it's written down. It wasn't, for most teams, until it became a habit worth keeping. A Head of International Client Team at one agency we work with, Agency Client A, described exactly this shift:
+Sending an agenda before every meeting and a summary with named actions after it sounds obvious once it's written down. It wasn't, for most teams, until it became a habit worth keeping. A Head of International Client Development at one agency we work with, Agency Client I, described exactly this shift:
 
 > "How do you have a meeting? Before you have a meeting, you send them an agenda. Afterwards you send them actions and summaries. We never did that before, more or less, unless it was a very important meeting. Now I hope that we do it on all our meetings, because it is so simple there's no reason not to do it."
 >
-> — Head of International Client Team, Agency Client A
+> \- Head of International Client Development, Agency Client I
 
 ## How to tell whether the format is working
 
@@ -195,13 +195,13 @@ A Senior Client Partner at one of the agencies we work with, Agency Client B, pu
 
 > "An AI assistant only really covers the transcription and summarising bit. But it's also a strategic client retention assistant. I think of it in two buckets, an admin assistant for the meeting stuff, and a strategic assistant for the sentiment tracking and opportunity tracking."
 >
-> — Senior Client Partner, Agency Client B
+> \- Senior Client Partner, Agency Client B
 
 What has to stay human is everything inside the room: naming the risk in Step 3, reading how the client actually reacts to it, deciding in the moment whether Step 5's growth conversation has genuinely been earned this quarter or should wait, and asking whether other key stakeholders or a broader team should be included next time. A Chief Operating Officer at a third agency we work with, Agency Client C, described why that judgement call matters:
 
 > "You're relying on human error and you're relying on them not looking at things with rose coloured glasses. [The system] is impartial and will say, hey, look guys, this guy's not happy."
 >
-> — Chief Operating Officer, Agency Client C
+> \- Chief Operating Officer, Agency Client C
 
 The impartial read is the input. The decision on what to do with it in the room is still the account lead's call, especially because once a relationship goes single-threaded you can lose visibility with senior leadership and other decision-makers. Automated prep saves time on the admin side, and that time can go back into the relationship rather than the paperwork around it.
 

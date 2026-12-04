@@ -41,7 +41,7 @@
     .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
       padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
       border-radius:4px;white-space:pre-wrap;pointer-events:none}
-    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts - keep both
        in sync until dc-runtime regains a build step. */
     @media print {
       @page { margin: 0.5cm; }
@@ -59,7 +59,7 @@
 x-dc{display:none!important}
 html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 /* ============================================================
-   KAIZAN DESIGN SYSTEM — colors_and_type.css
+   KAIZAN DESIGN SYSTEM - colors_and_type.css
    Single source of truth for color + type tokens.
    Brand source: "Kaizan Brand Design Guidelines For Content" (Apr 2026)
    ------------------------------------------------------------
@@ -74,8 +74,8 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 :root {
   /* ---------- 01 · Brand core palette ---------- */
   --gold:        #FFB900;   /* dominant brand color */
-  --gold-light:  #FFD133;   /* supporting tint — highlights, dividers */
-  --gold-pale:   #FFF3C4;   /* lightest tint — soft panels only */
+  --gold-light:  #FFD133;   /* supporting tint - highlights, dividers */
+  --gold-pale:   #FFF3C4;   /* lightest tint - soft panels only */
   --cream:       #FFFBF0;   /* primary light background (use over white) */
   --black:       #000000;   /* primary text + bold dark surfaces */
 
@@ -89,8 +89,8 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
   --ink-4:  #9A9082;   /* placeholder, disabled text */
   --line:   #ECE6D7;   /* hairline border on cream */
   --line-2: #DED7C4;   /* stronger border / divider */
-  --surface:     #FFFBF0;  /* cream — app background */
-  --surface-raised: #FFFFFF; /* white — raised cards above cream */
+  --surface:     #FFFBF0;  /* cream - app background */
+  --surface-raised: #FFFFFF; /* white - raised cards above cream */
   --surface-sunken: #F6F0E2; /* warm sunken wells, table stripes */
   --surface-pale:   #FFF3C4; /* gold-pale supporting panel */
   --surface-ink:    #000000; /* black sections */
@@ -99,11 +99,11 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 
   /* ---------- Semantic / status (charts + health) ----------
      Brand caps charts at gold + gold-light. Status colors below are
-     derived for product states (health, alerts) — warm, low-saturation
+     derived for product states (health, alerts) - warm, low-saturation
      so they coexist with gold. Flagged as derived. */
   --positive: #2E9E6B;     /* healthy / on-track */
   --positive-bg: #E4F3EB;
-  --warning:  #E8A300;     /* at-risk — a deeper gold, not red-adjacent */
+  --warning:  #E8A300;     /* at-risk - a deeper gold, not red-adjacent */
   --warning-bg: #FFF1CC;
   --critical: #D2563B;     /* churn risk / overdue (warm terracotta) */
   --critical-bg: #FBE7E1;

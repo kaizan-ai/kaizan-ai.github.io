@@ -116,4 +116,26 @@ It’s important to note that while AI can be a valuable tool in mitigating chal
 
 In summary, reseller partnerships bring increased market reach, access to expertise, cost effective market entry, and brand expansion to service providers. These benefits make reseller partnerships a strategic and effective approach to expanding market presence and driving business growth. Whilst there are a number of considerations when working with resellers, AI powered technology can be used to optimise the partnership with resellers and to create a mutually beneficial relationship for both parties.
 
+## AI For Reseller Partnerships FAQs
+
+### What Is A Reseller Partnership?
+
+A reseller partnership is a business relationship in which a reseller, also called a channel partner, sells a service provider's services to end clients. The provider develops and delivers the services, while the reseller focuses on marketing, selling and client support. The terms can be a formal contract or an informal arrangement.
+
+### What Are The Drawbacks Of Working With A Reseller?
+
+The common drawbacks are loss of control, margin compression, channel conflict, inconsistent quality, dependency on resellers and brand dilution. Poor communication and alignment across a large partner network can also lead to missed sales opportunities. Clear agreements, training and open communication help to mitigate these risks.
+
+### How Can AI Help Manage Reseller Partnerships?
+
+AI can monitor reseller performance against targets and send alerts when results drift. It can also support automated communication, sentiment analysis and brand monitoring, and deliver personalised training based on performance gaps. See [measuring client health with AI](/blog/client-health/measuring-client-health-with-ai/) for how health signals work in practice.
+
+### Can AI Replace Human Oversight Of Resellers?
+
+No. The post is clear that AI is a supportive tool that complements human expertise and judgement. People still make the final decisions about how to manage each reseller partnership.
+
+### How Can You Reduce Channel Conflict With Resellers?
+
+Channel conflict can arise when several resellers operate in the same market or compete with your direct sales. The post recommends clear expectations in a formal agreement, including pricing, margins and any exclusivity or territory restrictions. Regular communication and ongoing monitoring, supported by AI alerts, help you spot problems early.
+
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

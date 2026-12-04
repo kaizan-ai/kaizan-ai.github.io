@@ -407,7 +407,7 @@ def _quotes(html: str) -> str:
     named person with a headshot in assets/img/people/quotes/<name-slug>.jpg gets a quote card."""
     def quote(m):
         q = m.group(0)
-        sig = re.search(r'\s*<p>\s*(?:—|&#8212;|&mdash;)\s*(.*?)</p>\s*</blockquote>$', q, re.S)
+        sig = re.search(r'\s*<p>\s*(?:—|&#8212;|&mdash;|-)\s*(.*?)</p>\s*</blockquote>$', q, re.S)
         if not sig:
             return q
         body = q[:sig.start()].replace('<blockquote>', '', 1).strip()
@@ -704,6 +704,10 @@ def load_posts(include_drafts: bool = False) -> list:
             brand=meta.get('brand', True) is not False,
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
+            youtube=str(meta.get('youtube', '')),
+            video_title=str(meta.get('video_title', '')),
+            video_duration=str(meta.get('video_duration', '')),
+            video_description=str(meta.get('video_description', '')),
             howto=str(meta.get('howto', '')),
             howto_section=str(meta.get('howto_section', '')),
             schema_nodes=_load_schema_nodes(md_path.parent),

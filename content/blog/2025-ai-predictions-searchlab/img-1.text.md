@@ -1,3 +1,3 @@
-**SearchLab: “AI leads to better results, which leads to happier clients!”**
+**“AI leads to better results, which leads to happier clients!”**
 
-Greg Gifford, Chief Operating Officer, SearchLab
+Chief Operating Officer, Agency Client H

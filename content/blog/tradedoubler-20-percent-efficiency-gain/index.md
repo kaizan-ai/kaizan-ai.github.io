@@ -6,8 +6,8 @@ date: 2026-05-21
 author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
-excerpt: Derek Grant, Head of the Tradedoubler Business Unit, shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.
-meta_description: "Derek Grant of Tradedoubler on how AI standardises client operations, cuts admin and improves visibility across global teams."
+excerpt: A Vice President Operations at Tradedoubler shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.
+meta_description: "A Vice President Operations at Tradedoubler on how AI standardises client operations, cuts admin and improves visibility across global teams."
 cover: img-1.png
 draft: false
 date_modified: 2026-12-03
@@ -15,11 +15,11 @@ update_note: Efficiency figure clarified as a target
 tags: [ai, client-relationship, affiliate-marketing, operations-management, artificial-intelligence]
 ---
 
-**Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.**
+**A Vice President Operations, Agency Client J, shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.**
 
 ## Watch the full conversation
 
-Prefer to hear it in Derek’s own words? Watch the full interview on YouTube.
+Prefer to hear it in their own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/QbX3FSgDnf4" target="_blank" rel="noopener">Watch the full video →</a>
 

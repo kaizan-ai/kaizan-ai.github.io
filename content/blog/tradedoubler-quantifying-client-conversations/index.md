@@ -5,11 +5,11 @@ date: 2026-05-20
 author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
-excerpt: Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
+excerpt: A Director of AI shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
 meta_title: "Tradedoubler: Quantifying Client Conversations"
-meta_description: "Corin Ward, Director of AI at Tradedoubler, on standardising client data across markets and turning client feedback into product decisions."
+meta_description: "A Director of AI at Tradedoubler on standardising client data across markets and turning client feedback into product decisions."
 cover: img-1.png
-cover_alt: "Corin Ward, Director of AI at Tradedoubler, beside the headline 'Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations', with the Tradedoubler and Kaizan logos."
+cover_alt: "Title card with the headline 'Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations' and the Kaizan logo."
 draft: false
 tags: [affiliate-marketing, client-relationship, artificial-intelligence, ai-strategy, ai]
 schema: true
@@ -17,13 +17,12 @@ date_modified: 2026-12-03
 update_note: Wording and claims rechecked
 ---
 
-**Corin Ward, Director of AI, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.**
+**A Director of AI, Agency Client O, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.**
 
-<!-- permission pending: Corin Ward quotes are not in Cleared Quotes; anonymise or log permission (Maria) -->
 
 ## Watch the full conversation
 
-Prefer to hear it in Corin’s own words? Watch the full interview on YouTube.
+Prefer to hear it in their own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/KedIdGXyX80" target="_blank" rel="noopener">Watch the full video →</a>
 
@@ -35,7 +34,7 @@ But it also creates a challenge for AI leaders:
 
 **How do you standardise data and decision-making across a global organisation while maintaining a holistic view without losing local nuance?**
 
-In this case study, Corin Ward explains how implementing Kaizan AI has enabled Tradedoubler to unify client conversation data, quantify insights at scale, and turn them into insight that supports business and product decisions.
+In this case study, a Director of AI explains how implementing Kaizan AI has enabled Tradedoubler to unify client conversation data, quantify insights at scale, and turn them into insight that supports business and product decisions.
 
 ## **Key Results**
 
@@ -54,6 +53,8 @@ Tradedoubler operates across multiple countries, each with its own processes and
 While this enables high-quality local service, it introduces complexity when trying to scale insight across the organisation and can create data silos.
 
 > “Each country is its own entity… the more local processes you have, you move away from globalisation efficiencies.”
+>
+> \- Director of AI, Agency Client O
 
 From an AI leadership perspective, this creates a core challenge:
 
@@ -62,6 +63,8 @@ From an AI leadership perspective, this creates a core challenge:
 At the same time, client insight was largely anecdotal, increasing the risk of poor data quality.
 
 > “You hear a lot of word-of-mouth about issues and positive things, but quantifying that is very difficult.”
+>
+> \- Director of AI, Agency Client O
 
 Without structured data, it was difficult to determine:
 
@@ -80,6 +83,8 @@ Kaizan enables Tradedoubler to transform unstructured client conversations into 
 Instead of relying on subjective feedback loops, teams can now quantify what is being said across many client interactions.
 
 > “You can see how many times an issue is mentioned and how much positive feedback is coming in.”
+>
+> \- Director of AI, Agency Client O
 
 This allows AI and product leaders to:
 
@@ -98,12 +103,16 @@ What was previously anecdotal becomes measurable and actionable.
 Before implementing Kaizan, transcripts and recordings already existed, but were time-consuming to use.
 
 > “Transcripts and video recordings are nothing new… but they were very admin-heavy.”
+>
+> \- Director of AI, Agency Client O
 
 Kaizan removes that burden by automatically generating summaries, follow-ups, and structured outputs that are easier to use in tracking tools.
 
 More importantly, it changes how this data is used.
 
 > “We can move beyond just recording to actually building business decisions and business cases off the data.”
+>
+> \- Director of AI, Agency Client O
 
 What was once documentation becomes a **strategic data layer for the business.**
 
@@ -118,6 +127,8 @@ With access to a growing dataset of client interactions, Tradedoubler can now:
 - build data-backed product business cases to better allocate resources
 
 > “We can query how many times something has been mentioned… which helps build a business case for a product.”
+>
+> \- Director of AI, Agency Client O
 
 This removes guesswork and enables faster, more confident decision-making.
 
@@ -128,6 +139,8 @@ As adoption has grown, so has the dataset.
 Tradedoubler now has a growing archive of meeting data, enabling deeper analysis of market trends over time.
 
 > “We have this huge dataset now… we can start making not just client decisions, but product decisions.”
+>
+> \- Director of AI, Agency Client O
 
 Insights can be structured at multiple levels, with performance metrics viewed across each:
 
@@ -144,6 +157,8 @@ What began as a client-facing tool has evolved into a broader data foundation fo
 The structured dataset created by Kaizan can now be used to power internal AI initiatives.
 
 > “We can feed this data into agents and proofs of concept… to empower them and get better results.”
+>
+> \- Director of AI, Agency Client O
 
 This opens up new possibilities for:
 
@@ -178,5 +193,7 @@ For AI leaders, the ability to turn unstructured communication into structured i
 That creates stronger strategies built from client evidence.
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
+>
+> \- Director of AI, Agency Client O
 
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

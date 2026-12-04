@@ -52,7 +52,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.",
+      "description": "For CRM advertising work, an agency needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields and how to build it.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -150,7 +150,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "An agency CRM needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields to track and how to build it.",
+      "description": "For CRM advertising work, an agency needs five objects beyond deals: client, brand, campaign, stakeholder and renewal. See the fields and how to build it.",
       "image": [
         "https://kaizan.ai/assets/img/blog/crm-for-advertising-agencies/crm-for-advertising-agencies-entity-diagram.png"
       ],

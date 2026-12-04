@@ -133,7 +133,7 @@
       "@type": "SoftwareApplication",
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
-      "applicationCategory": "Internal client success platform",
+      "applicationCategory": "Internal client success software",
       "description": "Best for: Seeing client health behind any portal. Client intelligence platform; priced by number of clients.",
       "url": "@@ROOT@@/product/",
       "publisher": {
@@ -241,7 +241,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Client Collaboration Software and Portals for Agencies (2026)",
-      "description": "Eight client collaboration and client portal tools for agencies compared on pricing and fit, plus what clients should see and what should stay internal.",
+      "description": "Client collaboration software for agencies: 8 portals and tools compared on price and fit, plus what clients should see and what to keep internal.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -340,7 +340,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Eight client collaboration and client portal tools for agencies compared on pricing and fit, plus what clients should see and what should stay internal.",
+      "description": "Client collaboration software for agencies: 8 portals and tools compared on price and fit, plus what clients should see and what to keep internal.",
       "abstract": "Client collaboration software gives agencies and their clients one shared place to work together: files, approvals, messages and progress updates. A client portal is the branded front door to that space. Neither tells your team how the client feels. That internal view of health, risk and stakeholder coverage needs a second layer behind the portal.",
       "image": [
         "https://kaizan.ai/assets/img/blog/client-collaboration-software-for-agencies/client-collaboration-software-8-tools-by-type.png"

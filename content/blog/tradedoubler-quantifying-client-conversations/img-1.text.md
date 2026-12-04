@@ -1,5 +1,3 @@
 **Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations**
 
-Corin Ward: Director of AI
-
-Tradedoubler
+Director of AI, Agency Client O

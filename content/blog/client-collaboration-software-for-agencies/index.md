@@ -9,7 +9,7 @@ cover: client-collaboration-software-8-tools-by-type.png
 draft: false
 tags: [client collaboration software, client portal, client dashboard, client tracking, agencies, client success]
 meta_title: "Client Collaboration Software: 8 Client Portals Compared"
-meta_description: "Eight client collaboration and client portal tools for agencies compared on pricing and fit, plus what clients should see and what should stay internal."
+meta_description: "Client collaboration software for agencies: 8 portals and tools compared on price and fit, plus what clients should see and what to keep internal."
 keywords: [client collaboration software, client portal software, client portals for agencies, client dashboard software, client tracking, SuiteDash, Clinked, Copilot, Moxo]
 date_modified: 2026-12-03
 update_note: Pricing and statistics rechecked
@@ -21,7 +21,7 @@ Client collaboration software gives agencies and their clients one shared place 
 **Key takeaways**
 
 - Client collaboration software covers what clients see. It does not cover what your team needs to know.
-- We compare 8 tools in three groups: portal-first platforms (SuiteDash, Clinked, Copilot (now Assembly), Moxo), workspaces with client access (Notion, Google Drive and Docs, Teamwork) and an internal client success platform (Kaizan).
+- We compare 8 tools in three groups: portal-first platforms (SuiteDash, Clinked, Copilot (now Assembly), Moxo), workspaces with client access (Notion, Google Drive and Docs, Teamwork) and an internal client success software (Kaizan).
 - Per-seat tools cost more as your team grows. Flat-rate portals do not. Kaizan includes unlimited users.
 - A portal shows clients what you did. It cannot show you what you missed.
 - A five-question test below tells you whether you need a portal at all.
@@ -63,30 +63,30 @@ Four things stay in your lane: the health score, the risk register, who has and 
 
 The data backs the split. Top accounts surface about 2.2 times more risks than bottom accounts (15.3 against 6.9 risk phrases per account per year). A quiet risk register on an active account is a warning sign, not a green light. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced the same warning signs repeatedly in conversation. Struggling clients are not silent. They are already telling you, in calls and emails, not in a portal.
 
-Proactivity lives in this lane too. 45% of marketers cite agency lack of proactivity as the top trigger for an agency review (RSW/US, 2024 New Year Outlook Report). A portal shows what you delivered. It cannot show you the signal you missed.
+Proactivity lives in this lane too. 45% of marketers cite agency lack of proactivity as the top trigger for an agency review ([2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/)). A portal shows what you delivered. It cannot show you the signal you missed.
 
 > “You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working.”
 >
-> Head of International Client Team, Agency Client A
+> Head of International Client Development, Agency Client I
 
 ## The 8 Best Client Collaboration Tools For Agencies, Compared
 
-We grouped the tools by the job each one does, because agencies often use these client collaboration software tools to manage communication across multiple projects. Portal-first platforms give clients a branded space. Workspaces with client access reuse a tool your team already runs. An internal client success platform serves the other lane. Prices are list prices in USD unless marked, and they change, so use the table as a guide to the best client collaboration software options for agencies and confirm with the vendor before you buy.
+We grouped the tools by the job each one does, because agencies often use these client collaboration software tools to manage communication across multiple projects. Portal-first platforms give clients a branded space. Workspaces with client access reuse a tool your team already runs. An internal client success software serves the other lane. Prices are list prices in USD unless marked, and they change, so use the table as a guide to the best client collaboration software options for agencies and confirm with the vendor before you buy.
 
 | Tool | Type | Best fit | Pricing model | Entry price | Main limitation |
 | --- | --- | --- | --- | --- | --- |
-| SuiteDash | Portal-first, all-in-one | Small agencies wanting one flat price | Flat, unlimited staff and clients | $19 per month | Breadth over polish |
+| SuiteDash | Portal-first, all-in-one | Small agencies wanting one flat price | Flat, unlimited staff and clients | Starting at $19.00 flat rate per month | Breadth over polish |
 | Clinked | Portal-first | Firms needing a secure, branded portal | Flat per workspace, 100 members included | $239 per month (Standard) | High entry price for small teams |
 | Copilot (now Assembly) | Portal-first | Premium client experience | Per portal, client caps, per-internal-user fees | $39 per month annual (Starter) | Fees grow with team size |
 | Moxo | Portal-first, workflow-led | Structured approvals and onboarding | Plan tier and active users | Pricing on request | Built for workflows, not ongoing retainers |
 | Notion | Workspace with guest access | Teams who like to build | Per member, guests free | About $10 per member per month (Plus, annual) | You build and maintain it |
 | Google Drive and Docs | Shared files | Agencies with few clients | Included in Workspace, per user | Included with Workspace | No status, approvals or alerts |
 | Teamwork | Project management with client users | Delivery-led agencies | Per user, client users free | $9.99 per user per month billed yearly | Project view, not relationship view |
-| Kaizan | Internal client success platform | Seeing client health behind any portal | Unlimited users | Get a quote | No client-facing portal |
+| Kaizan | Internal client success software | Seeing client health behind any portal | Unlimited users | Get a quote | No client-facing portal |
 
 ### SuiteDash
 
-SuiteDash is an all in one platform that combines a CRM, white-labelled client portals, project management, task management, invoicing and file sharing. It suits small agencies that want one tool and one flat price. Staff and clients are unlimited on every plan, and the three plans cost $19, $49 and $99 per month ([Zite](https://www.zite.com/blog/client-management-portal), [Software Advice](https://www.softwareadvice.com/project-management/suitedash-profile/)). Some reviewers report slower performance with large data sets. Verdict: the lowest cost route to a branded portal, and its breadth covers the basic features many small agencies want. It gives you no view of client health.
+SuiteDash is an all in one platform that combines a CRM, white-labelled client portals, project management, task management, invoicing and file sharing. It suits small agencies that want one tool and one flat price. Staff and clients are unlimited on every plan, and the price is "Starting at $19.00 flat rate per month" ([Software Advice](https://www.softwareadvice.com/project-management/suitedash-profile/)). Some reviewers report slower performance with large data sets. Verdict: the lowest cost route to a branded portal, and its breadth covers the basic features many small agencies want. It gives you no view of client health.
 
 ### Clinked
 
@@ -114,7 +114,7 @@ Teamwork is project management built for client work, helping teams assign tasks
 
 ### Kaizan
 
-Kaizan is a client success platform, and it serves the internal lane. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
+Kaizan is client success software, and it serves the internal lane. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
 
 Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan includes unlimited users, and starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
 

@@ -455,13 +455,13 @@ body.general .deal-only, body:not(.general) .general-only { display: none !impor
     <div class="tablewrap"><table>
       <thead><tr><th></th><th>Spreadsheets, status decks</th><th>CRM</th><th>Call recorder</th><th>In-house build on an LLM</th><th class="hi"><img class="th-wordmark" src="../../assets/img/deal-room/kaizan-wordmark.png" alt="Kaizan"></th></tr></thead>
       <tbody>
-        <tr><td>One record per client across email, calls, Slack, meetings</td><td class="c">—</td><td class="c">Contacts and deals only</td><td class="c">Calls only</td><td class="c">Months to build</td><td class="c hi">Yes</td></tr>
+        <tr><td>One record per client across email, calls, Slack, meetings</td><td class="c"> - </td><td class="c">Contacts and deals only</td><td class="c">Calls only</td><td class="c">Months to build</td><td class="c hi">Yes</td></tr>
         <tr><td>Commitments, actions and risks extracted automatically</td><td class="c">Manual</td><td class="c">Manual</td><td class="c">Per call</td><td class="c">Partial</td><td class="c hi">Yes</td></tr>
-        <tr><td>CARE™ relationship scoring, benchmarked against comparable firms</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c">No benchmark data</td><td class="c hi">Yes, 24 dimensions</td></tr>
-        <tr><td>Knows what to do next, and does it</td><td class="c">—</td><td class="c">—</td><td class="c">Summary only</td><td class="c">Partial</td><td class="c hi">Yes</td></tr>
-        <tr><td>Risks, delivery friction and growth opportunities, with clear actions</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c hi">Yes</td></tr>
-        <tr><td>Readable by your own agents (API, MCP)</td><td class="c">—</td><td class="c">API</td><td class="c">API</td><td class="c">Yes</td><td class="c hi">Yes</td></tr>
-        <tr><td>Dedicated Account Manager, 90-day plan, deliverables tracked</td><td class="c">—</td><td class="c">—</td><td class="c">—</td><td class="c">Your team</td><td class="c hi">Yes</td></tr>
+        <tr><td>CARE™ relationship scoring, benchmarked against comparable firms</td><td class="c"> - </td><td class="c"> - </td><td class="c"> - </td><td class="c">No benchmark data</td><td class="c hi">Yes, 24 dimensions</td></tr>
+        <tr><td>Knows what to do next, and does it</td><td class="c"> - </td><td class="c"> - </td><td class="c">Summary only</td><td class="c">Partial</td><td class="c hi">Yes</td></tr>
+        <tr><td>Risks, delivery friction and growth opportunities, with clear actions</td><td class="c"> - </td><td class="c"> - </td><td class="c"> - </td><td class="c"> - </td><td class="c hi">Yes</td></tr>
+        <tr><td>Readable by your own agents (API, MCP)</td><td class="c"> - </td><td class="c">API</td><td class="c">API</td><td class="c">Yes</td><td class="c hi">Yes</td></tr>
+        <tr><td>Dedicated Account Manager, 90-day plan, deliverables tracked</td><td class="c"> - </td><td class="c"> - </td><td class="c"> - </td><td class="c">Your team</td><td class="c hi">Yes</td></tr>
       </tbody>
     </table></div>
 
@@ -1846,7 +1846,7 @@ body{ font-weight:500 }
         <p class="lede">After your <b style="color:var(--ink)">first few sent emails</b>, Kaizan builds a profile of how you write. It updates as you keep writing.</p>
         <div class="traits">
           <div class="trait"><small>Voice <span class="ms">edit</span></small><b>Warm, direct, low on jargon</b></div>
-          <div class="trait"><small>Greeting <span class="ms">edit</span></small><b>“Hi {first name},” — “Dear” for execs</b></div>
+          <div class="trait"><small>Greeting <span class="ms">edit</span></small><b>“Hi {first name},” - “Dear” for execs</b></div>
           <div class="trait"><small>Sign-off <span class="ms">edit</span></small><b>“Best,” then first name</b></div>
           <div class="trait"><small>Structure <span class="ms">edit</span></small><b>Short paragraphs, bullets for actions</b></div>
           <div class="trait"><small>By recipient <span class="ms">edit</span></small><b>More formal with procurement</b></div>
@@ -2464,7 +2464,7 @@ function videoSlot(embed, label, note) {
 }
 function caseWhoCard(id) {
   const c = (DEAL.caseStudyPeople || {})[id]; if (!c) return "";
-  return `<div class="case-who">${c.photo ? `<img class="av" src="${esc(c.photo)}" alt="${esc(c.name)}">` : ""}<div class="who-t"><strong>${esc(c.name)}</strong><div class="role"><span>${esc(c.title)}${c.logo ? "" : ", " + esc(c.company)}</span>${c.logo ? `<img class="logo" src="${esc(c.logo)}" alt="${esc(c.company)}">` : ""}</div></div></div>`;
+  return `<div class="case-who">${c.photo ? `<img class="av" src="${esc(c.photo)}" alt="${esc(c.name)}">` : ""}<div class="who-t"><strong>${esc(c.name)}</strong>${c.title || c.company ? `<div class="role"><span>${esc(c.title)}${c.logo || !c.company ? "" : ", " + esc(c.company)}</span>${c.logo ? `<img class="logo" src="${esc(c.logo)}" alt="${esc(c.company)} logo">` : ""}</div>` : ""}</div></div>`;
 }
 function faqList(filter, max) {
   return FAQ.filter(f => f.for.includes(filter)).slice(0, max || 99).map(f => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}${f.a.includes("[") ? ' <span class="chip chip-confirm">confirm</span>' : ""}</p></details>`).join("");

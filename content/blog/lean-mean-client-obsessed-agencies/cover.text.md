@@ -1,5 +1,3 @@
 **Why the Future of Agencies Is Lean, Strategic, and Client-Obsessed**
 
-Greg Gifford: Chief Operating Officer
-
-SearchLab
+Chief Operating Officer, Agency Client H
