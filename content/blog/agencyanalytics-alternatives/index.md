@@ -171,6 +171,6 @@ AgencyAnalytics is the wrong choice if what you actually need is early warning o
 
 ---
 
-To see what a relationship-intelligence layer would have caught on your own book of business, [book a 14-day pilot](https://kaizan.ai/pricing/). A basic dashboard may be the wrong fit if you need competitive analysis or deeper advanced data blending. Teams with advanced data needs may outgrow simpler tools and require a more specialised reporting setup.
+To see what a relationship-intelligence layer would have caught on your own book of business, [book a 14-day pilot](https://kaizan.ai/14-day-free-trial/). A basic dashboard may be the wrong fit if you need competitive analysis or deeper advanced data blending. Teams with advanced data needs may outgrow simpler tools and require a more specialised reporting setup.
 
 Related guides: [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/), which covers client reporting as one of eight jobs.

@@ -256,7 +256,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 
 Costs fall into three models. Per-seat tools charge per user per month, so cost grows with headcount. Quote-based suites price by modules and users, so implementation is part of the bill. Per-client platforms charge by portfolio size.
 
-Kaizan includes unlimited users. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
+Kaizan includes unlimited users. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data ([get a quote](https://kaizan.ai/pricing/)).
 
 ### Cost At 25, 50 And 100 Clients
 

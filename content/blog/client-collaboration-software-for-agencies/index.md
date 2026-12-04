@@ -116,7 +116,7 @@ Teamwork is project management built for client work, helping teams assign tasks
 
 Kaizan is client success software, and it serves the internal lane. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
 
-Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan includes unlimited users, and starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
+Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan includes unlimited users, and starts with a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data ([get a quote](https://kaizan.ai/pricing/)).
 
 > “Our clients expect us to innovate, and they've been excited about our use of Kaizan.”
 >

@@ -227,7 +227,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 **How much does client retention software cost, and what does client attrition cost us?** Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count. Set either against the cost of attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.
 
-**Is there free client retention software?** None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data which is the closest equivalent to testing before committing.
+**Is there free client retention software?** None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data which is the closest equivalent to testing before committing.
 
 **Do we need it if we already have a CRM?** Yes, if the CRM only holds what someone typed in by hand. A CRM is a system of record for contacts and deals; retention software is a system of signal for relationship health, built from data a CRM was never designed to capture, and that can increase client retention by surfacing signals the CRM misses. Most firms run both.
 

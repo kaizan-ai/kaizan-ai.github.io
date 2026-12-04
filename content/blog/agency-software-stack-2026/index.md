@@ -275,7 +275,7 @@ That memory gets scored by CARE, the predictive model for client relationships, 
 
 A Managing Partner, Operations, at Agency Client K described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale the team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
 
-Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a free 14-day pilot on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
+Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
 
 This doesn't replace the other seven categories in this guide. It's the layer that sits across whichever CRM and project tools you already run, closing the one job a stack otherwise leaves entirely to memory and a monthly spreadsheet.
 

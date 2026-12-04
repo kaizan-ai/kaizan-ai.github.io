@@ -258,7 +258,7 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### Kaizan
 
-**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan includes unlimited users. Contracts are annual, and every engagement starts with [a free 14-day pilot on your own data](https://kaizan.ai/pricing/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
+**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan includes unlimited users. Contracts are annual, and every engagement starts with [a free 14-day pilot on your own data](https://kaizan.ai/14-day-free-trial/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
 
 **Results:** Kaizan automates routine admin so teams can spend more time on higher-value client work. Its ROI method models the revenue that early signals could protect. These are modelled figures, not independent measurements, so test them in the pilot.
 
@@ -302,7 +302,7 @@ The biggest adoption risk is a tool that asks account managers to type more. Ask
 
 ### 5. Pilot On Five Accounts For 14 Days
 
-Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs [a free 14-day pilot on your own data](https://kaizan.ai/pricing/). Ask every other vendor for the same.
+Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs [a free 14-day pilot on your own data](https://kaizan.ai/14-day-free-trial/). Ask every other vendor for the same.
 
 ### 6. Give Each Buyer What They Need To See
 
