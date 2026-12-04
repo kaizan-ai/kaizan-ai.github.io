@@ -29,25 +29,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script>!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("VN080HZ7186J");</script>
 <!-- End RB2B -->
 
-        <title>How to build your own client intelligence engine · Kaizan</title>
+        <title>Build Your Own Client Intelligence Engine · Kaizan</title>
 <script data-kz-idx>if(/\/index\.html$/.test(location.pathname))location.replace(location.pathname.replace(/index\.html$/,"")+location.search+location.hash)</script>
 <link rel="alternate" hreflang="en-GB" href="https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/"><link rel="alternate" hreflang="en-US" href="https://kaizan.ai/us/blog/client-software/build-your-own-client-intelligence-engine/"><link rel="alternate" hreflang="x-default" href="https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/">
-        <meta name="description" content="Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?">
+        <meta name="description" content="How to build your own client intelligence engine: data sources, memory, evaluation and an open spec, plus when to buy client success software instead.">
         <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/img/favicon-32x32.png?v=89c819ed">
         <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/img/favicon-16x16.png?v=4c633a30">
         <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/img/apple-touch-icon.png?v=8b4221ca">
         <link rel="mask-icon" href="../../../assets/img/safari-pinned-tab.svg" color="#FFB900">
         <link rel="stylesheet" href="../../../assets/dist/css/tokens.css?v=87f318d4">
-        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=9e325472">
+        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=26b7f754">
         <script defer src="../../../assets/dist/js/site.js?v=50142cb4"></script>
         <link rel="canonical" href="https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/">
         <meta property="og:type" content="article">
-        <meta property="og:title" content="How to build your own client intelligence engine">
-        <meta property="og:description" content="Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?">
+        <meta property="og:title" content="Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide">
+        <meta property="og:description" content="How to build your own client intelligence engine: data sources, memory, evaluation and an open spec, plus when to buy client success software instead.">
         <meta property="og:url" content="https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/">
         <meta name="twitter:card" content="summary_large_image">
-        <meta name="twitter:title" content="How to build your own client intelligence engine">
-        <meta name="twitter:description" content="Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?">
+        <meta name="twitter:title" content="Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide">
+        <meta name="twitter:description" content="How to build your own client intelligence engine: data sources, memory, evaluation and an open spec, plus when to buy client success software instead.">
         <meta property="og:image" content="https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png">
         <meta name="twitter:image" content="https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png">
         <meta property="article:published_time" content="2026-10-06">
@@ -56,11 +56,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta property="og:locale" content="en_GB">
         <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
         <meta name="author" content="James Caples">
+        <meta name="keywords" content="client intelligence engine, build vs buy client success software, client memory, AI client intelligence">
+        <meta property="article:tag" content="client intelligence engine">
+        <meta property="article:tag" content="build vs buy client success software">
+        <meta property="article:tag" content="client memory">
+        <meta property="article:tag" content="AI client intelligence">
         <meta property="article:section" content="Client software">
-        <meta property="og:image:alt" content="How to build your own client intelligence engine">
-        <meta name="twitter:image:alt" content="How to build your own client intelligence engine">
+        <meta property="og:image:alt" content="Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide">
+        <meta name="twitter:image:alt" content="Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide">
         <link rel="preload" as="image" href="../../../assets/img/blog/build-your-own-client-intelligence-engine/cover.png?v=8161fd78" fetchpriority="high">
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2021", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-GB", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage", "url": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/", "name": "How to build your own client intelligence engine", "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?", "inLanguage": "en-GB", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "breadcrumb": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#breadcrumb"}, "mainEntity": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#article"}, "dateModified": "2026-12-02", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h1 ~ p:first-of-type"]}, "potentialAction": {"@type": "ReadAction", "target": ["https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/"]}, "primaryImageOfPage": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#img-1"}}, {"@type": "BreadcrumbList", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kaizan", "item": "https://kaizan.ai/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kaizan.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "Client software", "item": "https://kaizan.ai/blog/client-software/"}, {"@type": "ListItem", "position": 4, "name": "How to build your own client intelligence engine", "item": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/"}]}, {"@type": "Person", "@id": "https://kaizan.ai/#james-caples", "name": "James Caples", "jobTitle": "Client Success Manager", "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.", "worksFor": {"@id": "https://kaizan.ai/#organization"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Nottingham"}, "workLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "knowsAbout": ["Client success", "Client health scoring", "Client management", "Account management"], "sameAs": ["https://www.linkedin.com/in/james-caples/"]}, {"@type": "BlogPosting", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#article", "mainEntityOfPage": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage"}, "url": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/", "headline": "How to build your own client intelligence engine", "name": "How to build your own client intelligence engine", "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?", "abstract": "We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: good. Go and build it. Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.", "author": {"@id": "https://kaizan.ai/#james-caples"}, "publisher": {"@id": "https://kaizan.ai/#organization"}, "isPartOf": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage"}, "dateModified": "2026-12-02", "articleSection": "Client software", "keywords": ["client intelligence", "build vs buy", "ai engineering", "evaluation", "open spec"], "wordCount": 6218, "inLanguage": "en-GB", "isAccessibleForFree": true, "image": ["https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png"], "datePublished": "2026-10-06"}, {"@type": "ImageObject", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#img-1", "url": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png", "contentUrl": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png", "caption": "How to build your own client intelligence engine", "description": "How to build your own client intelligence engine", "inLanguage": "en-GB"}]}</script>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2021", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-GB", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage", "url": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/", "name": "How to build your own client intelligence engine", "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?", "inLanguage": "en-GB", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "breadcrumb": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#breadcrumb"}, "mainEntity": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#article"}, "dateModified": "2026-12-02", "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h1 ~ p:first-of-type"]}, "potentialAction": {"@type": "ReadAction", "target": ["https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/"]}, "primaryImageOfPage": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#img-1"}}, {"@type": "BreadcrumbList", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kaizan", "item": "https://kaizan.ai/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kaizan.ai/blog/"}, {"@type": "ListItem", "position": 3, "name": "Client software", "item": "https://kaizan.ai/blog/client-software/"}, {"@type": "ListItem", "position": 4, "name": "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide", "item": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/"}]}, {"@type": "Person", "@id": "https://kaizan.ai/#james-caples", "name": "James Caples", "jobTitle": "Client Success Manager", "description": "James Caples is a Client Success Manager at Kaizan. He helps client success managers chart predictable client growth with client health insight and productivity gains, and works with agency and professional services account teams on how they track, protect and grow client relationships.", "worksFor": {"@id": "https://kaizan.ai/#organization"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Nottingham"}, "workLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "knowsAbout": ["Client success", "Client health scoring", "Client management", "Account management"], "sameAs": ["https://www.linkedin.com/in/james-caples/"]}, {"@type": "BlogPosting", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#article", "mainEntityOfPage": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage"}, "url": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/", "headline": "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide", "name": "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide", "description": "Fourteen systems, the order to build them in and the failure mode of each, for the head of AI who has just been asked: can we build this?", "abstract": "We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: good. Go and build it. Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.", "author": {"@id": "https://kaizan.ai/#james-caples"}, "publisher": {"@id": "https://kaizan.ai/#organization"}, "isPartOf": {"@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#webpage"}, "dateModified": "2026-12-02", "articleSection": "Client software", "keywords": ["client intelligence", "build vs buy", "ai engineering", "evaluation", "open spec"], "wordCount": 6218, "inLanguage": "en-GB", "isAccessibleForFree": true, "image": ["https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png"], "datePublished": "2026-10-06"}, {"@type": "ImageObject", "@id": "https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/#img-1", "url": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png", "contentUrl": "https://kaizan.ai/assets/img/blog/build-your-own-client-intelligence-engine/cover.png", "caption": "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide", "description": "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide", "inLanguage": "en-GB"}]}</script>
         <link rel="stylesheet" href="../../../assets/dist/css/resources.css?v=ec8afe9e">
         <!-- HubSpot's own direct tracking script loads only after cookie
              consent for Marketing (see assets/js/consent.js), which also
@@ -93,7 +98,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="kz-mega-link" href="/for/project-manager/">Project Manager</a>
 <a class="kz-mega-link" href="/for/new-business/">New Business / Sales</a>
 <a class="kz-mega-link" href="/for/performance/">Performance / Operations</a>
-<a class="kz-mega-link" href="/for/strategy-creative-marketing/">Strategy, Creative, Marketing</a></div></span><a href="../../../pricing/">Pricing</a>
+<a class="kz-mega-link" href="/for/strategy-creative-marketing/">Strategy, Creative, Marketing</a></div></span><a href="../../../pricing/">Get a Quote</a>
               <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
                 <button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">
                   Resources <span class="kz-mega-caret">▾</span>
@@ -120,9 +125,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
-        <h1 class="kz-post-title">How to build your own client intelligence engine</h1>
+        <h1 class="kz-post-title">Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide</h1>
         <p class="kz-post-byline">By James Caples, Client Success Manager · Published <time datetime="2026-10-06">6 October 2026</time> · Updated <time datetime="2026-12-02">2 December 2026</time></p>
-        <img class="kz-post-hero" src="../../../assets/img/blog/build-your-own-client-intelligence-engine/cover.png?v=8161fd78" width="1400" height="788" alt="How to build your own client intelligence engine" decoding="async" fetchpriority="high"><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>How to build your own client intelligence engine</strong></p>
+        <img class="kz-post-hero" src="../../../assets/img/blog/build-your-own-client-intelligence-engine/cover.png?v=8161fd78" width="1400" height="788" alt="Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide" decoding="async" fetchpriority="high"><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>How to build your own client intelligence engine</strong></p>
 
 <p>OPEN SPEC · BUILD GUIDE</p>
 
@@ -131,7 +136,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>This is written for the head of AI who has just been asked "can we build this?" It is the scope, the sequencing and the traps, in the order you will hit them. Where it helps, we name tools and suppliers. Treat those as a starting list, not a recommendation. The market moves monthly.</p>
 
-<h2>What you are signing up for</h2>
+<nav class="kz-toc" aria-label="In this post"><p class="kz-toc-title">In this post</p><ol><li><a href="#what-you-are-signing-up-for">What You Are Signing up For</a></li><li><a href="#before-the-list">Before the List</a></li><li><a href="#the-build-in-order">The Build, in Order</a></li><li><a href="#phase-i-get-the-data">Phase I: Get the Data</a></li><li><a href="#phase-ii-make-it-mean-something">Phase II: Make It Mean Something</a></li><li><a href="#phase-iii-make-it-useful">Phase III: Make It Useful</a></li><li><a href="#phase-iv-make-it-allowed">Phase IV: Make It Allowed</a></li><li><a href="#phase-v-make-it-count">Phase V: Make It Count</a></li><li><a href="#the-people-this-takes-and-the-people-who-have-done-it">The People This Takes, and the People Who Have Done It</a></li><li><a href="#how-this-usually-goes-when-it-goes-wrong">How This Usually Goes When It Goes Wrong</a></li><li><a href="#conclusion">Conclusion</a></li></ol></nav><h2 id="what-you-are-signing-up-for">What You Are Signing up For</h2>
 
 <div class="kz-table"><table>
 <thead>
@@ -177,7 +182,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Figures are our estimate for a mid-sized professional services firm reaching production across a full client portfolio, based on how long each layer took us. Your mileage will vary with how much of the stack you buy. We have published the estimate rather than hidden it, because the number is the useful part.</p>
 
-<h2>Before the list</h2>
+<h2 id="before-the-list">Before the List</h2>
 
 <p><strong>Client intelligence is not a summarisation feature. It is a data platform with an inference layer on top.</strong></p>
 
@@ -211,7 +216,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p><em>Fig. 1: The scoping error. The two stacks contain the same feature. The difference is everything under it. Teams that scope the left-hand picture discover the right-hand one at month six, with the timeline already public.</em></p>
 
-<h2>The build, in order</h2>
+<h2 id="the-build-in-order">The Build, in Order</h2>
 
 <p><img loading="lazy" decoding="async" width="1896" height="696" src="../../../assets/img/blog/build-your-own-client-intelligence-engine/fig-2.png?v=e84fb83f" alt="Dependency map of the fourteen systems: capture feeds transcription and unified comms, which feed the memory layer, routing and accuracy, which gate the proactive helpers, integrations and proof of outcome. Permissions, security, tenant consent and cross-network benchmarks sit underneath the whole pipeline." /></p><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>DATA PLANE: every channel and tool your people and clients live in, unified at stage one</strong></p>
 
@@ -281,11 +286,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>The team</strong></p><p class="kz-lead-b">the people this takes, and the people who have done it.</p></div>
 
-<h2>Phase I: Get the data</h2>
+<h2 id="phase-i-get-the-data">Phase I: Get the Data</h2>
 
 <p>Three systems, and the only three that every later system depends on. Stage one is every channel and tool your people and clients live in: transcripts, threads, chats and tool data, captured and unified together. Build these badly and everything above them is confidently wrong.</p>
 
-<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3>01. Capture. Calls, threads, chat and tools across every channel</h3>
+<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3 id="01-capture-calls-threads-chat-and-tools-across-every-channel">01. Capture. Calls, Threads, Chat and Tools Across Every Channel</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Capture of every channel your people and your clients actually live in, not just calls. Meetings: a system that knows which ones matter, gets a recorder into them across Teams, Google Meet and Zoom, and recovers when it doesn't. Written comms: email threads and chat, pulled in at the same time and from the same day. Tools: the CRM, project, ticketing and support systems where client work is actually recorded, connected through OAuth-managed integrations rather than one-off scrapers.</p></div>
 
@@ -317,7 +322,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>You get a partial view. One platform is covered and the client who insists on Teams is invisible. Single-player recording produces three copies of the same meeting, each summarised differently, each counted as a separate interaction in the health score.</p>
 
-<p>Missed captures go unnoticed until the account lead asks why last week's escalation isn't in the record. Every layer above this one inherits the gaps.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3>02. Transcription that survives a real client call</h3>
+<p>Missed captures go unnoticed until the account lead asks why last week's escalation isn't in the record. Every layer above this one inherits the gaps.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3 id="02-transcription-that-survives-a-real-client-call">02. Transcription That Survives a Real Client Call</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Accurate, speaker-attributed text with client vocabulary spelled correctly and the right words attributed to the right people.</p></div>
 
@@ -347,7 +352,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Misattribution. The client's frustration gets pinned on the wrong speaker, or the wrong target. A client venting about another supplier reads as a client venting about you, and the health score drops on a relationship that is fine.</p>
 
-<p>An action item lands on the wrong person and nobody does it. And once an account lead sees one of these, they stop trusting all of it, including the parts that were right.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3>03. Unified client comms. No manual assignment, no duplicates</h3>
+<p>An action item lands on the wrong person and nobody does it. And once an account lead sees one of these, they stop trusting all of it, including the parts that were right.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3 id="03-unified-client-comms-no-manual-assignment-no-duplicates">03. Unified Client Comms. No Manual Assignment, No Duplicates</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">One timeline per client with emails, calls, chats and tool activity attached to the right client and the right stakeholder, without anyone tagging anything. This is where the channels captured in §1 and §2 become one picture rather than three silos.</p></div>
 
@@ -396,11 +401,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Two clients under one parent company merge into a single blurred record. A contact who moved firms carries their old client's history into the new one. Duplicated threads inflate activity scores, so a neglected client looks healthy.</p>
 
 <p>Manual tagging means the busiest account leads, who have the most at-risk clients, are the ones with the least data. The engine ends up describing your team's filing habits rather than the relationship.</p></li></ol>
-<h2>Phase II: Make it mean something</h2>
+<h2 id="phase-ii-make-it-mean-something">Phase II: Make It Mean Something</h2>
 
 <p>The data exists. Now it has to become institutional memory that survives people leaving, and outputs somebody will act on without checking the transcript.</p>
 
-<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3>04. One brain. Persistent memory and stakeholder context</h3>
+<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3 id="04-one-brain-persistent-memory-and-stakeholder-context">04. One Brain. Persistent Memory and Stakeholder Context</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Institutional memory. Not a store of summaries, but a model of each client relationship that persists across people and time.</p></div>
 
@@ -451,7 +456,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>The system remembers what happened on Tuesday and forgets what was promised in March. A new account lead inherits a client with no usable history. Sentiment without a target produces alerts nobody can act on.</p>
 
-<p>Retrieval returns the most recent conversation rather than the relevant one, and recommendations are made against objectives the client stopped caring about two quarters ago.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3>05. Multi-LLM routing for the task at hand</h3>
+<p>Retrieval returns the most recent conversation rather than the relevant one, and recommendations are made against objectives the client stopped caring about two quarters ago.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3 id="05-multi-llm-routing-for-the-task-at-hand">05. Multi-LLM Routing for the Task at Hand</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">A model layer that picks the right model for extraction, classification, reasoning and drafting, and keeps working when a provider changes.</p></div>
 
@@ -479,7 +484,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>A provider outage takes down every feature at once. A silent model update changes the tone of every client email overnight and nobody knows why until a client replies.</p>
 
-<p>Costs scale linearly with clients because everything runs on the most expensive model. Extraction quality is mediocre because the model chosen for drafting is doing the extraction.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3>06. Accuracy. Prompts vs an agentic system that learns</h3>
+<p>Costs scale linearly with clients because everything runs on the most expensive model. Extraction quality is mediocre because the model chosen for drafting is doing the extraction.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3 id="06-accuracy-prompts-vs-an-agentic-system-that-learns">06. Accuracy. Prompts vs an Agentic System That Learns</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Outputs an account lead will act on without checking the transcript. And a definition of "great" the system can be measured against. <strong>This is the section most teams skip, and the one that decides whether the other thirteen were worth building.</strong></p></div>
 
@@ -528,11 +533,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>You ship changes blind. A prompt tweak that improves one output type degrades another and you find out from users. Hallucinated commitments make it into client-facing emails.</p>
 
 <p>Without a shared definition of great, every account lead judges the system by their own standard and the loudest opinion wins. Adoption plateaus at the people who like it and never reaches the people who need it.</p></li></ol>
-<h2>Phase III: Make it useful</h2>
+<h2 id="phase-iii-make-it-useful">Phase III: Make It Useful</h2>
 
 <p>A system that is accurate and unused has failed. This phase is about reaching people where they already work, and being honest about the one capability you cannot build alone.</p>
 
-<h3>07. Proactive helpers, not chat windows</h3>
+<h3 id="07-proactive-helpers-not-chat-windows">07. Proactive Helpers, Not Chat Windows</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Agents that tell the account lead what they didn't know to ask, at the moment it is useful.</p></div>
 
@@ -556,7 +561,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Every user gets the same output regardless of role, so the account director and the junior exec both ignore it for different reasons. You have built a search box over transcripts and called it intelligence.</p>
 
-<h3>08. Cross-network recommendations</h3>
+<h3 id="08-cross-network-recommendations">08. Cross-Network Recommendations</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Benchmarks and recommendations informed by more relationships than your firm has.</p></div>
 
@@ -577,11 +582,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Recommendations are limited to plays your firm has already tried, so the system reinforces existing habits rather than improving them.</p>
 
-<h2>Phase IV: Make it allowed</h2>
+<h2 id="phase-iv-make-it-allowed">Phase IV: Make It Allowed</h2>
 
 <p>Three systems that produce no visible features and can each end the programme on their own. Two of them are legal problems in engineering clothes. All three are cheaper to design in than to retrofit.</p>
 
-<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3>09. Permissions and access rights by client, tier and user</h3>
+<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3 id="09-permissions-and-access-rights-by-client-tier-and-user">09. Permissions and Access Rights by Client, Tier and User</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Need-to-know, enforced at the data layer.</p></div>
 
@@ -624,7 +629,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>A junior on one account sees the commercials of another. A client's confidential conversation surfaces in an answer for a competitor client served by the same team.</p>
 
-<p>One leak of this kind ends the programme, and possibly the client relationship, and you will hear about it from the client's legal team rather than your own.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3>10. Security</h3>
+<p>One leak of this kind ends the programme, and possibly the client relationship, and you will hear about it from the client's legal team rather than your own.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3 id="10-security">10. Security</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">The controls that let a client's IT team say yes.</p></div>
 
@@ -652,7 +657,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Procurement blocks the rollout at your biggest client. A deletion request can't be honoured because transcript chunks live in a vector index nobody thought about.</p>
 
-<p>A model provider retains client conversations for training under default terms, and you have breached your own client contracts without knowing it.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3>11. Microsoft and Google permissions at machine level</h3>
+<p>A model provider retains client conversations for training under default terms, and you have breached your own client contracts without knowing it.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3 id="11-microsoft-and-google-permissions-at-machine-level">11. Microsoft and Google Permissions at Machine Level</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">The consent, scopes and verification needed to access calendars, mail and meetings inside your clients' tenants.</p></div>
 
@@ -674,11 +679,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Your bot is blocked from half your client meetings by a tenant policy you didn't know existed. Over-broad scopes fail a client's security review and you are asked to re-architect.</p>
 
 <p>A token expires quietly and three weeks of a key client's calendar goes uncaptured. Recording without proper consent in the wrong jurisdiction is a legal problem, not a product one.</p></li></ol>
-<h2>Phase V: Make it count</h2>
+<h2 id="phase-v-make-it-count">Phase V: Make It Count</h2>
 
 <p>Getting the intelligence out of one application and into the ecosystem you are actually building, and being able to answer the board's only question.</p>
 
-<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3>12. Integrations with field-level mapping and decisioning</h3>
+<ol class="kz-cards"><li class="kz-card"><span class="kz-card-n">01</span><h3 id="12-integrations-with-field-level-mapping-and-decisioning">12. Integrations with Field-Level Mapping and Decisioning</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">Two-way sync with CRM, project and ticketing tools that keeps systems consistent.</p></div>
 
@@ -705,7 +710,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>The CRM and the intelligence layer disagree about the retainer renewal date and nobody knows which is right. An automatic write-back overwrites a field a salesperson corrected by hand.</p>
 
-<p>A downstream schema change breaks sync silently and the CRM is a month stale before anyone notices.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3>13. API management and endpoint development</h3>
+<p>A downstream schema change breaks sync silently and the CRM is a month stale before anyone notices.</p></li><li class="kz-card"><span class="kz-card-n">02</span><h3 id="13-api-management-and-endpoint-development">13. API Management and Endpoint Development</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">The interface your proprietary AI ecosystem consumes.</p></div>
 
@@ -726,7 +731,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>The intelligence is trapped in one application. Every internal team that wants it builds their own scraper or export. Breaking changes ship without versioning and downstream systems fail on a Monday morning.</p>
 
-<p>The "AI ecosystem" you set out to feed never gets fed.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3>14. Proving it worked</h3>
+<p>The "AI ecosystem" you set out to feed never gets fed.</p></li><li class="kz-card"><span class="kz-card-n">03</span><h3 id="14-proving-it-worked">14. Proving It Worked</h3>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>What you are building</strong></p><p class="kz-lead-b">The evidence that the system moved revenue.</p></div>
 
@@ -748,7 +753,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>Twelve months in, you can't say whether it worked. Anecdotes stand in for evidence.</p>
 
 <p>The budget conversation becomes a matter of opinion, and the project is judged on how much people like it rather than on what it did for the client portfolio.</p></li></ol>
-<h2>The people this takes, and the people who have done it</h2>
+<h2 id="the-people-this-takes-and-the-people-who-have-done-it">The People This Takes, and the People Who Have Done It</h2>
 
 <p><strong>Fourteen systems need eight disciplines that rarely sit in one team.</strong></p>
 
@@ -806,15 +811,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </tbody>
 </table></div>
 
-<h3>What an agency has to hire</h3>
+<h3 id="what-an-agency-has-to-hire">What an Agency Has to Hire</h3>
 
 <p>8–12 specialists across the eight disciplines above, in a market where engineers who have shipped evaluation and permissions at scale are scarce and expensive. The team has to be in place before month three, because the pipeline is serial and cannot be sped up by adding people later.</p>
 
-<h3>What Kaizan already has</h3>
+<h3 id="what-kaizan-already-has">What Kaizan Already Has</h3>
 
 <p>A team that has built and run large-scale systems at companies such as Meta, and has already been through each of the fourteen failure modes in this guide. Tool capture is already running at breadth: nearly 1,000 tools supported through Nango and Composio, so a new client's stack is connected rather than custom-built. That experience is the difference between a build that reaches parity in 18–24 months and one that discovers the right-hand picture at month six.</p>
 
-<h2>How this usually goes when it goes wrong</h2>
+<h2 id="how-this-usually-goes-when-it-goes-wrong">How This Usually Goes When It Goes Wrong</h2>
 
 <div class="kz-lead"><p class="kz-lead-t"><strong>Illustrative example</strong></p><p class="kz-lead-b">the timeline and the coverage figure below are an illustration of a typical pattern, not measured data from a named programme.</p></div>
 
@@ -834,7 +839,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Every step in that sequence traces back to a decision in the first three sections of this document. That is why the order matters more than the technology choices, and why we put the boring layers first.</p>
 
-<h2>Conclusion</h2>
+<h2 id="conclusion">Conclusion</h2>
 
 <blockquote>
   <p>Your advantage is not a diarisation pipeline or a consent flow. It is what your people do with the truth about the client portfolio once they have it.</p>
@@ -848,11 +853,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Either way, the layer that is genuinely yours (your judgement about your clients, encoded) is the one worth your best engineers. Build that one.</p>
 
-<h3>You're building it</h3>
+<h3 id="you-re-building-it">You're Building It</h3>
 
 <p>Take the list. If you want a second opinion on sequencing, what to buy versus build, or the eval design that most teams get wrong, we will give you an hour with no pitch attached. We would rather the industry had more of these built well. <a href="mailto:hello@kaizan.ai" data-book-call>Talk it through →</a></p>
 
-<h3>You'd rather plug it in</h3>
+<h3 id="you-d-rather-plug-it-in">You'd Rather Plug It In</h3>
 
 <p>All fourteen, running today, with an app and an API. Your data stays yours, the intelligence flows into the systems you already have, and your team gets the months back. <a href="https://kaizan.ai/product/">See Kaizan →</a></p>
 
@@ -860,7 +865,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p><em>Tools named in this guide are a starting list, not a recommendation.</em></p>
 
-<p>Further reading: <a href="https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/">MCP versus API in plain English</a>, <a href="https://kaizan.ai/blog/client-software/your-data-is-yours/">your data is yours</a>, the <a href="https://kaizan.ai/care-framework/">CARE framework</a>, <a href="https://kaizan.ai/security/">Kaizan's security approach</a>, <a href="https://kaizan.ai/integrations/">integrations</a> and <a href="https://kaizan.ai/for/head-of-ai/">what Kaizan offers heads of AI</a>. Comparing buy options? Read our guide to <a href="https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/">client success software for agencies</a>.</p>
+<p>Further reading: <a href="https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/">MCP versus API in plain English</a>, <a href="https://kaizan.ai/blog/client-software/your-data-is-yours/">your data is yours</a>, the <a href="https://kaizan.ai/blog/">CARE framework</a>, <a href="https://kaizan.ai/security/">Kaizan's security approach</a>, <a href="https://kaizan.ai/integrations/">integrations</a> and <a href="https://kaizan.ai/for/head-of-ai/">what Kaizan offers heads of AI</a>. Comparing buy options? Read our guide to <a href="https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/">client success software for agencies</a>.</p>
+
+<div class="kz-lead"><p class="kz-lead-t"><strong>Related reading</strong></p><p class="kz-lead-b"><a href="https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/">measuring client health with AI</a>, <a href="https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/">client retention software for agencies</a>, and Kaizan's <a href="https://kaizan.ai/client-success-software/">client success software for agencies and professional services firms</a>.</p></div>
         <div class="kz-post-back"><a href="../">← More in Client software</a> · <a href="../../">All posts</a></div>
       </div>
     </article>
@@ -868,7 +875,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="kz-footer-news">
         <div class="kz-footer-news-copy">
           <span class="kz-footer-news-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="#000" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <h3 class="kz-news-h">Get the Kaizan <span class="kz-y">newsletter</span></h3>
+          <h3 class="kz-news-h">Get the Kaizan <span class="kz-y">Newsletter</span></h3>
           <p><strong>What’s really happening inside client relationships.</strong><br>
           Benchmarks from real account data, playbooks from teams that keep clients longer, and practical AI for client service.</p>
         </div>
@@ -932,7 +939,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="wp-strip__in">
         <div class="wp-strip__copy">
           <span class="wp-strip__badge"><i></i>The 2026 Client Service Report &middot; Free</span>
-          <h2 class="wp-strip__title" id="wp-popup-title">What drives higher Revenue &amp; CSAT in the top 10% of account teams</h2>
+          <h2 class="wp-strip__title" id="wp-popup-title">What Drives Higher Revenue &amp; CSAT in the Top 10% of Account Teams</h2>
           <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
           <div class="wp-strip__pages" aria-hidden="true"><img src="/assets/img/white-paper/report-page-01.png" alt="Report page, Finding 01: a bar chart comparing the conversation mix of top and bottom accounts, headed &quot;Top accounts aren&#x27;t afraid to talk about money!&quot;" width="92" loading="lazy"><img src="/assets/img/white-paper/report-page-08.png" alt="Report page, Finding 08: a bar chart of calls per year by account manager, headed &quot;AMs do two-thirds more comms on Clients that grow.&quot;" width="92" loading="lazy"><img src="/assets/img/white-paper/report-page-care.png" alt="Report page: &quot;The benchmark, in full&quot;, a table of sixteen metrics comparing the top and bottom cohorts across the four CARE pillars." width="92" loading="lazy"></div>
         </div>
@@ -980,7 +987,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <div class="cb-body">
       <section data-panel="consent" role="tabpanel">
-        <h2 id="cb-title">This website uses cookies</h2>
+        <h2 id="cb-title">This Website Uses Cookies</h2>
         <p>We use cookies to keep the site working, to remember your preferences and to understand which pages are useful so we can improve them. You choose which types to allow. <a href="https://kaizan.ai/privacy-policy/" target="_blank" rel="noopener">Read our privacy policy.</a></p>
       </section>
 
@@ -1071,7 +1078,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <button type="button" class="kz-bc-x" data-bc-close aria-label="Close">&times;</button>
       <form class="kz-trial-form" action="https://kaizan.us6.list-manage.com/subscribe/post?u=b61e5cb1cebf0c30b44ebb455&amp;id=1ea9163949&amp;f_id=0005efe5f0" data-mc-json="https://kaizan.us6.list-manage.com/subscribe/post-json?u=b61e5cb1cebf0c30b44ebb455&amp;id=1ea9163949&amp;f_id=0005efe5f0"
             data-confirm="/book-demo-confirmation/" method="post" target="_blank">
-        <h2 class="kz-trial-title" id="kz-bc-title">Book a call</h2>
+        <h2 class="kz-trial-title" id="kz-bc-title">Book a Call</h2>
         <div class="kz-trial-fields">
           <div class="kz-trial-row">
             <div class="kz-trial-field">
