@@ -51,7 +51,7 @@
     .sc-logic-error{position:absolute;top:8px;left:8px;z-index:2147483647;max-width:60ch;
       padding:6px 10px;background:#b00020;color:#fff;font:12px/1.4 ui-monospace,monospace;
       border-radius:4px;white-space:pre-wrap;pointer-events:none}
-    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts — keep both
+    /* Mirrors PRINT_BASELINE_CSS in apps/web deck-stage-export.ts - keep both
        in sync until dc-runtime regains a build step. */
     @media print {
       @page { margin: 0.5cm; }
@@ -69,7 +69,7 @@
 x-dc{display:none!important}
 html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 /* ============================================================
-   KAIZAN DESIGN SYSTEM — colors_and_type.css
+   KAIZAN DESIGN SYSTEM - colors_and_type.css
    Single source of truth for color + type tokens.
    Brand source: "Kaizan Brand Design Guidelines For Content" (Apr 2026)
    ------------------------------------------------------------
@@ -84,8 +84,8 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 :root {
   /* ---------- 01 · Brand core palette ---------- */
   --gold:        #FFB900;   /* dominant brand color */
-  --gold-light:  #FFD133;   /* supporting tint — highlights, dividers */
-  --gold-pale:   #FFF3C4;   /* lightest tint — soft panels only */
+  --gold-light:  #FFD133;   /* supporting tint - highlights, dividers */
+  --gold-pale:   #FFF3C4;   /* lightest tint - soft panels only */
   --cream:       #FFFBF0;   /* primary light background (use over white) */
   --black:       #000000;   /* primary text + bold dark surfaces */
 
@@ -99,8 +99,8 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
   --ink-4:  #9A9082;   /* placeholder, disabled text */
   --line:   #ECE6D7;   /* hairline border on cream */
   --line-2: #DED7C4;   /* stronger border / divider */
-  --surface:     #FFFBF0;  /* cream — app background */
-  --surface-raised: #FFFFFF; /* white — raised cards above cream */
+  --surface:     #FFFBF0;  /* cream - app background */
+  --surface-raised: #FFFFFF; /* white - raised cards above cream */
   --surface-sunken: #F6F0E2; /* warm sunken wells, table stripes */
   --surface-pale:   #FFF3C4; /* gold-pale supporting panel */
   --surface-ink:    #000000; /* black sections */
@@ -109,11 +109,11 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 
   /* ---------- Semantic / status (charts + health) ----------
      Brand caps charts at gold + gold-light. Status colors below are
-     derived for product states (health, alerts) — warm, low-saturation
+     derived for product states (health, alerts) - warm, low-saturation
      so they coexist with gold. Flagged as derived. */
   --positive: #2E9E6B;     /* healthy / on-track */
   --positive-bg: #E4F3EB;
-  --warning:  #E8A300;     /* at-risk — a deeper gold, not red-adjacent */
+  --warning:  #E8A300;     /* at-risk - a deeper gold, not red-adjacent */
   --warning-bg: #FFF1CC;
   --critical: #D2563B;     /* churn risk / overdue (warm terracotta) */
   --critical-bg: #FBE7E1;
@@ -291,7 +291,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
   @media (max-width:760px){.pair-row{grid-template-columns:minmax(0,1fr);}.pair-row .pair-arrow svg{transform:rotate(90deg);}}
 </style>
 <link rel="stylesheet" href="/assets/dist/css/partner.css?v=7cfeedd3"><script defer src="/assets/dist/js/partner.js?v=176bbbd0"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2021", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-GB", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/referral-partners/#webpage", "url": "https://kaizan.ai/referral-partners/", "name": "Referral Partner Program", "description": "Earn 15% of the first year and 7.5% of the second when you introduce a firm to Kaizan. Book a call with the partner team.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "publisher": {"@id": "https://kaizan.ai/#organization"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2021", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/", "https://www.crunchbase.com/organization/kaizan"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-GB", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/referral-partners/#webpage", "url": "https://kaizan.ai/referral-partners/", "name": "Referral Partner Program", "description": "Earn 15% of the first year and 7.5% of the second when you introduce a firm to Kaizan. Book a call with the partner team.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "publisher": {"@id": "https://kaizan.ai/#organization"}}]}</script>
 </head>
 <body>
 <div id="dc-root"><div class="sc-host" data-sc-name="Kaizan Referral Partner Program (2)"><div data-dc-tpl="4" style="font-family: var(--font-sans); color: var(--ink); background: var(--cream);">
@@ -310,7 +310,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 
   <header data-dc-tpl="13" style="background: rgb(0, 0, 0); color: var(--cream); padding: 64px clamp(20px, 5vw, 40px) 56px; text-align: center;">
     
-    <h1 data-dc-tpl="14" style="font-size: clamp(3rem, 2rem + 5vw, 6.5rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1; color: var(--gold); margin: 0px auto; max-width: 18ch;">Grow Your Revenue by Partnering with Kaizan</h1>
+    <h1 data-dc-tpl="14" style="font-size: clamp(3rem, 2rem + 5vw, 6.5rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1; color: var(--gold); margin: 0px auto; max-width: 18ch;">Grow Your Revenue By Partnering With Kaizan</h1>
     <p data-dc-tpl="15" style="font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.25rem); line-height: 1.5; color: rgba(255, 251, 240, 0.72); max-width: 52ch; margin: 22px auto 0px; text-align: center;">Kaizan is the client intelligence engine for agencies and services firms. You introduce a firm you already work with. You earn 15% of their first year and 7.5% of their second.</p>
     <div data-dc-tpl="16" style="margin-top: 34px;">
       <a data-dc-tpl="17" href="https://calendar.app.google/eWwFxNXq3mCZqw7HA" target="_blank" rel="noopener" style="display: inline-block; white-space: nowrap; background: var(--gold); color: rgb(0, 0, 0); font-weight: 600; font-size: 17px; padding: 14px 26px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">Book a call</a>
@@ -354,7 +354,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
             <span data-dc-tpl="44" style="width: 44px; height: 44px; flex: 0 0 auto; border-radius: 12px; background: rgb(76, 201, 240); display: flex; align-items: center; justify-content: center;">
               <img data-dc-tpl="45" src="/assets/img/referral/4370be52.svg" alt="" style="width: 22px; height: 22px;">
             </span>
-            <h3 data-dc-tpl="46" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px;">A Reason to Be in the Room Again.</h3>
+            <h3 data-dc-tpl="46" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px;">A Reason To Be In The Room Again.</h3>
           </div>
           <p data-dc-tpl="47" style="margin: 0px; font-size: 17px; line-height: 1.55; color: var(--ink);">Introducing Kaizan puts you back in a strategic conversation about how they run their business, not just the work you deliver.</p>
         </div>
@@ -367,7 +367,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
       <div data-dc-tpl="50" style="width: 90px; height: 10px; background: var(--gold); border-radius: 5px; margin: 0px 0px 26px;"></div>
       <div data-dc-tpl="51" style="display: flex; flex-direction: column; gap: 26px;">
       <div data-dc-tpl="52" class="pair-row" style="align-items: end;">
-        <h2 data-dc-tpl="53" style="min-width: 0px; margin: 0px; font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.4rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; color: var(--ink);">Heard This from Your Clients?</h2>
+        <h2 data-dc-tpl="53" style="min-width: 0px; margin: 0px; font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.4rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; color: var(--ink);">Heard This From Your Clients?</h2>
         <div data-dc-tpl="54" class="pair-arrow" style="visibility: hidden;"><svg data-dc-tpl="55" viewBox="0 0 48 24" width="48" height="24" aria-hidden="true"></svg></div>
         <h2 data-dc-tpl="56" style="min-width: 0px; margin: 0px; font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.4rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; color: var(--ink);">What Kaizan Does About It</h2>
       </div>
@@ -442,7 +442,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
           <div data-dc-tpl="106" style="display: flex; gap: 18px; align-items: flex-start;">
             <div data-dc-tpl="107" style="flex: 0 0 auto;"><div data-dc-tpl="108" style="width: 40px; height: 40px; border-radius: 10px; color: var(--fg-2); font-weight: 900; font-size: 19px; display: flex; align-items: center; justify-content: center; background-color: var(--gold-pale);">1</div></div>
             <div data-dc-tpl="109">
-              <h3 data-dc-tpl="110" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">We Do a Kickoff Call.</h3>
+              <h3 data-dc-tpl="110" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">We Do A Kickoff Call.</h3>
               <p data-dc-tpl="111" style="margin: 0px; font-size: 17px; line-height: 1.55; color: rgba(0, 0, 0, 0.78);">We check the fit, both the client type and the product match.</p>
             </div>
           </div>
@@ -451,7 +451,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
           <div data-dc-tpl="113" style="display: flex; gap: 18px; align-items: flex-start;">
             <div data-dc-tpl="114" style="flex: 0 0 auto;"><div data-dc-tpl="115" style="width: 40px; height: 40px; border-radius: 10px; color: var(--fg-2); font-weight: 900; font-size: 19px; display: flex; align-items: center; justify-content: center; background-color: var(--surface-pale);">2</div></div>
             <div data-dc-tpl="116">
-              <h3 data-dc-tpl="117" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">We Sign the Agreement.</h3>
+              <h3 data-dc-tpl="117" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">We Sign The Agreement.</h3>
               <p data-dc-tpl="118" style="margin: 0px; font-size: 17px; line-height: 1.55; color: rgba(0, 0, 0, 0.78);">A contract sets out the terms before anyone is introduced.</p>
             </div>
           </div>
@@ -460,7 +460,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
           <div data-dc-tpl="120" style="display: flex; gap: 18px; align-items: flex-start;">
             <div data-dc-tpl="121" style="flex: 0 0 auto;"><div data-dc-tpl="122" style="width: 40px; height: 40px; border-radius: 10px; color: var(--fg-2); font-weight: 900; font-size: 19px; display: flex; align-items: center; justify-content: center; background-color: var(--surface-pale);">3</div></div>
             <div data-dc-tpl="123">
-              <h3 data-dc-tpl="124" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">You Make the Introduction.</h3>
+              <h3 data-dc-tpl="124" style="font-size: 21px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; margin: 0px 0px 10px;">You Make The Introduction.</h3>
               <p data-dc-tpl="125" style="margin: 0px; font-size: 17px; line-height: 1.55; color: rgba(0, 0, 0, 0.78);">Written or in person, whichever fits the relationship.</p>
             </div>
           </div>
@@ -519,7 +519,7 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 
   <section data-dc-tpl="161" id="form" style="background: rgb(0, 0, 0); color: var(--cream); padding: 56px clamp(20px, 5vw, 40px); text-align: center;">
     <div data-dc-tpl="162" style="max-width: 560px; margin: 0px auto;">
-      <h2 data-dc-tpl="163" style="font-size: clamp(2.2rem, 1.6rem + 2.2vw, 3.4rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.06; margin: 0px 0px 16px; color: var(--gold);">Book a Call.</h2>
+      <h2 data-dc-tpl="163" style="font-size: clamp(2.2rem, 1.6rem + 2.2vw, 3.4rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.06; margin: 0px 0px 16px; color: var(--gold);">Book A Call.</h2>
       <p data-dc-tpl="164" style="margin: 0px 0px 30px; font-size: 19px; line-height: 1.55; color: rgba(255, 251, 240, 0.72);">A short call with the partner team. We will walk through the program, check the fit, and answer any questions before you introduce anyone.</p>
       <a data-dc-tpl="165" href="https://calendar.app.google/eWwFxNXq3mCZqw7HA" target="_blank" rel="noopener" style="display: inline-block; white-space: nowrap; background: var(--gold); color: rgb(0, 0, 0); font-weight: 600; font-size: 17px; padding: 14px 26px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">Book a call</a>
       <p data-dc-tpl="166" style="margin: 18px 0px 0px; font-size: 13px; color: rgba(255, 251, 240, 0.5);">Registered introductions are protected for twelve months.</p>
