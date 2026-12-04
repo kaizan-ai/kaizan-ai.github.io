@@ -858,7 +858,7 @@
       "name": "From client call to health score to follow-up, with no admin in between",
       "description": "A short walkthrough of how a client call becomes a health score and a suggested follow-up automatically, with no manual logging in between.",
       "thumbnailUrl": "https://kaizan.ai/assets/img/blog/client-service-tech-stack/video-poster.jpg",
-      "uploadDate": "2026-11-05",
+      "uploadDate": "2026-11-16",
       "contentUrl": "https://kaizan.ai/assets/img/blog/client-service-tech-stack/video.mp4",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
