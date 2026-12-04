@@ -81,7 +81,7 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "description": "Client success platform; priced per client under management."
+      "description": "Client success software; priced per client under management."
     },
     {
       "@type": "FAQPage",
@@ -169,7 +169,7 @@
           "name": "What is the return on this?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: \"Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes.\" — MD and Chief Client Officer, Agency Client B.",
+            "text": "Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: \"Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes.\" - MD and Chief Client Officer, Agency Client B.",
             "inLanguage": "@@LANG@@"
           }
         }

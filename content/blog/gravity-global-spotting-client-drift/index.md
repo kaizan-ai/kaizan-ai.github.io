@@ -43,13 +43,13 @@ The backdrop will be familiar to anyone in an agency. Every team is being asked 
 
 > "It's a real challenge when you're having to do it with a lot less budget, and a lot less time to do it in."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 AI is part of how teams are navigating that new world. Used well, it makes the process easier by clearing away the manual, time-consuming tasks that eat the day but add little value, so the focus can go back to the client. That is the point that kept coming back. The goal is not doing more admin faster. It is protecting the time and attention the relationship actually needs.
 
 > "Using the tools we have at our disposal, like Kaizan, is helping us reduce the manual tasks, the ones that take a long time but are actually less valuable, so that we can focus on our clients."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 ## The drift you notice too late
 
@@ -61,7 +61,7 @@ That is when the difference between healthy collaboration and a transactional re
 
 > "Where your partnership becomes more transactional, it's really dangerous, because it can be very slow in developing. It just sits underneath, and sometimes you don't realise it's happening."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 This is the real cost of doing more with less. When your attention is stretched across a full book of clients, the quiet signals are the first thing to slip past you. By the time the problem is obvious, you are already on the back foot.
 
@@ -73,13 +73,13 @@ She talked about being able to gauge the factors that are hard to hold in your h
 
 > "You have a good instinct yourself, but it's really helpful to have a tool that gives you that insight, that information."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 Part of the value is validation. Sometimes, she noted, it is not just about knowing what you know, but having it confirmed. And part of it is simple recall. You already know what needs doing, but with so much on at once, being reminded of the right thing at the right moment matters.
 
 > "Sometimes it's not just about knowing what you know, but having it confirmed. It's equally helpful."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 ## Never walk into a call cold
 
@@ -89,7 +89,7 @@ They are useful after a meeting, yes. But she said their real power shows up whe
 
 > "I can go into the recap and get myself up to speed with everything that's been said, the actions, the next steps. I don't have to set up yet another call for my colleagues to download all the information. I can step into action immediately."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 Because the platform captures and unifies every client interaction to create structured memory, with integrations across CRMs and other tools, that context runs broader than a single meeting. It gives teams more structure without limiting creativity, and supports the wider systems they rely on, so they can also tap into other APIs as needs grow. It covers the account, the market, and the competitors. She found that especially valuable for onboarding, whether it is a new recruit finding their feet or someone already in the agency moving from one client to another and needing to get up to speed fast on the wider company context and the specific project context.
 
@@ -99,7 +99,7 @@ If there was one thing she returned to most, it was the client health scoring fr
 
 > "I've got to be honest, I'm quite obsessed with the scoring. How are we doing? Has anything changed? What can I do to make it better?"
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 That last question is the whole point. A score only earns its place if it prompts an action and, in addition, helps AI Helpers surface scope expansion opportunities for clients. Being able to look at a dashboard and understand at a glance the number behind how a client is doing gives you clearer visibility and a better shot at client success, so you can spot what might matter sooner and catch risk earlier rather than after the drift sets in. In one way, that is what the platform is for: proactive upsell and early risk detection for every client.
 
@@ -109,7 +109,7 @@ We asked her to describe Kaizan in three words. She could not quite stop at thre
 
 > "Knowledgeable, helpful, and like a friend, like a colleague. It's almost like somebody else that I can ask a question to."
 >
-> — Group Account Director, Agency Client A
+> \- Group Account Director, Agency Client M
 
 That is the version of AI worth building. It supports the client team, keeps the relationship human, and gives people back the time for strategic work. It catches the signals you would have missed and confirms the instincts you already trust.
 
@@ -121,20 +121,20 @@ In a world of more with less, that is what stops a relationship from going quiet
 
 ### What is client drift?
 
-Client drift is the gradual erosion of a client relationship. Ada Cavalmoretti of Gravity Global describes engagement dipping, feedback turning vague and the partnership becoming more transactional, so slowly that teams often notice only once it is well advanced and they are already on the back foot.
+Client drift is the gradual erosion of a client relationship. The Group Account Director, Agency Client M, describes engagement dipping, feedback turning vague and the partnership becoming more transactional, so slowly that teams often notice only once it is well advanced and they are already on the back foot.
 
 ### How can account teams spot a client relationship slipping early?
 
-Ada looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's client memory of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
+The Group Account Director looks for the quiet signals: a client who is a little less engaged, vaguer feedback, less interest. She uses Kaizan's client memory of engagement, how often the team interacts and the sentiment underneath conversations to confirm what her instinct suggests, so she can act before the relationship turns transactional.
 
 ### Why use data when account directors already have good instincts?
 
-Experienced account directors can usually feel when something is off, but a full book of clients is hard to hold in your head. Ada finds data sharpens and confirms instinct, and reminds her what needs doing next. Sometimes, she says, having it confirmed is as useful as knowing it.
+Experienced account directors can usually feel when something is off, but a full book of clients is hard to hold in your head. The Group Account Director finds data sharpens and confirms instinct, and reminds her what needs doing next. Sometimes, she says, having it confirmed is as useful as knowing it.
 
 ### How do post-call recaps help when you miss a meeting?
 
-When a diary clash means Ada cannot attend, she opens the recap to get up to speed on what was said, the actions and the next steps, then steps straight into action. She does not need to set up another call for a colleague to brief her.
+When a diary clash means the Group Account Director cannot attend, she opens the recap to get up to speed on what was said, the actions and the next steps, then steps straight into action. She does not need to set up another call for a colleague to brief her.
 
 ### How does client health scoring with CARE help account teams?
 
-Ada checks the CARE score to see how a client is doing, whether anything has changed and what she can do to improve it. A score only earns its place if it prompts an action, and she says it also helps surface both risk and growth opportunities.
+The Group Account Director checks the CARE score to see how a client is doing, whether anything has changed and what she can do to improve it. A score only earns its place if it prompts an action, and she says it also helps surface both risk and growth opportunities.

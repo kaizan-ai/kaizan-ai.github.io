@@ -195,6 +195,28 @@ If you can, repeat the client journey one more time by taking it yourself. This 
 
 The better you understand your client’s experiences, the better you can meet their needs. A client journey map is a valuable way of understanding those experiences, and a mapping exercise is a powerful way to engage multiple teams in seeing the clients’ point of view. By considering not only the practicalities but the emotional journey your clients go through, you can improve their experience and your overall relationship with them.
 
+## B2B Client Journey Map FAQs
+
+### What Is a B2B Client Journey Map?
+
+A B2B client journey map is a visual representation of the stages a client goes through when engaging with your firm, from initial awareness to purchase and post-purchase support. It can be a flow chart, an illustrated diagram or a process map. It shows your service from the client's point of view rather than your own.
+
+### Why Is Client Journey Mapping Important?
+
+It lets businesses see the experience from the client's perspective, which helps them identify flaws and improve their processes. The map also becomes a visual reference your teams can use to see where clients might be giving up. This supports better targeted marketing and sales strategies.
+
+### How Do You Create a Client Journey Map?
+
+You build one in nine steps: recruit the right participants, define your client persona, gather data, map touchpoints, identify client actions, map needs and emotions, identify pain points, identify teams and resources, and repeat for other clients and channels. A [client workshop](/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) can be a good format for bringing the mapping team together.
+
+### What Data Should You Use to Build a Client Journey Map?
+
+Start with the metrics you already have. Sources include procedure documents, client contact and spend figures, call transcripts, complaints and compliments, and client questionnaires or NPS surveys. Qualitative data such as call transcripts and emails reflects needs and feelings better than numbers do.
+
+### What Do You Do With the Pain Points You Find?
+
+Look at why each pain point happens and how you can reduce it. Then turn the agreed fixes into a plan using a [client roadmap template](/blog/playbooks-and-templates/client-roadmap-template/). You may also find easy wins that everyone can agree on straight away.
+
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

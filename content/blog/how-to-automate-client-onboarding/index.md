@@ -18,7 +18,7 @@ brand: false
 
 Automating client onboarding means using workflow tools and triggers, not more headcount, to handle the repeatable parts of bringing on a new client: sending the intake form, scheduling the kickoff, provisioning access, and confirming scope. The kickoff call, the scope conversation, and the first escalation stay with a person.
 
-If you run a marketing agency, consultancy, or any professional services firm where a new client triggers the same dozen tasks every time, this guide gives you the actual client onboarding automation workflow. Seven steps, who owns each one, how long it takes, the wording to copy, and what breaks if you automate the wrong part.
+If you run a marketing agency, consultancy, or any professional services firm where a new client triggers the same dozen tasks every time, this guide shows how to automate client onboarding processes with the actual client onboarding automation workflow. Seven steps, who owns each one, how long it takes, the wording to copy, and what breaks if you automate the wrong part.
 
 This is written for the person who owns the process (Head of Operations, COO) and the person who owns the relationship (Head of Client Service). Where the two want different things from client onboarding automation, we say so.
 
@@ -43,7 +43,7 @@ Don't automate when:
 
 ![Flow diagram of the seven-step client onboarding automation workflow, from contract signature through to the 30, 60 and 90-day health checks.](how-to-automate-client-onboarding-flow.png)
 
-Each step below names an owner and a time estimate, so this is the core onboarding workflow that can be delegated rather than just read.
+Each step below names an owner and a time estimate, so this is how to automate client onboarding processes in a form that can be delegated rather than just read.
 
 ### Step 1: Trigger the workflow the moment the contract is signed
 
@@ -191,7 +191,7 @@ For scale, Gainsight (January 2025) reports that client-facing teams spend more 
 ## Frequently asked questions
 
 **How do you automate the client onboarding process?**
-Automated onboarding is a structured, repeatable way to use software and workflows to move new clients through setup faster while improving consistency and the early experience. An onboarding journey can start with a signed contract trigger, then move through forms, scheduling, and account setup before handing off the next action to the right person.
+Knowing how to automate client onboarding process steps starts with seeing that automated onboarding is a structured, repeatable way to use software and workflows to move new clients through setup faster while improving consistency and the early experience. An onboarding journey can start with a signed contract trigger, then move through forms, scheduling, and account setup before handing off the next action to the right person.
 
 **How long does it take to set up client onboarding automation?**
 Setting up a small first workflow is much faster than building a broader onboarding system across all your tools. Most teams start by connecting the tools they already use rather than replacing everything at once.

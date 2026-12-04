@@ -1,11 +1,11 @@
 ---
-title: "Client Roadmap Template"
-meta_title: "Client Roadmap Template: Filled Examples by Account Size"
+title: "Client Success Plan Template: The Client Roadmap for Agencies"
+meta_title: "Client Success Plan Template: Filled Examples by Size"
 date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
-excerpt: What belongs in a client roadmap for an agency account, how it differs from an account plan and a QBR deck, and three filled examples by account size.
+excerpt: A client success plan template for agencies: what belongs in a client roadmap, how it differs from an account plan and a QBR, and three filled examples.
 cover: client-roadmap-core-account-example.png
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -19,9 +19,9 @@ brand: false
 
 <!-- VERIFY: primary keyword not in Content Plan; title tag lengthened to 56 chars -->
 
-A client roadmap is a living, one-page document for a single account: the client's own stated goals, who the key stakeholders are, the milestones and metrics that prove progress, the risks being tracked, and who owns the next review. Use it in place of a status report that only tracks what you delivered, not what it bought the client.
+A client roadmap, also called a client success plan, is a living, one-page document for a single account: the client's own stated goals, who the key stakeholders are, the milestones and metrics that prove progress, the risks being tracked, and who owns the next review. Use it in place of a status report that only tracks what you delivered, not what it bought the client.
 
-This guide covers what belongs in a client roadmap template, how it differs from an account plan and [a QBR deck](/blog/playbooks-and-templates/what-is-a-qbr/), three filled examples at different account sizes, the client-facing version you can build jointly, how to tell whether the plan is actually working, and how to keep the whole thing current without someone updating it by hand every month.
+This guide covers what belongs in a client success plan template (the client roadmap), how it differs from an account plan and [a QBR deck](/blog/playbooks-and-templates/what-is-a-qbr/), three filled examples at different account sizes, the client-facing version you can build jointly, how to tell whether the plan is actually working, and how to keep the whole thing current without someone updating it by hand every month.
 
 This is written for Heads of Client Service running a book of retained accounts, not for SaaS teams running product-adoption playbooks. The fields that matter, and the point of writing any of it down, change when the relationship is a service built on trust and delivery, not a licence renewal.
 
@@ -31,15 +31,15 @@ This is written for Heads of Client Service running a book of retained accounts,
 - The three filled examples below exist because a blank template and a filled one teach different things. Copy the filled one closest to your account size, then adjust it, rather than starting from a blank page.
 - This is not an account plan and not a QBR deck. The comparison table below settles exactly where each one lives and what happens when teams confuse them.
 
-## What is a client roadmap, and why do agencies need one?
+## What Is a Client Success Plan Template, and Why Do Agencies Need One?
 
-A client roadmap is a single document, per client, that holds what the relationship is actually trying to achieve, who the people are on both sides are, and what's at risk, aligning the client and internal teams around clear goals and measurable outcomes across the relationship life cycle, reviewed on a set cadence rather than written once at onboarding and left to go stale. It replaces the account lead's memory, and the monthly RAG spreadsheet, as the place the relationship actually lives.
+A client roadmap, or client success plan, is a single document, per client, that holds what the relationship is actually trying to achieve, who the people are on both sides are, and what's at risk, aligning the client and internal teams around clear goals and measurable outcomes across the relationship life cycle, reviewed on a set cadence rather than written once at onboarding and left to go stale. It replaces the account lead's memory, and the monthly RAG spreadsheet, as the place the relationship actually lives.
 
-The case for writing one down at all starts with what happens when nobody does. The RSW/US 2024 New Year Outlook Report found that 45% of marketers now cite a lack of proactivity from their agency as the single biggest trigger for a review. A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
+The case for writing one down at all starts with what happens when nobody does. The [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/) found that 45% of marketers now cite a lack of proactivity from their agency as the single biggest trigger for a review. A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
 
 It also answers the objection every Head of Client Service has before they've finished reading this far: does this replace the spreadsheet, or is it one more thing on top of it? Done properly, a client roadmap is the spreadsheet's replacement, not its neighbour. The monthly RAG tracker gives you a colour. A roadmap gives you the goal the colour is being measured against, the person who said it mattered, and what you're doing about the risk behind a status that just turned amber.
 
-Who should own it is worth settling before anyone writes a word. The account lead owns the plan day to day; a Head of Client Service owns the standard it's held to across the book, which [account tiers](/blog/playbooks-and-templates/client-segmentation/) get which depth of plan, and what triggers escalation when a plan shows a repeated risk, with each deliverable or milestone needing a clear owner and clear ownership to avoid stalled work. Many agencies already run tiering under names like Bronze, Silver and Gold, or Growth, Core and Strategic; whichever labels your firm uses, the plan's depth should follow the tier, not a single template forced across every account regardless of size.
+Who should own it is worth settling before anyone writes a word. The account lead owns the plan day to day; a Head of Client Service owns the standard it's held to across the book, which [account tiers](/blog/playbooks-and-templates/client-segmentation/) get which depth of plan, and what triggers escalation when a plan shows a repeated risk, with each deliverable or milestone needing a clear owner and clear ownership to avoid stalled work. Many agencies already run tiering under names like Bronze, Silver and Gold, or Growth, Core and Strategic, and client success plans follow the same tiers; whichever labels your firm uses, the plan's depth should follow the tier, not a single template forced across every account regardless of size.
 
 ## Client roadmap vs account plan vs QBR: what's the difference
 
@@ -66,13 +66,13 @@ One honest paragraph: where the relationship stands today, and what changed sinc
 
 ### The client's stated goals & success metrics
 
-Write the client's goals in the client's own words, pulled from what they've actually said, not what your team assumes a client like them wants. This is the single highest-value field in the whole document. Kaizan's own Client Service Benchmark, drawn from more than a million client service calls and ten million emails, found that the account teams in the top-performing cohort name the client's own stated objective in roughly 1 in 9 conversations, against roughly 1 in 13 for the weakest accounts. The gap looks small on paper and is large in effect, because it's coachable at the level of a single call: did the last conversation name a specific client goal, yes or no. A plan that captures those goals in writing turns that habit from something one strong account lead happens to do into something every account on the book does by default.
+Write the client's goals in the client's own words, pulled from what they've actually said, not what your team assumes a client like them wants. This is the single highest-value field in the whole document. Kaizan's own Client Service Benchmark, drawn from 11M+ client conversations, found that the account teams in the top-performing cohort name the client's own stated objective in roughly 1 in 9 conversations, against roughly 1 in 13 for the weakest accounts. The gap looks small on paper and is large in effect, because it's coachable at the level of a single call: did the last conversation name a specific client goal, yes or no. A plan that captures those goals in writing turns that habit from something one strong account lead happens to do into something every account on the book does by default.
 
 Derek Grant, Head of Tradedoubler Business Unit, described what that discipline unlocks on the commercial side specifically:
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
-> — Derek Grant, Head of Tradedoubler Business Unit <!-- permission pending -->
+> \- Derek Grant, Head of Tradedoubler Business Unit
 
 That kind of focus starts with a goals field that's actually accurate, not aspirational.
 
@@ -90,11 +90,11 @@ Date, milestone, named owner, status. Nothing here should ever sit at "in progre
 
 This is the field most plans get wrong by leaving empty when nothing looks obviously broken. Kaizan's benchmark found that accounts in the top-performing cohort actually surface about 2.2x more risk signals than the weakest accounts (15.3 risk mentions per account per year, against 6.9), not fewer. A quiet risk section on an active account is a warning sign, not a green light; it usually means nobody's listening closely enough to catch what's already being said, rather than that nothing's wrong.
 
-The same dataset found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once beforehand, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> Struggling accounts aren't usually silent. They're telling you, just not in the place anyone's looking. Greg Gifford, Chief Operating Officer at Agency Client B, put the operating goal behind this field plainly:
+The same dataset found that roughly 69% of accounts that later became genuinely at risk had raised a concern in conversation at least once beforehand, and about 38% raised the same concern more than once. <!-- ADD STAT: source needed --> Struggling accounts aren't usually silent. They're telling you, just not in the place anyone's looking. The Chief Operating Officer at Agency Client H put the operating goal behind this field plainly:
 
 > "We're trying to be proactive in predicting which clients might be a churn risk."
 >
-> — Chief Operating Officer, Agency Client B
+> \- Chief Operating Officer, Agency Client H
 
 A risk section that only gets filled in once something's gone visibly wrong is a post-mortem, not a plan.
 
@@ -136,7 +136,7 @@ Teams that build this jointly, rather than drafting it internally and sending it
 
 > "We have 65 clients, 45 which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels, that helps us shortcut some of the stuff we've done manually."
 >
-> — James Smith, CEO, The Kite Factory
+> \- James Smith, CEO, The Kite Factory
 
 That kind of shared context is exactly what a joint worksheet is built to carry, rather than leaving it scattered across whichever calls happened to cover it.
 
@@ -183,20 +183,20 @@ That matters because measurement frequency, not the underlying sentiment, is usu
 
 > "When I look at my client portfolio as a whole, I think it's getting better and more representative and more accurate at portraying where we're at with these client relationships."
 >
-> — Senior Client Partner, Agency Client A
+> \- Senior Client Partner, Agency Client A
 
 And Mark Raymond, Co-founder of Anything Is Possible, summed up what continuous visibility replaces:
 
 > "Kaizan provides a view of the real-time sentiment and service levels across our clients."
 >
-> — Mark Raymond, Co-founder, Anything Is Possible
+> \- Mark Raymond, Co-founder, Anything Is Possible
 
 The plan stays current because the conversations the team is already having keep it updated, not because someone blocks out an afternoon to edit a document. You can see how the [predictive model for client relationships](https://www.kaizan.ai/us/product/#health-model) and [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) do this automatically on your own accounts.
 
 ## Frequently asked questions
 
 **What is a client roadmap?**
-A client roadmap is a living document, per client, that records the client's own stated goals, the stakeholders who matter, the milestones and metrics that prove progress, and the risks being tracked, reviewed on a set cadence rather than written once and filed away.
+A client roadmap, also known as a client success plan, is a living document, per client, that records the client's own stated goals, the stakeholders who matter, the milestones and metrics that prove progress, and the risks being tracked, reviewed on a set cadence rather than written once and filed away.
 
 **Is a client roadmap the same as an account plan?**
 No. An account plan is usually a commercial growth strategy for one account, owned by leadership or new business and updated annually or at renewal. A client roadmap is the living, continuously updated record the account lead keeps between reviews, and often feeds the account plan with evidence rather than guesswork.
@@ -205,7 +205,7 @@ No. An account plan is usually a commercial growth strategy for one account, own
 At minimum, monthly for your top-tier accounts and quarterly for the rest, with an explicit off-cycle trigger (a senior stakeholder going quiet, a risk recurring twice) that forces an update outside the normal cadence.
 
 **Do you need a roadmap for every client, or just key accounts?**
-Every retained client benefits from one, but the depth should scale with the account. A Growth-tier account might need a one-page version reviewed monthly; a Strategic account needs the fuller stakeholder map and a regional structure, reviewed at both the group and pod level.
+Every retained client benefits from one, and client success plans should scale in depth with the account. A Growth-tier account might need a one-page version reviewed monthly; a Strategic account needs the fuller stakeholder map and a regional structure, reviewed at both the group and pod level.
 
 **What's the difference between a client roadmap and a QBR deck?**
 A QBR deck is a point-in-time presentation reviewing the last quarter, built fresh each time and shared directly with the client. A client roadmap is the living record behind it. A QBR built without an up-to-date plan behind it is usually built from whoever's memory happens to be freshest that week.

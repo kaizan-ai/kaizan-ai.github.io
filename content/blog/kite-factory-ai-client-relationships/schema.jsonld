@@ -9,7 +9,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
+      "description": "A Managing Partner for Strategy at The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
       "image": [
         "https://kaizan.ai/assets/img/blog/kite-factory-ai-client-relationships/cover.png"
       ],
@@ -26,16 +26,10 @@
       "keywords": "client relationship, artificial intelligence, media agency, client services, AI",
       "about": [
         {
-          "@id": "@@PAGE@@#r"
-        },
-        {
           "@id": "@@PAGE@@#the-kite-factory"
         }
       ],
       "mentions": [
-        {
-          "@id": "@@PAGE@@#r"
-        },
         {
           "@id": "@@PAGE@@#the-kite-factory"
         }
@@ -50,15 +44,6 @@
       }
     },
     {
-      "@type": "Person",
-      "@id": "@@PAGE@@#r",
-      "name": "Rik Moore",
-      "jobTitle": "Managing Partner for Strategy",
-      "worksFor": {
-        "@id": "@@PAGE@@#the-kite-factory"
-      }
-    },
-    {
       "@type": "Organization",
       "@id": "@@PAGE@@#the-kite-factory",
       "name": "The Kite Factory"
@@ -68,8 +53,8 @@
       "@id": "@@PAGE@@#img-1",
       "url": "https://kaizan.ai/assets/img/blog/kite-factory-ai-client-relationships/cover.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/kite-factory-ai-client-relationships/cover.png",
-      "caption": "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships.",
-      "description": "Title card with a portrait of Rik Moore, Managing Partner, Strategy, and The Kite Factory logo, beside the title How The Kite Factory Uses AI to Level Up Client Relationships.",
+      "caption": "Title card beside the title How The Kite Factory Uses AI to Level Up Client Relationships.",
+      "description": "Title card beside the title How The Kite Factory Uses AI to Level Up Client Relationships.",
       "inLanguage": "@@LANG@@"
     },
     {
@@ -77,7 +62,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
+      "description": "A Managing Partner for Strategy at The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -100,7 +85,7 @@
       "@type": "VideoObject",
       "@id": "@@PAGE@@#video",
       "name": "How The Kite Factory Uses AI to Level Up Client Relationships",
-      "description": "Rik Moore of The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
+      "description": "A Managing Partner for Strategy at The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams on client conversations.",
       "thumbnailUrl": "https://i.ytimg.com/vi/CgF1e_vHCvs/hqdefault.jpg",
       "uploadDate": "2026-07-06",
       "duration": "PT3M45S",

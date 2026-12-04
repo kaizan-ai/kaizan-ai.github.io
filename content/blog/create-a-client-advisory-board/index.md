@@ -189,6 +189,28 @@ Be ready to make serious changes if the review points that way.
 
 By following these steps, you can create an effective advisory board that will provide valuable feedback, new ideas, and insights into your clients’ needs and preferences. Additionally, it will help you build stronger relationships with your key clients and foster loyalty, which can benefit your business for years to come.
 
+## Client Advisory Board FAQs
+
+### What Is a Client Advisory Board?
+
+A client advisory board (CAB) is a group of clients that a company consults for feedback and advice on its services and strategy. Boards usually bring together senior executives from a variety of companies and industries. They may also include strategic or VIP clients.
+
+### What Are the Benefits of a Client Advisory Board?
+
+A CAB can improve relationships, build loyalty and increase client satisfaction. It also gives you honest feedback, market insight and a better basis for decisions. Over time, these benefits can support competitiveness and profitability.
+
+### How Do You Create a Client Advisory Board?
+
+Define the board's terms and purpose, develop a charter covering roles, responsibilities and practical details, and recruit members from your clients. A [stakeholder map](/blog/playbooks-and-templates/stakeholder-mapping-101/) can help you choose who to invite. Be clear about the time commitment you are asking for.
+
+### Who Should Be on a Client Advisory Board?
+
+Choose people from client companies who experience the impact of your services and have a broad enough perspective to represent their organisation. That usually means senior executives, or possibly managers closer to the frontline. They should come from a variety of companies that represent your target market.
+
+### How Do You Run a Client Advisory Board Well?
+
+Schedule meetings well in advance, send agendas beforehand, take and share minutes and follow up on every action item. Review the board's performance annually to check it still delivers value. A [client workshop](/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another structured way to gather client input.
+
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

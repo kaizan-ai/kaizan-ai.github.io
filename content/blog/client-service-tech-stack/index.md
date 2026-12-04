@@ -15,20 +15,23 @@ keywords: [client service tech stack, client success tools, client success manag
 date_modified: 2026-12-03
 update_note: Quotes anonymised and statistics rechecked
 meta_author: James Caples
+youtube: 6UZFTGUMESI
+video_title: "Client Service Tech Stack: Call to Health Score to Follow-Up"
+video_duration: PT41S
 ---
 
 Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship. This guide is the hub for the rest of our [client software guides](https://kaizan.ai/blog/client-software/), including [software for consultancies](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) and [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 **Client success tools** are the software that captures, scores, acts on and reports what's actually happening inside a client relationship: the calls, the emails, the quiet stakeholder, the risk nobody wrote down. This guide sorts the market into four jobs, compares 25 tools against each one, and gives you a way to choose that starts with your problem, not a vendor's feature list.
 
-**This is for you if** you are a head of client service, or run account management or operations at an agency, consultancy or professional services firm with somewhere between 150 and 10,000 people, and you're trying to work out what belongs in your stack, what's duplicating what, and what you're missing.
+**This is for you if** you are a head of client service, or run account management or operations at an agency, consultancy or professional services firm with somewhere between 150 to 10,000+ employees, and you're trying to work out what belongs in your stack, what's duplicating what, and what you're missing.
 
 **Key takeaways**
 
 - The stack splits into four jobs: capture, system of record, score and health, and act and automate. Most firms are strong on one or two and blind on the rest.
-- A CRM and a client success platform solve different problems. One is the record. The other tells you what's happening inside the record, and what to do about it.
+- A CRM and client success software solve different problems. One is the record. The other tells you what's happening inside the record, and what to do about it.
 - At 10 clients a spreadsheet works. At 50 it starts lying to you. At 200 someone is guessing.
-- Pricing in this category runs from free tiers for solo capture tools to five figures a year for enterprise client success platforms, and the right model (per seat, per client, per account) depends on how many people touch each client.
+- Pricing in this category runs from free tiers for solo capture tools to five figures a year for enterprise client success software, and the right model (per seat, per client, per account) depends on how many people touch each client.
 
 ## What The Client Service Tech Stack Is, And What It Isn't
 
@@ -60,7 +63,7 @@ A **60-second decision table**, to find your starting point:
 
 | If your problem is… | You're missing… | Look at |
 | --- | --- | --- |
-| We don't know a client is unhappy until they tell us | Score and health | A client success platform (Kaizan, Gainsight, ChurnZero, Planhat) |
+| We don't know a client is unhappy until they tell us | Score and health | Client success software (Kaizan, Gainsight, ChurnZero, Planhat) |
 | Calls get summarised, then the summary disappears | Capture feeding a system of record | A capture tool wired into a CRM, or a platform that does both |
 | Our CRM has the contact but nothing about how the relationship feels | System of record paired with score and health | Add a client success layer on top of HubSpot or Salesforce, don't replace it |
 | Account managers spend their week on admin, not clients | Act and automate | Automation workflows (below), or a platform with built-in Helpers |
@@ -80,7 +83,7 @@ A spreadsheet is free, familiar, and fine for a handful of clients. It breaks fo
 
 **Nobody can answer "is this account at risk?" with evidence.** Not a feeling. Not a hunch from the last QBR. Evidence: who went quiet, what they said, when it changed.
 
-This isn't a hypothetical. In Kaizan's 2026 benchmark of 1 million-plus calls and 10 million-plus emails across real client service teams, the accounts that later lost weren't silent. In a small sample of 26 struggling accounts, about 38% (10 of 26) had the same risk theme recur across more than one period. The signal was almost always there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: top-performing accounts actually surface *more* risk mentions than bottom-performing ones, about 2.2 times as many. A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix.
+This isn't a hypothetical. In Kaizan's 2026 benchmark of 11M+ client conversations across real client service teams, the accounts that later lost weren't silent. In a small sample of 26 struggling accounts, about 38% (10 of 26) had the same risk theme recur across more than one period. The signal was almost always there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: top-performing accounts actually surface *more* risk mentions than bottom-performing ones, about 2.2 times as many. A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix.
 
 ## The Features That Actually Matter
 
@@ -117,9 +120,11 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 
 ### Score And Health: Client Success Management Tools
 
+This lane is what most buyers mean by CSM software. CSM software built for software companies reads product usage; for a services firm the signal sits in conversations, so check what the tool actually reads before you shortlist it.
+
 | Tool | Best for | Pricing model | Real limitation |
 | --- | --- | --- | --- |
-| **Gainsight** | Large software client success orgs | Quote-based; typically five figures a year and up | Built for product-usage data; often treated as the **best client success platform** for enterprise needs, but weaker on conversation-driven signals that dominate services relationships |
+| **Gainsight** | Large software client success orgs | Quote-based; typically five figures a year and up | Built for product-usage data; often treated as the **best client success software** for enterprise needs, but weaker on conversation-driven signals that dominate services relationships |
 | **ChurnZero** | Mid-market software wanting attrition prediction | Quote-based | Same software-usage bias as Gainsight; less suited to agencies where the signal is in calls and email, not product logs |
 | **Totango** | Enterprise CS teams tracking adoption journeys | Quote-based | Steep setup; strongest where there's a product to instrument, less so for pure services firms |
 | **Planhat** | CS teams wanting a flexible data model | Quote-based | Flexibility means more configuration work before it's useful |
@@ -178,7 +183,7 @@ There's no universal answer here, but there are real thresholds where the tool t
 
 **At around 200 clients:** a manual process breaks. A portfolio view becomes non-negotiable, because no individual leader can hold 200 relationships in their head, and the firm needs automatic capture, scoring and alerting just to know where to look each week. This is also typically where multi-team segmentation and tiered account permissions start to matter, because a 200-client portfolio usually spans several teams or offices.
 
-Kaizan is built for firms with somewhere between 150 and 10,000 employees, where client-facing teams are large enough and client counts high enough that a manual process genuinely can't keep up. Smaller firms can work with it too, in the right circumstances, typically when they're running a high volume of touchpoints across a dispersed team even at a smaller headcount, but the feature set is built with that 150-plus range in mind.
+Kaizan is built for firms with somewhere between 150 to 10,000+ employees, where client-facing teams are large enough and client counts high enough that a manual process genuinely can't keep up. Smaller firms can work with it too, in the right circumstances, typically when they're running a high volume of touchpoints across a dispersed team even at a smaller headcount, but the feature set is built with that 150-plus range in mind.
 
 ## How To Choose A Client Success Tool In Seven Steps
 
@@ -213,6 +218,8 @@ Kaizan includes unlimited users, so adding people to the team using it does not 
 - **500 to 10,000 people, enterprise portfolios:** custom integrations, per-practice calibration and SSO become the deciding factors as much as the core scoring feature, and larger firms often need more custom integration work to connect different tools around complex account structures.
 
 ## Your First 30 Days Moving Off The Spreadsheet
+
+If a gap shows up in week one, resist buying client success onboarding software straight away. Client success onboarding software suits high-volume handovers; for most firms the first 30 days are configuration and habit, not procurement.
 
 ![Five-step 30-day plan for moving off the RAG spreadsheet.](client-service-tech-stack-first-30-days.png)
 

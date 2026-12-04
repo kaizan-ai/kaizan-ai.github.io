@@ -519,6 +519,28 @@ All fourteen, running today, with an app and an API. Your data stays yours, the 
 
 Reach out if you want help thinking about any of this, or just plug Kaizan in and use our app and API. Both are a fine outcome from our side.
 
+## Building A Client Intelligence Engine FAQs
+
+### How Many Systems Does A Client Intelligence Engine Need?
+
+The guide sets out fourteen systems in five phases: get the data, make it mean something, make it useful, make it allowed and make it count. They are not fourteen features. Each system has its own on-call rota.
+
+### How Long Does It Take To Build A Client Intelligence Engine?
+
+The guide's illustrative estimate is 18 to 24 months to something an account lead trusts without checking the transcript. It assumes a team of 8 to 12 people for a mid-sized professional services firm. Your mileage will vary with how much of the stack you buy.
+
+### What Is The Hardest Part Of Building Client Intelligence?
+
+Evaluation is the hardest part, not inference. Teams also underestimate the data work, and two of the fourteen systems, consent and permissions, are legal problems as much as engineering ones. Most internal builds fail because they start at the inference layer and find the data problem months later.
+
+### When Should You Build Instead Of Buy?
+
+If client intelligence is your product, the guide says to build all fourteen. If it is not, take it through an API and put your head of AI on the problems only your firm can solve. For buying options, see our guide to [client success software for agencies](/blog/client-software/best-client-success-software-for-agencies/).
+
+### What Is The Difference Between An API And MCP For Client Data?
+
+The guide recommends designing the API before the UI and exposing an MCP server so internal agents can query client context directly. For a plain-language explanation of how the two differ, read [MCP versus API in plain English](/blog/client-software/mcp-vs-api-in-plain-english/).
+
 *Tools named in this guide are a starting list, not a recommendation.*
 
 Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), the [CARE framework](https://kaizan.ai/blog/), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).

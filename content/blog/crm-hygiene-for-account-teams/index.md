@@ -12,6 +12,9 @@ draft: false
 date_modified: 2026-12-03
 update_note: "Statistics, quotes and integration claims rechecked"
 tags: [crm hygiene, crm data quality, account management, client health, salesforce, hubspot]
+youtube: s_lnLAsZc58
+video_title: "Update Your CRM Automatically From Client Calls | CRM Hygiene"
+video_duration: PT39S
 ---
 
 CRM hygiene for account teams means keeping the fields that actually drive decisions accurate and current: stakeholder contacts, deal or account stage, last-touch dates, and risk or health flags. It decays because updating those fields competes with an actual client conversation for the same few minutes, and the conversation wins.
@@ -47,27 +50,24 @@ Treat this as the real diagnosis, not an excuse. Manual CRM data entry is a well
 
 We hear the same pattern directly from agencies we work with. A Head of Operations at one mid-size agency described the project management tool her team was supposed to be keeping current as the single biggest drag on her client service team that year, not because the tool was wrong, but because keeping it updated had become a second job nobody had time for:
 
-<!-- permission pending -->
 
 > "That's the thing that's really holding back our client services team. They're like, I'm not doing planning, I'm doing project management, and they shouldn't be anymore."
 >
-> — Head of Operations, Agency Client A
+> \- Head of Operations, Agency Client A
 
 The same operations leader had already tried the obvious fix, asking the team to save client reports to a shared drive so new starters could find them, and watched it fail exactly where every manual hygiene initiative fails:
 
-<!-- permission pending -->
 
 > "Is there any way that we could save all our reports that we send over email in SharePoint? And I was like, I mean, technically, yes, but no one's going to..."
 >
-> — Head of Operations, Agency Client A
+> \- Head of Operations, Agency Client A
 
 A Chief Operating Officer at another agency described the same gap from the budget side, where the cost of a tool that still requires manual logging shows up as unused seats rather than bad data:
 
-<!-- permission pending -->
 
 > "We are paying for a lot of licences and they are not [being] used."
 >
-> — Chief Operating Officer, Agency Client B
+> \- Chief Operating Officer, Agency Client B
 
 None of these are discipline problems. They are the predictable result of asking a busy person to manually transcribe something a system could capture on its own, when automated tools could remove much of that burden.
 
@@ -99,6 +99,8 @@ Pick the five or six fields from the list above that actually matter for your te
 ### Step 2: Run the baseline audit
 
 **Owner:** A nominated lead per pod or team, not the Head of Ops personally. **Time:** 15 to 20 minutes per account, once.
+
+This is the baseline for all later CRM data hygiene work: a one-off snapshot of how clean each priority field is today.
 
 For each account, check the five or six fields against step 1's definition of accurate. Mark each one clean, stale, or missing. Do not fix anything yet. The point of this pass is to see the actual size of the problem before anyone starts arguing about causes.
 

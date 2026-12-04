@@ -48,7 +48,7 @@ The first answer gives you nothing to act on. The second tells you which number 
 
 ## The 40 questions
 
-All 40 are here, grouped by theme. Each carries the one-line reason it's on the list. This client onboarding questionnaire is structured to understand the client's needs and expectations before work begins, especially their background and project goals. For marketing client onboarding questionnaires and advertising agencies, this set works as written. Group 4 is the one that changes by firm type; the swaps for creative agencies and consulting firms are in the next section.
+All 40 are here, grouped by theme. Each carries the one-line reason it's on the list, so these onboarding questions for new clients can be cut to fit the engagement. This client onboarding questionnaire is structured to understand the client's needs and expectations before work begins, especially their background and project goals. For marketing client onboarding questionnaires and advertising agencies, this set works as written. Group 4 is the one that changes by firm type; the swaps for creative agencies and consulting firms are in the next section.
 
 ### Group 1: Company and commercial context
 
@@ -119,7 +119,7 @@ This is the marketing and advertising agency default. See the variants below for
 
 ## Variants by firm type
 
-Group 4 is where a marketing agency, a creative agency and a consulting firm genuinely diverge. The other 34 questions hold for all three; swap in the relevant six below.
+Group 4 is where a marketing client onboarding questionnaire, a creative agency version and a consulting version genuinely diverge, and these onboarding questions for new clients are the ones to swap by firm type. The other 34 questions hold for all three; swap in the relevant six below.
 
 **Creative agency variant (replaces questions 19-24):**
 
@@ -188,11 +188,14 @@ Notice what this example does: it names a number (blended CAC), a reporting cade
 
 The honest limitation of any static questionnaire, Word doc or Google Form included, is that the answers are only ever as current as the day someone filled them in. A stakeholder listed in question 13 moves teams in month four. A decision-maker named in question 15 goes quiet and nobody updates the file.
 
-This is the specific gap a [client success platform](https://kaizan.ai/) is built to close rather than a static document. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In CARE, Kaizan's the predictive model for client relationships, this maps to the Activity with Stakeholders dimension, specifically Key Stakeholder Coverage against target: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
+This is the specific gap a [client success software](https://kaizan.ai/) is built to close rather than a static document. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In CARE, Kaizan's the predictive model for client relationships, this maps to the Activity with Stakeholders dimension, specifically Key Stakeholder Coverage against target: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
 
 ![Questionnaire answers 13 to 18 feeding a stakeholder map of sponsor, decision-maker, approver and day-to-day contact](onboarding-stakeholder-map.png)
 
 ## Frequently asked questions
+
+**Which onboarding questions for new clients matter most?**
+The goals, stakeholder and success-metric groups (Groups 2 and 3), because they decide what the account team measures and who they report to. The rest can be trimmed to fit the engagement.
 
 **Is a client onboarding form the same as this questionnaire?**
 No. A client onboarding form collects facts, such as logins, billing contacts and tool access. This questionnaire collects judgement: goals, stakeholder politics, risk appetite and what success actually means to the person who decides renewal. Most firms need both, sent at different points in onboarding.

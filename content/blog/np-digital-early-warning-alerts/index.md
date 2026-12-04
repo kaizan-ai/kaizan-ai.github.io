@@ -4,12 +4,12 @@ date: 2026-11-05
 author: James Caples, Client Success Manager
 category: CLIENT STORY
 topic: client-health
-excerpt: NP Digital's Brandon Smith on why clients who leave rarely leave without warning, and what changed once his team could see the warning.
+excerpt: A Managing Director at a global performance marketing agency on why clients who leave rarely leave without warning, and what changed once the team could see the warning.
 cover: np-digital-early-warning-quote-card-social.png
 draft: false
 tags: [client retention, early warning, client story, agencies, client health]
 meta_title: "NP Digital Case Study: Spotting At-Risk Clients"
-cover_alt: "Quote card from Brandon Smith, Managing Director at NP Digital: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”"
+cover_alt: "Quote card from a Managing Director, Agency Client G: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”"
 meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving managers up to 8 hours a month."
 keywords: [client retention software, early-warning alerts, client attrition, NP Digital case study, client health, client retention for agencies, account health monitoring]
 date_modified: 2026-12-03
@@ -17,9 +17,9 @@ update_note: Statistics and sources rechecked
 meta_author: James Caples
 ---
 
-NP Digital's Brandon Smith, Managing Director, on why the clients who leave rarely leave without warning, and what changed once his team could see the warning.
+A Managing Director at a global performance marketing agency on why the clients who leave rarely leave without warning, and what changed once the team could see the warning.
 
-Most agencies find out a client is unhappy in the worst possible meeting. NP Digital, a global performance marketing agency running SEO, paid media and content programmes across multiple markets, used to find out the same way. Brandon Smith, Managing Director, described the problem plainly:
+Most agencies find out a client is unhappy in the worst possible meeting. NP Digital, a global performance marketing agency running SEO, paid media and content programmes across multiple markets, used to find out the same way. A Managing Director at the agency described the problem plainly:
 
 > There are conversations taking place across so many platforms that we don't really have visibility over the health of a client.
 
@@ -37,23 +37,23 @@ For NP Digital, that meant real risk sitting in individual inboxes and call note
 
 ## What Changed for NP Digital
 
-Since putting Kaizan's client success platform across its communication, NP Digital's client teams report three concrete shifts, in Smith's own words and in the language of the people doing the work day to day:
+Since putting Kaizan's client success software across its communication, NP Digital's client teams report three concrete shifts, in the Managing Director's own words and in the language of the people doing the work day to day:
 
 - **Time back.** Some client service managers save up to eight hours a month that used to go into documenting calls, re-reading old threads and manually assessing account health.
 - **One client memory for every relationship.** Emails, meetings and messages across platforms are now read as one account history instead of several disconnected ones.
 - **Risk caught earlier.** The team has repeatedly spotted high-risk clients that were heading towards leaving, while there was still time to act.
 
-![Quote from Brandon Smith, Managing Director at NP Digital, on spotting high-risk clients before they leave.](np-digital-early-warning-quote-card.png)
+![Quote from a Managing Director, Agency Client G, on spotting high-risk clients before they leave.](np-digital-early-warning-quote-card.png)
 
 ![Some NP Digital client service managers save up to eight hours a month.](np-digital-time-saved-stat-card.png)
 
 > We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave.
 >
-> — Brandon Smith, Managing Director, NP Digital
+> \- Managing Director, Agency Client G
 
-For leadership, the number that matters sits one step upstream of any individual save: every retained retainer is revenue that doesn't have to be replaced through new business, at a far lower cost than winning it back. That's the business case underneath “we caught it earlier,” because retaining existing clients is typically more efficient than replacing them and also protects future repeat business, and it's the reason Smith frames this as a company-wide priority rather than an account-services tool.
+For leadership, the number that matters sits one step upstream of any individual save: every retained retainer is revenue that doesn't have to be replaced through new business, at a far lower cost than winning it back. That's the business case underneath “we caught it earlier,” because retaining existing clients is typically more efficient than replacing them and also protects future repeat business, and it's the reason the Managing Director frames this as a company-wide priority rather than an account-services tool.
 
-To be direct about what this is and is not: NP Digital has not yet published a hard retention percentage, nor a measured lead time between a risk signal appearing and a client raising it formally. What they have published, and what Smith is on record saying, is that the team now catches risk it previously missed, protects time that goes back into strategy, and treats retention as something they manage ahead of the retainer renewal conversation rather than during it. We'd rather tell you that plainly than round an anecdote into a number it cannot yet support. We've asked NP Digital for the harder numbers for a future update.
+To be direct about what this is and is not: NP Digital has not yet published a hard retention percentage, nor a measured lead time between a risk signal appearing and a client raising it formally. What they have published, and what the Managing Director is on record saying, is that the team now catches risk it previously missed, protects time that goes back into strategy, and treats retention as something they manage ahead of the retainer renewal conversation rather than during it. We'd rather tell you that plainly than round an anecdote into a number it cannot yet support. We've asked NP Digital for the harder numbers for a future update.
 
 What's more defensible, and separate from NP Digital's own numbers, is the pattern across Kaizan's client base: accounts with more visible account team activity surface about 2.2 times as many risk signals as struggling accounts with less visibility (15.3 per account per year against 6.9). *(Kaizan, The 2026 Client Service Report, Finding 07, with the same caveat: a portfolio-wide benchmark, not NP Digital's own number.)* More visibility does not mean more problems. It means the problems that were always there stop hiding, and helps teams identify trends earlier across accounts.
 
@@ -71,7 +71,7 @@ NP Digital's approach, in the order they describe doing it:
 
 ## What The Team Said
 
-Brandon Smith's framing of why this matters to the business, not just to the account team:
+The Managing Director's framing of why this matters to the business, not just to the account team:
 
 > We see AI as critical to the future of our business, not just across client servicing, but across every facet of the business.
 
@@ -81,13 +81,13 @@ The pattern shows up the same way outside NP Digital. A COO at another Kaizan cl
 
 > We're trying to be proactive in predicting which clients might be a churn risk. And [this] is a huge part of helping to identify that.
 >
-> — COO, Agency Client A
+> \- COO, Agency Client H
 
-And a Head of International Client Team at a different agency, on what changed for a team managing accounts across several markets:
+And a Head of International Client Development at a different agency, on what changed for a team managing accounts across several markets:
 
 > I have a pretty good view now of what is happening on our clients everywhere, and can spot things when things are not working as expected, or when things are going really well, in a much earlier way.
 >
-> — Head of International Client Team, Agency Client B
+> \- Head of International Client Development, Agency Client I
 
 That kind of visibility helps account teams spot risk earlier, before retainer renewal pressure builds.
 
@@ -103,10 +103,10 @@ Whether or not Kaizan is the route you take, four things from NP Digital's appro
 
 - **Map where your client conversations actually happen**, across every platform your team uses, before you decide what to fix.
 - **Stop relying on one person's memory as your only client memory** for any account with more than one person touching it.
-- **Treat a recurring concern raised in conversation or direct client feedback as a formal risk signal**, even if it never makes it into your CRM.
+- **Treat a recurring concern raised in conversation or direct client feedback as a formal [risk signal](/blog/client-health/measuring-client-health-with-ai/)**, even if it never makes it into your CRM.
 - **Pair any early-warning signal with a named owner and a next step**, because named ownership is what turns visibility into action.
 
-These steps work with most tools. For a wider look at the options, see [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
+These steps work with most tools, and [client attrition prediction on conversation data](/blog/client-health/client-attrition-prediction-on-conversation-data/) shows how the signals are scored. For a wider look at the options, see [client retention software for agencies](/blog/client-software/client-retention-software-for-agencies/).
 
 NP Digital's story shows what changes when an agency can see risk before the client raises it. If you want to see what that looks like on your own book of accounts, [book a demo](mailto:hello@kaizan.ai).
 
@@ -118,7 +118,7 @@ NP Digital's story shows what changes when an agency can see risk before the cli
 
 **What did the team have to change?** The biggest change was moving away from individual account managers holding the relationship in memory and towards a shared, always-current client memory that the whole team, and new people joining an account, could use from day one.
 
-**What would they do differently?** Based on Smith's comments, the clearest lesson is treating this as business-critical rather than a client services tool: NP Digital frames AI as central to “every facet” of the business, not a point solution for one team.
+**What would they do differently?** Based on the Managing Director's comments, the clearest lesson is treating this as business-critical rather than a client services tool: NP Digital frames AI as central to “every facet” of the business, not a point solution for one team.
 
 **What early-warning signs show up in client conversations?** Across the benchmark, about 38% of struggling accounts (10 of 26, a small sample) show the same warning sign repeatedly across more than one period. Repeated signs are the ones worth escalating, because they suggest a pattern rather than one bad meeting.
 

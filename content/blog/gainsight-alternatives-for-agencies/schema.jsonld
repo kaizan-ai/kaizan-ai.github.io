@@ -5,7 +5,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "Compare Gainsight alternatives for agencies: Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan, for firms whose client health signal lives in conversations.",
+      "description": "Gainsight customer success platform alternatives for agencies: Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan, compared on conversation data.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -40,7 +40,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Gainsight is built for product usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.",
+      "description": "Gainsight is built for usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.",
       "image": [
         "https://kaizan.ai/assets/img/blog/gainsight-alternatives-for-agencies/gainsight-alternatives-side-by-side.png"
       ],
@@ -214,12 +214,12 @@
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
       },
-      "description": "Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures."
+      "description": "Client success software. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures."
     },
     {
       "@type": "HowTo",
       "@id": "@@PAGE@@#howto",
-      "name": "How to switch from an enterprise client success platform, or add a conversation-based one",
+      "name": "How to switch from enterprise client success software, or add a conversation-based one",
       "inLanguage": "@@LANG@@",
       "step": [
         {

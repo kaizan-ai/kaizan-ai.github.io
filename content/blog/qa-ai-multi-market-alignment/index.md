@@ -8,7 +8,7 @@ category: POV
 topic: qa
 excerpt: How AI helps client service teams spread across markets stay aligned on clients and stakeholders with different requirements.
 cover: img-1.png
-cover_alt: "Ulrik Ljungberg, Head of International Client Development at Tradedoubler, in a portrait beside the title Using AI to increase alignment in multi-market Client Service teams"
+cover_alt: "Title card beside the title Using AI to increase alignment in multi-market Client Service teams"
 draft: false
 meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A."
 date_modified: 2026-12-02
@@ -22,11 +22,10 @@ With offices across Europe, Australia and the US and a footprint of more than 90
 
 Specialising in performance marketing, Tradedoubler amongst other services, also offers clients affiliate, influencer, app and programmatic marketing. Tradedoubler have been using Kaizan’s client success software as a way to measure client sentiment and health, as well as aggregate comms channels for increased alignment and visibility. This isn’t easy at the best of times but AI has been simplifying the process and continuously improving their client relationships.
 
-Kaizan is client success software powered by AI, built to protect and grow revenue from the clients firms already have. CEO and Co-Founder of Kaizan, [Glen Calvert](https://www.linkedin.com/in/glencalvert/), caught up with [Ulrik Ljungberg](https://www.linkedin.com/in/ulrikljungberg/), Head of International Client Development, at Tradedoubler to talk through some of the nuances and benefits of implementing AI within a global team.
+Kaizan is client success software powered by AI, built to protect and grow revenue from the clients firms already have. CEO and Co-Founder of Kaizan, [Glen Calvert](https://www.linkedin.com/in/glencalvert/), caught up with a Head of International Client Development, Agency Client I, at Tradedoubler to talk through some of the nuances and benefits of implementing AI within a global team.
 
-<!-- permission pending: Ulrik Ljungberg quotes cleared for anonymous use only (Cleared Quotes); named use to be confirmed by Maria -->
 
-## Q. Hi Ulrik, it’s great to chat with you. Tradedoubler have been on a remarkable journey implementing AI into their business. Can you tell us a bit about yourself, what your team does and how you’ve been using AI?
+## Q. Hi, it’s great to chat with you. Tradedoubler have been on a remarkable journey implementing AI into their business. Can you tell us a bit about yourself, what your team does and how you’ve been using AI?
 
 A. Of course, I head up Tradedoubler’s International Client Development Team. We’re responsible for Tradedoubler’s international clients across all countries and the team is spread out across all our offices. This adds complexity as there can be a number of different contacts for the same client at different levels of decision making and the client often has multiple contacts at Tradedoubler, so this requires a sophisticated approach with our clients. We are already seeing the benefits of using AI in our business to help us manage this complexity. We are still only at the beginning of the journey and I’m sure AI will help us drive better results and improve relationships with our clients as we continue to roll it out.
 

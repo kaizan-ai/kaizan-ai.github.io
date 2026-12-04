@@ -1,38 +1,37 @@
 ---
-title: "AI in Agencies: Lean, Mean and Client-Obsessed, with SearchLab's COO"
+title: "AI in Agencies: Lean, Mean and Client-Obsessed, with an Agency COO"
 keywords: [AI in agencies, agency client retention, agency operations, client-obsessed agency]
 date: 2026-07-13
 author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
-excerpt: Greg Gifford, COO of SearchLab, on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.
+excerpt: A Chief Operating Officer at an agency on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.
 cover: cover.png
-cover_alt: "Greg Gifford, Chief Operating Officer at SearchLab, beside the headline 'Why the Future of Agencies Is Lean, Strategic, and Client-Obsessed', with the SearchLab and Kaizan logos."
+cover_alt: "Title card with the headline 'Why the Future of Agencies Is Lean, Strategic, and Client-Obsessed' and the Kaizan logo."
 draft: false
 meta_title: "AI in Agencies: Lean, Mean and Client-Obsessed"
-meta_description: "SearchLab COO Greg Gifford on where AI helps agencies, where it is overhyped and how understanding the client relationship drives growth."
+meta_description: "An agency COO on where AI helps agencies, where it is overhyped and how understanding the client relationship drives growth."
 schema: true
 date_modified: 2026-10-09
 tags: [client-relationship, artificial-intelligence, agency, digital-marketing, client-services]
 ---
 
-**Greg Gifford, COO of SearchLab, on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.**
+**A Chief Operating Officer, Agency Client H, on where AI genuinely helps agencies, where it's overhyped, and why understanding the client relationship is the real win.**
 
 Ask most agency owners what AI has done for them and you’ll get a wall of buzzwords. Ask one who actually runs client relationships day to day, and the answer gets a lot more interesting, and a lot more honest.
 
-We recently sat down with Greg Gifford, Chief Operating Officer of SearchLab, to talk about where AI is genuinely helping, where it's overhyped, and what it means for the future of agency work. The conversation kept circling back to one theme: the agencies that win aren't the ones checking the most boxes. They're the ones who actually understand their clients. Here's what stood out.
+We recently sat down with a Chief Operating Officer, Agency Client H, to talk about where AI is genuinely helping, where it's overhyped, and what it means for the future of agency work. The conversation kept circling back to one theme: the agencies that win aren't the ones checking the most boxes. They're the ones who actually understand their clients. Here's what stood out.
 
-<!-- permission pending: named Greg Gifford quotes below are not in Cleared Quotes (named or anonymous use of this interview to be confirmed by Maria) -->
 
 ## Watch the full conversation
 
-Prefer to hear it in Greg’s own words? Watch the full interview on YouTube.
+Prefer to hear it in their own words? Watch the full interview on YouTube.
 
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/z0kU9NxbcSw" target="_blank" rel="noopener">Watch the full video →</a>
 
 ## Outcomes over activity
 
-“For us, it’s more about the outcome than the activity,” Gifford told us. It sounds obvious, but it cuts against how a lot of the industry actually operates.
+“For us, it’s more about the outcome than the activity,” the COO told us. It sounds obvious, but it cuts against how a lot of the industry actually operates.
 
 > “So many people just say, ‘Hey, I need SEO’ or ‘I need PPC.’ And they’ll sign up with somebody and just expect that person to start working without asking questions about the business and learning what the goals are.”
 
@@ -46,7 +45,7 @@ For agency leaders, this is the whole ballgame. Execution is table stakes. The r
 
 ## AI hasn’t touched everything (and that’s fine)
 
-It would be easy to assume AI has upended every corner of digital marketing. It hasn’t, and Gifford was refreshingly blunt about it.
+It would be easy to assume AI has upended every corner of digital marketing. It hasn’t, and the COO was refreshingly blunt about it.
 
 On local search specifically, his verdict was that AI has done “nothing helpful, honestly.” The reason:
 
@@ -104,7 +103,7 @@ His summary?
 
 ## Job replacement vs. job enhancement
 
-Zoom out, and Gifford’s take on AI and jobs is one every agency leader should sit with.
+Zoom out, and the COO’s take on AI and jobs is one every agency leader should sit with.
 
 > “When all the AI tools started coming out, so many people thought AI was going to replace all our jobs. To a degree, it might replace some very basic entry-level stuff. But instead of looking at it as a job replacement, it’s a job enhancement. It’s helping everyone be so much more efficient.”
 

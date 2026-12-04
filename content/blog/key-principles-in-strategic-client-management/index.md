@@ -166,6 +166,28 @@ Strategic client management means taking a rounded approach, looking at the big 
 
 Fortunately, there are resources available to help you with this, and opportunities to grow your skills. If you can take the time to learn, to think strategically, and to keep evolving your approach, then you’ll vastly increase your chances of retaining clients and growing revenues for your business.
 
+## Strategic Client Management FAQs
+
+### What Is Strategic Client Management?
+
+Strategic client management is the process of developing and maintaining long-term relationships with key clients. It replaces a reactive response to problems with a proactive plan. That means identifying key clients, assigning ownership, profiling their needs and monitoring the relationship to retain and grow the account.
+
+### Why Is Strategic Client Management Important?
+
+It lets a business build and maintain strong relationships with its key clients, which is critical to maintaining and increasing revenue. It helps teams tailor their services, build loyalty and spot new opportunities for growth. Loyal clients are also more likely to recommend you to others.
+
+### What Are the Main Challenges of Strategic Client Management?
+
+The main challenges are time management, client expectations, relationship building, staying organised and problem-solving. Reactive work can crowd out proactive work, so clear priorities matter early in account planning. A structured [client relationship management process](/blog/playbooks-and-templates/client-relationship-management-process/) helps keep things consistent.
+
+### How Do You Identify Key Clients?
+
+Identifying key clients usually starts with client segmentation. A stakeholder map is then a practical way to build each client's profile. Our guides to [client segmentation](/blog/playbooks-and-templates/client-segmentation/) and [stakeholder mapping](/blog/playbooks-and-templates/stakeholder-mapping-101/) explain how.
+
+### How Can You Improve Your Strategic Client Management Skills?
+
+There are four routes: reading, going to events, gaining hands-on experience and taking a rounded approach that combines them. Experience across a wide range of clients and sectors is often the most valuable. Whatever you read or attend, apply what you learn to real accounts.
+
 Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

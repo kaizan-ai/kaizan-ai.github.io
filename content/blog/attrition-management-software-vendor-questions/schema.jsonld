@@ -74,8 +74,8 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "Attrition Management Software: What to Ask Vendors",
-      "description": "Attrition management software splits into usage-data and conversation-data models. See which fits your firm and the twelve questions to ask every vendor.",
+      "name": "Churn Management Software: What to Ask Vendors",
+      "description": "Churn management software (attrition management) splits into usage-data and conversation-data models. See which fits your firm and 12 vendor questions.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -171,7 +171,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Attrition management software splits into usage-data and conversation-data models. See which fits your firm and the twelve questions to ask every vendor.",
+      "description": "Churn management software (attrition management) splits into usage-data and conversation-data models. See which fits your firm and 12 vendor questions.",
       "abstract": "Attrition management software scores the risk that a client leaves, but two different kinds of model hide under that label. Usage-data models watch what a client does inside a product: logins, features, seats. Conversation-data models watch what a client says in calls, emails and chat. Ask any vendor which one they built, before you ask about price.",
       "author": {
         "@id": "https://kaizan.ai/#james-caples"
@@ -187,6 +187,7 @@
       "keywords": [
         "attrition prediction",
         "attrition management software",
+        "churn management software",
         "vendor evaluation",
         "conversation data",
         "data security",

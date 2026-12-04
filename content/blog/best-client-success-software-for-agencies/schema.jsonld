@@ -69,7 +69,7 @@
       "@type": "SoftwareApplication",
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for agencies and professional services firms managing many high-touch client relationships; priced per client, unlimited users",
       "url": "@@ROOT@@/product/",
       "publisher": {
@@ -80,42 +80,42 @@
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-gainsight",
       "name": "Gainsight",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for B2B SaaS post-sales teams managing product renewals"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-totango-now-odie",
       "name": "Totango (now Odie)",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for SaaS client success teams tracking account health against product usage"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-planhat",
       "name": "Planhat",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for client success and revenue teams wanting a flexible data layer"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-churnzero",
       "name": "ChurnZero",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for subscription businesses managing attrition through in-app engagement"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-vitally",
       "name": "Vitally",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for product-led SaaS client success teams wanting fast time to first win"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "@@PAGE@@#tool-clientsuccess",
       "name": "ClientSuccess",
-      "applicationCategory": "Client success platform",
+      "applicationCategory": "Client success software",
       "description": "Built for mid-market client success teams replacing spreadsheets with a first platform"
     },
     {
@@ -148,10 +148,10 @@
         },
         {
           "@type": "Question",
-          "name": "Can we use both a CRM and a client success platform?",
+          "name": "Can we use both a CRM and client success software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A CRM holds pre-sale pipeline data: the account owner, deal value and contract close date. A client success platform manages the post-sale relationship: client health, delivery risk, stakeholder sentiment, retainer renewal risk and the next best action. For many agencies and professional services firms the best setup is both, not one or the other."
+            "text": "Yes. A CRM holds pre-sale pipeline data: the account owner, deal value and contract close date. Client success software manages the post-sale relationship: client health, delivery risk, stakeholder sentiment, retainer renewal risk and the next best action. For many agencies and professional services firms the best setup is both, not one or the other."
           }
         },
         {
@@ -167,7 +167,7 @@
           "name": "Where is client success software the wrong choice for an agency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A client success platform is the wrong choice when your main need is a help desk, ticket routing and support workflows, where something like HubSpot Service Hub may fit better. It is also the wrong fit if you want perfect call records and coaching features first, where a conversation-intelligence tool is more appropriate."
+            "text": "Client success software is the wrong choice when your main need is a help desk, ticket routing and support workflows, where something like HubSpot Service Hub may fit better. It is also the wrong fit if you want perfect call records and coaching features first, where a conversation-intelligence tool is more appropriate."
           }
         },
         {
@@ -183,7 +183,7 @@
           "name": "Is Kaizan related to Kaizen, Kizen or Kaizenflow AI?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Kaizan is the client success platform from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI."
+            "text": "Kaizan is the client success software from Kaizan AI. It is not related to Kaizen (the continuous-improvement method), Kizen (a CRM) or Kaizenflow AI."
           }
         }
       ]
@@ -193,7 +193,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Best Client Success Software for Agencies (2026)",
-      "description": "No single client success software fits every agency. Compare Kaizan, Gainsight, Odie, Planhat, ChurnZero, Vitally and ClientSuccess on agency fit.",
+      "description": "No single best client success software fits every agency. Compare Kaizan, Gainsight, Odie, Planhat, ChurnZero, Vitally and ClientSuccess on agency fit.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -292,7 +292,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "No single client success software fits every agency. Compare Kaizan, Gainsight, Odie, Planhat, ChurnZero, Vitally and ClientSuccess on agency fit.",
+      "description": "No single best client success software fits every agency. Compare Kaizan, Gainsight, Odie, Planhat, ChurnZero, Vitally and ClientSuccess on agency fit.",
       "abstract": "There is no single best client success software for every agency. Gainsight and Totango were built for SaaS renewal teams managing product seats, not retainers. Vitally and ClientSuccess launch faster but are thinner on agency workflows like scope and billable hours. Kaizan is the one built from the ground up for client service teams at agencies and professional services firms.",
       "author": {
         "@id": "https://kaizan.ai/#james-caples"
@@ -307,7 +307,7 @@
       "articleSection": "Client software",
       "keywords": [
         "client success software",
-        "client success platform",
+        "client success software",
         "agencies",
         "professional services",
         "gainsight",

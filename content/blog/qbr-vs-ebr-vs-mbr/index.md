@@ -4,7 +4,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
-excerpt: A QBR, an EBR and an MBR answer three different questions for three different audiences. Here is which review each client tier needs, and when.
+excerpt: The QBR definition, plus EBR and MBR: three reviews, three questions, three audiences. Here is which review each client tier needs, and when.
 cover: qbr-vs-ebr-vs-mbr-hero.png
 date_modified: 2026-12-03
 update_note: FAQ and wording refreshed
@@ -14,7 +14,7 @@ tags: [qbr, ebr, mbr, business reviews, client tiers, client success]
 brand: false
 ---
 
-A QBR is the quarterly (or monthly, for your biggest accounts) review of value delivered against a client's own goals. An EBR is that same relationship pushed up a level: a strategic conversation with the executive sponsor, run once or twice a year, built to make the case for renewal or growth rather than to walk through the last ninety days. An MBR is usually internal, a monthly check on delivery metrics, though a few teams run a lighter version of it with the client between QBRs. The table below settles which one you need and when, before the rest of this guide gets into where each one wins, where it breaks, and how to pick a cadence by account tier instead of running one format for every client.
+The QBR definition in one line: a QBR is the quarterly (or monthly, for your biggest accounts) review of value delivered against a client's own goals. An EBR is that same relationship pushed up a level: a strategic conversation with the executive sponsor, run once or twice a year, built to make the case for renewal or growth rather than to walk through the last ninety days. An MBR is usually internal, a monthly check on delivery metrics, though a few teams run a lighter version of it with the client between QBRs. The table below settles which one you need and when, before the rest of this guide gets into where each one wins, where it breaks, and how to pick a cadence by account tier instead of running one format for every client.
 
 |  | QBR | EBR | MBR |
 | --- | --- | --- | --- |
@@ -27,9 +27,9 @@ If you only read one line of this guide: a QBR, an EBR and an MBR are not three 
 
 ## What each business review actually is
 
-### What's a QBR?
+### What's a QBR? The QBR Definition
 
-A QBR, [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/), is a structured meeting between an agency and a client, held roughly every quarter, that helps both parties align with clarity on goals, track progress, and agree the next quarter's priorities while reviewing delivered value against the client's own stated goals, surfacing risk and opportunity. Most agencies run it monthly for their biggest accounts and keep the literal quarterly cadence for everyone else. It is the working-level review, not the executive one.
+A QBR, [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/), is a structured meeting between an agency and a client, held roughly every quarter, that helps both parties align with clarity on goals, track progress, and agree the next quarter's priorities while reviewing delivered value against the client's own stated goals, surfacing risk and opportunity. Most agencies run it monthly for their biggest accounts and keep the literal quarterly cadence for everyone else. It is the working-level review, not the executive one. If a client asks what's a QBR and why it keeps turning up in their diary, that is the answer to give.
 
 ### What is an EBR?
 
@@ -84,19 +84,19 @@ The trigger for moving an account between these defaults is usually a health sig
 
 > "We're trying to be proactive in predicting which clients might be a churn risk, and Kaizan is a huge part of helping to identify that."
 >
-> — Chief Operating Officer, Agency Client A
+> \- Chief Operating Officer, Agency Client H
 
 That's the same logic in reverse for growth: don't wait for the scheduled EBR if the account is already telling you it's ready sooner.
 
 ## Do you need all three?
 
-Most accounts don't, and that's the point: the aim is quality, not simply to check a box. The stack above isn't three meetings bolted onto every client. It's one review cadence, tiered by account, where the MBR stays internal for most of the book and the EBR only appears where the relationship has genuinely earned it. If you're running a monthly RAG spreadsheet today, this doesn't ask you to add a QBR, an EBR and an MBR on top of it. It replaces the spreadsheet's job, guessing at account health from memory, with a continuous picture, and then lets you decide which of the three reviews each account actually needs from that picture, based on how the account engages after the deal rather than from habit.
+Most accounts don't, and that's the point (what's a QBR for, if not to earn its slot?): the aim is quality, not simply to check a box. The stack above isn't three meetings bolted onto every client. It's one review cadence, tiered by account, where the MBR stays internal for most of the book and the EBR only appears where the relationship has genuinely earned it. If you're running a monthly RAG spreadsheet today, this doesn't ask you to add a QBR, an EBR and an MBR on top of it. It replaces the spreadsheet's job, guessing at account health from memory, with a continuous picture, and then lets you decide which of the three reviews each account actually needs from that picture, based on how the account engages after the deal rather than from habit.
 
-The reason this works across a whole book rather than one account at a time is visibility that doesn't depend on being on every call. A Head of International Client Team we work with, Agency Client B, described what that changes:
+The reason this works across a whole book rather than one account at a time is visibility that doesn't depend on being on every call. A Head of International Client Development we work with, Agency Client I, described what that changes:
 
 > "I have a pretty good view now of what is happening on our clients everywhere, and can spot things when things are not working as expected or when things are going really well, in a much earlier way."
 >
-> — Head of International Client Team, Agency Client B
+> \- Head of International Client Development, Agency Client I
 
 That's the view a tiered cadence needs to actually hold: not just a rule for which review runs when, but a current enough picture of every account to know when the rule should bend, giving the team a better chance to achieve the right review cadence for each account.
 
@@ -115,7 +115,7 @@ If you're currently running one review format for every account regardless of si
 
 ## How we researched this
 
-The comparison above draws on two sources: the practical difference between QBR, EBR and MBR formats as they're actually run across agency and professional-services accounts, cross-checked against how the terms are used in SaaS customer success writing, and Kaizan's own benchmark data from more than a million client service calls and ten million emails across agency accounts, used here for the cadence and risk-signal findings. Client examples are anonymised under the name Agency Client, each a distinct account, with job titles kept as given.
+The comparison above draws on two sources: the practical difference between QBR, EBR and MBR formats as they're actually run across agency and professional-services accounts, cross-checked against how the terms are used in SaaS customer success writing, and Kaizan's own benchmark data from 11M+ client conversations across agency accounts, used here for the cadence and risk-signal findings. Client examples are anonymised under the name Agency Client, each a distinct account, with job titles kept as given.
 
 ## Frequently asked questions
 

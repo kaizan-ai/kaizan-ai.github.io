@@ -1,3 +1,3 @@
 **Agency leaders who don’t move now will be managing the fallout later**
 
-Alex Beddoe, Head of Biddable Media, Transmission
+Head of Biddable Media, Agency Client N

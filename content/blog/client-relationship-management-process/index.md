@@ -5,7 +5,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
-excerpt: A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk and renew.
+excerpt: A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, log conversations, escalate risk, renew.
 meta_description: "A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk, renew."
 cover: client-relationship-management-process-seven-steps.png
 date_modified: 2026-12-03
@@ -24,7 +24,7 @@ A client relationship management process is the sequence a client-facing team fo
 
 - The five-step client relationship management process most blogs describe is a sales funnel. It was built to turn a lead into a client, and it stops there. An agency, consultancy, or professional services firm managing retainer accounts needs a process that keeps running for years, not one that ends at conversion.
 - Every step below names an owner and a time estimate, so it can be assigned, not just read.
-- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints (RSW/US 2024 New Year Outlook Report).
+- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints ([2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/)).
 - Struggling accounts usually warn you first. In Kaizan's own benchmark data, roughly 69% of accounts later flagged as at risk had already surfaced a warning sign in conversation at least once, and 38% did so repeatedly. The signal is rarely missing. It is rarely noticed.
 - None of this requires replacing your CRM. It requires deciding who owns each step, and which parts get logged automatically instead of left to memory.
 
@@ -54,7 +54,7 @@ Every account needs exactly one CRM record, not one per deal, one per project, a
 
 **Owner:** Account Director with the Account Manager · **Time:** 30 to 45 minutes to build, 15 minutes to revisit each quarter
 
-List every stakeholder on the client side by role and influence, and name the actual budget holder or final decision-maker explicitly, not just whoever is most responsive. Against each name, set a minimum contact cadence: a decision-maker going quiet is a different problem than a project coordinator going quiet, and the record should say so.
+List every stakeholder on the client side (our [stakeholder mapping guide](/blog/playbooks-and-templates/stakeholder-mapping-101/) shows how) by role and influence, and name the actual budget holder or final decision-maker explicitly, not just whoever is most responsive. Against each name, set a minimum contact cadence: a decision-maker going quiet is a different problem than a project coordinator going quiet, and the record should say so.
 
 **Script to copy**, as an internal note field, not an email:
 
@@ -70,7 +70,7 @@ After every call, meeting, or substantive email exchange, log a short note: what
 
 > "I can't know the 20 different conversations that are happening on one client before I go and meet with that client. That's the thing that's impossible to stay on top of."
 >
-> — Senior Leader, Agency Client A
+> \- Senior Leader, Agency Client A
 
 **Script to copy**, a note template to fill in within minutes of hanging up:
 
@@ -86,23 +86,23 @@ Every "I'll get back to you on that" needs an owner and a due date the same day 
 
 > "How do you have a meeting? Before you have a meeting, you send them an agenda. Afterward you send them actions and summaries. We never did that before, more or less, unless it was a very important meeting. Now I hope that we do it on all our meetings, because it is so simple there's no reason not to do it."
 >
-> — Head of International Client Team, Agency Client B
+> \- Head of International Client Development, Agency Client I
 
 **Script to copy**, sent within hours of the call:
 
 > "Quick recap from today: [1 to 2 lines on what we covered]. Actions: [owner] to [action] by [date]; [owner] to [action] by [date]. Let me know if I've missed anything."
 
-**Failure mode:** the client has to chase you. This is the single biggest driver of a client deciding to look elsewhere. 45% of marketers cite a lack of proactivity, ahead of any complaint about the actual work, as their top reason for reviewing a new agency (RSW/US 2024 New Year Outlook Report).
+**Failure mode:** the client has to chase you. This is the single biggest driver of a client deciding to look elsewhere. 45% of marketers cite a lack of proactivity, ahead of any complaint about the actual work, as their top reason for reviewing a new agency (2024 RSW/US New Year Outlook Report).
 
 ### Step 5: Review relationship health on a fixed cadence, not a feeling
 
 **Owner:** Head of Client Service, with the Account Manager · **Time:** 15 minutes per account, monthly for top-tier accounts, quarterly for the rest
 
-Score every account against the same dimensions every time, satisfaction, stakeholder activity, relationship strength, and expansion readiness, and compare the score to last period rather than reading it in isolation. The most common version of this step today is a RAG status spreadsheet, filled in once a month from memory.
+Score every account against the same dimensions every time (see [measuring client health with AI](/blog/client-health/measuring-client-health-with-ai/) for one approach), satisfaction, stakeholder activity, relationship strength, and expansion readiness, and compare the score to last period rather than reading it in isolation. The most common version of this step today is a RAG status spreadsheet, filled in once a month from memory.
 
 > "[It's] literally in Google Sheets... quite manual."
 >
-> — Account Lead, Agency Client C
+> \- Account Lead, Agency Client C
 
 ![Two columns comparing what a CRM or RAG spreadsheet captures with what the conversation layer holds.](crm-fields-vs-conversation-layer.png)
 
@@ -122,7 +122,7 @@ Define what counts as a risk signal in advance, so nobody has to decide in the m
 
 > "We're trying to be proactive in predicting which clients might be a churn risk."
 >
-> — Chief Operating Officer, Agency Client D
+> \- Chief Operating Officer, Agency Client H
 
 The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. <!-- ADD STAT: source needed --> The gap usually isn't a missing signal. It's a signal nobody was watching for.
 
@@ -171,9 +171,11 @@ Review these four numbers at the same monthly cadence as Step 5, so the process 
 
 ## What to automate with CRM software, and what has to stay human
 
+Keeping the record clean is the first thing to automate; our guide to [CRM hygiene for account teams](/blog/client-software/crm-hygiene-for-account-teams/) covers which fields matter.
+
 > "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship-driven conversations."
 >
-> — MD and Chief Client Officer, Agency Client A
+> \- MD and Chief Client Officer, Agency Client A
 
 **Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for smoother data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
 
@@ -181,7 +183,7 @@ Review these four numbers at the same monthly cadence as Step 5, so the process 
 
 > "We have a target of achieving 20% better efficiency across the business, 20% less time spent on administration. Kaizan has significantly helped us achieve that target."
 >
-> — Head of Business Unit, Agency Client E
+> \- Head of Business Unit, Agency Client E
 
 This is the practical dividing line most teams land on once they've run the process for a few cycles: the capture and the paperwork get automated, offloading repetitive tasks, while the judgement calls stay with the people who own the relationship.
 

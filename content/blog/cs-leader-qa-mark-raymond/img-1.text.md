@@ -1,3 +1,3 @@
-**Client Service leader quick fire Q&A: Mark Raymond @ Anything is Possible**
+**Client Service leader quick fire Q&A**
 
-Mark Raymond, Co-founder, Anything is Possible
+Co-founder, Agency Client R

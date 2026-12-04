@@ -14,13 +14,16 @@ howto: "How to use the QBR template, step by step"
 howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
 brand: false
+youtube: 1k0iVtvYF-8
+video_title: "QBR Template for Agencies: An Auto-Built 8-Slide QBR Deck"
+video_duration: PT46S
 ---
 
 A quarterly business review template is the agenda and slide structure an agency uses to run a QBR: a relationship health check, the quarter's numbers against target, wins and risks, stakeholder coverage, and next quarter's agreed actions. Most quarterly business review templates online are generic slide galleries built for any industry. This one is built specifically for agencies and professional services firms.
 
 ## What key metrics a quarterly business review template contains
 
-A good QBR follows the same eight-part structure, because the shape of a good QBR doesn't change much between firm types, even when the numbers on the slides do; the template helps present the review consistently, using relevant information for the audience. The deck runs:
+A good QBR follows the same eight-part structure, because the shape of a good QBR doesn't change much between firm types, even when the numbers on the slides do; the template helps present the review consistently, using relevant information for the audience. Think of it as a quarterly check in template with a fixed shape, and see the [QBR agenda and format](/blog/playbooks-and-templates/qbr-agenda-and-format/) guide for how to run the meeting itself. The deck runs:
 
 1. **Relationship health snapshot.** A one-page RAG view across satisfaction, engagement, relationship depth and growth readiness.
 2. **The quarter in numbers.** A scorecard of target versus actual, covering key metrics and quarterly performance, with a trend column.
@@ -101,7 +104,7 @@ If you don't run Kaizan, the next best thing is a standing weekly habit rather t
 Start with a qbr agenda, then gather the most relevant metrics and feedback, and fill each slide with evidence tied to the quarter's goals. Your quarterly business review presentation should be tailored to the audience and the client rather than copied from account to account. End with a final slide that captures key takeaways, next steps, and any action plan agreed in the room.
 
 **How do I keep the QBR template current without redoing it from scratch every quarter?**
-Keep the account plan updated between reviews so the next QBR starts from current information instead of being rebuilt from scratch. A simple one pager or single slide summary can be refreshed weekly to track company goals and revenue changes. Teams that prefer a presentation-based workflow can maintain it in PowerPoint or Google Slides.
+Keep the account plan updated between reviews so the next QBR starts from current information instead of being rebuilt from scratch. A simple one pager or single slide summary can be refreshed weekly to track company goals and revenue changes. Teams that prefer a presentation-based workflow can maintain it in PowerPoint or Google Slides. Whichever of the quarterly business review templates you use, the same quarterly check in template shape keeps every account's review comparable, and [QBR vs EBR vs MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/) explains which cadence to pair it with.
 
 **What does a quarterly business review template contain?**
 Eight parts: a relationship health snapshot, the quarter in numbers, wins and challenges, stakeholder coverage, risks and mitigations, where the account can grow, action items and next steps, and an appendix metrics sheet the account team keeps on file.

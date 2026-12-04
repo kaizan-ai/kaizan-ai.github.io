@@ -44,7 +44,7 @@ You cannot answer that from a transcript summary alone; it does not provide the 
 
 ## Kaizan starts with everything
 
-Kaizan is a client success platform built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down.
+Kaizan is client success software built for client service teams, connecting to the conversations already happening across your team. Calls, emails, meetings, and the day-to-day exchanges that never make it into the CRM become captured data, with automation building memory from those interactions. It builds institutional memory on every client, continuously, without anyone stopping to write it down.
 
 In line with the Kaizan philosophy of continuous improvement, our CEO Glen Calvert describes it as a living memory:
 
@@ -84,6 +84,28 @@ See clearly, then act early. In that order.
 A generic AI assistant remembers what you tell it.
 
 Kaizan remembers what your client told everyone, giving teams a clearer view of the future of client service. This is a new era in client relationships at scale, and a defining era for how teams work.
+
+## Client Relationship Intelligence FAQs
+
+### Why Is A Client Relationship Bigger Than Your Inbox?
+
+Your client talks to your strategist, emails your account director and raises concerns on calls you were not on. The relationship lives across all of those conversations. A generic AI assistant sees only the slice you remembered to paste in.
+
+### What Is The Memory Problem With Generic AI?
+
+Generic AI is reactive by design. You give it context and it works with that context, and without it, it knows nothing. That is fine for drafting an email, but it falls apart for managing a client relationship, because the most important information is usually what nobody thought to hand over.
+
+### How Does Kaizan Build Client Memory?
+
+Kaizan connects to the conversations already happening across your team, including calls, emails, meetings and day-to-day exchanges that never reach the CRM. Automation builds institutional memory on every client from those interactions, continuously, without anyone writing it down. You can then search that memory, for example to prepare for a call.
+
+### What Is CARE?
+
+CARE is Kaizan's predictive model for client relationships. It gives a continuously updated read on the health of each relationship, built from more than 20 signals across four dimensions: client satisfaction, activity with stakeholders, relationship strength and expansion opportunities. See [measuring client health with AI](/blog/client-health/measuring-client-health-with-ai/) for more.
+
+### How Can Teams Spot Client Risk Earlier?
+
+Client loss rarely arrives as a surprise. It builds from small signals, such as a quiet stakeholder or cooling sentiment, that sit in different inboxes and call recordings. Kaizan's agents flag accounts that need attention early, so teams can act before the signal becomes a conversation. Compare options in our guide to [client success software for agencies](/blog/client-software/best-client-success-software-for-agencies/).
 
 See the [Kaizan product](https://kaizan.ai/product/), compare [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), or start with a [pilot](https://kaizan.ai/pricing/).
 

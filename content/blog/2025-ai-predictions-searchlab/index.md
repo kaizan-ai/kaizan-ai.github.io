@@ -1,15 +1,15 @@
 ---
 title: "2025 AI Predictions for Agencies: SearchLab on Client Service"
 meta_title: "2025 AI Predictions for Agencies: SearchLab"
-meta_description: "SearchLab's predictions for AI in 2025: how agencies will use AI to serve clients, cut routine work and protect client relationships."
+meta_description: "A Chief Operating Officer's predictions for AI in 2025: how agencies will use AI to serve clients, cut routine work and protect client relationships."
 keywords: [AI predictions for agencies, AI in client service, agency AI strategy, client relationships AI]
 date: 2025-01-06
 author: James Caples, Client Success Manager
 category: POV
 topic: ai-for-client-service
-excerpt: We asked clients what they foresee for AI in 2025 and how it will help them deliver exceptional service. Here is SearchLab's view.
+excerpt: We asked clients what they foresee for AI in 2025 and how it will help them deliver exceptional service. Here is one client's view.
 cover: img-1.png
-cover_alt: "Greg Gifford, Chief Operating Officer of SearchLab, smiling with a thumbs up beside the quote “AI leads to better results, which leads to happier clients!”"
+cover_alt: "Quote card from a Chief Operating Officer, Agency Client H: “AI leads to better results, which leads to happier clients!”"
 draft: false
 tags: [productivity, 2025-predictions, ai, clients, client-services]
 date_modified: 2026-12-02
@@ -19,9 +19,7 @@ As we look ahead to a big year for AI, we sat down with some of our clients over
 
 *2025 prediction: written in January 2025.*
 
-First up, Greg Gifford, COO at SearchLab!
-
-<!-- permission pending: Greg Gifford is cleared for anonymous use only; naming and SearchLab permission to be logged by Maria -->
+First up, the Chief Operating Officer at Agency Client H!
 
 ## AI won’t take our jobs
 

@@ -38,19 +38,19 @@
         },
         {
           "@type": "Question",
-          "name": "Which system should own the client: the CRM or the client success platform?",
+          "name": "Which system should own the client: the CRM or the client success software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both, for different things. The CRM stays the system of record for contacts, deals, and billing. A client success platform becomes the system of truth for relationship health: risk signals, stakeholder coverage, and expansion readiness, continuously updated from actual conversations rather than manual entry.",
+            "text": "Both, for different things. The CRM stays the system of record for contacts, deals, and billing. Client success software becomes the system of truth for relationship health: risk signals, stakeholder coverage, and expansion readiness, continuously updated from actual conversations rather than manual entry.",
             "inLanguage": "@@LANG@@"
           }
         },
         {
           "@type": "Question",
-          "name": "Can we add client health scoring to Salesforce or HubSpot?",
+          "name": "Can we use client health scoring alongside Salesforce or HubSpot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Kaizan connects to both by OAuth, captures every call, email, and chat tied to a client automatically, and scores the relationship against four plain-language health dimensions. In HubSpot the score can sit as a synced property alongside other client records.",
+            "text": "Yes. Kaizan connects to both by OAuth and reads existing records, captures every call, email, and chat tied to a client automatically, and scores the relationship against four plain-language health dimensions. The score stays in Kaizan and does not write back to Salesforce. In HubSpot the score can sit as a synced property alongside other client records.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -88,7 +88,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "CRM for Service Businesses: What CRMs Miss About Client Relationships",
-      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where relationships live. What it misses and how to add health scoring.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -186,7 +186,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "A CRM for service business teams stores contacts and deals, not the conversations where client relationships live. What it misses and how to add health scoring.",
+      "description": "A CRM for service business teams stores contacts and deals, not the conversations where relationships live. What it misses and how to add health scoring.",
       "abstract": "A CRM for a service business stores contacts, deals, and activity logs. It was built to run a sales pipeline, not to hold a client relationship. The emails, calls, and meetings where a relationship actually lives mostly never reach a CRM field, which is how a team can keep a clean CRM and still get blindsided by a client who leaves.",
       "image": [
         "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/crm-vs-client-success-platform-ownership.png"
@@ -208,7 +208,6 @@
         "CRM account management",
         "client relationship management",
         "client health scoring",
-        "Salesforce client health",
         "HubSpot client health"
       ],
       "wordCount": 3593,
@@ -298,8 +297,8 @@
     {
       "@type": "VideoObject",
       "@id": "@@PAGE@@#video",
-      "name": "Client health scores, written straight back into your CRM",
-      "description": "A client health score written back onto a CRM record, with the risk flag linking to the call or email behind it.",
+      "name": "Client health scores built from client conversations, alongside your CRM",
+      "description": "A client health score with the risk flag linking to the call or email behind it.",
       "thumbnailUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video-poster.jpg",
       "uploadDate": "2026-11-05",
       "contentUrl": "https://kaizan.ai/assets/img/blog/crm-for-service-businesses/video.mp4",

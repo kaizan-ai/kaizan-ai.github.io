@@ -1,4 +1,4 @@
-/* Kaizan v2 — site.js. Vanilla JS for nav/tabs/menus.
+/* Kaizan v2 - site.js. Vanilla JS for nav/tabs/menus.
    Loaded with `defer`. No external dependencies.
 */
 (function () {
@@ -50,7 +50,7 @@
         var open = nav.classList.toggle('is-mobile-open');
         // The open mobile menu renders the dropdown panels inline (see the
         // 1024px breakpoint in site.css), so the triggers are expanded in
-        // fact — say so, or assistive tech announces them as collapsed.
+        // fact - say so, or assistive tech announces them as collapsed.
         nav.querySelectorAll('.kz-mega-trigger').forEach(function (t) {
           t.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
@@ -94,13 +94,12 @@
       // has already set it to "true" by the time click arrives. Track the
       // tap separately.
       var tapOpened = false;
-      // Capture phase, so this runs before the anchor's own click handlers —
-      // initMobileNav's "close on link click" is one of them, and it strips
+      // Capture phase, so this runs before the anchor's own click handlers - // initMobileNav's "close on link click" is one of them, and it strips
       // is-mobile-open, which the mobile check below needs to still see.
       root.addEventListener('click', function (e) {
         if (!trigger.contains(e.target)) return;
         if (canHover()) return;
-        // Keyboard Enter also fires click, with detail 0 — let it navigate on
+        // Keyboard Enter also fires click, with detail 0 - let it navigate on
         // the first press rather than making it take two.
         if (!e.detail) return;
         // In the open mobile menu the panel is already rendered inline, so
@@ -118,7 +117,7 @@
     });
 
     // Tapping outside any dropdown closes it. One listener for all of them,
-    // and it ignores taps on the hamburger — that click sets aria-expanded on
+    // and it ignores taps on the hamburger - that click sets aria-expanded on
     // every trigger (the open mobile menu shows the panels inline) and would
     // otherwise be undone here as it bubbles.
     document.addEventListener('click', function (e) {
@@ -196,7 +195,7 @@
       if (e) e.preventDefault();
       overlay.classList.add('is-hidden');
       // Click is the user gesture browsers require to allow audio playback.
-      // Video starts paused (no autoplay/muted attributes) — show controls
+      // Video starts paused (no autoplay/muted attributes) - show controls
       // once the user has chosen to play, so they can pause/seek/mute.
       video.controls = true;
       video.muted = false;

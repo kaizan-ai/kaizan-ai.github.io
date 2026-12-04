@@ -8,6 +8,6 @@ Illustrative per-seat tool:
 
 **Per client:** A different pricing model. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
 
-**Read it this way:** A per-seat tool costs less because it does a narrower job. Test a client success platform on what it protects.
+**Read it this way:** A per-seat tool costs less because it does a narrower job. Test client success software on what it protects.
 
 Illustrative per-seat inputs are made up. Talk to us for a per-client price built on your own figures.

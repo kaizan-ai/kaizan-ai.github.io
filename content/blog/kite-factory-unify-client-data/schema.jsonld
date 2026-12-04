@@ -5,7 +5,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "How The Kite Factory Uses AI to Unify Client Data and Improve Operational Visibility",
-      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "description": "A Managing Partner, Operations, at The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -36,7 +36,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Gabriella Krite of The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
+      "description": "A Managing Partner, Operations, at The Kite Factory on using Kaizan to unify fragmented client data, improve visibility across client relationships and build accountability.",
       "image": [
         "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png"
       ],
@@ -112,8 +112,8 @@
     {
       "@type": "VideoObject",
       "@id": "@@PAGE@@#video",
-      "name": "Gabriella Krite on unifying client data at The Kite Factory",
-      "description": "Gabriella Krite, Managing Partner of Operations at The Kite Factory, explains how client data became fragmented across teams, tools and individuals as the agency grew, and how Kaizan gave her team one view of every client.",
+      "name": "Unifying client data at The Kite Factory",
+      "description": "A Managing Partner of Operations at The Kite Factory explains how client data became fragmented across teams, tools and individuals as the agency grew, and how Kaizan gave the team one view of every client.",
       "thumbnailUrl": "https://kaizan.ai/assets/img/blog/kite-factory-unify-client-data/img-1.png",
       "uploadDate": "2026-05-18",
       "embedUrl": "https://www.youtube.com/embed/z0F95dq25o4",

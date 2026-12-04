@@ -198,7 +198,7 @@
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
       "applicationCategory": "Keep",
-      "description": "Best for: Client health, risk and growth. Client success platform. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
+      "description": "Best for: Client health, risk and growth. Client success software. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.",
       "url": "@@ROOT@@/product/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -263,7 +263,7 @@
           "name": "What is the return on this?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Measure return in revenue protected and expansion won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method models about $3.4 million in annual benefit before platform cost, which is priced on quote. Treat it as a model, not a forecast. Run the live calculator with your own numbers.",
+            "text": "Measure return in revenue protected and expansion won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about £2.5 million in annual benefit before software cost. Treat it as a model, not a forecast. Run the method with your own numbers.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -346,7 +346,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Software for Consultancies 2026: 12 Tools by Job to Be Done",
-      "description": "The 2026 consultancy software stack across five jobs: win, plan, deliver, bill, keep. 12 tools compared, with cost at 25, 50 and 100 clients.",
+      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -444,7 +444,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "The 2026 consultancy software stack across five jobs: win, plan, deliver, bill, keep. 12 tools compared, with cost at 25, 50 and 100 clients.",
+      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients.",
       "abstract": "Software for consultancy firms covers five jobs: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.",
       "image": [
         "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-five-job-stack-map.png"

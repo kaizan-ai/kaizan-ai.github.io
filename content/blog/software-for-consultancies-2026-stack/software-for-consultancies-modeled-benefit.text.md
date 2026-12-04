@@ -1,11 +1,11 @@
-**Modelled annual benefit · 200-person consultancy · USD: Modelled, not a forecast**
+**Modelled annual benefit · 200-person consultancy · GBP: Modelled, not a forecast**
 
-- **Revenue protected:** $1.4M (45% of revenue at risk)
-- **Upsell surfaced:** $1.0M (8% pool, 60% counted)
-- **Capacity recovered:** $1.0M (admin hours returned)
-- **Modelled benefit:** $3.4M (gross, before platform cost)
+- **Revenue protected:** £1,080,000 (45% of revenue at risk)
+- **Upsell surfaced:** £720,000 (8% pool, 60% counted)
+- **Capacity recovered:** £745,200 (admin hours returned)
+- **Modelled benefit:** £2,545,200 (gross, before software cost)
 
-**Platform cost:** not included. Talk to us for a price built on your own figures.
+**Software cost:** not included. Talk to us for a price built on your own figures.
 
 **Inputs**
 - 60 clients at £250,000 each
@@ -13,5 +13,3 @@
 - 45% of revenue at risk protected
 - 8% upsell pool, 60% counted
 - 100 people × 9 admin hours, 60% returned, 46 weeks, £30 an hour
-
-Exact values in GBP: revenue protected £1,080,000 · upsell surfaced £720,000 · capacity recovered £745,200 · modelled benefit £2,545,200. USD rounded to $0.1M at 1.3381.

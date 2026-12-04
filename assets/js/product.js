@@ -102,7 +102,7 @@
     vids.forEach(function (v) { io.observe(v); });
   }
 
-  // ── Roles: "See how we can help you" — click a role, reveal its loops ───
+  // ── Roles: "See how we can help you" - click a role, reveal its loops ───
   function initRoles() {
     var root = document.querySelector('[data-roles]');
     if (!root) return;
