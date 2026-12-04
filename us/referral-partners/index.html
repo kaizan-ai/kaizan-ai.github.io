@@ -19,6 +19,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="mask-icon" href="/assets/img/safari-pinned-tab.svg" color="#FFB900">
+<link rel="stylesheet" href="/assets/dist/css/tokens.css?v=87f318d4"><link rel="stylesheet" href="/assets/dist/css/site.css?v=6fa14fde"><script defer src="/assets/dist/js/site.js?v=50142cb4"></script>
 <style>html,body{margin:0;padding:0;background:#000;}</style>
 <style>
     .sc-placeholder{background:color-mix(in srgb,currentColor 8%,transparent);
@@ -296,17 +297,52 @@ html,body{height:100%;margin:0}#dc-root,#dc-root>.sc-host{height:100%}
 <body>
 <div id="dc-root"><div class="sc-host" data-sc-name="Kaizan Referral Partner Program (2)"><div data-dc-tpl="4" style="font-family: var(--font-sans); color: var(--ink); background: var(--cream);">
 
-  <nav data-dc-tpl="5" style="position: sticky; top: 0px; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px clamp(16px, 5vw, 40px); background: rgba(0, 0, 0, 0.9); backdrop-filter: blur(10px);">
-    <div data-dc-tpl="6" style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-width: 0px;">
-      <a data-dc-tpl="7" href="https://kaizan.ai" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 10px; flex: 0 0 auto;">
-        <img data-dc-tpl="8" src="/assets/img/referral/f3572782.png" alt="Kaizan" style="width: 28px; height: 28px; border-radius: 7px;">
-        <img data-dc-tpl="9" src="/assets/img/referral/616aa7d8.png" alt="Kaizan" style="height: 15px;">
+  <header class="kz-nav" role="banner">
+      <a class="kz-nav-logo" href="/us/">
+        <img class="icon" src="../../assets/img/kaizan-icon.png?v=36c55982" alt="" width="44" height="44">
+        <img class="word" src="../../assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
       </a>
-      <span data-dc-tpl="10" style="width: 1px; height: 16px; background: rgba(255, 251, 240, 0.2); margin: 0px 2px;"></span>
-      <span data-dc-tpl="11" style="font-size: 13px; color: rgba(255, 251, 240, 0.65); white-space: nowrap;">Referral Partner Program</span>
-    </div>
-    <a data-dc-tpl="12" href="https://calendar.app.google/nXCQjV6kHfsmDs5c7" target="_blank" rel="noopener" title="Walk through a demo, align on referral fit, and get your questions on the partner program answered." style="background: var(--gold); color: rgb(0, 0, 0); font-weight: 600; font-size: 14px; padding: 10px 18px; border-radius: var(--radius-md); flex: 0 0 auto; white-space: nowrap;">Book a call</a>
-  </nav>
+      <nav class="kz-nav-links" aria-label="Primary">
+        
+              <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
+                <a class="kz-mega-trigger" href="../../product/" aria-expanded="false" aria-haspopup="true">
+                  Product <span class="kz-mega-caret">▾</span>
+                </a>
+                <div class="kz-mega-panel kz-drop-panel" role="menu">
+                  <a class="kz-drop-link" href="../../product/">Overview</a>
+<a class="kz-drop-link" href="../../integrations/">Integrations</a>
+                </div>
+              </span><span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;"><button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">Product Guides <span class="kz-mega-caret">▾</span></button><div class="kz-mega-panel kz-mega-panel--simple" role="menu"><a class="kz-mega-link" href="/us/for/account-manager/">Client Service / Account Manager</a>
+<a class="kz-mega-link" href="/us/for/client-service-director/">Head of Client Services</a>
+<a class="kz-mega-link" href="/us/for/leadership/">Senior Leadership</a>
+<a class="kz-mega-link" href="/us/for/head-of-ai/">Head of AI / CTO</a>
+<a class="kz-mega-link" href="/us/for/project-manager/">Project Manager</a>
+<a class="kz-mega-link" href="/us/for/new-business/">New Business / Sales</a>
+<a class="kz-mega-link" href="/us/for/performance/">Performance / Operations</a>
+<a class="kz-mega-link" href="/us/for/strategy-creative-marketing/">Strategy, Creative, Marketing</a></div></span><a href="../../pricing/">Get a Quote</a>
+              <span class="kz-mega-wrap" data-mega-menu style="position:relative;display:inline-block;">
+                <button type="button" class="kz-mega-trigger" aria-expanded="false" aria-haspopup="true">
+                  Resources <span class="kz-mega-caret">▾</span>
+                </button>
+                <div class="kz-mega-panel kz-drop-panel" role="menu">
+                  <a class="kz-drop-link" href="../../resources/">All resources</a>
+<a class="kz-drop-link" href="../../blog/">Blog</a>
+<a class="kz-drop-link" href="../../resources/white-paper/">Client Service Benchmark 2026</a>
+<a class="kz-drop-link" href="../../resources/client-health-playbook/">Client Health Playbook</a>
+<a class="kz-drop-link" href="../../case-studies/">Case studies</a>
+<a class="kz-drop-link" href="../../knowledge-hub/">Knowledge Hub</a>
+<a class="kz-drop-link" href="../../hall-of-fame/">Hall of Fame</a>
+<a class="kz-drop-link" href="../../faq/">FAQs</a>
+<a class="kz-drop-link" href="../../security/">Security</a>
+                </div>
+              </span><a href="../../about/">About</a><a href="../../referral-partners/">Partner Programme</a>
+      </nav>
+      <div class="kz-nav-cta">
+        <a class="kz-btn kz-btn-ghost kz-nav-login" href="https://app.kaizan.ai/">Login</a>
+        <a class="kz-btn kz-btn-yellow" href="/us/demo/">Book a demo</a>
+        <button class="kz-nav-toggle" aria-label="Open menu" type="button"><span class="bar"></span></button>
+      </div>
+    </header>
 
   <header data-dc-tpl="13" style="background: rgb(0, 0, 0); color: var(--cream); padding: 64px clamp(20px, 5vw, 40px) 56px; text-align: center;">
     
