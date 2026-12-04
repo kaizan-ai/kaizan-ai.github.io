@@ -8423,6 +8423,13 @@ def build_us_locale():
 
         html = f.read_text(encoding='utf-8')
 
+        # Hand-written source pages (e.g. the white paper) carry their own header; swap it for
+        # the shared nav so they match the rest of the site. Idempotent.
+        if 'class="kz-page wp-page"' in html:
+            html = re.sub(r'<header class="kz-nav" role="banner">.*?</header>\s*',
+                          lambda _m: nav_html(len(rel.parts) - 1, active='Resources').strip() + '\n\n      ',
+                          html, count=1, flags=re.S)
+
         # 1. Self-canonical + hreflang on every indexable UK page (idempotent),
         #    and resolve the JSON-LD URL/language tokens for the UK page itself.
         html = _enrich_page_schema(_inject_default_schema(_inject_seo_head(html, path), path), path)
@@ -9640,8 +9647,8 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
           .kz-hero-dot--sage { left: 60px; top: -30px; width: 6px; height: 6px; background: #7FB59E; animation-delay: .9s; }
           @keyframes heroFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
           @media (prefers-reduced-motion: reduce) { .kz-hero-bubble, .kz-hero-dot, .kz-trial-bubble { animation: none; } }
-          .kz-trial-col { position: relative; display: flex; flex-direction: column; }
-          .kz-trial-col > .kz-trial { flex: 1; }
+          .kz-trial-col { position: relative; display: flex; flex-direction: column; align-self: center; }
+          .kz-trial-col > .kz-trial { flex: 0 0 auto; }
           .kz-trial-bubble {
             position: absolute; top: -44px; right: -12px; z-index: 0;
             width: 150px; height: 96px; padding: 18px 20px;
@@ -9804,7 +9811,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
               0 14px 28px -8px rgba(255,185,0,.55),
               0 34px 64px -22px rgba(40,30,15,.5);
           }
-          .kz-trial-form { flex: 1; display: flex; flex-direction: column; }
+          .kz-trial-form { display: flex; flex-direction: column; }
           .kz-trial-form, .kz-trial-done { position: relative; }
           .kz-trial-title { margin: 0; font-size: 27px; font-weight: 700; letter-spacing: -.68px; line-height: 1.2; color: var(--kz-ink); }
           .kz-trial-sub { margin: 10px 0 0; font-size: 16px; font-weight: 500; line-height: 1.55; color: rgba(0,0,0,.72); }
@@ -10425,6 +10432,20 @@ def main():
     _partner_head = (
         f'<link rel="stylesheet" href="/assets/css/partner.css{asset_v("assets/css/partner.css")}">'
         f'<script defer src="/assets/js/partner.js{asset_v("assets/js/partner.js")}"></script>\n</head>')
+    # Swap the export's sub-brand bar for the shared site nav (needs the site CSS/JS).
+    _ref_nav_re = re.compile(r'<nav data-dc-tpl="5".*?</nav>', re.S)
+    _ref_site_head = (
+        f'<link rel="stylesheet" href="/assets/css/tokens.css{asset_v("assets/css/tokens.css")}">'
+        f'<link rel="stylesheet" href="/assets/css/site.css{asset_v("assets/css/site.css")}">'
+        f'<script defer src="/assets/js/site.js{asset_v("assets/js/site.js")}"></script>\n')
+    def _ref_with_nav(h, us):
+        nav = nav_html(2 if us else 1).strip()
+        if us:
+            nav = nav.replace('href="/"', 'href="/us/"').replace('href="/for/', 'href="/us/for/').replace('href="/demo/', 'href="/us/demo/')
+        h = _ref_nav_re.sub(lambda _m: nav, h, count=1)
+        return h.replace('<style', _ref_site_head + '<style', 1)
+    ref_usd = _ref_with_nav(ref_usd, True)
+    ref_gbp = _ref_with_nav(ref_gbp, False)
     ref_usd = ref_usd.replace('</head>', _partner_head, 1)
     ref_gbp = ref_gbp.replace('</head>', _partner_head, 1)
     ref_gbp = _resolve_ld(_inject_default_schema(_inject_seo_head(ref_gbp, '/referral-partners/'),
