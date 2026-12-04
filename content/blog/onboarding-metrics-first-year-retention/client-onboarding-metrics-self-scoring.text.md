@@ -13,4 +13,4 @@ Score each metric 0, 1 or 2, then add them up. Total: 0 to 10.
 - **Total score 7+:** Top-cohort territory on the behaviours this benchmark can measure
 - **Total score under 4:** Look closer this week, not next quarter
 
-Source: Kaizan, The 2026 Client Service Report (2026). Correlational comparison of top and bottom cohorts, not a controlled study.
+Source: Kaizan, The Client Service Benchmark 2026 (2026). Correlational comparison of top and bottom cohorts, not a controlled study.

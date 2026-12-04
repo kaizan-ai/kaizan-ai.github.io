@@ -84,7 +84,7 @@ PRODUCT_MENU = [
 RESOURCES_MENU = [
     ('All resources', 'resources/',      'is-mute'),
     ('Blog',          'blog/',           'is-mute'),
-    ('White paper',   'resources/white-paper/', 'is-mute'),
+    ('Client Service Benchmark 2026',   'resources/white-paper/', 'is-mute'),
     ('Client Health Playbook', 'resources/client-health-playbook/', 'is-mute'),
     ('Case studies',  'case-studies/',   'is-mute'),
     ('Knowledge Hub', 'knowledge-hub/',  'is-mute'),
@@ -896,7 +896,7 @@ INSIGHTS_POSTS = [
          d='A 6-minute walk-through of the AI Assistant capturing a real client call and shipping the work behind it.',
          meta='6 min watch', author='Kaizan team', date='28 Apr 2026',
          img=cover('#0A0A0A', '#3A3A3A', '02')),
-    dict(cat='WHITE PAPER', t='The 146% paradox',
+    dict(cat='BENCHMARK 2026', t='The 146% paradox',
          d='Why headline numbers hide risk, and the four leading indicators that actually predict the next year.',
          meta='18 min · gated', author='Pravin Paratey', date='21 Apr 2026',
          img=cover('#F1ECDD', '#E0D6BB', '03')),
@@ -3896,7 +3896,7 @@ def render_persona(slug: str) -> str:
           <p class="kz-lede" style="margin-top:26px;max-width:560px;">{E(p['sub'])}</p>
           <div class="kz-flex" style="gap:10px;margin-top:28px;">
             <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="/demo/">Book a demo →</a>
-            <a class="kz-btn kz-btn-ghost" style="padding:14px 22px;" href="../../resources/white-paper/">Download CARE white paper</a>
+            <a class="kz-btn kz-btn-ghost" style="padding:14px 22px;" href="../../resources/white-paper/">Download Client Service Benchmark 2026</a>
           </div>
         </div>
         <div class="kz-persona-quote{nudge_cls}">
@@ -4501,8 +4501,8 @@ def render_blog_post(post: dict) -> str:
 
 
 RESOURCES_HUB = [
-    ('The 2026 Client Service Report', 'resources/white-paper/', '#FFB900', '#FFD86B', 'WP',
-     'White paper', 'The Best vs The Rest: what separates the client service teams that keep and grow clients.'),
+    ('The Client Service Benchmark 2026', 'resources/white-paper/', '#FFB900', '#FFD86B', 'WP',
+     'Client Service Benchmark 2026', 'The Best vs The Rest: what separates the client service teams that keep and grow clients.'),
     ('The Client Health Playbook', 'resources/client-health-playbook/', '#FFD86B', '#FFB900', 'CH',
      'Playbook', 'See client risk before it is too late: the habits of the best client teams, the CARE framework and a plan you can start today.'),
     ('Blog', 'blog/', '#FFD86B', '#FFE9A8', 'Bl',
@@ -4722,7 +4722,7 @@ def render_client_health_playbook() -> str:
       <h2>Most teams learn a client is unhappy <span class="pb-hl">too late</span> to change the outcome.</h2>
       <p class="pb-lede">The cause is rarely a lack of care. It is how relationship health gets measured: monthly, from memory, one account manager at a time. Three numbers from the playbook.</p>
       <div class="pb-nums">
-        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', '2024 RSW/US New Year Outlook Report')}
+        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', 'RSW/US 2024 Agency New Business Report')}
         {number('#06D6A0', '2.2&times;', 'more risks logged by top accounts than bottom accounts: 15.3 against 6.9 a year.', 'A quiet risk register is the warning sign')}
         {number('#4CC9F0', '7.1', 'CSAT where measured, for top and bottom accounts alike. Top accounts are measured 41 times a year, bottom 14.', 'The CSAT gap is a measurement gap')}
       </div>
@@ -7633,11 +7633,11 @@ def render_white_paper_confirmation() -> str:
         <div class="kz-trial-badge" style="justify-content:center;"><span class="dot"></span>On its way</div>
         <h1 class="kz-h1" style="margin-top:18px;font-size:34px;">Thanks, check your inbox.</h1>
         <p class="kz-lede" style="margin-top:16px;">
-          We&rsquo;ve sent the CARE white paper to your email address, it should land in
+          We&rsquo;ve sent the Client Service Benchmark 2026 to your email address, it should land in
           the next few minutes. If it didn&rsquo;t open in a new tab, you can download it below.
         </p>
         <div style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-          <a class="kz-btn kz-btn-yellow" href="/assets/white-paper/kaizan-white-paper.pdf" target="_blank" rel="noopener">Download the white paper</a>
+          <a class="kz-btn kz-btn-yellow" href="/assets/white-paper/kaizan-white-paper.pdf" target="_blank" rel="noopener">Download the Client Service Benchmark 2026</a>
           <a class="kz-btn kz-btn-ghost" href="/">Back to homepage</a>
         </div>
       </div>
@@ -7646,7 +7646,7 @@ def render_white_paper_confirmation() -> str:
     {footer_html(1)}
     '''
     return page_head('Thanks for downloading', 1,
-                     "The CARE white paper is on its way to your inbox.",
+                     "The Client Service Benchmark 2026 is on its way to your inbox.",
                      extra_head='<meta name="robots" content="noindex">') + body + page_foot()
 
 
@@ -9185,7 +9185,7 @@ def _cs_modules_html() -> str:
 
 
 def _wp_inner_html() -> str:
-    """Copy + two-field form for the 2026 Client Service Report (white paper).
+    """Copy + two-field form for the Client Service Benchmark 2026 (white paper).
     Shared by the homepage strip and the blog pop-up; submits to the same
     HubSpot form as /resources/white-paper/ via assets/js/wp-strip.js."""
     roles = ['Head of Client Services / CS', 'Client Success Manager', 'Account Director / Manager',
@@ -9201,13 +9201,13 @@ def _wp_inner_html() -> str:
                     for n in ('report-page-01', 'report-page-08', 'report-page-care'))
     return f'''<div class="wp-strip__in">
         <div class="wp-strip__copy">
-          <span class="wp-strip__badge"><i></i>The 2026 Client Service Report &middot; Free</span>
+          <span class="wp-strip__badge"><i></i>The Client Service Benchmark 2026 &middot; Free</span>
           <h2 class="wp-strip__title">What drives higher Revenue &amp; CSAT in the top 10% of account teams</h2>
           <p>The Best vs The Rest: a first-of-its-kind benchmark drawn from 11M+ client conversations, all anonymised. It compares client service professionals where relationships grow with those where they slip away, and shows the 8 behaviours that mark the top 10% of account teams, the KPIs that lead to happy clients and the CARE framework.</p>
           <div class="wp-strip__pages" aria-hidden="true">{pages}</div>
         </div>
         <form class="wp-strip__form" novalidate>
-          <h3>Download the 2026 Report</h3>
+          <h3>Download the Client Service Benchmark 2026</h3>
           <label class="wp-strip__field"><span>Work email</span>
             <input type="email" name="email" placeholder="you@company.com" required autocomplete="email">
             <div class="wp-strip__err" role="alert"></div></label>

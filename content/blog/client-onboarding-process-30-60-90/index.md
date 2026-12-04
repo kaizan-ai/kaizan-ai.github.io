@@ -25,7 +25,7 @@ A client onboarding process, also called a client onboarding workflow, is the st
 
 Run the full version below for new clients when a new client signs, when an existing client moves to a materially different scope (a new service line, a new region, a new budget tier), or when the account lead on a live relationship changes and the client notices the gap. Compress it to a one-week version for a small project-based engagement with a single stakeholder and a fixed end date. The plan still holds: lock scope, name the decision-maker, agree how you'll report, and schedule the first proactive check-in, so everyone stays on the same page. You're just running all four in week one instead of spreading them across 90 days.
 
-Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, according to the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
+Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, according to the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
 
 ## Before day 1: the handover from sales and the kickoff call (Week 0)
 

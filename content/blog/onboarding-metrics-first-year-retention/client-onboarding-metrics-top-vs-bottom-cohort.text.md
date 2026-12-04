@@ -8,4 +8,4 @@
 | Client-initiated email threads per account per year | 186 | 541 | 2.91x |
 | Decision-maker emails per account per month | 22.1 | 45.7 | 2.06x |
 
-Flat on purpose: decision-maker coverage (50.0% vs 52.7%) and client-to-team ratio (9.12 in both). Source: Kaizan, The 2026 Client Service Report. Correlational, not a controlled study.
+Flat on purpose: decision-maker coverage (50.0% vs 52.7%) and client-to-team ratio (9.12 in both). Source: Kaizan, The Client Service Benchmark 2026. Correlational, not a controlled study.

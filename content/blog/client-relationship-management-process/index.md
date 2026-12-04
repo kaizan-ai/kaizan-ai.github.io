@@ -24,7 +24,7 @@ A client relationship management process is the sequence a client-facing team fo
 
 - The five-step client relationship management process most blogs describe is a sales funnel. It was built to turn a lead into a client, and it stops there. An agency, consultancy, or professional services firm managing retainer accounts needs a process that keeps running for years, not one that ends at conversion.
 - Every step below names an owner and a time estimate, so it can be assigned, not just read.
-- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints ([2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/)).
+- Proactivity is the step teams skip most, and it is also the top reason clients leave. 45% of marketers name "lack of proactivity" as the number one reason they review a new agency, ahead of creative or strategy complaints ([RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/)).
 - Struggling accounts usually warn you first. In Kaizan's own benchmark data, roughly 69% of accounts later flagged as at risk had already surfaced a warning sign in conversation at least once, and 38% did so repeatedly. The signal is rarely missing. It is rarely noticed.
 - None of this requires replacing your CRM. It requires deciding who owns each step, and which parts get logged automatically instead of left to memory.
 
