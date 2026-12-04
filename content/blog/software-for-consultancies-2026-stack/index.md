@@ -161,7 +161,7 @@ A new tool earns a place by connecting to the ones you run. Check HubSpot, Sales
 
 ### Permissions And Security: Engagement-Level Access
 
-Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any pilot which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, and SSO with SCIM. Ask Kaizan for its current security position ([security](https://kaizan.ai/security/)). Kaizan's own software holds data in the UK only. Some third-party providers store their data in the U.S. or Europe.
+Consultancies handle commercially sensitive material. Proposals, negotiation positions and engagement details must stay with the engagement team. Ask for role-based access scoped by account, team or client, and decide before any trial which calls and clients the tool may touch. One global consultancy we work with keeps consulting engagements behind project codes and restricted teams, so it set permissions first and scoped the rollout to client-relationship work. Look for SOC 2 Type II, a zero-retention policy on model training, and SSO with SCIM. Ask Kaizan for its current security position ([security](https://kaizan.ai/security/)). Kaizan's own software holds data in the UK only. Some third-party providers store their data in the U.S. or Europe.
 
 ### AI Features Worth Paying For, And The Gimmicks
 
@@ -248,7 +248,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 - **Map your current stack.** List every tool, owner, seat count and cost. Aim to do it in 60 minutes.
 - **Count clients, not only seats.** Per-seat tools scale with headcount. Per-client tools scale with portfolio. Model both at your size.
 - **Test manual entry against automatic capture.** If your team must type the data, uptake will decide the outcome. Choose capture that needs no extra admin.
-- **Pilot on five accounts for 14 days.** Pick a mix: two healthy accounts, two uncertain, one you worry about. Check whether the tool tells you something you did not know.
+- **Trial on five accounts for 14 days.** Pick a mix: two healthy accounts, two uncertain, one you worry about. Check whether the tool tells you something you did not know.
 - **Ask what each buyer needs to see.** The CEO wants revenue at risk. The CFO wants cost and payback. The COO wants uptake and admin time per account director.
 - **Score the shortlist.** Weight the criteria, score each tool, and rank them.
 
@@ -256,7 +256,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 
 Costs fall into three models. Per-seat tools charge per user per month, so cost grows with headcount. Quote-based suites price by modules and users, so implementation is part of the bill. Per-client platforms charge by portfolio size.
 
-Kaizan includes unlimited users. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
+Kaizan includes unlimited users. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a [free 14-day trial](https://kaizan.ai/14-day-free-trial/) on your own data (get a quote).
 
 ### Cost At 25, 50 And 100 Clients
 
@@ -320,7 +320,7 @@ Three firms describe the shift in their own words.
 >
 > COO, Agency Client A
 
-One boundary example matters for consultancies. A global consultancy we work with keeps engagement calls restricted to named project teams. It started with client-relationship and CRM intelligence, set permissions first, and treats engagement-level pilots as a separate decision. That sequencing is the one I would copy.
+One boundary example matters for consultancies. A global consultancy we work with keeps engagement calls restricted to named project teams. It started with client-relationship and CRM intelligence, set permissions first, and treats engagement-level trials as a separate decision. That sequencing is the one I would copy.
 
 ## FAQs
 
@@ -334,7 +334,7 @@ Cost depends on the pricing model. Per-seat tools charge per user per month, and
 
 ### Is There Free Software For Consultancies?
 
-Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day pilot on your own client data.
+Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day trial on your own client data.
 
 ### Do We Need It If We Already Have A CRM Or A PSA?
 
@@ -342,7 +342,7 @@ Yes, if you cannot say which clients are at risk and why. A CRM records contacts
 
 ### How Long Does It Take To Roll Out?
 
-It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day pilot delivers client health scores and findings by day 14.
+It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day trial delivers client health scores and findings by day 14.
 
 ### What Is The Return On This?
 
@@ -350,6 +350,6 @@ Measure return in revenue protected and retainer growth won, not hours saved. In
 
 ### Will The Team Actually Use It?
 
-Uptake follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and pilot on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work.
+Uptake follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and trial on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work.
 
 **Run the numbers, and** [**book a demo**](https://kaizan.ai/pricing/) **when you want to see your own clients scored.**

@@ -153,6 +153,6 @@ A RAG status is a traffic light system that shows the overall health of each cli
 
 Follow a structured re-engagement approach. Our guide to [re-engaging inactive clients](/blog/playbooks-and-templates/re-engage-inactive-clients/) shows what to do next. See also how teams move [from reactive to proactive](/blog/client-health/from-reactive-to-proactive-client-teams/).
 
-Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+Want to see this on your own client data? Start a free 14-day trial of Kaizan.
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

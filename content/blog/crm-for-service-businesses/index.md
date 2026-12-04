@@ -172,7 +172,7 @@ Closing this gap on an existing CRM for service business teams takes six steps, 
 3. **Add automatic conversation capture** across the tools client teams already use for calls and email, so the signal stops depending on someone remembering to log it.
 4. **Score relationship health separately from pipeline stage**, using a framework that reflects the **CRM features** you actually need, from reporting and scoring to stakeholder activity, relationship depth, and expansion readiness, not a single CSAT number.
 5. **Make the score and the risk flags visible where leadership already looks**, with the evidence linked rather than buried in a separate tool.
-6. **Pilot on a handful of accounts first.** A 14-day pilot on real client data will tell you more than a demo with sample records, and will show whether the setup supports the **right CRM** workflow for the team before you scale.
+6. **Trial on a handful of accounts first.** A 14-day trial on real client data will tell you more than a demo with sample records, and will show whether the setup supports the **right CRM** workflow for the team before you scale.
 
 ## Frequently Asked Questions
 

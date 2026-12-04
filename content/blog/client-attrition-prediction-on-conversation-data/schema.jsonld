@@ -77,8 +77,8 @@
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Week 4: pilot the action loop on five accounts",
-          "text": "Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the pilot is to prove the loop from signal to action works before rolling it across the whole portfolio."
+          "name": "Week 4: trial the action loop on five accounts",
+          "text": "Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the trial is to prove the loop from signal to action works before rolling it across the whole portfolio."
         }
       ]
     },

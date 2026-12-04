@@ -187,7 +187,7 @@ For a head of AI or technology taking this to a client security review, that las
 1. **Week 1: connect the conversation sources.** Email, calendar, call recording tools, and the CRM. This step determines whether the model has anything real to read.
 2. **Week 2: let a baseline build.** Resist the urge to act on day-one scores. A model needs a few weeks of live conversation to separate signal from noise on a new account base.
 3. **Week 3: calibrate against known outcomes.** Flag the accounts everyone already knows are shaky, and the ones everyone is confident about. Check whether the scores agree with what the team already knows. Disagreement here is useful information, not a failure.
-4. **Week 4: pilot the action loop on five accounts.** Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the pilot is to prove the loop from signal to action works before rolling it across the whole portfolio.
+4. **Week 4: trial the action loop on five accounts.** Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the trial is to prove the loop from signal to action works before rolling it across the whole portfolio.
 
 **Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/) and the [2026 Client Service Report](https://kaizan.ai/resources/white-paper/).
 

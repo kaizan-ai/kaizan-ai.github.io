@@ -143,7 +143,7 @@ This list mixes four categories on purpose: general CRMs with account features, 
 
 **Do we need account management software if we already have a CRM?** Usually yes, because a CRM and account management software answer different questions. The right account management software should fit your team’s workflows and the tools you already use. The exception is a firm managing a handful of very large accounts, where a key-account tool on top of the CRM may close the gap.
 
-**How much does account management software cost?** Three pricing models: per seat ($12–$150/user/month), per client, and quote-based. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count. Run the numbers for your own ratio of staff to clients, and use free trials or demos before you choose account management software.
+**How much does account management software cost?** Three pricing models: per seat ($12–$150/user/month), per client, and quote-based. Kaizan includes unlimited users; get a quote for your own client count. Run the numbers for your own ratio of staff to clients, and use free trials or demos before you choose account management software.
 
 **How should we evaluate options?** Compare customisation, onboarding, integrations and reporting against your team size, current workflows and growth plans. Then test the shortlist on real accounts: ask whether the tool captures updates automatically or needs manual logging, and whether it flags risk from real conversations before retainer renewal.
 
@@ -151,7 +151,7 @@ This list mixes four categories on purpose: general CRMs with account features, 
 
 **What does each person in the buying committee need to see?** The Head of Client Service needs proof it replaces the manual spreadsheet. The Head of Ops/COO needs cost to deliver and adoption proof. The CEO/CFO needs revenue protected and expanded. Use the buying-committee matrix in this guide to show each person the evidence they will ask for.
 
-**Will this replace our RAG spreadsheet?** If the tool captures activity automatically and scores health continuously, yes. If it still requires manual logging, it's a prettier spreadsheet, not a replacement. Ask each vendor what the tool captures without a human typing anything, and pilot it against your current monthly RAG update.
+**Will this replace our RAG spreadsheet?** If the tool captures activity automatically and scores health continuously, yes. If it still requires manual logging, it's a prettier spreadsheet, not a replacement. Ask each vendor what the tool captures without a human typing anything, and trial it against your current monthly RAG update.
 
 **Will the team actually use it?** Adoption lives or dies on whether the tool requires manual logging. An intuitive user interface matters here too, alongside automatic capture. Automatic capture tools see far higher sustained use, because logging is the first thing to slip when the team gets busy, and manual entry is where rollouts quietly die.
 

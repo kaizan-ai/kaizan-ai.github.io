@@ -200,6 +200,6 @@ It is a two-dimensional grid with influence on one axis and interest on the othe
 
 Review it regularly, because clients move around the grid as relationships evolve. Client success software can help by showing stakeholder coverage, sentiment and date of last contact from your emails and calls. See how it works in our [client success software](/client-success-software/) overview.
 
-If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? Start a free 14-day trial of Kaizan.
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

@@ -159,7 +159,7 @@
           "name": "What does switching from AgencyAnalytics involve, if we decide to add a relationship layer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nothing about your reporting tool has to change, and your client reports keep running as they are. Adding a relationship-intelligence layer is a read-only connection to calendars, inboxes and meeting tools, typically piloted on a slice of the book over 14 days before any wider rollout."
+            "text": "Nothing about your reporting tool has to change, and your client reports keep running as they are. Adding a relationship-intelligence layer is a read-only connection to calendars, inboxes and meeting tools, typically trialled on a slice of the book over 14 days before any wider rollout."
           }
         },
         {

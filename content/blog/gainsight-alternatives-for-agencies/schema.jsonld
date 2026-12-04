@@ -243,8 +243,8 @@
         {
           "@type": "HowToStep",
           "position": 4,
-          "name": "Run a pilot on a small, representative slice of the book",
-          "text": "Run a pilot on a small, representative slice of the book, not the easiest five accounts. A 14-day pilot on real, messy accounts is a far better test than a clean demo account."
+          "name": "Run a trial on a small, representative slice of the book",
+          "text": "Run a trial on a small, representative slice of the book, not the easiest five accounts. A 14-day trial on real, messy accounts is a far better test than a clean demo account."
         },
         {
           "@type": "HowToStep",
@@ -316,7 +316,7 @@
           "name": "What does switching from an enterprise platform involve?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, piloting on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.",
+            "text": "Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, trialling on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.",
             "inLanguage": "@@LANG@@"
           }
         },

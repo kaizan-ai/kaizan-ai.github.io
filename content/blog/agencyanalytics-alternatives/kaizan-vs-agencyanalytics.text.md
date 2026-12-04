@@ -8,6 +8,6 @@
 | Reporting | Branded, scheduled client-facing reports | Internal portfolio and account views for the team, not a client-facing report |
 | Integrations | 85+ marketing and ad platforms | Calendars, email, meeting tools, CRM and chat, plus API and MCP access |
 | Price model | Per client, feature-complete on one plan | Per client, unlimited users on every tier |
-| Time to first win | Minutes to connect a data source and generate a first report | A 14-day free pilot on the firm's own client data, with findings by day 14 |
+| Time to first win | Minutes to connect a data source and generate a first report | A 14-day free trial on the firm's own client data, with findings by day 14 |
 
 Different jobs. One reports campaign results; the other tracks the client relationship.

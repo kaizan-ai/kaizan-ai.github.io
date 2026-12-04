@@ -208,7 +208,7 @@
           "name": "How do we roll a portal out to existing clients?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pilot with five accounts, never the whole book. Tell each client what changes, what stays in email and when the first update lands. Seed the portal with current files and open actions before you invite clients. Review usage after 30 days, then extend to the next group.",
+            "text": "Trial with five accounts, never the whole book. Tell each client what changes, what stays in email and when the first update lands. Seed the portal with current files and open actions before you invite clients. Review usage after 30 days, then extend to the next group.",
             "inLanguage": "@@LANG@@"
           }
         },

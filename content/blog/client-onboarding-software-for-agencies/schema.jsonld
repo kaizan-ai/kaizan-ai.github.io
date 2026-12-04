@@ -146,7 +146,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is the real adoption risk, so test it in a 14-day pilot before signing an annual contract. A tool that requires manual status updates gets treated exactly like the spreadsheet it replaced, and usage quietly drops within a quarter. Ask every vendor in the pilot how much of the status update is automatic versus typed by a human.",
+            "text": "This is the real adoption risk, so test it in a 14-day trial before signing an annual contract. A tool that requires manual status updates gets treated exactly like the spreadsheet it replaced, and usage quietly drops within a quarter. Ask every vendor in the trial how much of the status update is automatic versus typed by a human.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -185,7 +185,7 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Run a 14-day pilot on five real accounts",
+          "name": "Run a 14-day trial on five real accounts",
           "text": "Not a demo with sample data. Five live onboardings, with the account directors who'll actually use it, before you sign an annual contract."
         },
         {

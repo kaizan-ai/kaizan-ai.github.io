@@ -116,7 +116,7 @@ Most firms are not starting from nothing; they are moving from spreadsheets, leg
 - **Who owns the first calibration.** Someone needs to sign off on what "at risk" means for your book before the first exec report goes out. Without an owner, the first wrong-looking score becomes a reason to distrust the whole system.
 - **What happens to the old tool.** Decide in advance whether the usage-data tool, if there was one, gets switched off immediately or kept running for the handful of clients where it genuinely applies. A pure prediction tool may be easier to retire than a broader subscription management system that also handles billing or account admin. Paying for two overlapping systems past the parallel-run period is the most common unforced cost in a switch like this.
 
-A 14-day pilot on your own data, before any commercial conversation, is the fastest way to test most of this and whether the software will improve retention without the risk of a full switch. Kaizan runs this as standard ([kaizan.ai/pricing](https://kaizan.ai/pricing/)); ask any vendor on your shortlist whether they offer the same, and treat a no as information.
+A 14-day trial on your own data, before any commercial conversation, is the fastest way to test most of this and whether the software will improve retention without the risk of a full switch. Kaizan runs this as standard (kaizan.ai/pricing); ask any vendor on your shortlist whether they offer the same, and treat a no as information.
 
 ## How we approached this
 

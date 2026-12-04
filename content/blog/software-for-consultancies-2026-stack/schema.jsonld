@@ -236,7 +236,7 @@
           "name": "Is there free software for consultancies?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day pilot on your own client data.",
+            "text": "Yes, for parts of the stack. HubSpot offers a free CRM for contacts and deals. Free tiers stop where consultancies need help most: multi-team permissions, utilisation reporting and client health. Kaizan offers a free 14-day trial on your own client data.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -254,7 +254,7 @@
           "name": "How long does it take to roll out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day pilot delivers client health scores and findings by day 14.",
+            "text": "It depends on the type. CRMs and time trackers typically go live in days but need weeks of entry before reports mean anything. PSA suites typically take weeks to months to configure. With Kaizan you connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week, and its free 14-day trial delivers client health scores and findings by day 14.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -272,7 +272,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Adoption follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and pilot on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work. Run the numbers, and book a demo when you want to see your own clients scored.",
+            "text": "Adoption follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and trial on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work. Run the numbers, and book a demo when you want to see your own clients scored.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -311,7 +311,7 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Pilot on five accounts for 14 days",
+          "name": "Trial on five accounts for 14 days",
           "text": "Pick a mix: two healthy accounts, two uncertain, one you worry about. Check whether the tool tells you something you did not know."
         },
         {

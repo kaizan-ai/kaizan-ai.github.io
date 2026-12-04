@@ -96,7 +96,7 @@ Most agencies searching for an AgencyAnalytics alternative are actually looking 
 | Reporting | Branded, scheduled client-facing reports | Internal portfolio and account views for the team, not a client-facing report |
 | Integrations | 85+ marketing and ad platforms, with common reporting sources like Google Analytics and Google Ads | Calendars, email, meeting tools, CRM and chat, plus [API and MCP access](https://kaizan.ai/integrations/) |
 | Price model | Per client, feature-complete on one plan | Get a quote; unlimited users |
-| Time to first win | Minutes to connect a data source and generate a first report | A 14-day free pilot on the firm's own client data, with findings by day 14 |
+| Time to first win | Minutes to connect a data source and generate a first report | A 14-day free trial on the firm's own client data, with findings by day 14 |
 
 ### Where AgencyAnalytics wins
 
@@ -134,14 +134,14 @@ Running both does not mean paying twice for the same thing. A reporting tool and
 
 1. Keep your reporting tool if clients already see and like it, including any customisable reports. Nothing here requires ripping it out.
 2. Connect calendars, inboxes and meeting tools to a relationship-intelligence layer; this is a read-only connection, not a data migration.
-3. Run a 14-day pilot on a representative slice of the book (a mix of healthy, flat and at-risk accounts), not just your best clients.
+3. Run a 14-day trial on a representative slice of the book (a mix of healthy, flat and at-risk accounts), not just your best clients.
 4. Set one question you want answered by day 14: for example, "which of these ten accounts would we not have flagged as at risk without this."
 5. Decide who owns the weekly look at relationship health, separate from whoever owns the monthly client report.
 6. Retire any manual RAG spreadsheet only once the new layer has covered a full reporting cycle, so nothing falls through the gap.
 
 ## What this actually costs
 
-AgencyAnalytics' Core plan runs $20 to $25 per client, per month, in USD, with Enterprise volume pricing available from 25 clients. Kaizan includes unlimited users at no extra cost; [get a quote](https://kaizan.ai/pricing/) for your own client count. Figures checked November 2026; confirm current pricing and any local-currency quote directly with each vendor before budgeting. Across alternatives, pricing models vary widely, so check limits on clients, dashboards, and connected accounts, compare key pricing metrics alongside plan caps and feature access, note where vendors switch to custom pricing for larger teams, and, for smaller agencies, confirm whether advanced features sit behind higher tiers or whether a free plan or free trial changes the near-term cost.
+AgencyAnalytics' Core plan runs $20 to $25 per client, per month, in USD, with Enterprise volume pricing available from 25 clients. Kaizan includes unlimited users at no extra cost; get a quote for your own client count. Figures checked November 2026; confirm current pricing and any local-currency quote directly with each vendor before budgeting. Across alternatives, pricing models vary widely, so check limits on clients, dashboards, and connected accounts, compare key pricing metrics alongside plan caps and feature access, note where vendors switch to custom pricing for larger teams, and, for smaller agencies, confirm whether advanced features sit behind higher tiers or whether a free plan or free trial changes the near-term cost.
 
 As one illustrative example (not a guarantee, and not specific to any one firm): a 150-employee professional services firm with roughly 60 client-facing staff and 70 active clients, at an average client value of $140,000 a year, is carrying a portfolio worth around $9.8 million. Professional-services client retention benchmarks vary by source; using [79% for professional services (First Page Sage, November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/) as a working assumption puts a modelled $2.06 million of that portfolio at risk from client attrition in a typical year. Kaizan's ROI methodology models the revenue that early signals could protect, which you can test against this illustrative portfolio. Run your own numbers against your own client count and average value; this worked example uses assumptions chosen for illustration, not your firm's actual figures.
 
@@ -164,13 +164,13 @@ Decide whether your team needs campaign-level performance visibility or relation
 Yes. Many agencies use AgencyAnalytics for automated reporting and Kaizan for relationship insight, so each tool covers a different layer of client work. The reporting side keeps its data visualisation options for different client needs, while Kaizan helps teams understand relationship health, risks and next best actions.
 
 **What does switching from AgencyAnalytics involve, if we decide to add a relationship layer?**
-Nothing about your reporting tool has to change, and your client reports keep running as they are. Adding a relationship-intelligence layer is a read-only connection to calendars, inboxes and meeting tools, typically piloted on a slice of the book over 14 days before any wider rollout.
+Nothing about your reporting tool has to change, and your client reports keep running as they are. Adding a relationship-intelligence layer is a read-only connection to calendars, inboxes and meeting tools, typically trialled on a slice of the book over 14 days before any wider rollout.
 
 **Where is each one the wrong choice?**
 AgencyAnalytics is the wrong choice if what you actually need is early warning on attrition risk; it was not built to score relationship health. Kaizan is the wrong choice if all you need is a branded client report with no interest in internal risk or upsell visibility; a reporting tool alone covers that.
 
 ---
 
-To see what a relationship-intelligence layer would have caught on your own book of business, [book a 14-day pilot](https://kaizan.ai/pricing/). A basic dashboard may be the wrong fit if you need competitive analysis or deeper advanced data blending. Teams with advanced data needs may outgrow simpler tools and require a more specialised reporting setup.
+To see what a relationship-intelligence layer would have caught on your own book of business, [book a 14-day trial](https://kaizan.ai/14-day-free-trial/). A basic dashboard may be the wrong fit if you need competitive analysis or deeper advanced data blending. Teams with advanced data needs may outgrow simpler tools and require a more specialised reporting setup.
 
 Related guides: [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/), which covers client reporting as one of eight jobs.

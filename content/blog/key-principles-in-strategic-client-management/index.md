@@ -188,6 +188,6 @@ Identifying key clients usually starts with client segmentation. A stakeholder m
 
 There are four routes: reading, going to events, gaining hands-on experience and taking a rounded approach that combines them. Experience across a wide range of clients and sectors is often the most valuable. Whatever you read or attend, apply what you learn to real accounts.
 
-Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? Start a free 14-day trial of Kaizan.
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
