@@ -17,7 +17,6 @@
 - [Scale Digital · Case study](https://kaizan.ai/case-studies/scale/): Expansion signals that used to take weeks now hit the desk same day. A Scale Digital case study from Kaizan.
 - [The Kite Factory · Case study](https://kaizan.ai/case-studies/the-kite-factory/): Three saves in one quarter that we would have missed. A The Kite Factory case study from Kaizan.
 - [Verkeer · Case study](https://kaizan.ai/case-studies/verkeer/): How Verkeer cut QBR prep from 6 hours to 40 minutes. A Verkeer case study from Kaizan.
-- [Client Success Software for Professional Services](https://kaizan.ai/client-success-software/): Client success software for digital agencies, consultancies and professional services firms with 150 to 10,000+ employees. Protect and grow client revenue.
 - [Cookie Policy](https://kaizan.ai/cookie-policy/): The cookies Kaizan uses on its website and app, and how to manage them.
 - [A Daruma for your 2027 client goal](https://kaizan.ai/daruma/): Request a free Daruma doll for your desk. Set one client goal for 2027, colour in the first eye, and the second when you hit it. UK addresses only.
 - [Data Processing Agreement](https://kaizan.ai/data-processing-agreement/): How Kaizan processes personal data on behalf of its customers.
@@ -39,7 +38,6 @@
 - [Client Tool Integrations: Free Standard Set](https://kaizan.ai/integrations/): All standard Kaizan integrations are free: Teams, Slack, HubSpot, Salesforce, Google Meet and more unify client data, plus the API and custom builds.
 - [Knowledge Hub](https://kaizan.ai/knowledge-hub/): FAQs on client success and account management: client intelligence, onboarding, retention, client health, reporting, expansion, metrics and AI.
 - [Licence Agreement](https://kaizan.ai/license-agreement/): The terms on which Kaizan Limited supplies the Kaizan software.
-- [Get a Quote for Client Success Software](https://kaizan.ai/pricing/): Get a quote for Kaizan client success software: app and agents, Client Memory and professional services, unlimited users, free 14 day pilot.
 - [Privacy Policy](https://kaizan.ai/privacy-policy/): How Kaizan Limited collects, uses and protects your personal data.
 - [Product](https://kaizan.ai/product/): Client success software for agencies, consultancies and professional services: one client memory, CARE scores and clear next actions.
 - [Referral Partner Program](https://kaizan.ai/referral-partners/): Earn 15% of the first year and 7.5% of the second when you introduce a firm to Kaizan. Book a call with the partner team.
