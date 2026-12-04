@@ -3145,44 +3145,77 @@ def render_confirmation() -> str:
 def render_trial_landing() -> str:
     """/14-day-free-trial/ - landing page for every "start my free trial" button. The form is the
     homepage hero's trial_form_html (same fields, progressive reveal, UTM capture and redirect to
-    /confirmation/ via trial-form.js). Sitewide typography comes from the shared tokens."""
-    def cards(items, tagged=True):
-        return '\n'.join(
-            '<div class="kzt-card">'
-            + (f'<span class="kzt-tag">{E(t)}</span>' if t else '')
-            + f'<h3>{E(h)}</h3><p>{E(b)}</p></div>' for t, h, b in items)
-    stats = [('10', 'of your most valuable clients'), ('14', 'days to see the full picture'),
-             ('Free', 'every insight and action included'),
-             ('11M+', 'client conversations: the data points behind Kaizan')]
-    stats_html = '\n'.join(f'<div class="kzt-card"><div class="kzt-big">{E(a)}</div><p>{E(b)}</p></div>'
-                           for a, b in stats)
+    /confirmation/ via trial-form.js), restyled by assets/css/trial-landing.css to match the approved
+    colourful design (yellow hero, offset-shadow cards, colour pills, speech bubbles)."""
+    I = '../assets/img/trial/'
+    def pill(t, c, r):
+        return f'<span class="kzt-pill kzt-c-{c}" style="--r:{r}deg">{E(t)}</span>'
+    def tag(t, c):
+        return f'<span class="kzt-tag kzt-c-{c}">{E(t)}</span>'
+    def card(inner, sh):
+        return f'<div class="kzt-card kzt-sh-{sh}">{inner}</div>'
+    def head(eyebrow, h2, lede=''):
+        return (f'<div class="kzt-head"><div class="kzt-eyebrow">{E(eyebrow)}</div><h2>{E(h2)}</h2>'
+                + (f'<p class="kzt-lede">{E(lede)}</p>' if lede else '') + '</div>')
+
+    stats = [('10', 'of your most valuable clients', 'yellow'), ('14', 'days to see the full picture', 'green'),
+             ('Free', 'every insight and action included', 'blue'),
+             ('11M+', 'client conversations: the data points behind Kaizan', 'purple')]
+    stats_html = '\n'.join(card(f'<div class="kzt-stat">{E(a)}</div><p>{E(b)}</p>', c) for a, b, c in stats)
+
+    top10 = [('Global Technology Client', 'Expansion discussed on three calls', '8.4', 'Thriving', 'yellow'),
+             ('Retail Group Client', 'New client stakeholder joined', '7.1', 'On track', 'green'),
+             ('Financial Services Client', 'Budget pressure raised twice', '5.2', 'Building', 'amber'),
+             ('Healthcare Client', 'Sentiment down 22%. Renewal in six weeks.', '3.1', 'At risk', 'red'),
+             ('Consumer Brand Client', 'Next action: book a strategy review', '6.6', 'On track', 'green')]
+    top10_html = '\n'.join(
+        f'<div class="kzt-row"><div class="kzt-row-txt"><strong>{E(n)}</strong><span>{E(d)}</span></div>'
+        f'<div class="kzt-row-score"><span class="kzt-ring kzt-ring-{c}">{E(sc)}</span>'
+        f'<span class="kzt-status kzt-status-{c}">{E(st)}</span></div></div>'
+        for n, d, sc, st, c in top10)
+
     includes = [
-        ('Health', 'A CARE health score for every client', 'CARE™ is the Evidence-Based Client Health Standard. Four pillars: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities.'),
-        ('Risk', 'Risk signals before the renewal call', 'Know before the renewal. Know before the escalation. See the calls and emails that raised each risk, while there is still time to act.'),
-        ('Growth', 'Growth hiding in delivery conversations', 'Spot the upsell, cross-sell and scope growth your team talks about every week but never logs.'),
-        ('Action', 'A next best action for every account', 'A clear, specific action for each client, so the first hour of your week goes where it counts.'),
-        ('Coverage', 'One honest view of every relationship', 'Who is engaged, who has gone quiet and who is missing, across every channel the client uses.'),
-        ('Benchmarks', 'Benchmarks for what healthy looks like', 'See how your accounts compare with the benchmark, so a hunch becomes a conversation your team can have.'),
+        ('Health', 'yellow', 'ink', 'health', 'A CARE health score for every client', 'CARE™ is the Evidence-Based Client Health Standard. Four pillars: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities.'),
+        ('Risk', 'red', 'red', 'risk', 'Risk signals before the renewal call', 'Know before the renewal. Know before the escalation. See the calls and emails that raised each risk, while there is still time to act.'),
+        ('Growth', 'green', 'green', 'growth', 'Growth hiding in delivery conversations', 'Spot the upsell, cross-sell and scope growth your team talks about every week but never logs.'),
+        ('Action', 'purple', 'yellow', 'action', 'A next best action for every account', 'A clear, specific action for each client, so the first hour of your week goes where it counts.'),
+        ('Coverage', 'blue', 'blue', 'coverage', 'One honest view of every relationship', 'Who is engaged, who has gone quiet and who is missing, across every channel the client uses.'),
+        ('Benchmarks', 'yellow', 'purple', 'benchmarks', 'Benchmarks for what healthy looks like', 'See how your accounts compare with the benchmark, so a hunch becomes a conversation your team can have.'),
     ]
-    takeaway = [
-        ('Protect', 'Which of your 10 are quietly drifting', 'With the calls and emails behind each signal.'),
-        ('Grow', 'Where expansion is already being discussed', 'And which stakeholders to bring in.'),
-        ('Act', 'A next best action per client', 'And a short list for your next leadership meeting.'),
-    ]
+    includes_html = '\n'.join(
+        card(f'{tag(t, tc)}<img class="kzt-icon" src="{I}{ic}.png" alt="" width="36" height="36">'
+             f'<h3>{E(h)}</h3><p>{E(b)}</p>', sh) for t, tc, sh, ic, h, b in includes)
+
+    takeaway = [('1', 'red', 'Protect', 'Which of your 10 are quietly drifting, with the calls and emails behind each signal.'),
+                ('2', 'green', 'Grow', 'Where expansion is already being discussed and which stakeholders to bring in.'),
+                ('3', 'blue', 'Act', 'A next best action per client and a short list for your next leadership meeting.')]
+    takeaway_html = '\n'.join(
+        f'<div class="kzt-step"><span class="kzt-num kzt-c-{c}">{n}</span><div><h3>{E(h)}</h3><p>{E(b)}</p></div></div>'
+        for n, c, h, b in takeaway)
+
     evidence = [
-        ('96%', "of accounts that went on to confirm a cut had more delivery complaints in the client's conversation in the previous 8 weeks than a typical account heading for growth.", '27 of 28 accounts. 24 of the 28 also had a confirmed positive outcome, so this describes cuts in mixed accounts too.'),
-        ('93%', 'of accounts showed delivery complaints rising 3 or more weeks before the client confirmed a cut.', '25 of 27 accounts, compared with growth accounts rather than every account.'),
-        ('42% vs 29%', 'of what clients said was risk in the 8 weeks before a cut, against before growth.', 'Median across 28 accounts heading for a cut and 81 heading for growth.'),
+        ('96%', 'yellow', 'ink', "of accounts that went on to confirm a cut had more delivery complaints in the client's conversation in the previous 8 weeks than a typical account heading for growth.", '27 of 28 accounts. 24 of the 28 also had a confirmed positive outcome, so this describes cuts in mixed accounts too.'),
+        ('93%', 'red', 'red', 'of accounts showed delivery complaints rising 3 or more weeks before the client confirmed a cut.', '25 of 27 accounts, compared with growth accounts rather than every account.'),
+        ('42% vs 29%', 'yellow', 'yellow', 'of what clients said was risk in the 8 weeks before a cut, against before growth.', 'Median across 28 accounts heading for a cut and 81 heading for growth.'),
     ]
-    evidence_html = '\n'.join(f'<div class="kzt-card"><div class="kzt-big">{E(a)}</div><h3>{E(b)}</h3>'
-                              f'<p class="kzt-small">{E(c)}</p></div>' for a, b, c in evidence)
-    how = [('Day 1', 'Choose your 10 clients', 'Pick the accounts that matter most to your revenue and connect the email, calendar and meeting tools your team already uses.'),
-           ('Days 2 to 7', 'Kaizan reads the relationships', 'Calls, emails and meetings become client memory: sentiment, stakeholders, risks and opportunities for each account.'),
-           ('Week 2', 'Act on what it finds', 'Work through the next best actions and see what shifts in the accounts that matter most.'),
-           ('Day 14', 'Review and decide', 'See the full picture across your top 10, then decide what a rollout across your wider portfolio would look like.')]
-    choose = [('Protect', 'The ones you cannot afford to lose', 'Your biggest retainers. The accounts where a loss would hurt the most.'),
-              ('Renew', 'The ones with a renewal coming up', 'Get a read on the relationship before the renewal conversation starts.'),
-              ('Grow', 'The ones that could grow, and the quiet one', 'An account with room to expand, and one that has gone quiet and you cannot say why.')]
+    evidence_html = '\n'.join(
+        card(f'<div class="kzt-bignum kzt-c-{c}">{E(a)}</div><h3 class="kzt-h3-s">{E(b)}</h3><p class="kzt-small">{E(d)}</p>', sh)
+        for a, c, sh, b, d in evidence)
+    trail = ['In the month before a renewal or upsell, accounts had more meetings already in the diary than usual for that account.',
+             'New client people tended to join the conversation in the month before a renewal or upsell.',
+             'Kaizan’s read of positive client sentiment rose in the weeks before a renewal or upsell.']
+    trail_html = '\n'.join(f'<li>{E(t)}</li>' for t in trail)
+
+    how = [('Day 1', 'yellow', 'ink', 'Choose your 10 clients', 'Pick the accounts that matter most to your revenue and connect the email, calendar and meeting tools your team already uses.'),
+           ('Days 2 to 7', 'green', 'green', 'Kaizan reads the relationships', 'Calls, emails and meetings become client memory: sentiment, stakeholders, risks and opportunities for each account.'),
+           ('Week 2', 'blue', 'blue', 'Act on what it finds', 'Work through the next best actions and see what shifts in the accounts that matter most.'),
+           ('Day 14', 'purple', 'purple', 'Review and decide', 'See the full picture across your top 10, then decide what a rollout across your wider portfolio would look like.')]
+    how_html = '\n'.join(card(f'<span class="kzt-when kzt-c-{c}">{E(t)}</span><h3>{E(h)}</h3><p>{E(b)}</p>', sh)
+                         for t, c, sh, h, b in how)
+    choose = [('Protect', 'red', 'red', 'The ones you cannot afford to lose', 'Your biggest retainers. The accounts where a loss would hurt the most.'),
+              ('Renew', 'yellow', 'yellow', 'The ones with a renewal coming up', 'Get a read on the relationship before the renewal conversation starts.'),
+              ('Grow', 'green', 'green', 'The ones that could grow, and the quiet one', 'An account with room to expand, and one that has gone quiet and you cannot say why.')]
+    choose_html = '\n'.join(card(f'{tag(t, c)}<h3>{E(h)}</h3><p>{E(b)}</p>', sh) for t, c, sh, h, b in choose)
     tools = ['Gmail', 'Outlook', 'Slack', 'Microsoft Teams', 'Zoom', 'Google Meet', 'HubSpot', 'Salesforce', 'Notion']
     faqs = [('What do I get in the free trial?', 'Full use of Kaizan on 10 of your most valuable clients for 14 days: a CARE health score, risk signals, growth opportunities, stakeholder coverage, benchmarks and next best actions for each account.'),
             ('Which clients should I choose?', 'The accounts that matter most to your revenue. Many teams pick the clients they cannot afford to lose, one with a renewal coming up, one with room to grow and one that has gone quiet.'),
@@ -3192,74 +3225,92 @@ def render_trial_landing() -> str:
     faq_html = '\n'.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faqs)
     faq_ld = {'@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faqs]}
-    btn = '<a class="kz-btn kz-btn-yellow" href="#trial">Start my free trial</a>'
+    btn = '<a class="kzt-btn" href="#trial">Start my free trial</a>'
     body = f"""
     {nav_html(1)}
 
-    <section class="kz-hero kz-hero--trial kz-wash-gold-pale">
-      <div class="kz-hero-copy kz-hero-copy--v2">
-        <div class="kz-hero-copy-inner">
-          <div class="kz-eyebrow">14-day free trial</div>
-          <h1 class="kz-hero-v2-h1">Put Kaizan to work on your 10 most valuable clients. Free for 14 days.</h1>
-          <p class="kz-hero-v2-lede">Connect the clients you can least afford to lose. Kaizan reads the calls, emails and meetings, then shows you where each relationship stands, what is at risk, where growth is hiding and what to do next.</p>
+    <section class="kzt-hero">
+      <div class="kzt-hero-in">
+        <div class="kzt-hero-copy">
+          <span class="kzt-badge">14-day free trial</span>
+          <h1>Put Kaizan to work on your <mark>10 most valuable clients</mark>. Free for 14 days.</h1>
+          <p class="kzt-hero-lede">Connect the clients you can least afford to lose. Kaizan reads the calls, emails and meetings, then shows you where each relationship stands, what is at risk, where growth is hiding and what to do next.</p>
           <ul class="kzt-hero-list">
             <li><span><strong>10 clients, fully analysed.</strong> Your most valuable accounts, not a demo dataset.</span></li>
             <li><span><strong>A health read on every one.</strong> CARE score, risk signals and growth opportunities.</span></li>
             <li><span><strong>A next best action for each account,</strong> ready to use this week.</span></li>
           </ul>
+          <div class="kzt-pills">{pill('Risk caught early', 'red', -2)}{pill('Growth found', 'green', 2)}{pill('Next action ready', 'blue', -1.5)}{pill('CARE score', 'purple', 2.5)}</div>
         </div>
-      </div>
-      <div class="kz-trial-col" id="trial">
-        {trial_form_html(1)}
+        <div class="kz-trial-col" id="trial">
+          {trial_form_html(1)}
+        </div>
       </div>
     </section>
 
-    <section class="kzt-sec" style="padding-bottom:0"><div class="kzt-wrap"><div class="kzt-stats">{stats_html}</div></div></section>
+    <section class="kzt-sec kzt-sec--tight"><div class="kzt-wrap"><div class="kzt-row4">{stats_html}</div></div></section>
 
-    <section class="kzt-sec"><div class="kzt-wrap">
-      <div class="kzt-head"><div class="kz-eyebrow">What the trial includes</div>
-        <h2 class="kz-h2">Your most valuable clients, read properly for the first time</h2>
-        <p class="kzt-lede">Most teams judge client health monthly, from memory, one account manager at a time. For 14 days, Kaizan does it continuously, from the evidence, across all 10 of your clients.</p></div>
-      <div class="kzt-grid">{cards(includes)}</div>
+    <section class="kzt-sec"><div class="kzt-wrap kzt-split">
+      <div class="kzt-split-copy">
+        <div class="kzt-eyebrow">What you will see</div>
+        <h2>Your top 10, on one honest page</h2>
+        <p class="kzt-lede">Every client gets a CARE score, the signal behind it and the action to take. You see who is thriving, who is building and who is at risk, before the renewal call.</p>
+        <div class="kzt-pills kzt-pills--sm">{pill('Thriving', 'yellow', -1)}{pill('On track', 'green', 1.5)}{pill('Building', 'blue', -1.5)}{pill('At risk', 'red', 1)}</div>
+      </div>
+      <div class="kzt-demo">
+        <div class="kzt-bubble kzt-bubble--tr">Renewal in six weeks</div>
+        <div class="kzt-bubble kzt-bubble--bl">Next action ready</div>
+        <div class="kzt-demo-card">
+          <div class="kzt-demo-head"><span class="kzt-demo-title"><img src="../assets/img/kaizan-icon.png" alt="" width="32" height="32">Your top 10</span><span class="kzt-demo-note">Example view, 5 of 10 shown</span></div>
+          {top10_html}
+        </div>
+      </div>
+    </div></section>
+
+    <section class="kzt-sec" id="what"><div class="kzt-wrap">
+      {head('What the trial includes', 'Your most valuable clients, read properly for the first time', 'Most teams judge client health monthly, from memory, one account manager at a time. For 14 days, Kaizan does it continuously, from the evidence, across all 10 of your clients.')}
+      <div class="kzt-grid">{includes_html}</div>
       <div class="kzt-tools"><strong>Works with the tools your team already uses:</strong>{''.join(f'<span>{E(t)}</span>' for t in tools)}</div>
     </div></section>
 
     <section class="kzt-sec kzt-sec--gold"><div class="kzt-wrap">
-      <div class="kzt-head"><div class="kz-eyebrow">What you take away</div>
-        <h2 class="kz-h2">Insights and actions you can use straight away</h2>
-        <p class="kzt-lede">The trial is not a tour of the product. By day 14 you hold a real view of your most important accounts and a plan for each. Ten accounts is enough to show you where your revenue is safe, where it is exposed and where it can grow.</p></div>
-      <div class="kzt-grid">{cards(takeaway)}</div>
+      {head('What you take away', 'Insights and actions you can use straight away', 'The trial is not a tour of the product. By day 14 you hold a real view of your most important accounts and a plan for each.')}
+      <div class="kzt-grid kzt-grid--2">
+        <div class="kzt-card kzt-sh-ink kzt-cream kzt-steps">{takeaway_html}</div>
+        <div class="kzt-card kzt-sh-ink kzt-cream"><h3 class="kzt-h3-l">Protect and grow revenue from the clients you already have</h3><p>Winning a new client costs far more than keeping one. Ten accounts is enough to show you where your revenue is safe, where it is exposed and where it can grow.</p></div>
+      </div>
       <div class="kzt-cta">{btn}</div>
     </div></section>
 
-    <section class="kzt-sec"><div class="kzt-wrap">
-      <div class="kzt-head"><div class="kz-eyebrow">Why it matters</div>
-        <h2 class="kz-h2">The warning signs show up weeks before the client says a word</h2>
-        <p class="kzt-lede">Kaizan analysed 302 client accounts across 22 organisations. Before a client confirmed a cut, the signals were already in the conversation.</p></div>
+    <section class="kzt-sec" id="evidence"><div class="kzt-wrap">
+      {head('Why it matters', 'The warning signs show up weeks before the client says a word', 'Kaizan analysed 302 client accounts across 22 organisations. Before a client confirmed a cut, the signals were already in the conversation.')}
       <div class="kzt-grid">{evidence_html}</div>
+      <div class="kzt-grid kzt-grid--2 kzt-trailrow">
+        <div class="kzt-card kzt-sh-yellow kzt-dark"><h3 class="kzt-h3-l">Client loss is rarely a surprise to the client. It is a surprise to the service provider.</h3><p>45% of marketers said lack of proactivity was the number one reason they reviewed agencies. Proactivity is a visibility problem.</p><p class="kzt-small">Source: RSW/US 2024 New Year Outlook, via the Kaizan Client Health Playbook.</p></div>
+        <div class="kzt-trail"><h3>And growth leaves a trail too</h3><ul>{trail_html}</ul></div>
+      </div>
       <p class="kzt-source">Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. A cut is a client-confirmed partial or full termination. Findings describe what happens before an outcome, not what causes it.</p>
     </div></section>
 
-    <section class="kzt-sec kzt-sec--white"><div class="kzt-wrap">
-      <div class="kzt-head"><div class="kz-eyebrow">How the 14 days work</div>
-        <h2 class="kz-h2">From sign-up to a clear view of your top 10</h2></div>
-      <div class="kzt-grid">{cards(how)}</div>
+    <section class="kzt-sec kzt-sec--white" id="how"><div class="kzt-wrap">
+      {head('How the 14 days work', 'From sign-up to a clear view of your top 10')}
+      <div class="kzt-grid kzt-grid--4">{how_html}</div>
     </div></section>
 
     <section class="kzt-sec"><div class="kzt-wrap">
-      <div class="kzt-head"><div class="kz-eyebrow">Choosing your 10</div>
-        <h2 class="kz-h2">Not sure which 10 clients to start with?</h2></div>
-      <div class="kzt-grid">{cards(choose)}</div>
+      {head('Choosing your 10', 'Not sure which 10 clients to start with?')}
+      <div class="kzt-grid">{choose_html}</div>
     </div></section>
 
-    <section class="kzt-sec kzt-sec--white"><div class="kzt-faq">
-      <div class="kzt-head"><div class="kz-eyebrow">FAQs</div><h2 class="kz-h2">Questions before you start</h2></div>
-      {faq_html}
+    <section class="kzt-sec kzt-sec--white kzt-sec--faq" id="faq"><div class="kzt-faq">
+      {head('FAQs', 'Questions before you start')}
+      <div class="kzt-faq-list">{faq_html}</div>
     </div></section>
 
     <section class="kzt-sec kzt-sec--gold"><div class="kzt-final">
-      <h2 class="kz-h2">See your 10 most valuable clients clearly. Free for 14 days.</h2>
+      <h2>See your 10 most valuable clients clearly. Free for 14 days.</h2>
       <p class="kzt-lede">Protect and grow revenue from the clients you already have. Start with the ones that matter most.</p>
+      <div class="kzt-pills kzt-pills--sm">{pill('Protect', 'red', -2)}{pill('Grow', 'green', 2)}{pill('Act', 'blue', -1.5)}</div>
       {btn}
     </div></section>
 
