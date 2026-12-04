@@ -675,6 +675,7 @@ button { font-family: inherit; }
   box-shadow: 0 8px 20px -8px rgba(0,0,0,.5);
   transition: transform .2s ease, box-shadow .2s ease;
 }
+.kz-trial-form > .kz-trial-fields + .kz-trial-submit, .kz-trial-form > .kz-trial-submit { margin-top: 24px; }
 .kz-trial-submit:hover { transform: translateY(-1px); box-shadow: 0 14px 28px -10px rgba(0,0,0,.55); }
 .kz-trial-submit:disabled { opacity: .6; cursor: progress; }
 .kz-trial-msg { display: none; margin: 14px 0 0; font-size: 14px; color: #8A1C0C; }
