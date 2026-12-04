@@ -22,7 +22,7 @@ assets/css/tokens.css                   Brand palette + base button styles
 assets/css/site.css                     Component classes + responsive breakpoints
 assets/js/site.js                       Mobile nav, mega menu, tab switchers
 assets/img/                             Logos and investor marks
-white-paper/index.html                  Whitepaper page — HAND-MAINTAINED (not generated)
+white-paper/index.html                  Client Service Benchmark page — HAND-MAINTAINED (not generated)
 .nojekyll                               Tells GH Pages to serve files as-is
 
 index.html                              Home                              (generated)
@@ -30,7 +30,7 @@ product/index.html                      Product                           (gener
 pricing/index.html                      Pricing                           (generated)
 integrations/index.html                 Integrations                      (generated)
 security/index.html                     Security (in the Resources menu)  (generated)
-research/index.html                     Our Research — 2026 report        (generated)
+research/index.html                     Our Research — Client Service Benchmark 2026        (generated)
 knowledge-hub/index.html                Knowledge Hub — client-success Q&A (generated)
 faq/index.html                          FAQs (in the Resources menu)      (generated)
 customers/index.html                    Clients (case-study index)        (generated)

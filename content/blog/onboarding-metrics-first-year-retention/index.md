@@ -29,7 +29,7 @@ Client onboarding metrics are the handful of early cadence and coverage numbers,
 
 ## Method
 
-The figures below come from [Kaizan's 2026 Client Service Report](https://kaizan.ai/resources/white-paper/), drawn from 11M+ anonymised client conversations, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
+The figures below come from [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ anonymised client conversations, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
 
 **Cohort definition.** "Top cohort" and "bottom cohort" are the accounts with the highest and lowest CSAT and revenue growth in the sample, not a fixed day-90 cut of new clients. We don't yet have a published breakout that isolates behaviour in the first 90 days specifically from behaviour later in a mature relationship, so what follows should be read as: these are the client onboarding metrics that separate growing, satisfied relationships from shrinking, dissatisfied ones, and the pattern is visible, and actionable, from the first weeks of a new account onward.
 
@@ -111,7 +111,7 @@ A COO at one agency client, describing why this kind of signal-watching matters 
 >
 > \- COO, Agency Client H
 
-**Citation:** Kaizan, *The 2026 Client Service Report* (2026), drawn from 11M+ anonymised client conversations across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
+**Citation:** Kaizan, *The Client Service Benchmark 2026* (2026), drawn from 11M+ anonymised client conversations across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
 If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE](https://www.kaizan.ai/us/product/), the predictive model for client relationships, scores each relationship on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, using more than 20 signals taken automatically from call and email data rather than asking an account team to log them by hand.
 
@@ -130,7 +130,7 @@ Pull 90 days of call and email records for a sample of accounts, calculate decis
 Frequency, not breadth: the same decision-makers contacted more often, the same account managers calling and emailing more consistently, risk raised openly rather than left unlogged, and CSAT measured on a schedule rather than only when something feels wrong.
 
 **Can I cite this?**
-Yes. Cite it as Kaizan, *The 2026 Client Service Report* (2026), with a link to [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
+Yes. Cite it as Kaizan, *The Client Service Benchmark 2026* (2026), with a link to [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
 **Is onboarding cadence the same as client health?**
 No. Onboarding metrics are early cadence and coverage measures, such as call volume, decision-maker contact and how often CSAT is measured. Client health is the wider view of the relationship. The two are related, but the benchmark describes patterns across accounts, not a verdict on any single client.

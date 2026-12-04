@@ -39,7 +39,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "Kaizan's 2026 benchmark compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
+      "description": "Kaizan's Client Service Benchmark 2026 compares growing and struggling client accounts on call cadence, decision-maker contact and risk signals. Score your own accounts.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"

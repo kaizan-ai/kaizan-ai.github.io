@@ -158,7 +158,7 @@ This enables them to:
 
 For agencies managing complex client relationships, having this level of visibility is becoming essential.
 
-**Related reading:** [early-warning alerts and how they set it up](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/), [how Kaizan works](https://kaizan.ai/product/) and [the 2026 report](https://kaizan.ai/resources/white-paper/).
+**Related reading:** [early-warning alerts and how they set it up](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/), [how Kaizan works](https://kaizan.ai/product/) and [the Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/).
 
 ## Frequently asked questions
 

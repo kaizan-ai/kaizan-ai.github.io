@@ -189,7 +189,7 @@ For a head of AI or technology taking this to a client security review, that las
 3. **Week 3: calibrate against known outcomes.** Flag the accounts everyone already knows are shaky, and the ones everyone is confident about. Check whether the scores agree with what the team already knows. Disagreement here is useful information, not a failure.
 4. **Week 4: trial the action loop on five accounts.** Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the trial is to prove the loop from signal to action works before rolling it across the whole portfolio.
 
-**Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/) and the [2026 Client Service Report](https://kaizan.ai/resources/white-paper/).
+**Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/) and the [Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/).
 
 ## Frequently asked questions
 

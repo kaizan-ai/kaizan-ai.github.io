@@ -103,7 +103,7 @@ The Friday RAG update is a snapshot of opinion, built by hand, looking backward.
 
 The cost is [proactivity](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). In the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/), [45% of marketers named lack of proactivity as the top reason they reviewed new agencies](https://www.vktr.com/the-wire/agencies-and-marketers-see-more-opportunities-in-2024-but-require-proactive-strategies-to-succeed-rswus-releases-comprehensive-2024-new-year-outlook-report-for-marketing-and-advertising-industry). A tracker that refreshes monthly is reactive by design.
 
-Surveys have the same flaw. In Kaizan's 2026 benchmark, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/resources/white-paper/). The satisfaction gap most reports cite is a measurement gap.
+Surveys have the same flaw. In Kaizan's Client Service Benchmark 2026, top and bottom client cohorts scored the same CSAT, 7.1 out of 10, where it was measured. The difference was frequency: top accounts were measured [41 times a year against 14](https://kaizan.ai/resources/white-paper/). The satisfaction gap most reports cite is a measurement gap.
 
 ### The Relationship Lives In Inboxes And Calls, Not CRM Fields
 
@@ -133,7 +133,7 @@ Leaders get a view filtered through the account manager. A Head of International
 >
 > \- Head of International Client Development, Agency Client I
 
-The warnings exist. In Kaizan's 2026 benchmark, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/resources/white-paper/). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
+The warnings exist. In Kaizan's Client Service Benchmark 2026, 10 of 26 struggling accounts, about 38%, [raised the same warning signs repeatedly in conversation](https://kaizan.ai/resources/white-paper/). The sample is small and the finding is directional. The point holds: the signal lives in conversations, and a field-based record never sees it.
 
 Keeping a client costs far less than replacing one. Harvard Business Review reports that, depending on the study and the industry, [winning a new client costs 5 to 25 times more than keeping an existing one](https://hbr.org/2014/10/the-value-of-keeping-the-right-customers).
 
