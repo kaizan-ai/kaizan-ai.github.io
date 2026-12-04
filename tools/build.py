@@ -5976,7 +5976,8 @@ def render_pricing() -> str:
                           ld_software(price_desc)],
                          ident='pricing')
     return page_head('Get a Quote for Client Success Software', 1, price_desc,
-                     extra_head=extra_head + '\n        ' + price_ld) + body + page_foot()
+                     extra_head='<meta name="robots" content="noindex">\n        '
+                     + extra_head + '\n        ' + price_ld) + body + page_foot()
 
 
 
@@ -9985,7 +9986,8 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         # /client-success-software/ duplicates the homepage (same title, description and
         # content), so it stays reachable for campaigns but is kept out of the index; the
         # homepage is the canonical version.
-        pass  # indexable: main commercial page (canonical + hreflang added by _inject_seo_head)
+        # noindex also drops it from sitemap.xml and from canonical/hreflang injection.
+        html = html.replace('<base href="/">', '<base href="/">\n        <meta name="robots" content="noindex">', 1)
     # Homepage-only overrides: the trial form card is flat Kaizan yellow
     # (no gradient or inner shading) with a tight, close-in soft shadow, and the
     # "Why choose Kaizan" heading runs a size smaller, and the stats-band heading
