@@ -6,6 +6,7 @@ author: James Caples, Client Success Manager
 category: POV
 topic: client-software
 excerpt: Gainsight is built for product usage data. Compare Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan for agencies whose health signal lives in conversations.
+meta_description: "Gainsight alternatives for agencies: Totango/Odie, ChurnZero, Vitally, Planhat and Kaizan compared for firms whose health signal lives in conversations."
 cover: gainsight-alternatives-side-by-side.png
 cover_alt: "Table comparing Gainsight, Totango, ChurnZero, Vitally, Planhat and Kaizan on the data each captures, who maintains it and time to value."
 draft: false
@@ -23,7 +24,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 - Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are all built around product usage telemetry: logins, feature adoption, in-app events. Planhat is the closest to agency-friendly, but still assumes a data warehouse behind it. Agencies and professional services firms rarely have that data, so the health signal lives in conversations instead.
 - Totango rebranded to Odie in September 2026, replacing a three-product lineup with two products. PricingSaaS reports starting prices of $500 a month (about £374) and $1,500 a month (about £1,121), converted at 1.3381 (22 July 2026).
 - None of these five platforms publish full list pricing. Buyer-reported figures below come from third-party cost trackers, not vendor list prices, range widely, and should be re-verified with each vendor before they go into a business case.
-- Kaizan prices per client covered rather than per seat. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
+- Kaizan includes unlimited users. [Get a quote](https://kaizan.ai/pricing/) for your own client count.
 - A 14-day free pilot on your own data answers "will my team actually use this" before anyone signs anything.
 
 ## The short answer
@@ -35,7 +36,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 | ChurnZero | Subscription SaaS focused purely on client attrition prevention | Health scores, in-app engagement, playbooks | Seat-based, roughly $40k–51k/year at mid-market (buyer-reported median) | Built for product-led motions with in-app messaging, not relationship-led account work |
 | Vitally | Lean SaaS client success teams who want modern UX | Customer 360, account manager project management | Custom, roughly $30k–150k/year | Best-reviewed UX of the enterprise group; same telemetry assumption underneath |
 | Planhat | Data-heavy B2B revenue teams wanting CS, CRM and PSA together | Unified client data platform | Platform fee plus a per-client rate, roughly $20k–50k+/year | Closest of the five to agency-friendly, but still assumes a data warehouse behind it |
-| Kaizan | Agencies and professional services firms running relationship-led accounts | Calls, emails and meetings, scored against CARE | Per client covered, from £99/client/month, unlimited users | Built for firms whose health signal is conversational, not logged in a product |
+| Kaizan | Agencies and professional services firms running relationship-led accounts | Calls, emails and meetings, scored against CARE | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | Built for firms whose health signal is conversational, not logged in a product |
 
 ## What each option actually is
 
@@ -145,25 +146,27 @@ Moving off an enterprise usage-telemetry platform, or adding a conversation-base
 
 ## What this actually costs over three years
 
-None of Gainsight, ChurnZero or Vitally publish full list pricing, and Odie's figures are as reported by PricingSaaS, so every figure here is a buyer-reported estimate from third-party cost trackers, not a vendor quote, and should be re-verified directly with each vendor before it goes into a business case. Kaizan's pricing is the one exception: it's published in full at [kaizan.ai/pricing](https://www.kaizan.ai/pricing/).
+None of Gainsight, ChurnZero or Vitally publish full list pricing, and Odie's figures are as reported by PricingSaaS, so every figure here is a buyer-reported estimate from third-party cost trackers, not a vendor quote, and should be re-verified directly with each vendor before it goes into a business case. For Kaizan, [get a quote](https://kaizan.ai/pricing/) for your own client count.
 
 Take a representative professional services firm: around 150 employees, an account and delivery team of roughly 60 people, and 40 active client relationships.
 
 |  | Enterprise platform (Gainsight-equivalent) | Kaizan |
 | --- | --- | --- |
-| Price model | Per seat, licensed to the CS/account team using it | Per client covered, unlimited users across the business |
-| Year 1 cost (estimated) | Roughly $25,000–$45,000, based on 5–8 licensed seats at $1,200 to $4,200 per user per year (Vendr transaction data, 102 deals) plus implementation | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. |
+| Price model | Per seat, licensed to the CS/account team using it | Unlimited users across the business |
+| Year 1 cost (estimated) | Roughly $25,000–$45,000, based on 5–8 licensed seats at $1,200 to $4,200 per user per year (Vendr transaction data, 102 deals) plus implementation | Get a quote for your own client count |
 | Admin required | Part-time to 1 FTE to configure and maintain health scores | None dedicated; captured automatically from calendars and inboxes |
 | Time to first useful output | 4–8 weeks of implementation and data modelling | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free pilot validates value before any contract |
-| 3-year estimated total | Roughly $75,000–$135,000, before any admin headcount cost | Flat per-client pricing, no added admin cost. Talk to us for a price built on your own figures. |
+| 3-year estimated total | Roughly $75,000–$135,000, before any admin headcount cost | No added admin cost. Get a quote for your own client count |
 
-![Three-year cost comparison for a 150-person professional services firm with 40 clients: an enterprise per-seat platform versus Kaizan priced per client.](gainsight-alternatives-three-year-cost.png)
+![Three-year cost comparison for a 150-person professional services firm with 40 clients: an enterprise per-seat platform versus Kaizan.](gainsight-alternatives-three-year-cost.png)
 
-The gap narrows or widens depending on team size and seat count, not client count, which is exactly the structural difference worth noticing: an enterprise platform's bill grows with headcount, Kaizan's grows with the number of clients served. A firm that adds account staff without adding clients sees its enterprise-platform bill rise and its Kaizan bill stay flat. Kaizan's own [ROI calculator](https://www.kaizan.ai/pricing/) runs this arithmetic against a firm's actual headcount, client count, attrition rate and average client value. It's worth running with the firm's own numbers rather than relying on the illustrative figures above, which are directional, not a quote.
+The gap narrows or widens depending on team size and seat count, not client count, which is exactly the structural difference worth noticing: an enterprise platform's bill grows with headcount. Kaizan includes unlimited users, so a firm that adds account staff does not add seats. It's worth getting quotes with the firm's own numbers rather than relying on the illustrative figures above, which are directional, not a quote.
+
+**Related reading:** [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/) and [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/).
 
 ## How we checked this
 
-Product descriptions and feature claims for Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are drawn from each vendor's own site and current third-party review and cost-tracking sites, checked the week of 5 November 2026. Pricing for all five is buyer-reported or vendor-estimated, not list price, because none of them publish full pricing; treat every figure as a starting point to verify with the vendor directly, not a quote. Kaizan's pricing and product description are taken directly from [kaizan.ai/pricing](https://www.kaizan.ai/pricing/) and [kaizan.ai/product](https://www.kaizan.ai/product/), current as of the same date. We'll revisit this page when any of the five vendors next changes its pricing or packaging.
+Product descriptions and feature claims for Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are drawn from each vendor's own site and current third-party review and cost-tracking sites, checked the week of 5 November 2026. Pricing for all five is buyer-reported or vendor-estimated, not list price, because none of them publish full pricing; treat every figure as a starting point to verify with the vendor directly, not a quote. Kaizan's product description is taken directly from [kaizan.ai/product](https://www.kaizan.ai/product/), current as of the same date. We'll revisit this page when any of the five vendors next changes its pricing or packaging.
 
 ## Frequently asked questions
 

@@ -1,5 +1,8 @@
 ---
-title: "Your Data Is Yours. That's Our Policy."
+title: "Your Data Is Yours: Kaizan's Data Policy for Client Success Software"
+meta_title: "Your Data Is Yours: Kaizan's Data Policy"
+meta_description: "How Kaizan treats your client data: why your client intelligence stays yours and is never used to train a foundation model."
+keywords: [client data privacy, AI data policy, client success software security, data ownership]
 date: 2026-07-14
 author: James Caples, Client Success Manager
 category: POV
@@ -39,3 +42,5 @@ Two things sit at the core of Kaizan, our client success platform: CARE, the pre
 > Unify it. Customise it. Trust us not to touch it.
 
 The companies that win the next decade are the ones whose learning compounds privately. Who collect tacit knowledge about their clients, their domain and their workflows to compound their IP. Your client intelligence is your alpha. Our job is to sharpen it and hand you the edge.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

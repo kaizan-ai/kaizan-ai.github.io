@@ -1,5 +1,6 @@
 ---
-title: "Kaizan AI: The Client Relationship Is Bigger Than Your Inbox"
+title: "Client Relationship Intelligence: Why a Relationship Is Bigger Than Your Inbox"
+keywords: [client relationship intelligence, client memory, client success software, AI for account managers]
 date: 2026-09-15
 author: James Caples, Client Success Manager
 category: POV
@@ -7,8 +8,8 @@ topic: client-software
 excerpt: A generic AI assistant remembers what you tell it. Kaizan remembers what your client told everyone.
 cover: cover.png
 draft: false
-meta_title: "The Client Relationship Is Bigger Than Your Inbox"
-meta_description: "A generic AI assistant only knows what you paste in. See how Kaizan builds memory from every client conversation and flags relationship risk early."
+meta_title: "Client Relationship Bigger Than Your Inbox"
+meta_description: "A generic AI assistant only knows what you paste in. See how Kaizan builds client memory from every conversation and flags risk earlier."
 schema: true
 date_modified: 2026-12-03
 update_note: "Quote attributions anonymised and wording tightened"
@@ -85,3 +86,5 @@ A generic AI assistant remembers what you tell it.
 Kaizan remembers what your client told everyone, giving teams a clearer view of the future of client service. This is a new era in client relationships at scale, and a defining era for how teams work.
 
 See the [Kaizan product](https://kaizan.ai/product/), compare [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), or start with a [pilot](https://kaizan.ai/pricing/).
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

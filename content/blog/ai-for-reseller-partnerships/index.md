@@ -1,6 +1,8 @@
 ---
-title: How can AI be used to optimise partnerships with Resellers?
-meta_title: Using AI to Strengthen Reseller Partnerships
+title: "AI for Reseller Partnerships: How to Optimise Reseller Relationships"
+meta_description: "How AI can strengthen reseller partnerships: spot partner health signals, reduce channel conflict and keep reseller relationships on track."
+keywords: [AI for reseller partnerships, reseller relationship management, channel partner management, partner health]
+meta_title: "AI for Reseller Partnerships"
 author: James Caples, Client Success Manager
 date: 2023-07-18
 category: POV
@@ -113,3 +115,5 @@ AI-powered training platforms can deliver personalised training content to resel
 It’s important to note that while AI can be a valuable tool in mitigating challenges, human oversight and decision-making remain crucial. AI should be seen as a supportive tool that complements human expertise and judgement in managing reseller partnerships effectively.
 
 In summary, reseller partnerships bring increased market reach, access to expertise, cost effective market entry, and brand expansion to service providers. These benefits make reseller partnerships a strategic and effective approach to expanding market presence and driving business growth. Whilst there are a number of considerations when working with resellers, AI powered technology can be used to optimise the partnership with resellers and to create a mutually beneficial relationship for both parties.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

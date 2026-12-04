@@ -1,5 +1,8 @@
 ---
-title: "MCP vs API, in Plain English"
+title: "MCP vs API in Plain English: What It Means for Client Data"
+meta_title: "MCP vs API in Plain English"
+meta_description: "MCP vs API in plain English: how each connects AI tools to client data, when to use which, and what it means for client success software."
+keywords: [MCP vs API, Model Context Protocol, client data API, AI integrations]
 author: James Caples, Client Success Manager
 date: 2026-09-03
 date_modified: 2026-12-02
@@ -138,3 +141,5 @@ It does not replace your security questions, and it adds one new one. Because th
 ### What can an AI reach through Kaizan's MCP server?
 
 Your client list and tiers, CARE scores and how they have moved over the last year, a ranking of your portfolio with the worst accounts first, meeting summaries and full transcripts, sentiment moments, and action items with whether they got done. You only ever see the clients you have access to, and we built that permission model ourselves.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

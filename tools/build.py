@@ -38,7 +38,7 @@ NAV = [
     ('Product',      'product/'),
     # Sentinel: nav_html renders this as a hover dropdown listing PERSONA_LIST.
     ('Product Guides', '__personas_dropdown__'),
-    ('Pricing',      'pricing/'),
+    ('Get a Quote',  'pricing/'),
     # TODO: re-enable "Clients" nav item once the customer-stories content is ready.
     # ('Case studies', 'case-studies/'),
     # Sentinel-ish: nav_html renders "Resources" as a hover dropdown listing
@@ -381,7 +381,7 @@ PERSONAS = {
              "Weeks, not months. Your team's existing meetings, emails, chat and tools connect "
              "into Kaizan, which can add value quickly for agencies and consultancies; there's no "
              "data migration project, no per-seat rollout, no quarter of "
-             "change management. Pricing is by portfolio size, so you don't ration access while "
+             "change management. Unlimited users, so you don't ration access while "
              "you scale."),
         ],
         cta='See Kaizan AI platform for senior leadership.',
@@ -1142,6 +1142,8 @@ def blog_extra_ld(post: dict, nodes: list) -> list:
     """BreadcrumbList (unless hand-authored), plus HowTo / FAQPage derived from visible content."""
     have = {n.get('@type') for n in nodes}
     extra = []
+    if 'BlogPosting' not in have and 'Article' not in have:
+        extra += [ld_blogposting(post)] + ([] if any(n.get('@id') == LD_AUTHOR_ID for n in nodes) else [ld_author_person()])
     if 'BreadcrumbList' not in have:
         extra.append(ld_breadcrumb(post))
     for fn, kind in ((ld_howto, 'HowTo'), (ld_post_faq, 'FAQPage')):
@@ -3483,13 +3485,12 @@ def render_product() -> str:
 
     <!-- PRICING anchor (placeholder) -->
     <section class="kz-section-tight" id="pricing">
-      <div class="kz-eyebrow">Pricing</div>
+      <div class="kz-eyebrow">Get a Quote</div>
       <h2 class="kz-h3" style="margin-top:10px;font-size:24px;max-width:820px;">
-        Priced by number of clients, with unlimited users.
+        Unlimited users on every plan.
       </h2>
       <p class="kz-lede" style="margin-top:14px;max-width:720px;">
-        Pricing is set by the number of clients you cover, on an annual contract, with unlimited
-        users on every plan and a free 14-day pilot first. Talk to us for a price on your own figures. Book a
+        Annual contract, unlimited users on every plan and a free 14-day pilot first. Get a quote built on your own figures. Book a
         demo to plan for the next quarter, align to revenue goals, and improve cost-to-serve
         efficiency. <a href="/" style="color:var(--kz-ink);font-weight:600;">Start my free trial →</a>
       </p>
@@ -4177,6 +4178,40 @@ def render_blog_feature(post: dict) -> str:
                      extra_head=extra) + page + page_foot()
 
 
+def post_body_with_anchors(body: str) -> str:
+    """Gives every H2/H3 in a post an anchor id (for jump links) and, on long posts (6+ H2s) that
+    don't already open with an "In this guide/post" line, inserts an "In this post" jump list
+    before the first H2."""
+    import html as _h
+    used, h2s = set(), []
+
+    def slug(text):
+        base = re.sub(r'[^a-z0-9]+', '-', _h.unescape(re.sub(r'<[^>]+>', '', text)).lower()).strip('-')[:60] or 'section'
+        out, n = base, 2
+        while out in used:
+            out, n = f'{base}-{n}', n + 1
+        used.add(out)
+        return out
+
+    def add_id(m):
+        tag, attrs, inner = m.group(1), m.group(2), m.group(3)
+        idm = re.search(r'\bid="([^"]+)"', attrs)
+        if idm:
+            used.add(idm.group(1)); sid = idm.group(1)
+        else:
+            sid = slug(inner); attrs += f' id="{sid}"'
+        if tag == 'h2':
+            h2s.append((sid, inner))
+        return f'<{tag}{attrs}>{inner}</{tag}>'
+
+    out = re.sub(r'<(h[23])\b([^>]*)>(.*?)</\1>', add_id, body, flags=re.S)
+    if len(h2s) >= 6 and not re.search(r'In this (guide|post)', out):
+        items = ''.join(f'<li><a href="#{sid}">{title_case_heading_text(inner)}</a></li>' for sid, inner in h2s)
+        toc = f'<nav class="kz-toc" aria-label="In this post"><p class="kz-toc-title">In this post</p><ol>{items}</ol></nav>'
+        out = out.replace('<h2', toc + '<h2', 1) if '<h2' in out else out
+    return out
+
+
 def render_blog_post(post: dict) -> str:
     """Render a single blog post page at /blog/<topic>/<slug>/index.html (depth 3)."""
     if post.get('layout') == 'feature':
@@ -4205,7 +4240,7 @@ def render_blog_post(post: dict) -> str:
         <h1 class="kz-post-title">{E(post['title'])}</h1>
         {byline}
         {hero}
-        {post.get('body', '<p>(empty)</p>')}
+        {post_body_with_anchors(post.get('body', '<p>(empty)</p>'))}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
       </div>
     </article>
@@ -5472,139 +5507,13 @@ def render_integrations() -> str:
 
 
 # ─────────────────────────────────────────────────────────────────────
-# PRICING
+# PRICING (quote page: no prices anywhere on the site; every engagement is quoted)
 # ─────────────────────────────────────────────────────────────────────
-
-PRICING_TIERS = [
-    dict(name='Pilot', clients_pre='Full access for ', clients_bold='14 days',
-         price='Free', per='No card, no commitment',
-         plan='Contact a Kaizan Account Executive to get set up',
-         cta='Book a kickoff call', cta_note='Live the same day, connect by OAuth',
-         cta_style='primary', ribbon='Start here', card='hero',
-         features=['Full platform for 14 days',
-                   'Connect your own client data',
-                   'Guided setup and kick off',
-                   '2 to 3 outcomes agreed up front',
-                   'CARE']),   # 'CARE' renders the linked CARE bullet
-    dict(name='Starter', clients_pre='Minimum ', clients_bold='10 clients',
-         price='£99', per='per client / month, billed as one flat monthly plan',
-         plan='Minimum 10 clients on contract',
-         cta='Book a demo', cta_note='Upgrade any time as your book grows', cta_style='outline',
-         features=['Unlimited users, no extra cost',
-                   'Meeting assistant',
-                   'Standard chat and CRM integrations',
-                   'Client intelligence platform',
-                   'MCP access',
-                   'Desktop SDK',
-                   'Dedicated account manager']),
-    dict(name='Growth', clients_pre='Minimum ', clients_bold='25 clients',
-         price='£119', per='per client / month, billed as one flat monthly plan',
-         plan='Minimum 25 clients on contract',
-         cta='Book a demo', cta_note='Upgrade any time as your book grows', cta_style='outline',
-         ribbon='Most popular', ribbon_quiet=True, card='changed',
-         features=['Everything in Starter',
-                   'Guided onboarding and AI maturity framework assessment',
-                   'API access',
-                   'Priority support']),
-    dict(name='Enterprise', clients_pre='Large portfolios ', clients_bold='for enterprises and custom work',
-         price='Custom', per='Per client rate negotiated to your portfolio',
-         plan='Scoped with you, billed as one flat monthly plan',
-         cta='Talk to us', cta_note='', cta_style='dark',
-         features=['Unlimited users, no per seat fees',
-                   'Unlimited portfolio, multi office and region',
-                   'Multi team segmentation across practices',
-                   'CARE calibration per practice',
-                   'Custom AI helpers, quoted to your requirements',
-                   'API and MCP, extended access and rate limits',
-                   'Custom integrations and bespoke builds']),
-]
-
-
-def tier_card(t: dict, p: str = '', demo_href: str = '/demo/') -> str:
-    care_href = f'{p}product/#health-model'
-    feats = []
-    for f in t['features']:
-        if f == 'CARE':
-            feats.append(f'<li><span><a href="{care_href}">CARE</a> scores and findings at day 14</span></li>')
-        else:
-            feats.append(f'<li>{E(f)}</li>')
-    features = '\n        '.join(feats)
-    ribbon = ''
-    if t.get('ribbon'):
-        rc = ' quiet' if t.get('ribbon_quiet') else ''
-        ribbon = f'<div class="kzp-ribbon{rc}">{E(t["ribbon"])}</div>'
-    card_cls = f' {t["card"]}' if t.get('card') else ''
-    note = E(t['cta_note']) if t.get('cta_note') else '&nbsp;'
-    style = t.get('cta_style', 'outline')
-    return f'''<div class="kzp-tier{card_cls}">
-        {ribbon}
-        <div class="kzp-name">{E(t["name"])}</div>
-        <div class="kzp-clients">{E(t["clients_pre"])}<strong>{E(t["clients_bold"])}</strong></div>
-        <div class="kzp-price{' sm' if t.get('price_small') else ''}">{E(t["price"])}</div>
-        <p class="kzp-per">{E(t["per"])}</p>
-        <p class="kzp-plan">{E(t["plan"])}</p>
-        <ul class="kzp-features">
-        {features}
-        </ul>
-        <a class="kzp-btn kzp-btn-{style}" href="{demo_href}" target="_blank" rel="noopener">{E(t["cta"])}</a>
-        <p class="kzp-btn-note">{note}</p>
-      </div>'''
-
-
-# US (USD) pricing tiers. Same card shape as PRICING_TIERS, but band-based
-# ("up to N" / "N to M") rather than minimum-based, per the approved US artefact.
-# Rendered US-only into /us/pricing/ by build_us_locale() (see us_pricing_section).
-PRICING_TIERS_US = [
-    dict(name='Pilot', clients_pre='14 days of ', clients_bold='full access',
-         price='Free', per='No card, no commitment',
-         plan='Contact a Kaizan Account Executive to get set up',
-         cta='Book a kickoff call', cta_note='Live the same day, connect by OAuth',
-         cta_style='primary', ribbon='Start here', card='hero',
-         features=['Full platform for 14 days',
-                   'Connect your own client data',
-                   'Guided setup and kick off',
-                   '2 to 3 outcomes agreed up front',
-                   'CARE']),
-    dict(name='Starter', clients_pre='Up to ', clients_bold='20 clients',
-         price='$129', per='per client / month, billed as one flat monthly plan',
-         plan='$2,580 a month at 20 clients',
-         cta='Book a demo', cta_note='Upgrade any time as your book grows', cta_style='outline',
-         features=['Unlimited users, no extra cost',
-                   'Meeting assistant',
-                   'Full integrations suite',
-                   'Client intelligence platform',
-                   'API and MCP access',
-                   'Desktop SDK',
-                   'Dedicated account manager']),
-    dict(name='Growth', clients_pre='21 to ', clients_bold='49 clients',
-         price='$159', per='per client / month, billed as one flat monthly plan',
-         plan='$7,791 a month at 49 clients',
-         cta='Book a demo', cta_note='Upgrade any time as your book grows', cta_style='outline',
-         ribbon='Most popular', ribbon_quiet=True, card='changed',
-         features=['Everything in Starter',
-                   'Bigger portfolio, up to 49 accounts',
-                   'Guided onboarding with CARE calibration',
-                   'AI maturity framework assessment',
-                   'Priority support']),
-    dict(name='Enterprise', clients_pre='Large portfolios ', clients_bold='for enterprises and custom work',
-         price='Custom', per='Per client rate negotiated to your portfolio',
-         plan='Scoped with you, billed as one flat monthly plan',
-         cta='Talk to us', cta_note='', cta_style='dark', price_small=True,
-         features=['Unlimited portfolio, multi office and region',
-                   'Unlimited users, no per-seat fees',
-                   'Multi team segmentation across practices',
-                   'CARE calibration per practice',
-                   'Custom AI helpers, quoted to your requirements',
-                   'API and MCP, extended access and rate limits',
-                   'Custom integrations and bespoke builds',
-                   'SSO and SAML, custom retention and data residency']),
-]
-
 
 # What each package includes, as on the deal room's pricing page. No figures:
 # prices are quoted by the team, so every card ends in a conversation.
 PACKAGES = [
-    dict(name='1. App and agents', priced='Priced per client', accent='yellow',
+    dict(name='1. App and agents', priced='Scoped to your clients', accent='yellow',
          gets=['Every client with AI switched on, cheaper per client as you add more.',
                'Meeting and email assistant, CARE™ scoring, benchmarks against comparable firms.',
                'Agents working 24/7 on each client’s account plan: briefs, follow-ups, alerts, upsell finding.',
@@ -5612,15 +5521,15 @@ PACKAGES = [
                'Basic Client Memory API and MCP access, standard integrations.',
                'Dedicated Account Manager and a 90-day plan.'],
          moves=['Number of clients you switch AI on for. Prospects and new business are free and don’t count.',
-                'A discount for a prepaid annual contract.']),
-    dict(name='2. Client Memory', priced='Priced by access', accent='blue',
+                'Contract length and billing terms.']),
+    dict(name='2. Client Memory', priced='Scoped to your access', accent='blue',
          gets=['<strong>Access.</strong> Read endpoints, CARE™ history and moments, MCP, webhooks. Included in every plan.',
                '<strong>Build.</strong> Write-back, admin controls for joiners and leavers, client and competitor news, call mechanics.',
                '<strong>Total.</strong> Benchmark data across comparable firms and bespoke endpoints.'],
          moves=['Call volume above the included limit.',
                 'Your agents calling Kaizan’s agents.',
                 'API keys are permissioned, so a developer’s key only sees what that developer should.']),
-    dict(name='3. Professional services', priced='Priced per build', accent='orange',
+    dict(name='3. Professional services', priced='Scoped to your build', accent='orange',
          gets=['Custom integrations built and maintained by us, for teams without developer time.',
                'Workflow automation into your own systems. Write-back to all your tools.',
                'A forward deployed engineer for a scoped build over three months.'],
@@ -5636,25 +5545,25 @@ def pricing_section(demo_href: str = '/demo/') -> str:
     cards = '\n'.join(f'''<div class="kzp-pack kzp-pack-{k['accent']}">
           <h2 class="kzp-pack-name">{E(k['name'])}</h2>
           <p class="kzp-pack-priced">{E(k['priced'])}</p>
-          <h3 class="kzp-pack-h">What you get</h3>
+          <h3 class="kzp-pack-h">What You Get</h3>
           {ul(k['gets'])}
-          <h3 class="kzp-pack-h">What moves the price</h3>
+          <h3 class="kzp-pack-h">What We Scope With You</h3>
           {ul(k['moves'])}
         </div>''' for k in PACKAGES)
     return f'''<section class="kzp">
       <div class="kzp-wrap">
-        <h1 class="kzp-h1">Pricing and packaging</h1>
-        <p class="kzp-sub">The app and agents that deliver outcomes on every client. Access to Client Memory for your own tools and agents. And our team when you want something built. Annual subscription, unlimited users, priced by clients under management. Talk to us for a price built on your own figures.</p>
+        <h1 class="kzp-h1">Get a Quote</h1>
+        <p class="kzp-sub">The app and agents that deliver outcomes on every client. Access to Client Memory for your own tools and agents. And our team when you want something built. Annual subscription with unlimited users. Tell us about your clients and we will send a quote built on your own figures.</p>
         <div class="kzp-badges">
           <span class="kzp-tag">✓ Free 14 day pilot on your own data</span>
           <span class="kzp-tag">✓ Unlimited users on every plan</span>
         </div>
         <div class="kzp-packs">{cards}</div>
         <div class="kzp-actions">
-          <a class="kzp-btn kzp-btn-primary" href="{demo_href}" target="_blank" rel="noopener">Talk to us about pricing</a>
+          <a class="kzp-btn kzp-btn-primary" href="{demo_href}" target="_blank" rel="noopener">Get a quote</a>
           <a class="kzp-btn kzp-btn-outline" href="{demo_href}" target="_blank" rel="noopener">Start your free pilot</a>
         </div>
-        <p class="kzp-foot">Every engagement starts with a free 14 day pilot. Your price and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
+        <p class="kzp-foot">Every engagement starts with a free 14 day pilot. Your quote and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
       </div>
     </section>'''
 
@@ -5664,44 +5573,8 @@ def us_pricing_section() -> str:
     return pricing_section('/us/demo/')
 
 
-PRICING_DESC = ('What Kaizan includes: the app and agents, Client Memory and professional services. '
-                'Priced by clients under management, with unlimited users. Every engagement starts with a free 14 day pilot.')
-
-
-def pricing_offers(tiers: list, currency: str) -> list:
-    """schema.org Offers from a PRICING_TIERS-shaped list (GBP or USD). Prices and
-    client bands are parsed from the same fields the tier cards render."""
-    offers = []
-    for t in tiers:
-        offer = {'@type': 'Offer', 'name': t['name'], 'url': LD_PAGE, 'priceCurrency': currency,
-                 'description': 'Unlimited users.'}
-        digits = re.sub(r'[^\d.]', '', t['price'])
-        if t['name'] == 'Pilot':
-            offer['price'] = '0'
-            offer['description'] = ('Free 14 day pilot on your own data. No card, no commitment. '
-                                    'Unlimited users.')
-        elif digits:
-            offer['price'] = digits
-            qty = {'@type': 'QuantitativeValue', 'unitText': 'clients'}
-            band = re.search(r'(\d+) to (\d+)', t['clients_pre'] + t['clients_bold'])
-            if band:
-                qty['minValue'], qty['maxValue'] = int(band.group(1)), int(band.group(2))
-            elif t['clients_pre'].startswith('Minimum'):
-                qty['minValue'] = int(re.search(r'\d+', t['clients_bold']).group())
-            elif t['clients_pre'].startswith('Up to'):
-                qty['maxValue'] = int(re.search(r'\d+', t['clients_bold']).group())
-            offer['priceSpecification'] = {
-                '@type': 'UnitPriceSpecification', 'price': digits, 'priceCurrency': currency,
-                'unitText': 'per client / month',
-                'eligibleQuantity': qty}
-            offer['description'] = (f"{t['clients_pre']}{t['clients_bold']}, per client per month, annual contract. "
-                                    'Unlimited users.')
-        else:
-            # Custom-priced tier: an Offer without a price is invalid structured data,
-            # and no figure may be invented, so it stays out of the schema.
-            continue
-        offers.append(offer)
-    return offers
+PRICING_DESC = ('Get a quote for Kaizan client success software: app and agents, Client Memory and '
+                'professional services, unlimited users, free 14 day pilot.')
 
 
 PRICING_HELPERS = [
@@ -5723,7 +5596,7 @@ PRICING_HELPERS = [
 # The ROI calculator is a self-contained widget (scoped #kaizan-roi markup +
 # assets/css/roi-calculator.css + assets/js/roi-calculator.js). It shows tier
 # prices, so it came off /pricing/ when prices stopped being published; kept
-# for reference. PRICING_TIERS now only feeds the free pilot into the schema.
+# for reference (its labels are the source for the ROI wording check).
 #
 # Lead capture is a HubSpot form (EU portal 144688314) rendered into
 # #kzroi-hubspot-form by roi-calculator.js. On successful submit, the JS unlocks
@@ -5960,16 +5833,15 @@ ROI_CALCULATOR_SECTION = '''
 def render_pricing() -> str:
     p = relpath(1)
     extra_head = (
-        '<meta name="robots" content="noindex">\n        '
         f'<link rel="stylesheet" href="{p}assets/css/pricing.css{asset_v("assets/css/pricing.css")}">'
     )
-    body = nav_html(1, active='Pricing') + pricing_section() + footer_html(1)
+    body = nav_html(1, active='Get a Quote') + pricing_section() + footer_html(1)
     price_desc = PRICING_DESC
-    # Only the free pilot carries a price in the schema; everything else is quoted.
+    # No prices or offers in the schema: every engagement is quoted.
     price_ld = ld_script([ld_webpage('Pricing', price_desc),
-                          ld_software(price_desc, offers=pricing_offers(PRICING_TIERS[:1], 'GBP'))],
+                          ld_software(price_desc)],
                          ident='pricing')
-    return page_head('Pricing and Packaging, Free 14 Day Pilot', 1, price_desc,
+    return page_head('Get a Quote for Client Success Software', 1, price_desc,
                      extra_head=extra_head + '\n        ' + price_ld) + body + page_foot()
 
 
@@ -6423,15 +6295,15 @@ FAQ_DATA = [
         ('Which tools does Kaizan integrate with?',
          'Kaizan has native integrations with: Salesforce, HubSpot, Pipedrive (CRM); Gmail, Outlook / Microsoft 365 (email); Google Calendar, Microsoft Outlook Calendar (calendar); Zoom, Google Meet, Microsoft Teams, Gong, Chorus, Fireflies, Otter (meetings and recordings); Slack, Microsoft Teams (chat); Google Drive, Notion, Confluence (documents); Linear, Jira, Asana (work tracking). Custom integrations are available on enterprise plans via Kaizan’s ingestion API.'),
         ('Does Kaizan have an API?',
-         'Yes. Kaizan offers a REST API on Growth and Enterprise plans for ingesting custom data sources, exporting health scores and risks into internal dashboards, and triggering workflows in other systems. Webhooks are available for real-time events (new risk detected, health score change, meeting transcript ready).'),
+         'Yes. Kaizan offers a REST API for ingesting custom data sources, exporting health scores and risks into internal dashboards, and triggering workflows in other systems. Webhooks are available for real-time events (new risk detected, health score change, meeting transcript ready).'),
     ]),
-    ('Pricing and contracts', [
-        ('How is Kaizan priced?',
-         'Kaizan is priced based on the number of clients you have, there are no limits to the number of seats or users. What each package includes is at kaizan.ai/pricing, and the team quotes a price on your own figures.'),
+    ('Quotes and Contracts', [
+        ('How do I get a quote for Kaizan?',
+         'There are no limits to the number of seats or users. What each package includes is at kaizan.ai/pricing, and the team sends a quote built on your own figures.'),
         ('Is there a free trial?',
          'Yes. Every engagement starts with a free 14-day pilot on your own client data, with no card and no commitment, so you can assess the ROI and value received.'),
         ('What is the typical contract length?',
-         'Contracts are annual (12 months), with quarterly business reviews. Multi-year contracts (24 and 36 months) carry a discount and are common for enterprise clients. Pricing is per client per month, billed as one flat monthly plan, and there is no month-to-month option.'),
+         'Contracts are annual (12 months), with quarterly business reviews. Multi-year contracts (24 and 36 months) are common for enterprise clients. There is no month-to-month option.'),
     ]),
     ('Outcomes and benchmarks', [
         ('What kind of results do Kaizan clients see?',
@@ -6447,7 +6319,7 @@ FAQ_DATA = [
     ]),
     ('Working with Kaizan', [
         ('How do I book a demo?',
-         'Demos can be booked at kaizan.ai/demo. The standard demo is 30 minutes and covers a live walkthrough on a sample account, the CARE health model, the redaction pipeline, and pricing. For teams over 100 seats, a tailored demo using anonymised data from your own meeting recorder can be arranged.'),
+         'Demos can be booked at kaizan.ai/demo. The standard demo is 30 minutes and covers a live walkthrough on a sample account, the CARE health model and the redaction pipeline. For teams over 100 seats, a tailored demo using anonymised data from your own meeting recorder can be arranged.'),
         ('Is Kaizan hiring?',
          'Yes. Kaizan is hiring engineers, designers, GTM and customer success roles, primarily in London and remote across UK and EU time zones. To express interest, email hello@kaizan.ai. The team is fifteen people as of 2026 and intentionally hiring slowly to preserve quality of work and culture.'),
         ('How can journalists or researchers contact Kaizan?',
@@ -6527,13 +6399,13 @@ def render_faq() -> str:
     '''
     ld = ld_script([
         ld_webpage('Frequently asked questions about Kaizan',
-                   'Plain-text answers about Kaizan: what it is, how it works, integrations, pricing and contracts, '
+                   'Plain-text answers about Kaizan: what it is, how it works, integrations, quotes and contracts, '
                    'outcomes, comparisons and working with the team.',
                    kind='FAQPage',
                    mainEntity=ld_faq_entities([qa for _, qs in FAQ_DATA for qa in qs])),
     ])
-    return page_head('Kaizan FAQs: Pricing, Integrations, Setup', 1,
-                     'Answers on what Kaizan is, how it works, integrations, the free 14-day pilot, pricing and annual '
+    return page_head('Kaizan FAQs: Quotes, Integrations, Setup', 1,
+                     'Answers on what Kaizan is, how it works, integrations, the free 14-day pilot, quotes and annual '
                      'contracts, outcomes, comparisons and how to work with us.',
                      extra_head=ld + '\n        ' + resources_head(1)) + body + page_foot()
 
@@ -8009,6 +7881,56 @@ def _inject_default_schema(html: str, path: str) -> str:
     return html.replace('</head>', ld_script(nodes) + '\n</head>', 1)
 
 
+def _enrich_page_schema(html: str, path: str) -> str:
+    """Adds a BreadcrumbList to every indexable page that lacks one, and a FAQPage to pages with a
+    visible .cs-faq accordion that lack one. Works on the page's existing JSON-LD graph, so
+    pages that build their own schema keep it; wording is taken from the page itself."""
+    if not _indexable(html, path) or path == '/' or 'http-equiv="refresh"' in html:
+        return html
+    m = re.search(r'<script type="application/ld\+json"([^>]*)>(.*?)</script>', html, re.S)
+    if not m:
+        return html
+    try:
+        data = json.loads(m.group(2))
+    except ValueError:
+        return html
+    graph = data.get('@graph')
+    if not isinstance(graph, list):
+        return html
+    types = {t for n in graph for t in (n.get('@type') if isinstance(n.get('@type'), list) else [n.get('@type')])}
+    from html import unescape
+    added = False
+    if 'BreadcrumbList' not in types:
+        t = re.search(r'<title>(.*?)</title>', html, re.S)
+        name = re.sub(r'\s*·\s*Kaizan\s*$', '', unescape(t.group(1)).strip()) if t else 'Kaizan'
+        segs = [x for x in path.split('/') if x]
+        trail = [('Home', LD_ROOT + '/')]
+        for i, seg in enumerate(segs[:-1], 1):
+            sub = '/' + '/'.join(segs[:i]) + '/'
+            if not (ROOT / sub.strip('/') / 'index.html').exists():
+                continue
+            label = (blog.TOPICS.get(seg, (None,))[0] if segs[0] == 'blog' and i == 2 else None) or \
+                {'blog': 'Blog', 'resources': 'Resources', 'for': 'Product Guides', 'case-studies': 'Case Studies'}.get(seg) \
+                or seg.replace('-', ' ').title()
+            trail.append((label, LD_ROOT + sub))
+        trail.append((name, LD_PAGE))
+        graph.append({'@type': 'BreadcrumbList', '@id': LD_PAGE + '#breadcrumb',
+                      'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u}
+                                          for i, (n, u) in enumerate(trail, 1)]})
+        added = True
+    if 'FAQPage' not in types and 'cs-faq-item' in html:
+        pairs = [(_plain_text(q), _plain_text(a)) for q, a in re.findall(
+            r'<summary class="cs-faq-summary"><span>(.*?)</span>.*?</summary>\s*<p class="cs-faq-body">(.*?)</p>', html, re.S)]
+        if pairs:
+            graph.append({'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'inLanguage': LD_LANG,
+                          'mainEntity': ld_faq_entities(pairs)})
+            added = True
+    if not added:
+        return html
+    new = '<script type="application/ld+json"' + m.group(1) + '>' + json.dumps(data, ensure_ascii=False) + '</script>'
+    return html[:m.start()] + new + html[m.end():]
+
+
 def _lastmod(path: str, html: str, ledger: dict, today: str) -> str:
     """<lastmod> for a sitemap URL. A page that declares its own dateModified (blog
     posts, JSON-LD) uses that. Every other page uses tools/lastmod.json, which records a
@@ -8098,7 +8020,7 @@ def write_llms_txt():
 # id), for schema that carries locale-specific facts such as USD prices.
 US_LD_BUILDERS: dict = {}
 US_LD_BUILDERS['pricing'] = lambda: ld_script(
-    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC, offers=pricing_offers(PRICING_TIERS_US[:1], 'USD'))],
+    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC)],
     ident='pricing')
 _LD_RE = re.compile(r'<script type="application/ld\+json"(?: data-kz-ld="(\w+)")?>(.*?)</script>', re.S)
 
@@ -8224,7 +8146,7 @@ def build_us_locale():
 
         # 1. Self-canonical + hreflang on every indexable UK page (idempotent),
         #    and resolve the JSON-LD URL/language tokens for the UK page itself.
-        html = _inject_default_schema(_inject_seo_head(html, path), path)
+        html = _enrich_page_schema(_inject_default_schema(_inject_seo_head(html, path), path), path)
         uk_html = _resolve_ld(html, path, 'uk')
         uk_html = uk_html.replace('Book time with Glen →', 'Book a call')
         _m = re.match(r'/blog/client-software/([^/]+)/$', path)
@@ -9884,10 +9806,14 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         <!-- Reel play-in-view and the travelling bubbles run from site.js
              (initReel / initPbConnectors); no page-level copy, so they don't run twice. -->''')
 
-    html = page_head('Client Success Software', 0,
+    # The homepage (keep_nav) keeps the short brand title; /client-success-software/ is the
+    # main commercial page and gets its own keyword-led title and description.
+    html = page_head('Client Success Software' if keep_nav else 'Client Success Software for Agencies', 0,
                      'Kaizan is client success software that turns every call, email '
                      'and signal into the next best action, with AI Helpers that grow '
-                     'client ROI and revenue.',
+                     'client ROI and revenue.' if keep_nav else
+                     'Client success software for agencies, consultancies and professional services: '
+                     'CARE health scores, AI Helpers and next best actions on every client.',
                      extra_head=extra_head) + body + page_foot()
     # page_head(depth=0) writes every asset link (favicons, tokens.css,
     # site.css, site.js) as root-relative ("assets/..."), which is only
@@ -9896,8 +9822,8 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     # before page_head()'s own asset links, which is earlier than extra_head
     # gets injected, hence doing it here rather than via extra_head.
     html = html.replace(
-        '<title>Client Success Software · Kaizan</title>',
-        '<base href="/">\n        <title>Client Success Software · Kaizan</title>',
+        '<title>Client Success Software · Kaizan</title>' if keep_nav else '<title>Client Success Software for Agencies · Kaizan</title>',
+        '<base href="/">\n        ' + ('<title>Client Success Software · Kaizan</title>' if keep_nav else '<title>Client Success Software for Agencies · Kaizan</title>'),
         1,
     )
     # Header logo (first occurrence only — not the footer's copy, further
@@ -9911,7 +9837,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         # /client-success-software/ duplicates the homepage (same title, description and
         # content), so it stays reachable for campaigns but is kept out of the index; the
         # homepage is the canonical version.
-        html = html.replace('<base href="/">', '<base href="/">\n        <meta name="robots" content="noindex">', 1)
+        pass  # indexable: main commercial page (canonical + hreflang added by _inject_seo_head)
     # Homepage-only overrides: the trial form card is flat Kaizan yellow
     # (no gradient or inner shading) with a tight, close-in soft shadow, and the
     # "Why choose Kaizan" heading runs a size smaller, and the stats-band heading
@@ -9959,6 +9885,76 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         '.kz-nav-links, .kz-nav-toggle { display: none; }\n'
         '          .kz-nav-cta .kz-btn-ghost { display: none; }'), 1)
     return html
+
+
+# ─────────────────────────────────────────────────────────────────────
+# Title Case for every H1 to H3 (site-wide rule). Runs over the final HTML so hand-written
+# page headings and Markdown post headings follow the same rule. Only words that are
+# entirely lowercase get a capital, so proper nouns, acronyms (CARE, QBR, NDR), brand
+# names and mixed-case words (iOS, HubSpot) are left exactly as written. Body text is
+# never touched; spelling (UK/US) is never changed.
+# ─────────────────────────────────────────────────────────────────────
+_TC_SMALL = {'a', 'an', 'the', 'and', 'but', 'or', 'nor', 'for', 'so', 'yet', 'as', 'at', 'by', 'in',
+             'of', 'off', 'on', 'per', 'to', 'up', 'via', 'vs', 'with', 'from', 'into', 'than', 'if'}
+_TC_HEADING = re.compile(r'(<h([1-3])\b[^>]*>)(.*?)(</h\2>)', re.S)
+_TC_WORD = re.compile(r"(?<![&\w#/@.])[A-Za-z][A-Za-z\u2019'\-]*(?![\w;@]|\.[A-Za-z])")
+_TC_APOS = ('&rsquo;', '&#39;', '&#x27;', '&apos;', '&lsquo;')
+
+
+def title_case_heading_text(inner: str) -> str:
+    parts = re.split(r'(<[^>]+>|&[#\w]+;)', inner)
+    # collect words in order with the text between the previous word and this one
+    items, gap = [], ''
+    for i, t in enumerate(parts):
+        if t.startswith('<'):
+            continue
+        if t.startswith('&'):
+            gap += t
+            continue
+        pos = 0
+        for m in _TC_WORD.finditer(t):
+            if m.start() == 0 and i > 0 and parts[i - 1] in _TC_APOS:
+                continue  # clitic after an apostrophe entity (Kaizan&rsquo;s)
+            items.append((i, m, gap + t[pos:m.start()]))
+            gap, pos = '', m.end()
+        gap += t[pos:]
+    if not items:
+        return inner
+    last = len(items) - 1
+    edits = {}
+    for n, (i, m, before) in enumerate(items):
+        pieces = re.split(r'(-)', m.group(0))
+        after_break = n == 0 or bool(re.search(r'[:?!\u2014\u2013]|&[mn]dash;|&#8212;', before))
+        out = []
+        for k, piece in enumerate(pieces):
+            force = (after_break and k == 0) or (n == last and k == len(pieces) - 1)
+            if piece[:1].isupper() and piece[1:].islower() and piece.lower() in _TC_SMALL and not force:
+                out.append(piece.lower()); continue  # And -> and, Of -> of mid-heading
+            if piece == '-' or not piece or not piece.islower():
+                out.append(piece); continue
+            out.append(piece if (piece in _TC_SMALL and not force) else piece[0].upper() + piece[1:])
+        edits.setdefault(i, []).append((m.start(), m.end(), ''.join(out)))
+    for i, es in edits.items():
+        t = parts[i]
+        for a2, b2, rep in reversed(es):
+            t = t[:a2] + rep + t[b2:]
+        parts[i] = t
+    return ''.join(parts)
+
+
+def title_case_all_headings():
+    skip = {'room', 'dealroom', 'assets', 'node_modules', 'content', 'tools', '.git', '.github', '.claude'}
+    n = 0
+    for f in ROOT.rglob('*.html'):
+        rel = f.relative_to(ROOT)
+        top = rel.parts[1] if rel.parts[0] == 'us' and len(rel.parts) > 1 else rel.parts[0]
+        if rel.parts[0] in skip or top in ('privacy-policy', 'cookie-policy', 'license-agreement', 'data-processing-agreement'):
+            continue
+        html = f.read_text(encoding='utf-8')
+        new = _TC_HEADING.sub(lambda m: m.group(1) + title_case_heading_text(m.group(3)) + m.group(4), html)
+        if new != html:
+            f.write_text(new, encoding='utf-8'); n += 1
+    print(f'  (Title Case headings applied on {n} page(s))')
 
 
 def minify_assets():
@@ -10135,6 +10131,7 @@ def main():
     import deal_rooms
     print(f"  (deal rooms: {deal_rooms.build(include_drafts='--drafts' in sys.argv)} built → /room/ and top-level paths)")
 
+    title_case_all_headings()
     write_sitemap()
     write_llms_txt()
     minify_assets()

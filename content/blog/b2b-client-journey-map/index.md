@@ -1,6 +1,8 @@
 ---
-title: How a B2B Client Journey Map can be utilised in Professional Services
-meta_title: B2B Client Journey Maps for Professional Services
+title: "B2B Client Journey Map for Professional Services: Stages and Template"
+meta_description: "How to build a B2B client journey map for professional services firms: stages, touchpoints, owners and the moments that decide retention."
+keywords: [client journey map, B2B client journey map, professional services client journey, client touchpoints]
+meta_title: "B2B Client Journey Map for Services Firms"
 author: James Caples, Client Success Manager
 date: 2023-06-29
 category: POV
@@ -194,3 +196,5 @@ If you can, repeat the client journey one more time by taking it yourself. This 
 The better you understand your client’s experiences, the better you can meet their needs. A client journey map is a valuable way of understanding those experiences, and a mapping exercise is a powerful way to engage multiple teams in seeing the clients’ point of view. By considering not only the practicalities but the emotional journey your clients go through, you can improve their experience and your overall relationship with them.
 
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

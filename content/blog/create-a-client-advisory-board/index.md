@@ -1,5 +1,6 @@
 ---
-title: How to Create a Client Advisory Board
+title: "How to Create a Client Advisory Board (CAB): Charter, Members and Agenda"
+keywords: [client advisory board, how to create a client advisory board, customer advisory board, client engagement strategy]
 author: James Caples, Client Success Manager
 date: 2023-06-13
 category: POV
@@ -189,3 +190,5 @@ Be ready to make serious changes if the review points that way.
 By following these steps, you can create an effective advisory board that will provide valuable feedback, new ideas, and insights into your clients’ needs and preferences. Additionally, it will help you build stronger relationships with your key clients and foster loyalty, which can benefit your business for years to come.
 
 Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

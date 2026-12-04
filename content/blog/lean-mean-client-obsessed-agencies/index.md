@@ -1,5 +1,6 @@
 ---
-title: "Lean, Mean, and Client-Obsessed: What AI Is Really Changing Inside Agencies"
+title: "AI in Agencies: Lean, Mean and Client-Obsessed, with SearchLab's COO"
+keywords: [AI in agencies, agency client retention, agency operations, client-obsessed agency]
 date: 2026-07-13
 author: James Caples, Client Success Manager
 category: POV
@@ -9,7 +10,7 @@ cover: cover.png
 cover_alt: "Greg Gifford, Chief Operating Officer at SearchLab, beside the headline 'Why the Future of Agencies Is Lean, Strategic, and Client-Obsessed', with the SearchLab and Kaizan logos."
 draft: false
 meta_title: "AI in Agencies: Lean, Mean and Client-Obsessed"
-meta_description: "SearchLab COO Greg Gifford on where AI helps agencies, where it's overhyped, and how understanding the client relationship is the real win."
+meta_description: "SearchLab COO Greg Gifford on where AI helps agencies, where it is overhyped and how understanding the client relationship drives growth."
 schema: true
 date_modified: 2026-10-09
 tags: [client-relationship, artificial-intelligence, agency, digital-marketing, client-services]
@@ -132,3 +133,5 @@ It’s a thoughtful counterweight to the efficiency story, and a reminder that �
 The pattern here is worth internalising. AI hasn’t transformed every case in the same way, especially in local search, and it won’t replace the strategic thinking that makes an agency worth hiring. Where it’s delivering outsized value is in the unglamorous, high-stakes work of understanding your clients: catching sentiment shifts early, supporting investigation of risk before a client cancellation is even on your radar, surfacing the details that used to live in someone’s memory or a half-filled spreadsheet, and making sure a cancellation never blindsides you again.
 
 The agencies that thrive in the next few years will be leaner, more strategic, and relentlessly focused on outcomes over activity. The ones that also solve for client understanding, instead of hoping someone remembers to update the health sheet, will be in a stronger competitive position than the rest.
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

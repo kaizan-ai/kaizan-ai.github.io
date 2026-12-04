@@ -1,6 +1,8 @@
 ---
-title: Agency leaders who don’t move now will be managing the fallout later
-meta_title: Agency Leaders: Act Now or Manage the Fallout
+title: "Why Agency Leaders Must Act on AI Now: Client Intelligence Is the Gap"
+meta_description: "Agency leaders who wait on AI will manage the fallout later. What client intelligence changes for retention, margin and client relationships."
+keywords: [AI for agency leaders, client intelligence, agency client retention, AI in agencies]
+meta_title: "Agency Leaders: Act on AI Now"
 date: 2026-05-20
 author: James Caples, Client Success Manager
 category: POV
@@ -72,3 +74,5 @@ This is the kind of visibility Kaizan is built to give. Leaders like Alex can se
 The thread running through everything Alex says is this: the agency model is not collapsing. It’s sharpening. The teams that survive will be the ones that move into strategy, use AI as infrastructure rather than novelty, and build client relationships that go beyond comfortable.
 
 Transmission is already operating that way. The question is whether the rest of the industry catches up.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

@@ -1,12 +1,13 @@
 ---
-title: Key Principles in Strategic Client Management
+title: "Strategic Client Management: Key Principles, Challenges and Best Practice"
+keywords: [strategic client management, strategic account management, client management strategy, key account management]
 author: James Caples, Client Success Manager
 date: 2023-05-23
 category: POV
 topic: playbooks-and-templates
 excerpt: Strategic client management is an ongoing process that involves building and maintaining strong relationships with clients to achieve business objectives. It requires a…
-meta_title: Key Principles in Strategic Client Management
-meta_description: What strategic client management is, why it matters, the main challenges from time to expectations, and how to build the skills to retain and grow clients.
+meta_title: "Strategic Client Management: Key Principles"
+meta_description: "What strategic client management is, why it matters, the main challenges from time to expectations, and how to build the strategy."
 cover: img-1.png
 cover_alt: "Black Kaizan title card with the words Key Principles in Strategic Client Management, with Strategic highlighted in yellow"
 draft: false
@@ -166,3 +167,5 @@ Strategic client management means taking a rounded approach, looking at the big 
 Fortunately, there are resources available to help you with this, and opportunities to grow your skills. If you can take the time to learn, to think strategically, and to keep evolving your approach, then you’ll vastly increase your chances of retaining clients and growing revenues for your business.
 
 Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

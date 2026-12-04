@@ -126,7 +126,7 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 | **Vitally** | Mid-market software teams | Starts around $600/month for small teams, scales up | Software-first design; conversation capture for agencies is not the core use case |
 | **ClientSuccess** | Straightforward CS management for smaller teams | Quote-based; pricing may vary by seats and by **client account** | Lighter feature set than Gainsight-tier platforms |
 | **Custify** | SMB to mid-market CS teams | Quote-based | Smaller ecosystem of integrations than the category leaders |
-| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. [Full pricing](https://kaizan.ai/pricing/) | Priced per client, not per seat, which suits firms where many people touch one account but is a different model to budget for than a per-seat tool |
+| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | Needs conversation data to score health, so it suits firms where many people touch one account |
 
 ### Act And Automate: Turning A Score Into A Task
 
@@ -184,7 +184,7 @@ Kaizan is built for firms with somewhere between 150 and 10,000 employees, where
 
 1. **Start with the problem, not the feature list.** Use the decision table above. "We don't know a client is unhappy until they tell us" needs a different tool than "calls get summarised and then lost."
 2. **Map your current stack before adding to it.** List every tool that touches a client relationship today, what job each one actually does, and whether client data is split across **multiple systems**. Most firms find overlap they didn't know they had.
-3. **Count clients, not seats, when you price it out.** A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: Kaizan is priced by number of clients, so unlimited users don't add to the bill. Per-client cost follows your client count, not your headcount. Run your own numbers.
+3. **Count clients, not seats, when you price it out.** A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: cost follows your client count, not your headcount, and Kaizan includes unlimited users. Run your own numbers.
 4. **Weigh manual entry against automatic capture honestly.** A tool that depends on someone remembering to log a call will see logging slip within a quarter: some of it simply won't happen.
 5. **Pilot on a small number of real accounts for two weeks**, not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether **data quality** is good enough to trust the output, and whether the team actually opens the thing.
 6. **Know what each person in the buying committee needs to see.** A Head of Client Service wants evidence they can take upward and proof it replaces the spreadsheet rather than adding to it. A Head of Ops or COO wants to know the team will actually use it without extra admin, what it costs against the current stack, and whether it works for **client success managers** handling day-to-day portfolios.
@@ -199,11 +199,11 @@ Pricing in this category runs across three models (the [best client success soft
 | Free to low-cost capture tools | $0 to $20 per seat/month | Fireflies, Otter, Fathom free tiers |
 | Mid-market CS platforms | Quote-based, often $600 to a few thousand dollars a month for smaller teams | Vitally, Custify, ClientSuccess |
 | Enterprise CS platforms | Quote-based, typically five figures a year and up | Gainsight, Totango |
-| Per-client platforms for services firms | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | Kaizan |
+| Per-client platforms for services firms | Get a quote. Unlimited users | Kaizan |
 
-![Monthly cost of a per-seat tool rising with headcount beside a flat per-client price.](client-service-tech-stack-per-seat-vs-per-client.png)
+![Monthly cost of a per-seat tool rising with headcount.](client-service-tech-stack-per-seat-vs-per-client.png)
 
-Kaizan is priced per client under management, with unlimited users, so the cost does not rise as the team using it grows. Talk to us for a price built on your own figures. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
+Kaizan includes unlimited users, so adding people to the team using it does not add seats; [get a quote](https://kaizan.ai/pricing/) for your own client count. A per-seat enterprise CS platform at the same client count can cost less or more depending entirely on how many seats you need, which is exactly why step three above (count clients, not seats) matters before you compare two quotes.
 
 ## Which Software Fits Which Size Of Firm
 
@@ -244,7 +244,7 @@ A fair counter-example, if you're building the case for change internally: this 
 
 **Do we need a client success CRM, a spreadsheet or a platform?** At around 10 clients, a CRM and careful habits are usually enough. At around 50, most firms need a dedicated client success CRM or health-scoring layer because the spreadsheet can't keep pace. At around 200, a full platform with automatic capture and a portfolio view becomes close to essential, because no individual can track that many relationships manually, and it can support metrics like net revenue retention and gross revenue retention.
 
-**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.
+**How much do client success tools cost?** Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat follow your client count rather than your headcount. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count.
 
 **Are there free client success tools?** Yes, for the capture lane specifically: Fireflies, Otter and Fathom all offer free tiers for call recording and transcription, and Looker Studio is free for building your own dashboards. None of these free tiers includes a health score, risk alerting or automated action on what they capture; that layer is where the paid tiers and dedicated platforms earn their cost.
 

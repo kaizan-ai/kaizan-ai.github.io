@@ -1,6 +1,8 @@
 ---
-title: The client relationship has always been the asset. Today it has become an operating system.
-meta_title: The Client Relationship Is Now an Operating System
+title: "The Client Relationship Operating System: Why Client Success Software Is Changing"
+meta_description: "The client relationship has always been the asset. How client success software turns it into an operating system for agencies and consultancies."
+keywords: [client relationship operating system, client success software, client intelligence, AI agents for client service]
+meta_title: "The Client Relationship Operating System"
 date: 2026-06-22
 author: James Caples, Client Success Manager
 category: POV
@@ -108,3 +110,5 @@ The teams that win the next decade won’t be the ones with the most accounts or
 CARE is live in the app for every Kaizan user. Open your Kaizan and see how it helps your team move forward.
 
 **See CARE in your portfolio →**
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

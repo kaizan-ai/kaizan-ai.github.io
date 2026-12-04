@@ -1,6 +1,7 @@
 ---
-title: Q&A: Using AI to increase alignment in multi-market Client Service teams
-meta_title: Q&A: AI for Multi-Market Client Service Alignment
+title: "AI for Multi-Market Client Service Teams: Q&A on Alignment"
+keywords: [multi-market client service, AI for client service, client service alignment, global account management]
+meta_title: "AI for Multi-Market Client Service Teams"
 date: 2024-08-21
 author: James Caples, Client Success Manager
 category: POV
@@ -9,7 +10,7 @@ excerpt: How AI helps client service teams spread across markets stay aligned on
 cover: img-1.png
 cover_alt: "Ulrik Ljungberg, Head of International Client Development at Tradedoubler, in a portrait beside the title Using AI to increase alignment in multi-market Client Service teams"
 draft: false
-meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A with Tradedoubler."
+meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A."
 date_modified: 2026-12-02
 ---
 
@@ -42,3 +43,5 @@ A. Definitely, implementing AI has helped improve professionalism. We want to be
 A. We definitely find that we can improve client relationships with objective data points and we can get those data points from Kaizan. It’s not all complex data either, some of those data points allow us to understand how much time we spend on our clients and how often we interact with them which is super important to know. We want to remain relevant and be top of mind with our clients so being able to monitor our client interactions is super important. Given how global we are, with some of our clients we have a lot of contacts client side and it’s important that we touch base with all of them, AI allows us to track whether we’re doing a good job of maintaining those relationships.
 
 Read more about Tradedoubler: [how Tradedoubler is quantifying client conversations](https://kaizan.ai/blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/) and [Tradedoubler’s 20 percent efficiency gain](https://kaizan.ai/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/). See how Kaizan supports [performance marketing teams](https://kaizan.ai/for/performance/). Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+
+**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

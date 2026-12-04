@@ -1,5 +1,6 @@
 ---
-title: "How to Re-Engage Inactive Clients Before They Leave"
+title: "How to Re-Engage Inactive Clients: Email Examples and Win-Back Steps"
+keywords: [re-engage inactive clients, client re-engagement email, win back lost clients, client retention]
 date: 2026-07-15
 author: James Caples, Client Success Manager
 category: POV
@@ -8,8 +9,8 @@ excerpt: A practical guide to re-engaging inactive clients and winning back lost
 cover: cover.png
 cover_alt: "Black and yellow title card for a guide to re-engaging inactive clients"
 draft: false
-meta_title: "How to Re-Engage Inactive Clients Before You Lose Them"
-meta_description: "Why clients go quiet, a step-by-step way to re-engage them, re-engagement email examples, and how to win back lost clients before it costs revenue."
+meta_title: "How to Re-Engage Inactive Clients"
+meta_description: "Why clients go quiet, a step-by-step way to re-engage them, re-engagement email examples and how to win back lost clients."
 schema: true
 date_modified: 2026-12-02
 tags: [re-engage-inactive-clients, reengaging-lost-clients, how-to-re-engage-inactive-clients, how-to-email-inactive-clients, client-retention]
@@ -106,3 +107,5 @@ If you want a fast win, pull your list of clients who have gone quiet in the las
 For example, start with a short email to inactive subscribers, then follow up with a tailored note for high-value accounts that still do not respond.
 
 Then fix the system behind it. The teams that rarely lose clients to silence are not better at writing re-engagement emails. They are better at noticing the silence early enough that the email still works, and choosing the right channels before that window closes.
+
+**Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

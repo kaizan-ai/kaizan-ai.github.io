@@ -1,5 +1,8 @@
 ---
-title: "How to Use AI Without Sounding Like AI"
+title: "How to Use AI Without Sounding Like AI: Client Communication Tips"
+meta_title: "How to Use AI Without Sounding Like AI"
+meta_description: "How account teams can use AI for client emails and updates without generic AI wording, using client memory and your own voice."
+keywords: [AI client communication, AI writing for account managers, client memory, AI for client service]
 author: James Caples, Client Success Manager
 date: 2026-09-09
 category: POV
@@ -90,3 +93,5 @@ The final judgement stays with you. Connected properly, AI gets you an accurate 
 ## The short version
 
 AI sounds like AI when the internet is all it has to work from. Connect it to your files, your emails and your client history, and the output starts to sound like your business, because it is finally based on it.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

@@ -1,5 +1,8 @@
 ---
-title: "2025 AI Predictions: SearchLab"
+title: "2025 AI Predictions for Agencies: SearchLab on Client Service"
+meta_title: "2025 AI Predictions for Agencies: SearchLab"
+meta_description: "SearchLab's predictions for AI in 2025: how agencies will use AI to serve clients, cut routine work and protect client relationships."
+keywords: [AI predictions for agencies, AI in client service, agency AI strategy, client relationships AI]
 date: 2025-01-06
 author: James Caples, Client Success Manager
 category: POV
@@ -39,3 +42,5 @@ Kaizan is a great example of this. It would be incredibly labour-heavy and time-
 Kaizan does all that and more, and it’s REALLY good at it. It was immediately our team’s favourite tool, and one that after less than a week, we absolutely could not live without.
 
 Now that we have an AI system like Kaizan which tracks sentiment and contact points, our team doesn’t have to spend their time monitoring or measuring client minutiae. Instead, we can spend more time on strategic and impactful activities that will benefit our clients. It’s a win win.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

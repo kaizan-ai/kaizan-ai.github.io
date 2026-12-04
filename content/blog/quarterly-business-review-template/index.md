@@ -5,6 +5,7 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
+meta_description: "A quarterly business review template for agencies: the eight-part agenda, what a good answer looks like in each section and common mistakes."
 date_modified: 2026-12-03
 update_note: FAQ added and statistics rechecked
 draft: false

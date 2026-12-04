@@ -22,7 +22,7 @@ Client collaboration software gives agencies and their clients one shared place 
 
 - Client collaboration software covers what clients see. It does not cover what your team needs to know.
 - We compare 8 tools in three groups: portal-first platforms (SuiteDash, Clinked, Copilot (now Assembly), Moxo), workspaces with client access (Notion, Google Drive and Docs, Teamwork) and an internal client success platform (Kaizan).
-- Per-seat tools cost more as your team grows. Flat-rate portals do not. Kaizan prices per client.
+- Per-seat tools cost more as your team grows. Flat-rate portals do not. Kaizan includes unlimited users.
 - A portal shows clients what you did. It cannot show you what you missed.
 - A five-question test below tells you whether you need a portal at all.
 
@@ -55,7 +55,7 @@ Clients want three answers: what is done, what is next and what is waiting on th
 
 ### Reporting And Results
 
-Put the outcomes the client grades you on in the client lane: performance reports, campaign results, milestone summaries. Tie each one to a goal the client has named. In Kaizan's benchmark data, top-cohort account teams reference client goals in 11.2% of interactions, against 7.8% for bottom-cohort teams ([The Client Service Benchmark 2026](https://kaizan.ai/white-paper)). Reporting that names the goal does the same work in writing.
+Put the outcomes the client grades you on in the client lane: performance reports, campaign results, milestone summaries. Tie each one to a goal the client has named. In Kaizan's benchmark data, top-cohort account teams reference client goals in 11.2% of interactions, against 7.8% for bottom-cohort teams ([The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/)). Reporting that names the goal does the same work in writing.
 
 ### What To Keep Internal: Health, Risk, Margin And Stakeholder Notes
 
@@ -82,7 +82,7 @@ We grouped the tools by the job each one does, because agencies often use these 
 | Notion | Workspace with guest access | Teams who like to build | Per member, guests free | About $10 per member per month (Plus, annual) | You build and maintain it |
 | Google Drive and Docs | Shared files | Agencies with few clients | Included in Workspace, per user | Included with Workspace | No status, approvals or alerts |
 | Teamwork | Project management with client users | Delivery-led agencies | Per user, client users free | $9.99 per user per month billed yearly | Project view, not relationship view |
-| Kaizan | Internal client success platform | Seeing client health behind any portal | Per client, unlimited users | Priced by number of clients. Price on quote. | No client-facing portal |
+| Kaizan | Internal client success platform | Seeing client health behind any portal | Unlimited users | Get a quote | No client-facing portal |
 
 ### SuiteDash
 
@@ -116,7 +116,7 @@ Teamwork is project management built for client work, helping teams assign tasks
 
 Kaizan is a client success platform, and it serves the internal lane. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
 
-Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan is priced by number of clients, with unlimited users. Price on quote, with a free 14-day pilot on your own data ([Kaizan pricing](https://kaizan.ai/pricing/)).
+Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan includes unlimited users, and starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
 
 > “Our clients expect us to innovate, and they've been excited about our use of Kaizan.”
 >
@@ -134,7 +134,7 @@ Three limits apply. We did not run hands-on tests of every product for this edit
 
 A client dashboard comes in two kinds. The client-facing dashboard lives in the portal and shows progress and results. The internal dashboard is the one your leadership uses on Monday morning, and it answers a different question: which clients are healthy, which are at risk and why.
 
-A useful internal client dashboard software view shows every client in the book with a health score, the risks behind it, stakeholder coverage and the retainer renewal outlook, helping project managers and leadership monitor project progress and relationship risk together. Click a row and you see the conversations underneath. Kaizan scores health across four dimensions: client satisfaction, activity with stakeholders, relationship and interaction quality, and expansion opportunities, alongside the key metrics behind them. We explain the method in [how to measure client health with AI](https://kaizan.ai/blog/measuring-client-health-client-service-using-ai/).
+A useful internal client dashboard software view shows every client in the book with a health score, the risks behind it, stakeholder coverage and the retainer renewal outlook, helping project managers and leadership monitor project progress and relationship risk together. Click a row and you see the conversations underneath. Kaizan scores health across four dimensions: client satisfaction, activity with stakeholders, relationship and interaction quality, and expansion opportunities, alongside the key metrics behind them. We explain the method in [how to measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
 
 The score earns trust because it comes from conversation evidence, not from a survey. In our benchmark, top and bottom accounts score identically on CSAT where it is measured (7.1 against 7.1). The difference is frequency: top accounts are measured 41 times a year against 14 for bottom accounts. Satisfaction surveys miss the early signal. Conversations carry it.
 
@@ -162,7 +162,7 @@ The relationship also lives in email, not in the portal. Top-cohort accounts see
 >
 > Senior Client Partner, Agency Client D
 
-We cover the gap between inbox and relationship in [the client relationship is bigger than your inbox](https://kaizan.ai/blog/client-software/client-relationship-bigger-than-your-inbox/), and the stakeholder side in [stakeholder mapping 101](https://kaizan.ai/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/).
+We cover the gap between inbox and relationship in [the client relationship is bigger than your inbox](https://kaizan.ai/blog/client-software/client-relationship-bigger-than-your-inbox/), and the stakeholder side in [stakeholder mapping 101](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/).
 
 ## Do You Need A Portal, Or Better Internal Visibility?
 
@@ -182,7 +182,7 @@ Yes to questions 1 to 3 means you need a portal. Yes to question 4, or no to que
 
 ![Annual cost of client collaboration software for a 40-person team.](client-collaboration-software-cost-40-users.png)
 
-Pricing models matter because basic plans cover the essentials while advanced features often sit in higher tiers. Per-seat tools charge for your team. Flat-rate portals charge for the workspace. Kaizan charges for the number of clients, with unlimited users. Count clients and seats before you shortlist. Our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) shows how portals fit with the other four tool types.
+Pricing models matter because basic plans cover the essentials while advanced features often sit in higher tiers. Per-seat tools charge for your team. Flat-rate portals charge for the workspace. Kaizan includes unlimited users. Count clients and seats before you shortlist. Our guide to [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) shows how portals fit with the other four tool types.
 
 Here is the annual list price for a team with 40 internal users, in USD:
 
@@ -196,9 +196,7 @@ Here is the annual list price for a team with 40 internal users, in USD:
 | Teamwork Accelerate | $11,995 | $24.99 per user per month billed yearly |
 | Assembly (formerly Copilot) Professional | About $19,100 | $149 per month plus 37 extra internal users at $39, with 3 seats included |
 
-Kaizan prices on a different axis. It is priced by number of clients, with unlimited users. Price on quote. Some tools also keep more advanced features for higher tiers or paid upgrades, and a free version may be available before those limits push you to a paid plan.
-
-For the return side, the [ROI calculator](https://kaizan.ai/pricing/) models protected revenue, upsell revenue and recovered capacity from your own client count, average client value and team size. Its outputs are modelled figures built on stated assumptions, with no guaranteed outcome, so treat them as a starting point. Run your own numbers there.
+Kaizan does not limit users: it includes unlimited users. Some tools also keep more advanced features for higher tiers or paid upgrades, and a free version may be available before those limits push you to a paid plan.
 
 ## How To Roll Out A Portal To Existing Clients Without A Relaunch
 

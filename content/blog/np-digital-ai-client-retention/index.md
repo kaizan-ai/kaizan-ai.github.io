@@ -1,6 +1,7 @@
 ---
-title: How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention
-meta_title: NP Digital: AI for Stronger Client Relationships
+title: "How NP Digital Uses AI for Client Retention and Stronger Client Relationships"
+keywords: [AI client retention, client retention software, agency client relationships, client health]
+meta_title: "NP Digital: AI for Client Retention"
 date: 2026-05-26
 author: James Caples, Client Success Manager
 category: POV
@@ -12,7 +13,7 @@ date_modified: 2026-12-03
 update_note: Quotes anonymised and wording updated
 tags: [digital-marketing-agency, digital-marketing, ai, client-retention, client-relationship]
 cover_alt: "Title card with a portrait of Brandon Smith, Managing Director, and the NP Digital logo, beside the title How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention."
-meta_description: "How NP Digital's Brandon Smith says AI gives client teams one view of every client relationship, with some managers saving up to eight hours a month."
+meta_description: "How NP Digital's Brandon Smith says AI gives client teams one view of every client relationship, with some managers saving hours a month."
 date_modified: 2026-12-02
 ---
 

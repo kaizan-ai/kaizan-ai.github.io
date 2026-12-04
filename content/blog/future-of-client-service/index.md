@@ -1,5 +1,7 @@
 ---
-title: The Future of Client Service
+title: "The Future of Client Service: AI Agents That Grow Client Revenue"
+meta_title: "The Future of Client Service"
+keywords: [future of client service, AI agents client service, client relationship management, client success software]
 date: 2026-11-16
 author: Glen Calvert
 category: POV
@@ -11,7 +13,7 @@ dek: What if AI agents helped you achieve more for every client?
 signoff: Glen Calvert | CEO
 signoff_photo: glen.jpg
 excerpt: The future of client relationship management is agents that deliver each client’s objectives and maximise your revenue and margin.
-meta_description: The future of client relationship management is agents that deliver each client’s objectives and maximise your revenue and margin.
+meta_description: "The future of client relationship management is agents that deliver each client's objectives and maximise your revenue and retention."
 cover: cover.jpg
 draft: false
 tags: [client service, AI, agents]
@@ -38,3 +40,5 @@ Your people still own the relationship. The agents do the work, so your cost to 
 You keep the clients you have, and you grow them, continuously and proactively.
 
 Welcome to agentic client management.
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

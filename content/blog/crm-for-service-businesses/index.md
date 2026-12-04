@@ -150,7 +150,7 @@ Kaizan's own benchmark data backs up how common the first two points are. In a s
 
 For a Head of Ops or COO, the CRM-gap problem is not an abstract visibility issue. It shows up as cost to serve, as time, and as revenue that was recoverable and was not recovered because nobody saw it coming, all of which holds back broader business growth.
 
-Kaizan's [pricing page](https://kaizan.ai/pricing/) has a calculator that models the effect on your own numbers, and leadership also gets dashboards that make client trends across the portfolio easier to spot. The gains come from three places:
+Kaizan gives leadership dashboards that make client trends across the portfolio easier to spot. The gains come from three places:
 
 - **Catching growth signals and risk earlier** than a CRM-only workflow would.
 - **Surfacing risk through early signals** before a retainer renewal conversation goes wrong.
@@ -158,7 +158,7 @@ Kaizan's [pricing page](https://kaizan.ai/pricing/) has a calculator that models
 
 The size of the gain depends on how much of the relationship currently lives outside any system at all. For a service business evaluating whether to extend its CRM with a client health layer, the honest framing is the one a sales call with one prospect put plainly: the real question is not whether the CRM is working. It is whether it was ever built to answer the question leadership is actually asking it.
 
-Priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
+Kaizan includes unlimited users. To see what it would mean for your own client count, [get a quote](https://kaizan.ai/pricing/).
 
 ## How To Close The Gap Without Replacing Your CRM
 

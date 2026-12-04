@@ -104,7 +104,7 @@ A rating built on memory arrives late and skews optimistic. People do not volunt
 
 ### The Relationship Lives In Inboxes And Calls, Not CRM Fields
 
-Our Client Service Benchmark 2026 analysed anonymised client account activity. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced warning signs repeatedly across multiple periods. The clients were already telling their teams. The signal never reached a field in the CRM. ([Kaizan, The Client Service Benchmark 2026](https://kaizan.ai/white-paper/))
+Our Client Service Benchmark 2026 analysed anonymised client account activity. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced warning signs repeatedly across multiple periods. The clients were already telling their teams. The signal never reached a field in the CRM. ([Kaizan, The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/))
 
 ### When A Partner Leaves, The Context Leaves
 
@@ -187,7 +187,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 | Accelo | Bill | Client work and billing in one | Per user, confirm with vendor | Not built for risk detection |
 | Harvest | Bill | Time and invoices | Per seat | Light on planning and profitability |
 | Planhat | Keep | Retainer client success | Quote-based | Data model built for subscriptions |
-| Kaizan | Keep | Client health, risk and growth | Per client, unlimited users. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | Does not run delivery, time or billing |
+| Kaizan | Keep | Client health, risk and growth | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | Does not run delivery, time or billing |
 
 ### HubSpot
 
@@ -235,9 +235,9 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Kaizan
 
-**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for falling sentiment and recurring risks, a revenue-at-risk view across the portfolio, agents that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** per client, unlimited users, price on quote (see the cost section). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is built around the question "which clients are at risk and why."
+**What it is:** a client success platform for professional services firms. It captures every call, email and chat into one permissioned client memory, scores each relationship with CARE, and gives account teams the next action to approve. **Best for:** consultancies, agencies and professional services firms of 200 to 10,000 people that run many high-touch client relationships. **Standout features:** early warnings for falling sentiment and recurring risks, a revenue-at-risk view across the portfolio, agents that draft follow-ups and QBR briefs, and an MCP server so your own AI tools can query client context. **Pricing:** unlimited users; [get a quote](https://kaizan.ai/pricing/). **Limitation:** it does not run delivery, time tracking or billing, so it sits alongside your PSA. **Verdict:** the tool I would add fifth, because it is built around the question "which clients are at risk and why."
 
-Kaizan's calculator models the effect on your own numbers ([see the product page](https://kaizan.ai/product/)).
+See the [product page](https://kaizan.ai/product/) for how Kaizan works.
 
 ## How We Assessed These Tools
 
@@ -259,7 +259,7 @@ Kaizan appears in this list, and I work here. The scoring method above applies t
 
 Costs fall into three models. Per-seat tools charge per user per month, so cost grows with headcount. Quote-based suites price by modules and users, so implementation is part of the bill. Per-client platforms charge by portfolio size.
 
-Kaizan is priced per client under management, with unlimited users. Talk to us for a price built on your own figures. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data.
+Kaizan includes unlimited users. For a cost comparison across client success tools, see the [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/). Every engagement starts with a free 14-day pilot on your own data ([get a quote](https://kaizan.ai/pricing/)).
 
 ### Cost At 25, 50 And 100 Clients
 
@@ -271,15 +271,15 @@ This table shows how a per-seat tool scales. It uses made-up inputs, so it illus
 | 50 | $24,000 |
 | 100 | $48,000 |
 
-*Illustrative per-seat inputs are made up. Talk to us for a per-client price built on your own figures.*
+*Illustrative per-seat inputs are made up.*
 
-![Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, beside a note that Kaizan is priced per client under management.](software-for-consultancies-cost-25-50-100-clients.png)
+![Illustrative annual cost of a per-seat tool at 25, 50 and 100 clients, ](software-for-consultancies-cost-25-50-100-clients.png)
 
 Read the table this way. The two models measure different things. A per-seat tool costs less because it does a narrower job. The right test for a client success platform is what it protects.
 
 ### A Worked Example: A 200-Person Consultancy
 
-I rebuilt the ROI method from the calculator on our pricing page, using Expected mode. The inputs are assumptions, not client data: 200 employees, 100 client-facing staff, 60 clients, £250,000 average annual revenue per client, and 16% attrition. The 16% attrition rate is an assumption, set below the roughly 21% implied by the First Page Sage benchmark above, to stay conservative. USD figures are converted at 1.3381 USD per GBP, a mid-market rate dated 22 July 2026; update it to today's rate before you budget.
+I rebuilt Kaizan's ROI method, using Expected mode. The inputs are assumptions, not client data: 200 employees, 100 client-facing staff, 60 clients, £250,000 average annual revenue per client, and 16% attrition. The 16% attrition rate is an assumption, set below the roughly 21% implied by the First Page Sage benchmark above, to stay conservative. USD figures are converted at 1.3381 USD per GBP, a mid-market rate dated 22 July 2026; update it to today's rate before you budget.
 
 | Line | Method | Annual value (GBP) | Annual value (USD, at 1.3381 on 22 July 2026) |
 | --- | --- | --- | --- |
@@ -290,9 +290,9 @@ I rebuilt the ROI method from the calculator on our pricing page, using Expected
 | Capacity recovered | 100 people x 9 admin hours, 60% returned, 46 weeks, £30 an hour | £745,200 | about $1.0M |
 | **Modelled benefit (illustrative, not a forecast)** |  | **£2,545,200** | **about $3.4M** |
 
-Platform cost: not included. Talk to us for a price built on your own figures, then subtract it to get net.
+Platform cost: not included. Subtract your own platform cost to get net.
 
-This is a model, not a forecast, and no one has published hard data on outcomes at your firm. Run the [live calculator](https://kaizan.ai/pricing/) with your own numbers.
+This is a model, not a forecast, and no one has published hard data on outcomes at your firm. Run the same method with your own numbers.
 
 ![Chart of the modelled annual benefit for a 200-person consultancy, built from three sources.](software-for-consultancies-modeled-benefit.png)
 
@@ -334,7 +334,7 @@ Software for consultancy firms covers five core jobs as its key features: winnin
 
 ### How Much Does Software For A Consultancy Cost?
 
-Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan is priced per client under management, with unlimited users. Talk to us for a price built on your own figures.
+Cost depends on the pricing model. Per-seat tools charge per user per month, and rates vary by plan, so request a quote for your headcount. Per-client platforms charge by portfolio size. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count.
 
 ### Is There Free Software For Consultancies?
 
@@ -350,7 +350,7 @@ It depends on the type. CRMs and time trackers typically go live in days but nee
 
 ### What Is The Return On This?
 
-Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the calculator method models about $3.4 million in annual benefit before platform cost, which is priced on quote. Treat it as a model, not a forecast. Run the live calculator with your own numbers.
+Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about $3.4 million in annual benefit before platform cost. Treat it as a model, not a forecast. Run the method with your own numbers.
 
 ### Will The Team Actually Use It?
 

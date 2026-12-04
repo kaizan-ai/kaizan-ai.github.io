@@ -10,7 +10,7 @@ cover_alt: "Four cards comparing types of client retention software: enterprise 
 draft: false
 tags: [client retention, retention software, client success, client attrition, agencies]
 meta_title: "Client Retention Software for Agencies: 5 Tools Compared"
-meta_description: "Client retention software for agencies and service firms: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost and attrition cost."
+meta_description: "Client retention software for agencies: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost of attrition."
 keywords: [client retention software, client retention software for agencies, client retention management software, attrition prediction, Gainsight alternatives, ChurnZero, Totango, Planhat]
 date_modified: 2026-12-03
 update_note: Statistics and sources rechecked
@@ -23,7 +23,7 @@ Client retention software is any platform built to keep the clients a business a
 
 - Four types of tool compete for the phrase "client retention software," and most were built for B2B SaaS, not for firms that sell people's time.
 - Gainsight, ChurnZero, Totango and Planhat price per user seat and read product usage data. If your clients don't log into a product, there's little for them to read.
-- Kaizan prices per client rather than per seat, and reads the relationship itself: emails, calls, meetings, Slack, automatically.
+- Kaizan includes unlimited users, and reads the relationship itself: emails, calls, meetings, Slack, automatically.
 - Quiet accounts are not safe accounts. In Kaizan's Client Service Benchmark 2026, the top-performing client cohort surfaced 2.2x more risk phrases per account per year than the bottom cohort (15.3 vs 6.9). A quiet risk register on an active account is a warning sign, not a green light. Source: Kaizan, The Client Service Benchmark 2026 (Vol. 01, May 2026), kaizan.ai/white-paper.
 - Below: the five tools compared, what each one costs, what it would cost you to do nothing, and nine straight answers to the questions buyers actually ask.
 
@@ -56,7 +56,7 @@ Gainsight, ChurnZero, Totango and Planhat. Built for B2B software companies with
 
 ### Conversation-based client success platforms
 
-Kaizan. Built for agencies, consultancies and other firms that sell people's time rather than product seats. It helps client teams monitor client health from emails, calls, meetings and chat messages, captured automatically rather than logged by hand. Priced per client rather than per seat. This kind of software helps retain clients by surfacing risk in relationship-led accounts.
+Kaizan. Built for agencies, consultancies and other firms that sell people's time rather than product seats. It helps client teams monitor client health from emails, calls, meetings and chat messages, captured automatically rather than logged by hand. It includes unlimited users. This kind of software helps retain clients by surfacing risk in relationship-led accounts.
 
 ### Survey and NPS tools
 
@@ -127,9 +127,9 @@ Five client retention software tools, assessed against the two things that decid
 | ChurnZero | Mid-market to enterprise software | Per user seat | List price from $12,000/yr; real average spend roughly $43,700/yr for 50–1,000-employee buyers, $73,300/yr for 1,000+ | Same product-usage assumption as Gainsight, at a smaller scale |
 | Totango | Growing software CS teams | Per user seat, modular | Average spend roughly $37,800/yr for 50–1,000-employee buyers | Entry-level modules are lighter; still reads usage data an agency doesn't generate |
 | Planhat | software client success and revenue teams, CRM-adjacent | Per user seat / modular | Average spend roughly $44,300/yr (50–1,000 employees), $178,800/yr (1,000+) | More flexible than the others, but still reliant on data someone has to log in manually for relationship context |
-| Kaizan | Agencies, consultancies and other client-service firms | Per client, unlimited users | Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. | No in-product usage telemetry to show, because for most agency clients that data doesn't exist to capture |
+| Kaizan | Agencies, consultancies and other client-service firms | Unlimited users | [Get a quote](https://kaizan.ai/pricing/) | No in-product usage telemetry to show, because for most agency clients that data doesn't exist to capture |
 
-**Pricing for Gainsight, ChurnZero, Totango and Planhat is compiled from third-party contract-data and listing sources (SpendHound, Capterra), not the vendors' own published list prices, since none of the four publish self-serve pricing; treat these as directional. Kaizan is priced per client under management, with unlimited users; talk to us for a price built on your own figures.**
+**Pricing for Gainsight, ChurnZero, Totango and Planhat is compiled from third-party contract-data and listing sources (SpendHound, Capterra), not the vendors' own published list prices, since none of the four publish self-serve pricing; treat these as directional. Kaizan includes unlimited users; get a quote for your own client count.**
 
 ## The five tools, one by one
 
@@ -182,7 +182,7 @@ A CEO or CFO wants a different answer. As one agency's senior leadership team fr
 
 ### What it costs
 
-The pricing models in this category differ more than the sticker prices do. Four of the five tools here price per user seat, so cost tracks headcount, not client count. Kaizan is the exception. Priced per client under management, with unlimited users. Talk to us for a price built on your own figures. For a lean agency team covering a large book of retainer clients, that difference alone can swing which tool is actually affordable; see the comparison table above for the full breakdown by vendor.
+The pricing models in this category differ more than the sticker prices do. Four of the five tools here price per user seat, so cost tracks headcount, not client count. Kaizan is the exception, with unlimited users. For a lean agency team covering a large book of retainer clients, that difference alone can swing which tool is actually affordable; [get a quote](https://kaizan.ai/pricing/) for your own client count, and see the comparison table above for the full breakdown by vendor.
 
 ### What attrition actually costs a service firm
 
@@ -190,17 +190,17 @@ Retainer-based agencies run roughly 18% annual client attrition on average, agai
 
 ### A worked example, using Kaizan's own published ROI model
 
-Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.ai/pricing/) that estimates how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion, and recovering capacity. Running the calculator's own default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
+Kaizan's ROI model estimates how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion, and recovering capacity. Running the model's default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
 
 | Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via scope expansion | Capacity recovered |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 employees | 20 | 40 | £426,240/yr | £162,000 | £115,200 | £149,040 (+2.9 FTE) |
 | 1,000 employees | 133 | 267 | £2,841,426/yr | £1,081,350 | £768,960 | £991,116 (+19.2 FTE) |
-| 10,000 employees | 500 (calculator maximum) | 2,000 (calculator maximum) | £17,586,000/yr | £8,100,000 | £5,760,000 | £3,726,000 (+72.0 FTE) |
+| 10,000 employees | 500 (model maximum) | 2,000 (model maximum) | £17,586,000/yr | £8,100,000 | £5,760,000 | £3,726,000 (+72.0 FTE) |
 
 ![Modelled annual benefit of retention software at 150, 1,000 and 10,000 employees, split into three sources.](client-retention-software-modelled-benefit.png)
 
-**These figures come from actually running Kaizan's own published calculator in its "Expected" scenario, not from an estimate. The 150-employee row uses the calculator's own defaults; the 1,000 and 10,000-employee rows scale the client-delivery-team size and client count proportionally to headcount, holding average client value and attrition constant, and the 10,000-employee row is capped at the calculator's own maximum inputs (500 client-facing staff, 2,000 clients). All three rows are shown before platform cost. This is an illustrative model, not a forecast for any specific firm; run your own numbers at the link above.**
+**These figures come from running Kaizan's own ROI model in its "Expected" scenario, not from an estimate. The 150-employee row uses the model's own defaults; the 1,000 and 10,000-employee rows scale the client-delivery-team size and client count proportionally to headcount, holding average client value and attrition constant, and the 10,000-employee row is capped at the model's own maximum inputs (500 client-facing staff, 2,000 clients). All three rows are shown before platform cost. This is an illustrative model, not a forecast for any specific firm; run your own numbers with your own client count and average client value.**
 
 ## Which option fits which firm, at 10, 50 and 200 people
 
@@ -216,11 +216,11 @@ Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.
 
 **What is the best client retention management software for agencies?** For agencies and other service firms, it's whichever tool scores relationship health from real conversations rather than product usage, since most agency clients never log into a product. Of the tools compared here, Kaizan is built specifically for that case; the other four were built for B2B software.
 
-**What are the best client retention solutions for service firms?** The strongest solutions for a service firm combine automatic capture of emails, calls and meetings with a multidimensional health score and early-risk alerting, priced per client rather than per seat. Survey tools, CRM add-ons, and even loyalty programmes may complement this in some models, but they shouldn't replace relationship-health tools or carry it alone.
+**What are the best client retention solutions for service firms?** The strongest solutions for a service firm combine automatic capture of emails, calls and meetings with a multidimensional health score and early-risk alerting. Survey tools, CRM add-ons, and even loyalty programmes may complement this in some models, but they shouldn't replace relationship-health tools or carry it alone.
 
 **What is the best client retention software?** There's no single best tool across every business; the honest answer depends on whether your client logs into a product (Gainsight, ChurnZero, Totango or Planhat) or talks to a person (Kaizan). The right client retention choice depends on the shape of the relationship, not the category label.
 
-**How much does client retention software cost, and what does client attrition cost us?** Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan: priced per client under management, with unlimited users. Talk to us for a price built on your own figures. Set either against the cost of attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.
+**How much does client retention software cost, and what does client attrition cost us?** Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count. Set either against the cost of attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.
 
 **Is there free client retention software?** None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data which is the closest equivalent to testing before committing.
 
@@ -236,7 +236,7 @@ Kaizan publishes a live ROI calculator at [kaizan.ai/us/pricing](https://kaizan.
 
 ## Sources
 
-- [Kaizan pricing and ROI calculator](https://kaizan.ai/pricing/), checked November 2026
+- Kaizan ROI model, checked November 2026
 - [Kaizan product overview](https://kaizan.ai/product/)
 - [The Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/) (Risk Paradox, AM Power Law, CARE benchmarks)
 - [How NP Digital uses AI to strengthen client relationships and drive retention](https://kaizan.ai/blog/client-health/np-digital-ai-client-retention/)

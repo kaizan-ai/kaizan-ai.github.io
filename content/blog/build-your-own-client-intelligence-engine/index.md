@@ -1,5 +1,8 @@
 ---
-title: How to build your own client intelligence engine
+title: "Build Your Own Client Intelligence Engine: A Build-vs-Buy Guide"
+meta_title: "Build Your Own Client Intelligence Engine"
+meta_description: "How to build your own client intelligence engine: data sources, memory, evaluation and an open spec, plus when to buy client success software instead."
+keywords: [client intelligence engine, build vs buy client success software, client memory, AI client intelligence]
 date: 2026-10-06
 author: James Caples, Client Success Manager
 category: POV
@@ -518,4 +521,6 @@ Reach out if you want help thinking about any of this, or just plug Kaizan in an
 
 *Tools named in this guide are a starting list, not a recommendation.*
 
-Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), the [CARE framework](https://kaizan.ai/care-framework/), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
+Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), the [CARE framework](https://kaizan.ai/blog/), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
