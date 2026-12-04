@@ -1019,7 +1019,7 @@ def ld_organization() -> dict:
         'name': 'Kaizan',
         'url': 'https://kaizan.ai/',
         'logo': {'@type': 'ImageObject', 'url': LD_LOGO, 'width': 1200, 'height': 1200},
-        'foundingDate': '2021',
+        'foundingDate': '2022',
         'foundingLocation': {'@type': 'Place', 'address': {
             '@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'}},
         'founder': [{'@type': 'Person', 'name': 'Glen Calvert'},
