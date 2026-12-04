@@ -63,7 +63,7 @@ Four things stay in your lane: the health score, the risk register, who has and 
 
 The data backs the split. Top accounts surface about 2.2 times more risks than bottom accounts (15.3 against 6.9 risk phrases per account per year). A quiet risk register on an active account is a warning sign, not a green light. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced the same warning signs repeatedly in conversation. Struggling clients are not silent. They are already telling you, in calls and emails, not in a portal.
 
-Proactivity lives in this lane too. 45% of marketers cite agency lack of proactivity as the top trigger for an agency review ([2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/)). A portal shows what you delivered. It cannot show you the signal you missed.
+Proactivity lives in this lane too. 45% of marketers cite agency lack of proactivity as the top trigger for an agency review ([RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/)). A portal shows what you delivered. It cannot show you the signal you missed.
 
 > “You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working.”
 >

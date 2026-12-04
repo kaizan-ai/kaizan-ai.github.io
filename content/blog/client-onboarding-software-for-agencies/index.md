@@ -66,7 +66,7 @@ The default onboarding tool at almost every agency is a monthly RAG spreadsheet,
 3. **Nobody can evidence which onboardings are at risk until a client raises it.** By the time a new client emails to ask where their deliverable is, the spreadsheet has already failed its one job: giving someone internal the chance to catch it first.
 4. **It's backward-looking by design.** A spreadsheet tells you what happened last time someone updated it; it cannot track client progress in real time. It was never built to flag that a step is three days overdue right now.
 
-There's a wider pattern behind this, especially if you treat onboarding as part of the client's journey. In the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/), a survey of agency new-business and marketing decision-makers, 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that: it's the first 30 to 90 days in which a new client decides whether the agency chases them, or the agency stays ahead of them.
+There's a wider pattern behind this, especially if you treat onboarding as part of the client's journey. In the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/), a survey of agency new-business and marketing decision-makers, 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that: it's the first 30 to 90 days in which a new client decides whether the agency chases them, or the agency stays ahead of them.
 
 ## The Features That Actually Matter In The Client Onboarding Process
 

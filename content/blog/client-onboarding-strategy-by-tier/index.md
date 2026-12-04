@@ -17,7 +17,7 @@ brand: false
 
 *A client onboarding strategy by tier runs three onboarding tracks instead of one, sized to what each account is worth: a high-touch track for strategic accounts, a guided track for the core book, and a standard, templated track for the rest. The tier decides who owns onboarding, how long it runs, and what's automated versus handled by a person.*
 
-Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In the [2024 RSW/US New Year Outlook Report](https://www.rswus.com/survey/2024-rsw-us-new-year-outlook-report/), 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
+Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/), 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
 
 **Key takeaways**
 

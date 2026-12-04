@@ -4722,7 +4722,7 @@ def render_client_health_playbook() -> str:
       <h2>Most teams learn a client is unhappy <span class="pb-hl">too late</span> to change the outcome.</h2>
       <p class="pb-lede">The cause is rarely a lack of care. It is how relationship health gets measured: monthly, from memory, one account manager at a time. Three numbers from the playbook.</p>
       <div class="pb-nums">
-        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', '2024 RSW/US New Year Outlook Report')}
+        {number('#FFB900', '45%', 'of marketers named lack of proactivity as the number one reason they reviewed agencies.', 'RSW/US 2024 Agency New Business Report')}
         {number('#06D6A0', '2.2&times;', 'more risks logged by top accounts than bottom accounts: 15.3 against 6.9 a year.', 'A quiet risk register is the warning sign')}
         {number('#4CC9F0', '7.1', 'CSAT where measured, for top and bottom accounts alike. Top accounts are measured 41 times a year, bottom 14.', 'The CSAT gap is a measurement gap')}
       </div>
