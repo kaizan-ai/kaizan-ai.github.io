@@ -133,7 +133,7 @@
           "name": "Is there free client retention software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day pilot on your own data which is the closest equivalent to testing before committing.",
+            "text": "None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a free 14-day trial on your own data which is the closest equivalent to testing before committing.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -208,7 +208,7 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Pilot on five real accounts for 14 days before buying anything",
+          "name": "Trial on five real accounts for 14 days before buying anything",
           "text": "Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it."
         },
         {

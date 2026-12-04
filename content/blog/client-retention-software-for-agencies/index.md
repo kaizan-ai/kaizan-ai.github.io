@@ -172,7 +172,7 @@ Kaizan publishes this guide and is one of the five tools scored. Pricing for Gai
 2. **Map what you already have.** CRM, calendar, note-taking tool, survey tool. Most firms already hold more risk signal than they think; it's just scattered across four systems nobody cross-references. Also check how **client retention software integrate** with the systems already in place and whether data can flow across them.
 3. **Count clients, not seats.** A per-seat tool can look cheap for a five-person team running 300 self-serve accounts and expensive for a 40-person team running 25 retainer clients. Model the number that actually matters for your pricing structure before comparing sticker prices.
 4. **Separate automatic capture from manual logging.** A tool that depends on an account manager typing in a health score is reporting opinion dressed up as data, and automated capture usually gives a clearer view of **client experience** than manual logging alone. One agency found that roughly half of its account updates never made it into the system of record at all. Ask every vendor, directly, what share of the data behind their score is captured automatically versus typed in by hand.
-5. **Pilot on five real accounts for 14 days before buying anything.** Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it.
+5. **Trial on five real accounts for 14 days before buying anything.** Not a demo with sample data, your own accounts, your own clients. This is also the fastest way to find out whether the team will actually use it.
 6. **Check what each person on the buying committee needs to see.** A Head of Client Service wants the spreadsheet replaced, with evidence they can defend upward, while different **client teams** may need different views of account risk and relationship health. As one COO at a professional-services firm in Kaizan's own client base put it:
 
 > "We're trying to be proactive in predicting which clients might be a churn risk, and [the platform] is a huge part of helping to identify that." - COO, Agency Client H
@@ -209,7 +209,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 ## Which option fits which firm, at 10, 50 and 200 people
 
-**A 10-person boutique.** Probably too small for any of the enterprise CS platforms here, since the per-seat cost of Gainsight or ChurnZero would outweigh what a team that size bills in a year. A survey tool covers the bare minimum; a conversation-based platform like Kaizan's pilot tier is worth testing once the firm is losing clients it didn't see coming, since Kaizan's pricing works down to smaller books in the right situation even though its primary fit starts around 150 employees.
+**A 10-person boutique.** Probably too small for any of the enterprise CS platforms here, since the per-seat cost of Gainsight or ChurnZero would outweigh what a team that size bills in a year. A survey tool covers the bare minimum; a conversation-based platform like Kaizan's trial tier is worth testing once the firm is losing clients it didn't see coming, since Kaizan's pricing works down to smaller books in the right situation even though its primary fit starts around 150 employees.
 
 **A 50-person agency.** This is the size band where the category genuinely earns its keep: enough clients that a spreadsheet can no longer hold the whole picture, not yet big enough to carry a dedicated revenue-operations function to chase the data by hand. The right client retention setup depends on whether the firm serves more clients through software or manages a smaller number of relationship-led accounts. Compare Kaizan against a scaled-down Totango or ChurnZero only if the firm also ships its own product with real in-app usage to track; otherwise the product-usage platforms have little to read. For a broader view of the tools around retention, see [account management software for agencies](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/) and [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/).
 
@@ -227,7 +227,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 **How much does client retention software cost, and what does client attrition cost us?** Enterprise CS platforms typically run $25,000 to $250,000+ a year depending on team size. Kaizan includes unlimited users; [get a quote](https://kaizan.ai/pricing/) for your own client count. Set either against the cost of attrition: a firm losing 20% of a $10 million client book annually is putting $2 million at risk every year, and it also cuts future client lifetime value before software changes that number.
 
-**Is there free client retention software?** None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data which is the closest equivalent to testing before committing.
+**Is there free client retention software?** None of the five tools here has a meaningful free tier; all are B2B platforms sold on contract. Kaizan offers a [free 14-day trial](https://kaizan.ai/14-day-free-trial/) on your own data which is the closest equivalent to testing before committing.
 
 **Do we need it if we already have a CRM?** Yes, if the CRM only holds what someone typed in by hand. A CRM is a system of record for contacts and deals; retention software is a system of signal for relationship health, built from data a CRM was never designed to capture, and that can increase client retention by surfacing signals the CRM misses. Most firms run both.
 
@@ -237,7 +237,7 @@ Kaizan's ROI model estimates how client retention software can increase client l
 
 **What is the return on this?** Measure it in revenue protected and retainer growth won, not hours saved. One Managing Director at a Kaizan client agency put it this way: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes." - MD and Chief Client Officer, Agency Client B.
 
-**Head of Client Service?** The fastest test is a 14-day pilot on five of your own accounts. [Book a demo](https://kaizan.ai/pricing/) to see which of your clients are at risk before the next renewal conversation.
+**Head of Client Service?** The fastest test is a 14-day trial on five of your own accounts. Book a demo to see which of your clients are at risk before the next renewal conversation.
 
 ## Sources
 

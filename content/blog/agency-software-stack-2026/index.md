@@ -275,7 +275,7 @@ That memory gets scored by CARE, the predictive model for client relationships, 
 
 A Managing Partner, Operations, at Agency Client K described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale the team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
 
-Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a [free 14-day pilot](https://kaizan.ai/14-day-free-trial/) on your own data, with [CARE scores and findings back within 14 days](https://kaizan.ai/pricing/).
+Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a [free 14-day trial](https://kaizan.ai/14-day-free-trial/) on your own data, with CARE scores and findings back within 14 days.
 
 This doesn't replace the other seven categories in this guide. It's the layer that sits across whichever CRM and project tools you already run, closing the one job a stack otherwise leaves entirely to memory and a monthly spreadsheet.
 
@@ -291,7 +291,7 @@ We compared each category on five things: what job it's actually built to do ver
 2. **Map your current stack honestly.** List every tool you already pay for, including the ones nobody officially approved, from operational software to **marketing tools**. Most agencies find at least one pair doing the same job without realising it.
 3. **Count clients, and seats, with a worked example.** A per-seat tool and a per-client tool can land at wildly different totals for the same agency. A 20-person agency with 6 account managers and 40 active clients pays a per-seat PSA roughly 6 times its per-seat rate; the same agency pays a per-client tool roughly 40 times its per-client rate. Run both numbers before you shortlist.
 4. **Weigh manual entry against automatic capture.** A tool that depends on someone remembering to log an update gets treated like the spreadsheet it replaced within a quarter. Ask every vendor, directly, what updates itself, what a person has to type, and whether integrations can automate repetitive tasks.
-5. **Pilot on five real accounts for 14 days.** Not a demo with sample data. Five live accounts, with the people who'll actually use it daily, before anyone signs an annual contract; a **free trial** only helps if you load real accounts instead of sample data.
+5. **Trial on five real accounts for 14 days.** Not a demo with sample data. Five live accounts, with the people who'll actually use it daily, before anyone signs an annual contract; a **free trial** only helps if you load real accounts instead of sample data.
 6. **Show the shortlist to everyone who has to live with it.** The Head of Client Service needs to see it won't just add admin on top of the RAG spreadsheet. The Head of Ops needs to see the team will actually open it. Whoever signs the invoice needs the three-number pitch: cost, time saved, risk reduced.
 7. **Score the shortlist against your own answers to steps 1 to 4**, not a generic feature checklist. The tool with the longest feature list is rarely the one that gets used six months in.
 
@@ -344,9 +344,9 @@ Most agencies have never actually audited their own stack; tools get added proje
 
 **Which tools can we drop?** Start with any tool fewer than a handful of people log into monthly, and any pair of tools quietly competing to be the "client record" for the same accounts, usually a CRM and a project tool each holding a partial picture. The tech stack audit section above has the four questions worth running against every line on your software bill.
 
-**Will the team actually use it?** This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Pilot on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.
+**Will the team actually use it?** This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Trial on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.
 
-**What is the return on consolidating?** The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. The pilot is the cleanest way to size it: run it on your own data and measure the admin your team no longer spends on this duplicated job.
+**What is the return on consolidating?** The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. The trial is the cleanest way to size it: run it on your own data and measure the admin your team no longer spends on this duplicated job.
 
 ## Where To Go From Here
 

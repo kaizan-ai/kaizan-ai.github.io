@@ -537,7 +537,7 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Pilot on a small number of real accounts for two weeks",
+          "name": "Trial on a small number of real accounts for two weeks",
           "text": ", not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether data quality is good enough to trust the output, and whether the team actually opens the thing."
         },
         {

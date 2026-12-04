@@ -3718,7 +3718,7 @@ def render_product() -> str:
         Unlimited users on every plan.
       </h2>
       <p class="kz-lede" style="margin-top:14px;max-width:720px;">
-        Annual contract, unlimited users on every plan and a free 14-day pilot first. Get a quote built on your own figures. Book a
+        Annual contract, unlimited users on every plan and a free 14-day trial first. Get a quote built on your own figures. Book a
         demo to plan for the next quarter, align to revenue goals, and improve cost-to-serve
         efficiency. <a href="/14-day-free-trial/" style="color:var(--kz-ink);font-weight:600;">Start my free trial →</a>
       </p>
@@ -5820,15 +5820,15 @@ def pricing_section(demo_href: str = '/demo/') -> str:
         <h1 class="kzp-h1">Get a Quote</h1>
         <p class="kzp-sub">The app and agents that deliver outcomes on every client. Access to Client Memory for your own tools and agents. And our team when you want something built. Annual subscription with unlimited users. Tell us about your clients and we will send a quote built on your own figures.</p>
         <div class="kzp-badges">
-          <span class="kzp-tag">✓ Free 14 day pilot on your own data</span>
+          <span class="kzp-tag">✓ Free 14 day trial on your own data</span>
           <span class="kzp-tag">✓ Unlimited users on every plan</span>
         </div>
         <div class="kzp-packs">{cards}</div>
         <div class="kzp-actions">
           <a class="kzp-btn kzp-btn-primary" href="{demo_href}" target="_blank" rel="noopener">Get a quote</a>
-          <a class="kzp-btn kzp-btn-outline" href="{demo_href}" target="_blank" rel="noopener">Start your free pilot</a>
+          <a class="kzp-btn kzp-btn-outline" href="/14-day-free-trial/">Start your free trial</a>
         </div>
-        <p class="kzp-foot">Every engagement starts with a free 14 day pilot. Your quote and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
+        <p class="kzp-foot">Every engagement starts with a free 14 day trial. Your quote and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
       </div>
     </section>'''
 
@@ -5839,7 +5839,7 @@ def us_pricing_section() -> str:
 
 
 PRICING_DESC = ('Get a quote for Kaizan client success software: app and agents, Client Memory and '
-                'professional services, unlimited users, free 14 day pilot.')
+                'professional services, unlimited users, free 14 day trial.')
 
 
 PRICING_HELPERS = [
@@ -6567,7 +6567,7 @@ FAQ_DATA = [
         ('How do I get a quote for Kaizan?',
          'There are no limits to the number of seats or users. What each package includes is at kaizan.ai/pricing, and the team sends a quote built on your own figures.'),
         ('Is there a free trial?',
-         'Yes. Every engagement starts with a free 14-day pilot on your own client data, with no card required and no commitment, so you can assess the ROI and value received.'),
+         'Yes. Every engagement starts with a free 14-day trial on your own client data, with no card required and no commitment, so you can assess the ROI and value received.'),
         ('What is the typical contract length?',
          'Contracts are annual (12 months), with quarterly business reviews. Multi-year contracts (24 and 36 months) are common for enterprise clients. There is no month-to-month option.'),
     ]),
@@ -6671,7 +6671,7 @@ def render_faq() -> str:
                    mainEntity=ld_faq_entities([qa for _, qs in FAQ_DATA for qa in qs])),
     ])
     return page_head('Kaizan FAQs: Quotes, Integrations, Setup', 1,
-                     'Answers on what Kaizan is, how it works, integrations, the free 14-day pilot, quotes and annual '
+                     'Answers on what Kaizan is, how it works, integrations, the free 14-day trial, quotes and annual '
                      'contracts, outcomes, comparisons and how to work with us.',
                      extra_head=ld + '\n        ' + resources_head(1)) + body + page_foot()
 

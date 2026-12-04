@@ -266,7 +266,7 @@
           "name": "Will this replace our RAG spreadsheet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the tool captures activity automatically and scores health continuously, yes. If it still requires manual logging, it's a prettier spreadsheet, not a replacement. Ask each vendor what the tool captures without a human typing anything, and pilot it against your current monthly RAG update.",
+            "text": "If the tool captures activity automatically and scores health continuously, yes. If it still requires manual logging, it's a prettier spreadsheet, not a replacement. Ask each vendor what the tool captures without a human typing anything, and trial it against your current monthly RAG update.",
             "inLanguage": "@@LANG@@"
           }
         },

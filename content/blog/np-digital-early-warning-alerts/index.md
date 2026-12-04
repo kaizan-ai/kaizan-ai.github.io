@@ -114,7 +114,7 @@ NP Digital's story shows what changes when an agency can see risk before the cli
 
 **What changed for NP Digital, in numbers?** NP Digital has published qualitative results: client service managers save up to eight hours a month on manual admin, and the team has repeatedly identified high-risk clients before they left. NP Digital has not yet published a specific retention percentage or a measured lead time between a risk signal appearing and a client raising it formally. A future update may also show the harder number many readers expect: **client retention rate**.
 
-**How long did it take to see this?** NP Digital describes this as an ongoing shift in how the team works day to day, not a one-time project with a fixed end date. The time savings and earlier risk identification were reported as results of normal use, not a pilot period.
+**How long did it take to see this?** NP Digital describes this as an ongoing shift in how the team works day to day, not a one-time project with a fixed end date. The time savings and earlier risk identification were reported as results of normal use, not a trial period.
 
 **What did the team have to change?** The biggest change was moving away from individual account managers holding the relationship in memory and towards a shared, always-current client memory that the whole team, and new people joining an account, could use from day one.
 

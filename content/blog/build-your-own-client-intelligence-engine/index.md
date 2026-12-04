@@ -211,7 +211,7 @@ Retrieval returns the most recent conversation rather than the relevant one, and
 - **Put a routing layer between your application and every model provider.** Task type, latency budget, cost ceiling and data-residency rules decide the model.
 - **Build evaluation harnesses per task before you pick models.** Golden datasets from your own data, scored on the dimensions that matter to an account lead. Let the evals choose, not the engineer with the strongest opinion.
 - **Pin prompt and model versions** and run regression suites on every change. Providers update behaviour silently, and you will not be told.
-- **Track cost per client per task.** Portfolio economics look nothing like a ten-account pilot.
+- **Track cost per client per task.** Portfolio economics look nothing like a ten-account trial.
 
 #### Options
 

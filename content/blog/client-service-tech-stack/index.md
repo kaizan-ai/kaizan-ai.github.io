@@ -191,7 +191,7 @@ Kaizan is built for firms with somewhere between 150 to 10,000+ employees, where
 2. **Map your current stack before adding to it.** List every tool that touches a client relationship today, what job each one actually does, and whether client data is split across **multiple systems**. Most firms find overlap they didn't know they had.
 3. **Count clients, not seats, when you price it out.** A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: cost follows your client count, not your headcount, and Kaizan includes unlimited users. Run your own numbers.
 4. **Weigh manual entry against automatic capture honestly.** A tool that depends on someone remembering to log a call will see logging slip within a quarter: some of it simply won't happen.
-5. **Pilot on a small number of real accounts for two weeks**, not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether **data quality** is good enough to trust the output, and whether the team actually opens the thing.
+5. **Trial on a small number of real accounts for two weeks**, not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether **data quality** is good enough to trust the output, and whether the team actually opens the thing.
 6. **Know what each person in the buying committee needs to see.** A Head of Client Service wants evidence they can take upward and proof it replaces the spreadsheet rather than adding to it. A Head of Ops or COO wants to know the team will actually use it without extra admin, what it costs against the current stack, and whether it works for **client success managers** handling day-to-day portfolios.
 7. **Score the shortlist against your own criteria**, not a vendor comparison page.
 
@@ -227,7 +227,7 @@ If a gap shows up in week one, resist buying client success onboarding software 
 2. **Days 4 to 7:** backfill recent history so the system has client history and context, not just conversations from today onward.
 3. **Week 2:** start reviewing the health scores or risk flags against what the team already knows, including support history and other account context. This is where trust gets built or lost; if the system flags something the team already knew about, that's a win, not a redundancy.
 4. **Week 3:** turn on drafted follow-ups for internal recaps only, nothing client-facing yet.
-5. **Week 4:** retire the spreadsheet for the pilot accounts. Keep it running for the rest of the portfolio until the rollout is confirmed.
+5. **Week 4:** retire the spreadsheet for the trial accounts. Keep it running for the rest of the portfolio until the rollout is confirmed.
 
 ## An Example: What Changed When An Agency Added A Client Intelligence Layer
 

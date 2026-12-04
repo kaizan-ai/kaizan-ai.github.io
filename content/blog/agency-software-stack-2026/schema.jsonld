@@ -450,7 +450,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Pilot on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.",
+            "text": "This is the real uptake risk behind every purchase in this guide. Tools that require manual status updates get treated like the spreadsheet they replaced, and usage quietly drops within a quarter. Trial on real accounts for 14 days before signing an annual contract, and ask every vendor what updates itself versus what a person types.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -459,7 +459,7 @@
           "name": "What is the return on consolidating?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. The pilot is the cleanest way to size it: run it on your own data and measure the admin your team no longer spends on this duplicated job.",
+            "text": "The return shows up in redundant licence costs and in the admin hours an account team spends reconciling partial systems. The trial is the cleanest way to size it: run it on your own data and measure the admin your team no longer spends on this duplicated job.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -498,7 +498,7 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Pilot on five real accounts for 14 days",
+          "name": "Trial on five real accounts for 14 days",
           "text": "Not a demo with sample data. Five live accounts, with the people who'll actually use it daily, before anyone signs an annual contract; a free trial only helps if you load real accounts instead of sample data."
         },
         {

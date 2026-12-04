@@ -217,6 +217,6 @@ Start with the metrics you already have. Sources include procedure documents, cl
 
 Look at why each pain point happens and how you can reduce it. Then turn the agreed fixes into a plan using a [client roadmap template](/blog/playbooks-and-templates/client-roadmap-template/). You may also find easy wins that everyone can agree on straight away.
 
-Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+Want to see this on your own client data? Start a free 14-day trial of Kaizan.
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

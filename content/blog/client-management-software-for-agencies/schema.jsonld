@@ -312,7 +312,7 @@
           "name": "Is there free client management software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with limits. HubSpot's CRM is free for two seats, Zoho CRM is free for three users, Teamwork.com has a free plan and Airtable is free for five editors. Free tiers cap users, records or features, and none score client health. Limits are indicative, so confirm them. Kaizan offers a free 14-day pilot on your own data.",
+            "text": "Yes, with limits. HubSpot's CRM is free for two seats, Zoho CRM is free for three users, Teamwork.com has a free plan and Airtable is free for five editors. Free tiers cap users, records or features, and none score client health. Limits are indicative, so confirm them. Kaizan offers a free 14-day trial on your own data.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -378,8 +378,8 @@
         {
           "@type": "HowToStep",
           "position": 5,
-          "name": "Pilot on five accounts for 14 days",
-          "text": "Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs a free 14-day pilot on your own data. Ask every other vendor for the same."
+          "name": "Trial on five accounts for 14 days",
+          "text": "Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs a free 14-day trial on your own data. Ask every other vendor for the same."
         },
         {
           "@type": "HowToStep",
@@ -391,7 +391,7 @@
           "@type": "HowToStep",
           "position": 7,
           "name": "Score the shortlist",
-          "text": "Use the nine weighted criteria in the assessment above to choose the right client management software. Change the weights to match your biggest recent loss. Score two or three tools. Choose the highest score only if the pilot agrees, so you can streamline operations."
+          "text": "Use the nine weighted criteria in the assessment above to choose the right client management software. Change the weights to match your biggest recent loss. Score two or three tools. Choose the highest score only if the trial agrees, so you can streamline operations."
         }
       ]
     },

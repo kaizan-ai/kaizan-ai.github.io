@@ -25,7 +25,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 - Totango rebranded to Odie in September 2026, replacing a three-product lineup with two products. PricingSaaS reports starting prices of $500 a month and $1,500 a month, converted at 1.3381 (22 July 2026).
 - None of these five platforms publish full list pricing. Buyer-reported figures below come from third-party cost trackers, not vendor list prices, range widely, and should be re-verified with each vendor before they go into a business case.
 - Kaizan includes unlimited users. [Get a quote](https://kaizan.ai/pricing/) for your own client count.
-- A 14-day free pilot on your own data answers "will my team actually use this" before anyone signs anything.
+- A 14-day free trial on your own data answers "will my team actually use this" before anyone signs anything.
 
 ## The short answer
 
@@ -86,7 +86,7 @@ The practical consequence shows up in the research. [2024 RSW/US New Year Outloo
 | Reporting | Deep, configurable dashboards; steep learning curve | Pre-built SuccessBLOCs dashboards | In-app and CS dashboards | Clean, modern dashboards | Combined commercial and CS dashboards | Portfolio view plus per-client dashboards, built for account teams, not CS Ops |
 | Integrations | Salesforce, SAP, product analytics, broad marketplace | Salesforce, HubSpot, Slack, Zendesk, Intercom | CRM, billing, in-app messaging | Salesforce, HubSpot, Stripe, Segment, Snowflake | CRM, finance systems, data warehouses | Google and Microsoft calendar and email, Slack, Teams, Zoom, Salesforce, HubSpot, [MCP](https://www.kaizan.ai/integrations/) |
 | Price model | Per seat | Per seat / flat platform fee since the Odie rebrand | Per seat | Custom, typically per seat | Platform fee plus per-client rate | Per client covered, unlimited users |
-| Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free pilot on your own data |
+| Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free trial on your own data |
 
 The pattern across every row: all five enterprise options need a working data pipeline before they tell you anything, though Planhat comes closest to agency-friendly. Kaizan needs a calendar and an inbox.
 
@@ -139,7 +139,7 @@ Moving off an enterprise usage-telemetry platform, or adding a conversation-base
 1. **Export what the old platform actually has.** Health score history, retainer renewal dates and any logged risk notes. Usage data generally isn't portable in any useful sense, so don't plan around migrating it.
 2. **Decide what counts as historic context versus a clean slate.** A new conversation-based platform starts scoring from the calls and emails it can see going forward; agree with the team whether to backfill recent history (if the vendor supports it) or start the health score fresh from go-live.
 3. **Connect calendars and inboxes before anything else.** This is the one step that has to happen first, because everything downstream (meeting capture, email context, stakeholder mapping) depends on it.
-4. **Run a pilot on a small, representative slice of the book**, not the easiest five accounts. A 14-day pilot on real, messy accounts is a far better test than a clean demo account.
+4. **Run a trial on a small, representative slice of the book**, not the easiest five accounts. A 14-day trial on real, messy accounts is a far better test than a clean demo account.
 5. **Set the risk phrases and product and service tags before go-live**, not after, so the first health scores are calibrated to the firm's own language rather than generic defaults.
 6. **Retire the spreadsheet on a fixed date.** Running both in parallel indefinitely guarantees neither gets fully trusted.
 7. **Review the first month's scores with the team**, flag anything that reads wrong, and correct it early while trust is still being built.
@@ -155,7 +155,7 @@ Take a representative professional services firm: around 150 employees, an accou
 | Price model | Per seat, licensed to the CS/account team using it | Unlimited users across the business |
 | Year 1 cost (estimated) | Roughly $25,000–$45,000, based on 5–8 licensed seats at $1,200 to $4,200 per user per year (Vendr transaction data, 102 deals) plus implementation | Get a quote for your own client count |
 | Admin required | Part-time to 1 FTE to configure and maintain health scores | None dedicated; captured automatically from calendars and inboxes |
-| Time to first useful output | 4–8 weeks of implementation and data modelling | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free pilot validates value before any contract |
+| Time to first useful output | 4–8 weeks of implementation and data modelling | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free trial validates value before any contract |
 | 3-year estimated total | Roughly $75,000–$135,000, before any admin headcount cost | No added admin cost. Get a quote for your own client count |
 
 ![Three-year cost comparison for a 150-person professional services firm with 40 clients: an enterprise per-seat platform versus Kaizan.](gainsight-alternatives-three-year-cost.png)
@@ -183,11 +183,11 @@ Choose Gainsight, Totango, ChurnZero, Vitally or Planhat when the business has m
 Only where a firm runs a genuine product business alongside its services business and needs separate health scores for each. For most agencies, running both means paying twice to answer the same question twice, in two places, with two scores that can disagree about the same client.
 
 **What does switching from an enterprise platform involve?**
-Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, piloting on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.
+Exporting health score history and retainer renewal dates (usage data generally doesn't migrate), connecting calendars and inboxes, trialling on a representative slice of the book, and setting a fixed date to retire the spreadsheet or old platform rather than running both indefinitely. The full checklist is above.
 
 **Where is Kaizan the wrong choice?**
 For a software company with real product telemetry, an existing CS Ops team, and a large seat-based account base where usage data genuinely predicts renewal risk, one of the enterprise platforms above is the better fit. Kaizan does not ingest product event streams or run in-app engagement campaigns.
 
 ---
 
-If you lead client service and want to see how a conversation-based view would score your own accounts, run it against a 14-day free pilot and [book a demo](https://www.kaizan.ai/pricing/).
+If you lead client service and want to see how a conversation-based view would score your own accounts, run it against a 14-day free trial and [book a demo](https://www.kaizan.ai/pricing/).

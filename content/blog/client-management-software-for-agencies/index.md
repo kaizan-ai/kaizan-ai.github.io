@@ -25,7 +25,7 @@ Client management software is a system that records every client's contacts, con
 - Sort tools by the job they do, not by the label on the box. There are five types, and most buyers need one or two.
 - A CRM records what people type. Client success software records what clients say.
 - Count clients, not seats. Per-seat prices grow with your headcount. Per-client prices grow with your portfolio.
-- Pilot on five accounts for 14 days before you sign anything.
+- Trial on five accounts for 14 days before you sign anything.
 - List prices in this guide were checked on 29 October 2026 and come from third-party price trackers, not vendor pages. Treat competitor numbers as indicative, not hard fact, and confirm with each vendor before you buy.
 
 ## What Is Client Management Software?
@@ -258,9 +258,9 @@ Kaizan publishes this guide, and Kaizan is one of the 12 tools. We assessed it b
 
 ### Kaizan
 
-**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan includes unlimited users. Contracts are annual, and every engagement starts with [a free 14-day pilot on your own data](https://kaizan.ai/14-day-free-trial/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
+**What it is:** client success software for marketing agencies and professional services firms. It captures every client meeting, email and message into client memory for managing client interactions, scores each relationship against [CARE](https://kaizan.ai/product/#health-model), and gives the account team the next action to approve or decline. **Best for:** agencies where one client has several stakeholders and the relationship lives in calls and inboxes. **Standout:** risk and growth signals with the quote behind each, giving teams valuable insights, and the same client memory available to your own AI tools through [API and MCP](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/). **Pricing:** Kaizan includes unlimited users. Contracts are annual, and every engagement starts with [a free 14-day trial on your own data](https://kaizan.ai/14-day-free-trial/). **Limits:** it needs conversation data to work. Accounts that block recording or private chat capture produce thin scores. It is not a CRM and sits beside one. **Agency verdict:** choose it when the problem is losing clients without warning. Choose a CRM, a PSA or a portal when the problem is deals, margin or files.
 
-**Results:** Kaizan automates routine admin so teams can spend more time on higher-value client work. Its ROI method models the revenue that early signals could protect. These are modelled figures, not independent measurements, so test them in the pilot.
+**Results:** Kaizan automates routine admin so teams can spend more time on higher-value client work. Its ROI method models the revenue that early signals could protect. These are modelled figures, not independent measurements, so test them in the trial.
 
 ### Planhat
 
@@ -300,9 +300,9 @@ The biggest adoption risk is a tool that asks account managers to type more. Ask
 >
 > \- COO, Agency Client E
 
-### 5. Pilot On Five Accounts For 14 Days
+### 5. Trial On Five Accounts For 14 Days
 
-Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs [a free 14-day pilot on your own data](https://kaizan.ai/14-day-free-trial/). Ask every other vendor for the same.
+Pick two healthy accounts, two uncertain ones and one at risk. Run the tool beside your RAG spreadsheet. Log every case where the tool saw something the spreadsheet missed. Kaizan runs [a free 14-day trial on your own data](https://kaizan.ai/14-day-free-trial/). Ask every other vendor for the same.
 
 ### 6. Give Each Buyer What They Need To See
 
@@ -312,7 +312,7 @@ Pick two healthy accounts, two uncertain ones and one at risk. Run the tool besi
 
 ### 7. Score The Shortlist
 
-Use the nine weighted criteria in the assessment above to choose the right client management software. Change the weights to match your biggest recent loss. Score two or three tools. Choose the highest score only if the pilot agrees, so you can streamline operations.
+Use the nine weighted criteria in the assessment above to choose the right client management software. Change the weights to match your biggest recent loss. Score two or three tools. Choose the highest score only if the trial agrees, so you can streamline operations.
 
 ## How Much Does Client Management Software Cost?
 
@@ -373,14 +373,14 @@ At 200 people, no one holds the portfolio in their head. That is the point where
 
 ## Your First 30 Days: Moving Off The RAG Spreadsheet
 
-A move off the spreadsheet takes about 48 hours of work across 30 days. The plan below runs a pilot on five accounts and ends with a decision.
+A move off the spreadsheet takes about 48 hours of work across 30 days. The plan below runs a trial on five accounts and ends with a decision.
 
 | Phase | Days | What happens | Owner | Hours | Done when |
 | --- | --- | --- | --- | --- | --- |
-| 1. Frame | 1 to 5 | Name the one problem, map your stack, pick five pilot accounts, save last quarter's RAG ratings as the baseline, score two or three tools | Head of client service and COO | 12 | You have a one-sentence problem, a stack map and a baseline |
-| 2. Select | 6 to 10 | Run demos on your own data, check which clients allow recording and chat capture, complete the security review, choose a tool | COO, account directors | 12 | Contract or pilot approved |
+| 1. Frame | 1 to 5 | Name the one problem, map your stack, pick five trial accounts, save last quarter's RAG ratings as the baseline, score two or three tools | Head of client service and COO | 12 | You have a one-sentence problem, a stack map and a baseline |
+| 2. Select | 6 to 10 | Run demos on your own data, check which clients allow recording and chat capture, complete the security review, choose a tool | COO, account directors | 12 | Contract or trial approved |
 | 3. Connect | 11 to 15 | Connect email, calendar, meetings, chat and CRM for the five accounts, import 90 days of history, run the tool beside the spreadsheet | COO, account directors | 12 | Data flows for all five accounts and differences are logged |
-| 4. Prove | 16 to 30 | Train pilot account managers on one daily workflow, use the output in a real call or QBR, freeze the spreadsheet for pilot accounts, measure, decide | Head of client service and COO | 12 | A decision is recorded with reasons |
+| 4. Prove | 16 to 30 | Train trial account managers on one daily workflow, use the output in a real call or QBR, freeze the spreadsheet for trial accounts, measure, decide | Head of client service and COO | 12 | A decision is recorded with reasons |
 
 ![Four-phase 30-day plan for moving off the RAG spreadsheet, ending in a recorded decision at day 30.](client-management-software-30-day-plan.png)
 
@@ -394,7 +394,7 @@ Automate capture, recaps, agendas, follow-up drafts and CRM updates. Keep the ca
 
 ### Common Pitfalls
 
-- **Piloting only healthy accounts.** Include one at-risk account, or you will not see the tool earn its keep.
+- **Trialling only healthy accounts.** Include one at-risk account, or you will not see the tool earn its keep.
 - **Skipping the client permissions check.** Clients that block recording will show thin data. Find them in phase 2.
 - **Running two systems forever.** Set a date to freeze the spreadsheet.
 - **Measuring nothing.** Without a baseline, the decision becomes an opinion.
@@ -467,7 +467,7 @@ Prices run from free to more than $100,000 a year. Per-seat tools cost $9 to $17
 
 ### Is There Free Client Management Software?
 
-Yes, with limits. HubSpot's CRM is free for two seats, Zoho CRM is free for three users, Teamwork.com has a free plan and Airtable is free for five editors. Free tiers cap users, records or features, and none score client health. Limits are indicative, so confirm them. Kaizan offers a free 14-day pilot on your own data.
+Yes, with limits. HubSpot's CRM is free for two seats, Zoho CRM is free for three users, Teamwork.com has a free plan and Airtable is free for five editors. Free tiers cap users, records or features, and none score client health. Limits are indicative, so confirm them. Kaizan offers a free 14-day trial on your own data.
 
 ### How Long Does It Take To Roll Out?
 

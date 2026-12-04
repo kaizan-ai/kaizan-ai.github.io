@@ -211,6 +211,6 @@ Choose people from client companies who experience the impact of your services a
 
 Schedule meetings well in advance, send agendas beforehand, take and share minutes and follow up on every action item. Review the board's performance annually to check it still delivers value. A [client workshop](/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another structured way to gather client input.
 
-Want to see this on your own client data? [Start a free 14-day pilot of Kaizan](https://kaizan.ai/pricing/).
+Want to see this on your own client data? Start a free 14-day trial of Kaizan.
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

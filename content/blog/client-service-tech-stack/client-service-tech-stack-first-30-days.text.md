@@ -4,6 +4,6 @@
 2. **Days 4 to 7.** Backfill recent history so the system has context, not just today's conversations.
 3. **Week 2.** Review the health scores or risk flags against what the team already knows. Trust is built or lost here.
 4. **Week 3.** Turn on drafted follow-ups for internal recaps only. Nothing client-facing.
-5. **Week 4 (gate).** Retire the spreadsheet for the pilot accounts. Keep it for the rest until rollout is confirmed.
+5. **Week 4 (gate).** Retire the spreadsheet for the trial accounts. Keep it for the rest until rollout is confirmed.
 
-Run both in parallel first. Retire the spreadsheet for the pilot accounts before the rest of the portfolio.
+Run both in parallel first. Retire the spreadsheet for the trial accounts before the rest of the portfolio.
