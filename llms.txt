@@ -21,7 +21,7 @@
 - [Cookie Policy](https://kaizan.ai/cookie-policy/): The cookies Kaizan uses on its website and app, and how to manage them.
 - [A Daruma for your 2027 client goal](https://kaizan.ai/daruma/): Request a free Daruma doll for your desk. Set one client goal for 2027, colour in the first eye, and the second when you hit it. UK addresses only.
 - [Data Processing Agreement](https://kaizan.ai/data-processing-agreement/): How Kaizan processes personal data on behalf of its customers.
-- [Kaizan FAQs: Quotes, Integrations, Setup](https://kaizan.ai/faq/): Answers on what Kaizan is, how it works, integrations, the free 14-day pilot, quotes and annual contracts, outcomes, comparisons and how to work with us.
+- [Kaizan FAQs: Quotes, Integrations, Setup](https://kaizan.ai/faq/): Answers on what Kaizan is, how it works, integrations, the free 14-day trial, quotes and annual contracts, outcomes, comparisons and how to work with us.
 - [AI Client Intelligence for Account Managers](https://kaizan.ai/for/account-manager/): Get your day back. Kaizan removes the admin and surfaces the next best action on every client, so you can focus on the work only you can do.
 - [AI Portfolio Risk Alerts for Service Directors](https://kaizan.ai/for/client-service-director/): Spot client dissatisfaction before the renewal call, onboard new team members in days and see portfolio patterns no single account manager can.
 - [Client Memory for Heads of AI and CTOs](https://kaizan.ai/for/head-of-ai/): Turn every meeting, email and decision into a unified client memory your AI tools can query, and a base for the products and workflows you want to build.
