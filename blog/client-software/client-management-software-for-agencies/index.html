@@ -20,9 +20,13 @@ gtag('consent', 'default', {
 </script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+new Date().getTime(),event:'gtm.js'});
+function go(){var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+/* Load after the page has loaded and the browser is idle (not in the critical path). */
+function later(){(w.requestIdleCallback?w.requestIdleCallback(go,{timeout:3000}):setTimeout(go,1500));}
+d.readyState==='complete'?later():w.addEventListener('load',later);
 })(window,document,'script','dataLayer','GTM-NCXT2FLQ');</script>
 <!-- End Google Tag Manager -->
 <!-- RB2B -->
@@ -37,9 +41,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/img/favicon-16x16.png?v=4c633a30">
         <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/img/apple-touch-icon.png?v=8b4221ca">
         <link rel="mask-icon" href="../../../assets/img/safari-pinned-tab.svg" color="#FFB900">
-        <link rel="stylesheet" href="../../../assets/dist/css/tokens.css?v=87f318d4">
-        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=6fa14fde">
-        <script defer src="../../../assets/dist/js/site.js?v=50142cb4"></script>
+        <style>:root{--kz-ink:#000000;--kz-ink-2:#1a1a1a;--kz-yellow:#FFB900;--kz-yellow-deep:#FFD133;--kz-yellow-soft:#FFF3C4;--kz-paper:#FFFBF0;--kz-cream:#FFFBF0;--kz-sand:#FFF3C4;--kz-line:rgba(0,0,0,0.10);--kz-line-strong:rgba(0,0,0,0.2);--kz-mute:#4a4a4a;--kz-mute-2:#777777;--kz-sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-display:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-mono:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-gutter:max(76px,calc(50vw - 680px));--kz-max-w:1440px}.kz-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;border:none;transition:all .2s ease;text-decoration:none;letter-spacing:-0.005em;font-family:var(--kz-sans)}.kz-btn-yellow{background:var(--kz-yellow);color:var(--kz-ink);box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -8px rgba(255,185,0,.45)}.kz-btn-yellow:hover{background:var(--kz-yellow-deep);box-shadow:0 2px 4px rgba(0,0,0,.06),0 12px 32px -10px rgba(255,185,0,.55);transform:translateY(-1px)}.kz-btn-black{background:var(--kz-ink);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 8px 24px -10px rgba(0,0,0,.5)}.kz-btn-black:hover{background:#1a1a1a;box-shadow:0 2px 4px rgba(0,0,0,.12),0 12px 32px -10px rgba(0,0,0,.55);transform:translateY(-1px)}.kz-btn-ghost{background:transparent;color:var(--kz-ink);border:1px solid rgba(0,0,0,.18)}.kz-btn-ghost:hover{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.35)}.kz-btn-ghost-light{background:transparent;color:var(--kz-paper);border:1px solid var(--kz-paper)}.kz-btn-ghost-light:hover{background:rgba(255,251,240,.08)}.kz-shadow-lift{box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 28px -16px rgba(40,30,15,.18)}.kz-shadow-card{box-shadow:0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.22)}.kz-shadow-soft{box-shadow:0 24px 60px -32px rgba(40,30,15,.30)}.kz-shadow-inner{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.18)}.kz-wash-gold{background:radial-gradient(ellipse at top right,rgba(255,185,0,.10),transparent 60%)}.kz-wash-gold-pale{background:radial-gradient(ellipse at center,rgba(255,243,196,.55),transparent 65%)}.kz-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--kz-line);font-size:12px;font-weight:500}.kz-dot{width:6px;height:6px;border-radius:50%;background:var(--kz-yellow);display:inline-block}.kz-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--kz-mute);font-family:var(--kz-mono)}
+</style>
+        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=c65141ee">
+        <script defer src="../../../assets/dist/js/site.js?v=e62304f8"></script>
         <link rel="canonical" href="https://kaizan.ai/blog/client-software/client-management-software-for-agencies/">
         <meta property="og:type" content="article">
         <meta property="og:title" content="Client Management Software For Agencies: 12 Tools Compared By Type (2026)">
@@ -72,7 +77,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <!-- HubSpot's own direct tracking script loads only after cookie
              consent for Marketing (see assets/js/consent.js), which also
              sends Consent Mode updates for GTM's own tags. -->
-        <script defer src="../../../assets/dist/js/consent.js?v=4d1cb07a"></script>
+        <script defer src="../../../assets/dist/js/consent.js?v=2e1bb9ff"></script>
         </head>
         <body>
         <div class="kz-page">
@@ -128,7 +133,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
         <h1 class="kz-post-title">Client Management Software For Agencies: 12 Tools Compared By Type (2026)</h1>
-        <p class="kz-post-byline">By James Caples, Client Success Manager · Published <time datetime="2026-11-05">5 November 2026</time> · Updated <time datetime="2026-12-03">3 December 2026</time> (Statistics and sources rechecked)</p>
+        <p class="kz-post-byline">Published <time datetime="2026-11-05">5 November 2026</time> · Updated <time datetime="2026-12-03">3 December 2026</time> (Statistics and sources rechecked)</p>
         <img class="kz-post-hero" src="../../../assets/img/blog/client-management-software-for-agencies/client-management-software-five-types.png?v=030cbd3c" width="3200" height="1800" alt="Client Management Software For Agencies: 12 Tools Compared By Type (2026)" decoding="async" fetchpriority="high"><details class="kz-imgtext"><summary><span>Show text in this graphic</span><span class="ic" aria-hidden="true">+</span></summary><div class="kz-imgtext-body"><p><strong>Client management software for agencies: five types of client management software</strong></p>
 
 <ol>
@@ -502,7 +507,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/hubspot.svg" aalt="HubSpot logo">HubSpot</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/hubspot.svg" alt="HubSpot logo">HubSpot</span></td>
   <td>CRM</td>
   <td>Agencies that run sales and marketing in one system</td>
   <td>Per seat. Free CRM for 2 seats. Sales Hub Professional about $90 per seat per month</td>
@@ -510,7 +515,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <td>Holds only what people log. Onboarding fees on higher tiers</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/salesforce.svg" aalt="Salesforce logo">Salesforce</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/salesforce.svg" alt="Salesforce logo">Salesforce</span></td>
   <td>CRM</td>
   <td>Larger firms with an admin and complex sales</td>
   <td>Per user. $25 Starter Suite, $100 Pro Suite, $175 Enterprise per month</td>
@@ -518,7 +523,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <td>Needs admin time and implementation budget</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/zoho-crm.svg" aalt="Zoho CRM logo">Zoho CRM</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/zoho-crm.svg" alt="Zoho CRM logo">Zoho CRM</span></td>
   <td>CRM</td>
   <td>Small agencies on a tight budget</td>
   <td>Per user. Free for 3 users. $14 to $52 per month on annual billing</td>
@@ -526,7 +531,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <td>Process automation starts at Professional</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/monday.svg" aalt="monday.com logo">monday CRM</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/monday.svg" alt="monday.com logo">monday CRM</span></td>
   <td>CRM</td>
   <td>Teams that want visual boards</td>
   <td>Per seat. $12, $17 or $28 per month on annual billing, 3-seat minimum</td>
@@ -590,7 +595,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <td>Built around SaaS client lifecycles</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/airtable.svg" aalt="Airtable logo">Airtable</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/airtable.svg" alt="Airtable logo">Airtable</span></td>
   <td>Project and work tool</td>
   <td>Teams that want to build their own tracker</td>
   <td>Per editor. Free for 5 editors. Team $20 per month on annual billing</td>
@@ -731,7 +736,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/salesforce.svg" aalt="Salesforce logo">Salesforce</span><span class="kz-tl-note">Enterprise ($175 per user)</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/salesforce.svg" alt="Salesforce logo">Salesforce</span><span class="kz-tl-note">Enterprise ($175 per user)</span></td>
   <td>$31,500</td>
   <td>$63,000</td>
   <td>$126,000</td>
@@ -743,19 +748,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <td>$64,800</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/monday.svg" aalt="monday.com logo">monday CRM</span><span class="kz-tl-note">Pro ($28 per user)</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/monday.svg" alt="monday.com logo">monday CRM</span><span class="kz-tl-note">Pro ($28 per user)</span></td>
   <td>$5,040</td>
   <td>$10,080</td>
   <td>$20,160</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/zoho-crm.svg" aalt="Zoho CRM logo">Zoho CRM</span><span class="kz-tl-note">Professional ($23 per user)</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/zoho-crm.svg" alt="Zoho CRM logo">Zoho CRM</span><span class="kz-tl-note">Professional ($23 per user)</span></td>
   <td>$4,140</td>
   <td>$8,280</td>
   <td>$16,560</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/airtable.svg" aalt="Airtable logo">Airtable</span><span class="kz-tl-note">Team ($20 per editor)</span></td>
+  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/airtable.svg" alt="Airtable logo">Airtable</span><span class="kz-tl-note">Team ($20 per editor)</span></td>
   <td>$3,600</td>
   <td>$7,200</td>
   <td>$14,400</td>
@@ -1078,7 +1083,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="kz-footer-brand logo-light">
           <a class="kz-nav-logo" href="/">
             <img class="icon" src="../../../assets/img/kaizan-icon.png?v=36c55982" alt="">
-            <img class="word" src="../../../assets/img/kaizan-logo.png" alt="Kaizan">
+            <img class="word" src="../../../assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
           </a>
           <p class="blurb">Client success software for agencies, consultancies and professional services firms.</p>
           <p class="footer-address">Covent Garden, London · Madison Avenue, New York</p>

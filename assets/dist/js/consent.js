@@ -35,6 +35,14 @@ window.gtag('consent', 'update', {
 });
 if (v.statistics) statsGranted = true;
 }
+function afterLoadIdle(fn) {
+var run = function () {
+if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout: 3000 });
+else setTimeout(fn, 1500);
+};
+if (document.readyState === 'complete') run();
+else window.addEventListener('load', run, { once: true });
+}
 function loadHubSpot() {
 if (mktGranted) return;
 mktGranted = true;
@@ -96,7 +104,9 @@ document.documentElement.style.overflow = '';
 }
 function announce(v) {
 syncConsentMode(v);
-if (v.marketing) { loadHubSpot(); loadMetaPixel(); }
+if (v.marketing) {
+afterLoadIdle(function () { loadHubSpot(); loadMetaPixel(); });
+}
 window.dispatchEvent(new CustomEvent('cookie-consent', { detail: v }));
 }
 function save(prefs) {

@@ -20,9 +20,13 @@ gtag('consent', 'default', {
 </script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+new Date().getTime(),event:'gtm.js'});
+function go(){var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+/* Load after the page has loaded and the browser is idle (not in the critical path). */
+function later(){(w.requestIdleCallback?w.requestIdleCallback(go,{timeout:3000}):setTimeout(go,1500));}
+d.readyState==='complete'?later():w.addEventListener('load',later);
 })(window,document,'script','dataLayer','GTM-NCXT2FLQ');</script>
 <!-- End Google Tag Manager -->
 <!-- RB2B -->
@@ -46,9 +50,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png?v=4c633a30">
         <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png?v=8b4221ca">
         <link rel="mask-icon" href="assets/img/safari-pinned-tab.svg" color="#FFB900">
-        <link rel="stylesheet" href="assets/dist/css/tokens.css?v=87f318d4">
-        <link rel="stylesheet" href="assets/dist/css/site.css?v=6fa14fde">
-        <script defer src="assets/dist/js/site.js?v=50142cb4"></script>
+        <style>:root{--kz-ink:#000000;--kz-ink-2:#1a1a1a;--kz-yellow:#FFB900;--kz-yellow-deep:#FFD133;--kz-yellow-soft:#FFF3C4;--kz-paper:#FFFBF0;--kz-cream:#FFFBF0;--kz-sand:#FFF3C4;--kz-line:rgba(0,0,0,0.10);--kz-line-strong:rgba(0,0,0,0.2);--kz-mute:#4a4a4a;--kz-mute-2:#777777;--kz-sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-display:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-mono:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-gutter:max(76px,calc(50vw - 680px));--kz-max-w:1440px}.kz-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;border:none;transition:all .2s ease;text-decoration:none;letter-spacing:-0.005em;font-family:var(--kz-sans)}.kz-btn-yellow{background:var(--kz-yellow);color:var(--kz-ink);box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -8px rgba(255,185,0,.45)}.kz-btn-yellow:hover{background:var(--kz-yellow-deep);box-shadow:0 2px 4px rgba(0,0,0,.06),0 12px 32px -10px rgba(255,185,0,.55);transform:translateY(-1px)}.kz-btn-black{background:var(--kz-ink);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 8px 24px -10px rgba(0,0,0,.5)}.kz-btn-black:hover{background:#1a1a1a;box-shadow:0 2px 4px rgba(0,0,0,.12),0 12px 32px -10px rgba(0,0,0,.55);transform:translateY(-1px)}.kz-btn-ghost{background:transparent;color:var(--kz-ink);border:1px solid rgba(0,0,0,.18)}.kz-btn-ghost:hover{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.35)}.kz-btn-ghost-light{background:transparent;color:var(--kz-paper);border:1px solid var(--kz-paper)}.kz-btn-ghost-light:hover{background:rgba(255,251,240,.08)}.kz-shadow-lift{box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 28px -16px rgba(40,30,15,.18)}.kz-shadow-card{box-shadow:0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.22)}.kz-shadow-soft{box-shadow:0 24px 60px -32px rgba(40,30,15,.30)}.kz-shadow-inner{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.18)}.kz-wash-gold{background:radial-gradient(ellipse at top right,rgba(255,185,0,.10),transparent 60%)}.kz-wash-gold-pale{background:radial-gradient(ellipse at center,rgba(255,243,196,.55),transparent 65%)}.kz-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--kz-line);font-size:12px;font-weight:500}.kz-dot{width:6px;height:6px;border-radius:50%;background:var(--kz-yellow);display:inline-block}.kz-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--kz-mute);font-family:var(--kz-mono)}
+</style>
+        <link rel="stylesheet" href="assets/dist/css/site.css?v=c65141ee">
+        <script defer src="assets/dist/js/site.js?v=e62304f8"></script>
         <script defer src="assets/dist/js/trial-form.js?v=cc3b9f23"></script>
 <style>
   /* ============================================================
@@ -593,7 +598,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <!-- HubSpot's own direct tracking script loads only after cookie
              consent for Marketing (see assets/js/consent.js), which also
              sends Consent Mode updates for GTM's own tags. -->
-        <script defer src="assets/dist/js/consent.js?v=4d1cb07a"></script>
+        <script defer src="assets/dist/js/consent.js?v=2e1bb9ff"></script>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://kaizan.ai/#organization", "name": "Kaizan", "url": "https://kaizan.ai/", "logo": {"@type": "ImageObject", "url": "https://kaizan.ai/assets/img/kaizan-schema-logo.png", "width": 1200, "height": 1200}, "foundingDate": "2022", "foundingLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB"}}, "founder": [{"@type": "Person", "name": "Glen Calvert"}, {"@type": "Person", "name": "Pravin Paratey"}], "contactPoint": {"@type": "ContactPoint", "email": "hello@kaizan.ai", "contactType": "customer support"}, "sameAs": ["https://x.com/Kaizan_ai", "https://www.facebook.com/KaizanApp/", "https://www.instagram.com/kaizan_ai/", "https://www.youtube.com/@kaizan-ai", "https://www.linkedin.com/company/70937532/", "https://www.crunchbase.com/organization/kaizan"]}, {"@type": "WebSite", "@id": "https://kaizan.ai/#website", "name": "Kaizan", "url": "https://kaizan.ai/", "inLanguage": "en-GB", "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "WebPage", "@id": "https://kaizan.ai/#webpage", "url": "https://kaizan.ai/", "name": "Client Success Software for Professional Services", "description": "Client success software for digital agencies, consultancies and professional services firms with 150 to 10,000+ employees. Protect and grow client revenue.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://kaizan.ai/#website"}, "publisher": {"@id": "https://kaizan.ai/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://kaizan.ai/#software", "name": "Kaizan", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Client success software for digital agencies, consultancies and professional services firms with 150 to 10,000+ employees. Protect and grow client revenue.", "url": "https://kaizan.ai/product/", "publisher": {"@id": "https://kaizan.ai/#organization"}, "applicationSubCategory": "Client success software", "audience": {"@type": "BusinessAudience", "audienceType": "Digital agencies, consultancies and professional services firms with high-touch, ongoing client relationships", "numberOfEmployees": {"@type": "QuantitativeValue", "minValue": 150, "description": "150 to 10,000+ employees"}}}]}</script>
 </head>
         <body>
@@ -674,10 +679,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <!-- Phones: the reel sits here, above the trial form (the full-width reel
            section further down is hidden on phones). -->
       <div class="kz-reel kz-hero-reel-m">
-        <video class="kz-reel-video" autoplay muted loop playsinline preload="metadata"
+        <video class="kz-reel-video" muted loop playsinline preload="none"
                poster="assets/video/hero-intro-poster.jpg?v=9b411af9"
                data-play-inview data-play-resume data-start="0.8" aria-label="Kaizan product overview">
-          <source src="assets/video/hero-intro.mp4?v=db1730fc" type="video/mp4">
+          <source src="assets/video/hero-intro.mp4?v=cd2f4a30" type="video/mp4">
         </video>
       </div>
       <div class="kz-trial-col">
@@ -775,16 +780,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </section>
 
     <div class="kz-marquee" aria-hidden="true">
-      <div class="kz-marquee-track"><div class="kz-mq-run"><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/the-kite-factory.png" alt="The Kite Factory" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/scale-digital.png" alt="Scale Digital" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:38px"><img class="kz-marquee-img" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/open-partners.svg" alt="Open Partners" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/verkeer.png" alt="Verkeer" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/gravity-global.svg" alt="Gravity Global" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/transmission.png" alt="Transmission" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/acceleration-partners.png" alt="Acceleration Partners" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/marketing-architects.png" alt="Marketing Architects" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/searchlab.png" alt="SearchLab" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/np-digital.png" alt="NP Digital" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/other.png" alt="Other." decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/the-gap-partnership.svg" alt="The Gap Partnership" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:74px"><img class="kz-marquee-img is-detail" src="assets/img/clients/ams.png" alt="AMS" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img" src="assets/img/clients/assembly-global.svg" alt="Assembly Global" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/click-through-marketing.png" alt="Click Through Marketing" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/collective-content.svg" alt="Collective Content" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img is-soft" src="assets/img/clients/gifta.png" alt="Gifta" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/kohort.png" alt="Kohort" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/medialab.png" alt="Medialab" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img is-light" src="assets/img/clients/pashn-media-agency.svg" alt="PASHN Media Agency" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/viola.png" alt="Viola" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/webtopia.png" alt="Webtopia" decoding="async"></span></span></div><div class="kz-mq-run"><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/the-kite-factory.png" alt="The Kite Factory" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/scale-digital.png" alt="Scale Digital" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:38px"><img class="kz-marquee-img" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/open-partners.svg" alt="Open Partners" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/verkeer.png" alt="Verkeer" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/gravity-global.svg" alt="Gravity Global" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/transmission.png" alt="Transmission" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/acceleration-partners.png" alt="Acceleration Partners" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/marketing-architects.png" alt="Marketing Architects" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/searchlab.png" alt="SearchLab" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/np-digital.png" alt="NP Digital" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/other.png" alt="Other." decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/the-gap-partnership.svg" alt="The Gap Partnership" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:74px"><img class="kz-marquee-img is-detail" src="assets/img/clients/ams.png" alt="AMS" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img" src="assets/img/clients/assembly-global.svg" alt="Assembly Global" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/click-through-marketing.png" alt="Click Through Marketing" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/collective-content.svg" alt="Collective Content" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img is-soft" src="assets/img/clients/gifta.png" alt="Gifta" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/kohort.png" alt="Kohort" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/medialab.png" alt="Medialab" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img is-light" src="assets/img/clients/pashn-media-agency.svg" alt="PASHN Media Agency" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/viola.png" alt="Viola" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/webtopia.png" alt="Webtopia" decoding="async"></span></span></div></div>
+      <div class="kz-marquee-track"><div class="kz-mq-run"><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/the-kite-factory.png" alt="The Kite Factory" width="545" height="285" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/scale-digital.png" alt="Scale Digital" width="406" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:38px"><img class="kz-marquee-img" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler" width="967" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/open-partners.svg" alt="Open Partners" width="574" height="98" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/verkeer.png" alt="Verkeer" width="709" height="196" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/gravity-global.svg" alt="Gravity Global" width="196" height="50" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/transmission.png" alt="Transmission" width="653" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/acceleration-partners.png" alt="Acceleration Partners" width="596" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/marketing-architects.png" alt="Marketing Architects" width="586" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/searchlab.png" alt="SearchLab" width="810" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/np-digital.png" alt="NP Digital" width="450" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/other.png" alt="Other." width="277" height="95" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/the-gap-partnership.svg" alt="The Gap Partnership" width="167" height="60" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:74px"><img class="kz-marquee-img is-detail" src="assets/img/clients/ams.png" alt="AMS" width="212" height="238" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img" src="assets/img/clients/assembly-global.svg" alt="Assembly Global" width="124" height="17" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/click-through-marketing.png" alt="Click Through Marketing" width="478" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/collective-content.svg" alt="Collective Content" width="616" height="87" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img is-soft" src="assets/img/clients/gifta.png" alt="Gifta" width="229" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/kohort.png" alt="Kohort" width="657" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/medialab.png" alt="Medialab" width="450" height="125" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img is-light" src="assets/img/clients/pashn-media-agency.svg" alt="PASHN Media Agency" width="314" height="67" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/viola.png" alt="Viola" width="461" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/webtopia.png" alt="Webtopia" width="515" height="180" decoding="async"></span></span></div><div class="kz-mq-run"><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/the-kite-factory.png" alt="The Kite Factory" width="545" height="285" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/scale-digital.png" alt="Scale Digital" width="406" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:38px"><img class="kz-marquee-img" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler" width="967" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/open-partners.svg" alt="Open Partners" width="574" height="98" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/verkeer.png" alt="Verkeer" width="709" height="196" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/gravity-global.svg" alt="Gravity Global" width="196" height="50" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/transmission.png" alt="Transmission" width="653" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/acceleration-partners.png" alt="Acceleration Partners" width="596" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/marketing-architects.png" alt="Marketing Architects" width="586" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/searchlab.png" alt="SearchLab" width="810" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/np-digital.png" alt="NP Digital" width="450" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/other.png" alt="Other." width="277" height="95" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img" src="assets/img/clients/the-gap-partnership.svg" alt="The Gap Partnership" width="167" height="60" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:74px"><img class="kz-marquee-img is-detail" src="assets/img/clients/ams.png" alt="AMS" width="212" height="238" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img" src="assets/img/clients/assembly-global.svg" alt="Assembly Global" width="124" height="17" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/click-through-marketing.png" alt="Click Through Marketing" width="478" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/collective-content.svg" alt="Collective Content" width="616" height="87" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo kz-marquee-logo--lg"><img class="kz-marquee-img is-soft" src="assets/img/clients/gifta.png" alt="Gifta" width="229" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/kohort.png" alt="Kohort" width="657" height="120" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/medialab.png" alt="Medialab" width="450" height="125" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:40px"><img class="kz-marquee-img is-light" src="assets/img/clients/pashn-media-agency.svg" alt="PASHN Media Agency" width="314" height="67" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo"><img class="kz-marquee-img" src="assets/img/clients/viola.png" alt="Viola" width="461" height="180" decoding="async"></span></span><span class="kz-marquee-item"><span class="kz-marquee-logo" style="--h:58px"><img class="kz-marquee-img" src="assets/img/clients/webtopia.png" alt="Webtopia" width="515" height="180" decoding="async"></span></span></div></div>
     </div>
 
     <!-- HERO REEL -->
     <section class="kz-reel-section">
       <div class="kz-reel">
-        <video class="kz-reel-video" muted loop playsinline preload="metadata" width="1920" height="1080"
+        <video class="kz-reel-video" muted loop playsinline preload="none" width="1920" height="1080"
                poster="assets/video/hero-intro-poster.jpg?v=9b411af9"
                data-play-inview data-start="0.8" aria-label="Kaizan product overview">
-          <source src="assets/video/hero-intro.mp4?v=db1730fc" type="video/mp4">
+          <source src="assets/video/hero-intro.mp4?v=cd2f4a30" type="video/mp4">
         </video>
       </div>
     </section>
@@ -835,14 +840,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <p class="kz-ai-lede">Your team already has an AI tool open all day. Connect Kaizan and it
             can answer about any client from every call, email and Slack thread, with the sources
             to check. No new app to learn.</p>
-          <div class="kz-ai-tabs" role="tablist" aria-label="AI tools"><button class="kz-ai-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="kz-ai-panel-chatgpt" id="kz-ai-tab-chatgpt" data-ai-tab><img src="assets/img/ai-tools/chatgpt.svg?v=67826939" aalt="ChatGPT logo" width="24" height="24" decoding="async"><span>ChatGPT</span></button>
-<button class="kz-ai-tab" type="button" role="tab" aria-selected="false" aria-controls="kz-ai-panel-claude" id="kz-ai-tab-claude" data-ai-tab><img src="assets/img/ai-tools/claude.svg?v=9e170361" aalt="Claude logo" width="24" height="24" decoding="async"><span>Claude</span></button>
-<button class="kz-ai-tab" type="button" role="tab" aria-selected="false" aria-controls="kz-ai-panel-copilot" id="kz-ai-tab-copilot" data-ai-tab><img src="assets/img/ai-tools/copilot.svg?v=010ea36d" aalt="Microsoft Copilot logo" width="24" height="24" decoding="async"><span>Copilot</span></button></div>
+          <div class="kz-ai-tabs" role="tablist" aria-label="AI tools"><button class="kz-ai-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="kz-ai-panel-chatgpt" id="kz-ai-tab-chatgpt" data-ai-tab><img src="assets/img/ai-tools/chatgpt.svg?v=67826939" alt="ChatGPT logo" width="24" height="24" decoding="async"><span>ChatGPT</span></button>
+<button class="kz-ai-tab" type="button" role="tab" aria-selected="false" aria-controls="kz-ai-panel-claude" id="kz-ai-tab-claude" data-ai-tab><img src="assets/img/ai-tools/claude.svg?v=9e170361" alt="Claude logo" width="24" height="24" decoding="async"><span>Claude</span></button>
+<button class="kz-ai-tab" type="button" role="tab" aria-selected="false" aria-controls="kz-ai-panel-copilot" id="kz-ai-tab-copilot" data-ai-tab><img src="assets/img/ai-tools/copilot.svg?v=010ea36d" alt="Microsoft Copilot logo" width="24" height="24" decoding="async"><span>Copilot</span></button></div>
           <p class="kz-ai-note">Connects over MCP, so it also works with any other MCP-ready AI tool.</p>
         </div>
-        <div class="kz-ai-demo" data-ai-demo><div class="kz-ai-panel is-active" role="tabpanel" id="kz-ai-panel-chatgpt" aria-labelledby="kz-ai-tab-chatgpt" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/chatgpt.svg?v=67826939" aalt="ChatGPT logo" width="24" height="24" decoding="async"><span>ChatGPT</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Which clients need attention this week?</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>14 calls · 32 emails · 6 Slack threads</em></div><p class="kz-ai-a">Three accounts are trending down. <strong>Northwind</strong> has had no senior contact in five weeks, and sentiment dipped on the last two calls. <strong>Harbour &amp; Co.</strong> raised budget concerns twice in email.</p></div></div>
-<div class="kz-ai-panel" role="tabpanel" id="kz-ai-panel-claude" aria-labelledby="kz-ai-tab-claude" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/claude.svg?v=9e170361" aalt="Claude logo" width="24" height="24" decoding="async"><span>Claude</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Prep me for tomorrow’s QBR with Harbour &amp; Co.</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>9 calls · 21 emails · 2 decks</em></div><p class="kz-ai-a">Here’s your brief: wins to lead with, the two open concerns from September, and who’s new on their side. Suggested agenda attached, in the style of your last QBR deck.</p></div></div>
-<div class="kz-ai-panel" role="tabpanel" id="kz-ai-panel-copilot" aria-labelledby="kz-ai-tab-copilot" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/copilot.svg?v=010ea36d" aalt="Microsoft Copilot logo" width="24" height="24" decoding="async"><span>Copilot</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Draft a follow-up to today’s call with Lumen.</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>Today’s call · 4 emails</em></div><p class="kz-ai-a">Draft ready, in your tone. It recaps the three actions agreed, confirms the 14 Nov review, and answers their analytics question with the case study they asked about.</p></div></div></div>
+        <div class="kz-ai-demo" data-ai-demo><div class="kz-ai-panel is-active" role="tabpanel" id="kz-ai-panel-chatgpt" aria-labelledby="kz-ai-tab-chatgpt" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/chatgpt.svg?v=67826939" alt="ChatGPT logo" width="24" height="24" decoding="async"><span>ChatGPT</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Which clients need attention this week?</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>14 calls · 32 emails · 6 Slack threads</em></div><p class="kz-ai-a">Three accounts are trending down. <strong>Northwind</strong> has had no senior contact in five weeks, and sentiment dipped on the last two calls. <strong>Harbour &amp; Co.</strong> raised budget concerns twice in email.</p></div></div>
+<div class="kz-ai-panel" role="tabpanel" id="kz-ai-panel-claude" aria-labelledby="kz-ai-tab-claude" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/claude.svg?v=9e170361" alt="Claude logo" width="24" height="24" decoding="async"><span>Claude</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Prep me for tomorrow’s QBR with Harbour &amp; Co.</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>9 calls · 21 emails · 2 decks</em></div><p class="kz-ai-a">Here’s your brief: wins to lead with, the two open concerns from September, and who’s new on their side. Suggested agenda attached, in the style of your last QBR deck.</p></div></div>
+<div class="kz-ai-panel" role="tabpanel" id="kz-ai-panel-copilot" aria-labelledby="kz-ai-tab-copilot" data-ai-panel><div class="kz-ai-chrome"><img src="assets/img/ai-tools/copilot.svg?v=010ea36d" alt="Microsoft Copilot logo" width="24" height="24" decoding="async"><span>Copilot</span><i></i><i></i><i></i></div><div class="kz-ai-chat"><p class="kz-ai-q">Draft a follow-up to today’s call with Lumen.</p><div class="kz-ai-tool"><img src="assets/img/kaizan-icon.png?v=36c55982" alt="Kaizan logo" width="16" height="16"><span>Searched Kaizan</span><em>Today’s call · 4 emails</em></div><p class="kz-ai-a">Draft ready, in your tone. It recaps the three actions agreed, confirms the 14 Nov review, and answers their analytics question with the case study they asked about.</p></div></div></div>
       </div>
     </section>
 
@@ -923,7 +928,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div style="position: absolute; left: 0; top: 60px; width: 440px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 24px 48px rgba(23,21,17,0.12); padding: 28px; z-index: 2; animation: cardFloat 5.5s ease-in-out infinite;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
               <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #000000;">Renewal Playbook</h3>
-              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
+              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
             </div>
             <div style="display: flex; flex-direction: column; gap: 10px;">
               <div style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;">
@@ -948,7 +953,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div id="bubbleOriginA" style="position: absolute; right: 36px; top: 0px; width: 1px; height: 1px;"></div>
           <div style="position: absolute; right: 0px; top: 0px; width: 150px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 3;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Owner</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Owner</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Jordan Lee</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">JL</div>
           </div>
@@ -991,12 +996,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <div style="width: 28px; height: 70%; background: #E8432B; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .2s;"></div>
               <div style="width: 28px; height: 35%; background: #FFB900; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .3s;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">Risk distribution</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">Risk distribution</div>
           </div>
 
           <div style="position: absolute; right: 10px; top: 56px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#7FB59E 0% 82%, #EDE4C6 82% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">82%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Renewal confidence</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Renewal confidence</div>
           </div>
 
         </div>
@@ -1080,7 +1085,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
           <div style="position: absolute; right: 12px; top: 60px; width: 148px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 4;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Assigned to</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Assigned to</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Priya Shah</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #FFB900; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">PS</div>
           </div>
@@ -1127,12 +1132,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <div style="width: 28px; height: 55%; background: #171511; border-radius: 6px 6px 0 0;"></div>
               <div style="width: 28px; height: 40%; background: #FFB900; border-radius: 6px 6px 0 0;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">CARE score by client</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">CARE score by client</div>
           </div>
 
           <div style="position: absolute; right: -10px; top: 164px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#2F5FE0 0% 64%, #EDE4C6 64% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">64%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Expansion rate</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Expansion rate</div>
           </div>
 
           <div style="position: absolute; left: 10px; top: 394px; width: 430px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 26px 26px 20px; z-index: 2;">
@@ -1152,7 +1157,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <span style="position: absolute; left: 80%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #FFB900;"></span>
               <span style="position: absolute; left: 95%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #171511;"></span>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #8C8878; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #8C8878; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #8C8878; font-size: 11px;">Maximum</div></div></div>
+            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #66625A; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #66625A; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #66625A; font-size: 11px;">Maximum</div></div></div>
           </div>
 
         </div>
@@ -1196,66 +1201,76 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="kz-carousel" data-carousel>
         <button class="kz-carousel-arrow is-prev" type="button" data-carousel-prev aria-label="Previous quote">&lsaquo;</button>
         <div class="kz-carousel-viewport" data-carousel-viewport>
-          <figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>Kaizan is helping us reduce the manual tasks, the ones that take a long time but are less valuable, so we can focus on our clients.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">M</div>
+          <figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:52px" src="assets/img/clients/gravity-global.svg" alt="Gravity Global"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>Kaizan is helping us reduce the manual tasks, the ones that take a long time but are less valuable, so we can focus on our clients.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/ada-cavalmoretti.png" alt="Ada Cavalmoretti" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Group Account Director, Agency Client M</div>
+        <div class="name">Ada Cavalmoretti</div>
+        <div class="role">Group Account Director</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/gravity-global-spotting-client-drift/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>This tool is an absolute game-changer. Don’t even question it. It’s money very well spent. An invaluable customer tool.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">H</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/gravity-global-spotting-client-drift/" aria-label="Read more: Gravity Global story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:44px" src="assets/img/clients/searchlab.png" alt="SearchLab"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>This tool is an absolute game-changer. Don’t even question it. It’s money very well spent. An invaluable customer tool.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/greg-gifford.png" alt="Greg Gifford" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Chief Operating Officer, Agency Client H</div>
+        <div class="name">Greg Gifford</div>
+        <div class="role">Chief Operating Officer</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/lean-mean-client-obsessed-agencies/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">G</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/lean-mean-client-obsessed-agencies/" aria-label="Read more: SearchLab story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:52px" src="assets/img/clients/np-digital.png" alt="NP Digital"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/brandon-smith.png" alt="Brandon Smith" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Managing Director, Agency Client G</div>
+        <div class="name">Brandon Smith</div>
+        <div class="role">Managing Director</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/np-digital-ai-client-retention/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We have a target of achieving 20% better efficiency across the business. 20% less time spent on administration. Kaizan has significantly helped us achieve that target.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">J</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/np-digital-ai-client-retention/" aria-label="Read more: NP Digital story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:42px" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We have a target of achieving 20% better efficiency across the business. 20% less time spent on administration. Kaizan has significantly helped us achieve that target.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/derek-grant.png" alt="Derek Grant" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Vice President Operations, Agency Client J</div>
+        <div class="name">Derek Grant</div>
+        <div class="role">VP Operations &amp; General Manager UK / US</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The Client 360 gives us an at-a-glance view of what’s going on in our clients’ worlds. We can then come up with ideas off the back of that. Previously, we were having to do lots of desk research, and that took an awfully long time.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">L</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/" aria-label="Read more: Tradedoubler story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:46px" src="assets/img/clients/collective-content.svg" alt="Collective Content"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The Client 360 gives us an at-a-glance view of what’s going on in our clients’ worlds. We can then come up with ideas off the back of that. Previously, we were having to do lots of desk research, and that took an awfully long time.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/fiona-skilton.png" alt="Fiona Skilton" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Client Services Director, Agency Client L</div>
+        <div class="name">Fiona Skilton</div>
+        <div class="role">Client Services Director</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/from-reactive-to-proactive-client-teams/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We have this huge dataset now… we can start making not just client decisions, but product decisions.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">O</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/client-health/from-reactive-to-proactive-client-teams/" aria-label="Read more: Collective Content story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:42px" src="assets/img/clients/tradedoubler.png" alt="Tradedoubler"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>We have this huge dataset now… we can start making not just client decisions, but product decisions.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/corin-ward.png" alt="Corin Ward" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Director of AI, Agency Client O</div>
+        <div class="name">Corin Ward</div>
+        <div class="role">Director of AI</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>A lot of CS teams try to run without too many processes as they put the human connection first. The processes are what help consistency across the client set - a balance where people get to be people, but they’re protected by checks that take out the guesswork.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">Q</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/" aria-label="Read more: Tradedoubler story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:52px" src="assets/img/clients/verkeer.png" alt="Verkeer"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>A lot of CS teams try to run without too many processes as they put the human connection first. The processes are what help consistency across the client set - a balance where people get to be people, but they’re protected by checks that take out the guesswork.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/hannah-carthy.png" alt="Hannah Carthy" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Managing Partner, Agency Client Q</div>
+        <div class="name">Hannah Carthy</div>
+        <div class="role">Managing Partner</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/qa/cs-leader-qa-hannah-carthy-verkeer/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The biggest impact of Kaizan is the time it gives us back and the productivity that comes with it. In meetings to be more present and engaged - and afterwards, a resource we can drop back into to make sure we’re doing the things we said we’d do.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">P</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/qa/cs-leader-qa-hannah-carthy-verkeer/" aria-label="Read more: Verkeer story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:35px" src="assets/img/clients/pashn-media-agency.svg" alt="PASHN"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The biggest impact of Kaizan is the time it gives us back and the productivity that comes with it. In meetings to be more present and engaged - and afterwards, a resource we can drop back into to make sure we’re doing the things we said we’d do.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/adam-hopkinson.png" alt="Adam Hopkinson" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Founder, Agency Client P</div>
+        <div class="name">Adam Hopkinson</div>
+        <div class="role">Agency Owner</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/pashn-protect-revenue-save-time/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">K</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/agency-profitability/pashn-protect-revenue-save-time/" aria-label="Read more: PASHN story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:84px" src="assets/img/clients/the-kite-factory.png" alt="The Kite Factory"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/gabriella-krite.png" alt="Gabriella Krite" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Managing Partner, Operations, Agency Client K</div>
+        <div class="name">Gabriella Krite</div>
+        <div class="role">Managing Partner of Operations</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/client-software/kite-factory-unify-client-data/" aria-label="Read more: customer story">Read more →</a></figure>
-<figure class="kz-qcard"><span class="kz-qcard-mark" aria-hidden="true">“</span><q>Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have much greater visibility into what’s going on day-to-day - without the subjectivity of what my teams or even our clients are telling me.</q><figcaption><div class="kz-portrait tone-warm">
-      <div class="avatar">N</div>
+    </div></figcaption><a class="kz-qcard-more" href="blog/client-software/kite-factory-unify-client-data/" aria-label="Read more: The Kite Factory story">Read more →</a></figure>
+<figure class="kz-qcard"><span class="kz-qcard-logobox"><img class="kz-qcard-logo" style="height:42px" src="assets/img/clients/transmission.png" alt="Transmission"></span><span class="kz-qcard-mark" aria-hidden="true">“</span><q>Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have much greater visibility into what’s going on day-to-day - without the subjectivity of what my teams or even our clients are telling me.</q><figcaption><div class="kz-portrait tone-warm has-photo">
+      <div class="avatar"><img src="assets/img/people/alex-beddoe.png" alt="Alex Beddoe" loading="lazy"></div>
       <div class="meta">
-        <div class="name">Head of Biddable Media, Agency Client N</div>
+        <div class="name">Alex Beddoe</div>
+        <div class="role">Head of Biddable Media</div>
       </div>
-    </div></figcaption><a class="kz-qcard-more" href="blog/ai-for-client-service/agency-leaders-act-on-ai-now/" aria-label="Read more: customer story">Read more →</a></figure>
+    </div></figcaption><a class="kz-qcard-more" href="blog/ai-for-client-service/agency-leaders-act-on-ai-now/" aria-label="Read more: Transmission story">Read more →</a></figure>
         </div>
         <button class="kz-carousel-arrow is-next" type="button" data-carousel-next aria-label="Next quote">&rsaquo;</button>
       </div>
@@ -1276,8 +1291,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <div class="cs-lt-inner">
         <h2 class="cs-lt-title">Let&rsquo;s Talk</h2>
         <p class="cs-lt-sub">3 ways Kaizan helps your client-facing team</p>
-        <div class="cs-lt-grid"><div class="cs-lt-card" style="background:var(--kz-yellow);color:#FFFFFF">Protects the revenue you already have</div>
-<div class="cs-lt-card" style="background:#7FB59E;color:#FFFFFF">Gives your team their week back</div>
+        <div class="cs-lt-grid"><div class="cs-lt-card" style="background:var(--kz-yellow);color:#171511">Protects the revenue you already have</div>
+<div class="cs-lt-card" style="background:#7FB59E;color:#171511">Gives your team their week back</div>
 <div class="cs-lt-card" style="background:#2F5FE0;color:#FFFFFF">Unlocks growth inside existing accounts</div></div>
         <a class="kz-btn kz-btn-black cs-lt-cta" href="mailto:hello@kaizan.ai" data-book-call>Book a demo <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6H15M15 6L10 1M15 6L10 11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
@@ -1305,7 +1320,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#8C8878;">Suggested: re-engage Stark Industries</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#66625A;">Suggested: re-engage Stark Industries</span></div>
           </div><div class="cs-modcard-title">AI Helpers</div><p class="cs-modcard-desc">Specialist helpers working 24/7 on every client</p></div>
 <div class="cs-modcard">
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:14px 18px;display:flex;flex-direction:column;align-items:center;gap:4px;">
@@ -1321,7 +1336,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Agenda drafted</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Metrics compiled</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#8C8878;">Deck exported</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#66625A;">Deck exported</span></div>
           </div><div class="cs-modcard-title">Client News</div><p class="cs-modcard-desc">Every conversation and commitment in one view</p></div>
 <div class="cs-modcard">
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
@@ -1357,16 +1372,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
             <div style="display:flex;gap:14px;align-items:center;">
               <div style="width:36px;height:36px;border-radius:999px;background:#1FA591;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(31,165,145,.3);">JL</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
               <div style="width:36px;height:36px;border-radius:999px;background:#2F5FE0;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(47,95,224,.3);">AC</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">2 stakeholders gone quiet</div>
+            <div style="font-size:11px;color:#66625A;">2 stakeholders gone quiet</div>
           </div><div class="cs-modcard-title">Stakeholder Map</div><p class="cs-modcard-desc">See who matters and who&#x27;s gone quiet</p></div>
 <div class="cs-modcard">
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
             <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
+            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#66625A;">[Oct 3 call]</span></div>
           </div><div class="cs-modcard-title">Ask Kaizan</div><p class="cs-modcard-desc">Ask anything about any client and get cited answers</p></div>
 <div class="cs-modcard">
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
@@ -1381,7 +1396,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               <div style="width:4px;height:90%;background:var(--kz-yellow);border-radius:999px;"></div>
               <div style="width:4px;height:45%;background:#171511;border-radius:999px;"></div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">96% match to your tone</div>
+            <div style="font-size:11px;color:#66625A;">96% match to your tone</div>
           </div><div class="cs-modcard-title">My Voice</div><p class="cs-modcard-desc">Writes emails in your tone of voice</p></div></div>
           <button class="kz-carousel-arrow is-next" data-carousel-next type="button" aria-label="Next module">&rsaquo;</button>
         </div>
@@ -1468,13 +1483,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       </div>
     </section>
 
-    <!-- BLOG AUTHOR (target of https://kaizan.ai/#james-caples in the blog schema) -->
-    <section class="kz-section" id="james-caples" style="padding-top:32px;padding-bottom:32px;">
-      <p class="kz-lede" style="max-width:760px;margin:0 auto;text-align:center;">
-        Our blog is written by James Caples, Client Success Manager at Kaizan.
-        <a href="blog/">Read the blog</a>.
-      </p>
-    </section>
+    <!-- Anchor only: target of https://kaizan.ai/#james-caples in the blog schema. No visible byline. -->
+    <span id="james-caples"></span>
 
     <footer class="kz-footer">
       <div class="kz-footer-news">
@@ -1509,7 +1519,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <div class="kz-footer-brand logo-light">
           <a class="kz-nav-logo" href="/">
             <img class="icon" src="assets/img/kaizan-icon.png?v=36c55982" alt="">
-            <img class="word" src="assets/img/kaizan-logo.png" alt="Kaizan">
+            <img class="word" src="assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
           </a>
           <p class="blurb">Client success software for agencies, consultancies and professional services firms.</p>
           <p class="footer-address">Covent Garden, London · Madison Avenue, New York</p>
