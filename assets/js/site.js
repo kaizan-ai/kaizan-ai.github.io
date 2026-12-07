@@ -701,7 +701,10 @@
     initLocale();
     initHelpers();
     initHeroVideo();
-    initReel();
+    // Defer the hero video until after the page has loaded so its ~2 MB never
+    // competes with the poster, CSS or fonts (the <video> has no autoplay).
+    if (document.readyState === 'complete') initReel();
+    else window.addEventListener('load', initReel, { once: true });
     initPbConnectors();
     initSecurityTabs();
     initVideoLightbox();
