@@ -66,6 +66,14 @@
     });
     if (v.statistics) statsGranted = true;
   }
+  function afterLoadIdle(fn) {
+    var run = function () {
+      if (window.requestIdleCallback) window.requestIdleCallback(fn, { timeout: 3000 });
+      else setTimeout(fn, 1500);
+    };
+    if (document.readyState === 'complete') run();
+    else window.addEventListener('load', run, { once: true });
+  }
   function loadHubSpot() {
     if (mktGranted) return;
     mktGranted = true;
@@ -139,7 +147,10 @@
 
   function announce(v) {
     syncConsentMode(v);
-    if (v.marketing) { loadHubSpot(); loadMetaPixel(); }
+    if (v.marketing) {
+      // Defer the heavy marketing tags until the page has loaded and the browser is idle.
+      afterLoadIdle(function () { loadHubSpot(); loadMetaPixel(); });
+    }
     window.dispatchEvent(new CustomEvent('cookie-consent', { detail: v }));
   }
 

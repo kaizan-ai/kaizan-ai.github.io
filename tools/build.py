@@ -983,9 +983,13 @@ def gtm_head_snippet() -> str:
         </script>
         <!-- Google Tag Manager -->
         <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        new Date().getTime(),event:'gtm.js'});
+        function go(){var f=d.getElementsByTagName(s)[0],
         j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+        /* Load after the page has loaded and the browser is idle (not in the critical path). */
+        function later(){(w.requestIdleCallback?w.requestIdleCallback(go,{timeout:3000}):setTimeout(go,1500));}
+        d.readyState==='complete'?later():w.addEventListener('load',later);
         })(window,document,'script','dataLayer','GTM-NCXT2FLQ');</script>
         <!-- End Google Tag Manager -->
         <!-- RB2B -->
