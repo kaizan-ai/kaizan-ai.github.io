@@ -9142,104 +9142,167 @@ def _cs_lets_talk_html() -> str:
     </section>'''
 
 
+# --- 'Explore everything Kaizan does' visuals: colourful panels with ink outlines ---
+_MV_INK = '#1C1917'
+_MV_CHECK = ('<svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" '
+             'stroke="#1C1917" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+_MV_ALERT = ('<svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" '
+             'stroke="#1C1917" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 9v5" stroke="#1C1917" '
+             'stroke-width="2.4" stroke-linecap="round"/></svg>')
+_MV_BULB = ('<svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 '
+            '10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#1C1917" stroke-width="2" '
+            'stroke-linejoin="round"/></svg>')
+
+
+def _mv_panel(bg, inner, center=False):
+    return (f'<div style="height:196px;border-radius:12px;background:{bg};border:1.5px solid {_MV_INK};'
+            f'box-sizing:border-box;padding:20px;display:flex;flex-direction:column;justify-content:center;'
+            f'gap:10px;{"align-items:center;" if center else ""}">{inner}</div>')
+
+
+def _mv_row(icon_bg, icon_svg, text, muted=False, dashed=False):
+    border = '1.5px dashed #6B6560' if dashed else f'1.5px solid {_MV_INK}'
+    return (f'<div style="display:flex;align-items:center;gap:10px;background:#FFFFFF;border:1.5px solid {_MV_INK};'
+            f'border-radius:10px;padding:8px 12px 8px 8px;box-shadow:3px 3px 0 {_MV_INK}">'
+            f'<span aria-hidden="true" style="flex:none;width:26px;height:26px;border-radius:999px;background:{icon_bg};'
+            f'border:{border};box-sizing:border-box;display:flex;align-items:center;justify-content:center">{icon_svg}</span>'
+            f'<span style="font-size:13px;font-weight:500;color:{"#6B6560" if muted else _MV_INK};line-height:1.3">{text}</span></div>')
+
+
+def _mv_card(inner, pad='14px 16px', extra=''):
+    return (f'<div style="background:#FFFFFF;border:1.5px solid {_MV_INK};border-radius:12px;'
+            f'box-shadow:4px 4px 0 {_MV_INK};padding:{pad};{extra}">{inner}</div>')
+
+
+def _mv_avatar(bg, label, size=48, fs=14, ghost=False, shadow=True):
+    if ghost:
+        st = (f'background:#E7E5E4;color:#6B6560;border:1.5px dashed #6B6560;')
+    else:
+        st = (f'background:{bg};color:{_MV_INK};border:1.5px solid {_MV_INK};'
+              + (f'box-shadow:3px 3px 0 {_MV_INK};' if shadow else ''))
+    return (f'<div style="flex:none;width:{size}px;height:{size}px;border-radius:999px;box-sizing:border-box;{st}'
+            f'font-size:{fs}px;font-weight:700;display:flex;align-items:center;justify-content:center">{label}</div>')
+
+
+def _mv_assistant():
+    tile = ('<div style="flex:1;min-width:0;background:#3A2E17;border-radius:10px;display:flex;'
+            'align-items:center;justify-content:center">{}</div>')
+    kz = ('<div style="flex:1;min-width:0;background:#FFB900;border-radius:10px;border:2px solid #FFFBF0;'
+          'box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px">'
+          '<img src="/assets/img/kaizan-icon.png" alt="" style="width:36px;height:36px;border-radius:8px;display:block">'
+          f'<span style="font-size:11px;font-weight:700;color:{_MV_INK};text-align:center;line-height:1.2">Kaizan<br>joined</span></div>')
+    cells = ''.join(tile.format(_mv_avatar(c, l, 40, 13, shadow=False))
+                    for c, l in (('#4CC9F0', 'JL'), ('#FF6B6B', 'AC'), ('#06D6A0', 'N')))
+    return ('<div style="height:196px;border-radius:12px;background:#1A1917;border:1.5px solid #3A2E17;'
+            'box-sizing:border-box;padding:12px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px">'
+            + cells + kz + '</div>')
+
+
+def _mv_health():
+    ring = ('<div style="position:relative;width:96px;height:96px;margin:4px auto 0">'
+            '<svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true" style="position:absolute;inset:0">'
+            '<circle cx="48" cy="48" r="38" fill="none" stroke="#D5E2DE" stroke-width="10"/>'
+            '<circle cx="48" cy="48" r="38" fill="none" stroke="#427B68" stroke-width="10" stroke-linecap="round" '
+            'stroke-dasharray="200.6 238.8" transform="rotate(-90 48 48)"/></svg>'
+            '<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;'
+            'justify-content:center;gap:1px"><div style="font-size:24px;font-weight:800;color:#1C1917;'
+            'letter-spacing:-0.02em;line-height:1">8.4</div><div style="font-size:8px;font-weight:700;color:#427B68;'
+            'background:#DCE7E3;padding:1px 6px;border-radius:999px;line-height:1.3">Thriving</div></div></div>')
+    return _mv_panel('#06D6A0', _mv_card('<div style="font-size:13px;font-weight:700;color:#1C1917">Health Score</div>' + ring,
+                                         '12px 16px', 'width:100%;box-sizing:border-box;'), center=True)
+
+
+def _mv_expansion():
+    bars = ''.join(
+        f'<div style="flex:1;height:{h}%;background:{c};border:1.5px solid {_MV_INK};border-bottom:none;'
+        f'box-sizing:border-box;border-radius:6px 6px 0 0"></div>'
+        for h, c in ((35, '#E7E5E4'), (50, '#E7E5E4'), (68, '#FFB900'), (100, '#FFB900')))
+    inner = (f'<div style="display:flex;align-items:flex-end;gap:10px;height:74px;border-bottom:1.5px solid {_MV_INK}">{bars}</div>'
+             f'<div style="margin-top:12px;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;'
+             f'color:{_MV_INK};background:#FFFFFF;border:1.5px solid {_MV_INK};border-radius:999px;padding:5px 10px">'
+             f'<span style="color:#07795C">&#9650;</span> +$42k opportunity flagged</div>')
+    return _mv_panel('#06D6A0', _mv_card(inner))
+
+
+def _mv_reply():
+    lines = ''.join(f'<div style="height:7px;border-radius:999px;background:#E7E5E4;width:{w}%"></div>' for w in (95, 80, 60))
+    inner = ('<div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">'
+             + _mv_avatar('#4CC9F0', 'JL', 26, 8, shadow=False)
+             + f'<span style="font-size:13px;font-weight:700;color:{_MV_INK}">Reply to Jordan Lee</span></div>'
+             f'<div style="display:flex;flex-direction:column;gap:7px">{lines}</div>'
+             '<div style="margin-top:12px;font-size:12px;font-weight:700;color:#1E7CA0">&#10003; Draft ready for review</div>')
+    return _mv_panel('#FFB900', _mv_card(inner))
+
+
+def _mv_qbr():
+    side = (f'<div style="width:70px;height:98px;background:#FFFBF0;border:1.5px solid {_MV_INK};box-sizing:border-box;'
+            f'border-radius:8px;transform:rotate({{}}deg);box-shadow:4px 4px 0 {_MV_INK}"></div>')
+    mid = (f'<div style="margin:0 -14px;position:relative;z-index:1"><div style="width:78px;height:108px;background:#B388FF;'
+           f'border:1.5px solid {_MV_INK};box-sizing:border-box;border-radius:8px;box-shadow:4px 4px 0 {_MV_INK};'
+           f'display:flex;align-items:center;justify-content:center"><svg width="30" height="24" viewBox="0 0 26 20" '
+           f'fill="none" aria-hidden="true"><rect x="1" y="12" width="4" height="7" fill="#1C1917"/><rect x="7" y="7" '
+           f'width="4" height="12" fill="#1C1917"/><rect x="13" y="10" width="4" height="9" fill="#1C1917"/>'
+           f'<rect x="19" y="3" width="4" height="16" fill="#1C1917"/></svg></div></div>')
+    return _mv_panel('#FFB900', '<div style="display:flex;align-items:center;justify-content:center">'
+                     + side.format(-9) + mid + side.format(9) + '</div>')
+
+
+def _mv_stakeholders():
+    av = ''.join((_mv_avatar('', l, ghost=True) if g else _mv_avatar(c, l))
+                 for c, l, g in (('#06D6A0', 'JL', 0), ('', 'PS', 1), ('#FFB900', 'AC', 0), ('', 'NW', 1)))
+    inner = (f'<div style="display:flex;flex-direction:column;align-items:center;gap:16px"><div style="display:flex;gap:12px">{av}</div>'
+             f'<div style="font-size:12px;font-weight:600;color:{_MV_INK};background:#FFFFFF;border:1.5px solid {_MV_INK};'
+             f'border-radius:999px;padding:5px 12px">2 stakeholders gone quiet</div></div>')
+    return _mv_panel('#4CC9F0', inner, center=True)
+
+
+def _mv_ask():
+    q = (f'<div style="align-self:flex-end;background:{_MV_INK};color:#FFFBF0;font-size:13px;font-weight:600;padding:9px 14px;'
+         f'border-radius:18px 18px 4px 18px;box-shadow:3px 3px 0 #FFFFFF">Is Acme at risk?</div>')
+    a = (f'<div style="align-self:flex-start;max-width:92%;background:#FFFFFF;color:{_MV_INK};border:1.5px solid {_MV_INK};'
+         f'font-size:13px;line-height:1.4;padding:9px 14px;border-radius:18px 18px 18px 4px;box-shadow:3px 3px 0 {_MV_INK}">'
+         f'Yes - sentiment dropped 18% <span style="color:#6B6560;white-space:nowrap">[Oct 3 call]</span></div>')
+    return _mv_panel('#FF6B6B', q + a)
+
+
+def _mv_voice():
+    bars = ''.join(
+        f'<div style="width:6px;height:{h}%;border-radius:999px;'
+        + ('background:#FFB900;outline:1.5px solid #1C1917;' if y else f'background:{_MV_INK};') + '"></div>'
+        for h, y in ((40, 0), (70, 0), (100, 1), (55, 0), (85, 1), (35, 0), (65, 0), (90, 1), (45, 0)))
+    inner = (f'<div style="display:flex;align-items:center;justify-content:center;gap:6px;height:52px">{bars}</div>'
+             f'<div style="margin-top:12px;display:flex;justify-content:center"><span style="font-size:12px;font-weight:700;'
+             f'color:{_MV_INK};background:#FFB900;border:1.5px solid {_MV_INK};border-radius:999px;padding:4px 12px">'
+             f'96% match to your tone</span></div>')
+    return _mv_panel('#B388FF', _mv_card(inner))
+
+
 def _cs_modules_html() -> str:
     """'Explore everything Kaizan does' module carousel. Reuses the site's
     existing generic carousel engine (initQuoteCarousel in site.js runs
     against any [data-carousel] root), so prev/next/dots/drag/auto-advance
     all work with no extra JS."""
     modules = [
-        ('AI Assistant', 'Joins every call and keeps your systems up to date', '''
-          <div style="width:100%;height:150px;background:#171511;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:14px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;">
-            <div style="background:#2A2620;border-radius:8px;display:flex;align-items:center;justify-content:center;"><div style="width:30px;height:30px;border-radius:999px;background:#D8D2BE;color:#171511;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;">JL</div></div>
-            <div style="background:#2A2620;border-radius:8px;display:flex;align-items:center;justify-content:center;"><div style="width:30px;height:30px;border-radius:999px;background:#2F5FE0;color:#FFFFFF;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;">AC</div></div>
-            <div style="background:#2A2620;border-radius:8px;display:flex;align-items:center;justify-content:center;"><div style="width:30px;height:30px;border-radius:999px;background:#7FB59E;color:#171511;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;">N</div></div>
-            <div style="background:var(--kz-yellow);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:0 0 0 2px #FFFFFF inset;">
-              <img src="/assets/img/kaizan-icon.png" alt="" style="width:24px;height:24px;border-radius:6px;">
-              <span style="font-size:8px;font-weight:700;color:#171511;">Kaizan joined</span>
-            </div>
-          </div>'''),
-        ('AI Helpers', 'Specialist helpers working 24/7 on every client', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#66625A;">Suggested: re-engage Stark Industries</span></div>
-          </div>'''),
-        ('Client Health Score', 'Relationship health on every account', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:14px 18px;display:flex;flex-direction:column;align-items:center;gap:4px;">
-            <div style="align-self:flex-start;font-size:13px;font-weight:700;color:#171511;">Health Score</div>
-            <div style="width:88px;height:88px;border-radius:999px;background:conic-gradient(#1FA591 0% 84%,#E3EDE9 84% 100%);display:flex;align-items:center;justify-content:center;">
-              <div style="width:70px;height:70px;border-radius:999px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;">
-                <div style="font-size:20px;font-weight:800;color:#171511;">8.4</div>
-                <div style="font-size:8px;font-weight:700;color:#1FA591;background:rgba(31,165,145,.15);padding:2px 7px;border-radius:999px;">THRIVING</div>
-              </div>
-            </div>
-          </div>'''),
-        ('Client News', 'Every conversation and commitment in one view', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Agenda drafted</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Metrics compiled</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#66625A;">Deck exported</span></div>
-          </div>'''),
-        ('Risk Watcher', "Early warnings before a client leaves", '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Acme Creative - sentiment dropping</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#171511" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#171511" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Northwind - renewal in 14 days</span></div>
-            <div style="display:flex;align-items:center;gap:8px;"><span style="width:20px;height:20px;border-radius:999px;background:#E8432B;display:flex;align-items:center;justify-content:center;"><svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 20h20L12 3z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/><path d="M12 9v5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/></svg></span><span style="font-size:12px;color:#171511;">Stark Industries - champion left</span></div>
-          </div>'''),
-        ('Expansion Scout', 'Upsell signals the moment they land', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;justify-content:center;gap:10px;">
-            <div style="display:flex;align-items:flex-end;gap:8px;height:70px;">
-              <div style="width:20px;height:35%;background:#EDE4C6;border-radius:4px 4px 0 0;"></div>
-              <div style="width:20px;height:50%;background:#EDE4C6;border-radius:4px 4px 0 0;"></div>
-              <div style="width:20px;height:68%;background:#7FB59E;border-radius:4px 4px 0 0;"></div>
-              <div style="width:20px;height:100%;background:#7FB59E;border-radius:4px 4px 0 0;"></div>
-            </div>
-            <div style="font-size:11px;background:rgba(127,181,158,.18);color:#171511;font-weight:600;padding:5px 9px;border-radius:999px;width:fit-content;">&#9650; +$42k opportunity flagged</div>
-          </div>'''),
-        ('Reply Drafter', 'Follow-ups written in your voice', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
-            <div style="display:flex;align-items:center;gap:8px;margin-bottom:2px;"><span style="width:20px;height:20px;border-radius:999px;background:#2F5FE0;color:#FFFBF0;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;">JL</span><span style="font-size:12px;font-weight:600;color:#171511;">Reply to Jordan Lee</span></div>
-            <div style="height:6px;border-radius:999px;background:#EDE4C6;width:95%;"></div>
-            <div style="height:6px;border-radius:999px;background:#EDE4C6;width:80%;"></div>
-            <div style="height:6px;border-radius:999px;background:#EDE4C6;width:60%;"></div>
-            <div style="font-size:11px;color:#2F5FE0;font-weight:600;margin-top:4px;">&check; Draft ready for review</div>
-          </div>'''),
-        ('QBR Builder', 'Review decks compiled from real conversations', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;align-items:center;justify-content:center;gap:10px;">
-            <div style="width:54px;height:76px;background:#EDE4C6;border-radius:6px;transform:rotate(-8deg);"></div>
-            <div style="width:58px;height:82px;background:#7C5CFC;border-radius:6px;box-shadow:0 10px 20px rgba(124,92,252,.3);display:flex;align-items:center;justify-content:center;z-index:1;"><svg width="26" height="20" viewBox="0 0 26 20" fill="none"><rect x="1" y="12" width="4" height="7" fill="#FFFFFF" opacity=".8"/><rect x="7" y="7" width="4" height="12" fill="#FFFFFF"/><rect x="13" y="10" width="4" height="9" fill="#FFFFFF" opacity=".8"/><rect x="19" y="3" width="4" height="16" fill="#FFFFFF"/></svg></div>
-            <div style="width:54px;height:76px;background:#EDE4C6;border-radius:6px;transform:rotate(8deg);"></div>
-          </div>'''),
-        ('Stakeholder Map', "See who matters and who's gone quiet", '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
-            <div style="display:flex;gap:14px;align-items:center;">
-              <div style="width:36px;height:36px;border-radius:999px;background:#1FA591;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(31,165,145,.3);">JL</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#2F5FE0;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(47,95,224,.3);">AC</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
-            </div>
-            <div style="font-size:11px;color:#66625A;">2 stakeholders gone quiet</div>
-          </div>'''),
-        ('Ask Kaizan', 'Ask anything about any client and get cited answers', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
-            <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#66625A;">[Oct 3 call]</span></div>
-          </div>'''),
-        ('My Voice', 'Writes emails in your tone of voice', '''
-          <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
-            <div style="display:flex;align-items:center;gap:4px;height:44px;">
-              <div style="width:4px;height:40%;background:#171511;border-radius:999px;"></div>
-              <div style="width:4px;height:70%;background:#171511;border-radius:999px;"></div>
-              <div style="width:4px;height:100%;background:var(--kz-yellow);border-radius:999px;"></div>
-              <div style="width:4px;height:55%;background:#171511;border-radius:999px;"></div>
-              <div style="width:4px;height:85%;background:var(--kz-yellow);border-radius:999px;"></div>
-              <div style="width:4px;height:35%;background:#171511;border-radius:999px;"></div>
-              <div style="width:4px;height:65%;background:#171511;border-radius:999px;"></div>
-              <div style="width:4px;height:90%;background:var(--kz-yellow);border-radius:999px;"></div>
-              <div style="width:4px;height:45%;background:#171511;border-radius:999px;"></div>
-            </div>
-            <div style="font-size:11px;color:#66625A;">96% match to your tone</div>
-          </div>'''),
+        ('AI Assistant', 'Joins every call and keeps your systems up to date', _mv_assistant()),
+        ('AI Helpers', 'Specialist helpers working 24/7 on every client', _mv_panel('#B388FF',
+            _mv_row('#06D6A0', _MV_CHECK, 'Reply drafted - Acme Creative')
+            + _mv_row('#06D6A0', _MV_CHECK, 'QBR brief compiled - Northwind')
+            + _mv_row('#FFB900', _MV_BULB, 'Suggested: re-engage Stark Industries', muted=True))),
+        ('Client Health Score', 'Relationship health on every account', _mv_health()),
+        ('Client News', 'Every conversation and commitment in one view', _mv_panel('#4CC9F0',
+            _mv_row('#FFB900', _MV_CHECK, 'Agenda drafted')
+            + _mv_row('#FFB900', _MV_CHECK, 'Metrics compiled')
+            + _mv_row('#E7E5E4', '', 'Deck exported', muted=True, dashed=True))),
+        ('Risk Watcher', "Early warnings before a client leaves", _mv_panel('#FF6B6B',
+            _mv_row('#FF6B6B', _MV_ALERT, 'Acme Creative - sentiment dropping')
+            + _mv_row('#FFB900', _MV_ALERT, 'Northwind - renewal in 14 days')
+            + _mv_row('#FF6B6B', _MV_ALERT, 'Stark Industries - champion left'))),
+        ('Expansion Scout', 'Upsell signals the moment they land', _mv_expansion()),
+        ('Reply Drafter', 'Follow-ups written in your voice', _mv_reply()),
+        ('QBR Builder', 'Review decks compiled from real conversations', _mv_qbr()),
+        ('Stakeholder Map', "See who matters and who's gone quiet", _mv_stakeholders()),
+        ('Ask Kaizan', 'Ask anything about any client and get cited answers', _mv_ask()),
+        ('My Voice', 'Writes emails in your tone of voice', _mv_voice()),
     ]
     cards_html = '\n'.join(
         f'<div class="cs-modcard">{visual}'
