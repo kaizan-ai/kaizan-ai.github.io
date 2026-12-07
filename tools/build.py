@@ -1661,6 +1661,19 @@ def footer_html(depth: int) -> str:
     </footer>'''
 
 
+def _png_dims(path):
+    """(width, height) from a PNG header, or None (SVGs / other formats)."""
+    import struct
+    try:
+        with open(path, 'rb') as fh:
+            head = fh.read(24)
+        if head[:8] == b'\x89PNG\r\n\x1a\n':
+            return struct.unpack('>II', head[16:24])
+    except OSError:
+        pass
+    return None
+
+
 def marquee_html(items, depth: int = 0):
     """Render the scrolling logo wall.
 
@@ -1692,11 +1705,13 @@ def marquee_html(items, depth: int = 0):
             if x.get('h'):  rules.append(f'--h:{int(x["h"])}px')
             if x.get('dy'): rules.append(f'transform:translateY({int(x["dy"])}px)')
             style = f' style="{";".join(rules)}"' if rules else ''
+            dims = _png_dims(ROOT / 'assets' / 'img' / 'clients' / x['file'])
+            wh = f' width="{dims[0]}" height="{dims[1]}"' if dims else ''
             # Eager, not lazy: the strip slides via a CSS transform, which iOS Safari
             # doesn't count as scrolling into view, so lazy logos never loaded (gaps,
             # and the loop jumped as late logos widened the track).
             return (f'<span class="kz-marquee-logo{span_cls}"{style}>'
-                    f'<img class="kz-marquee-img{img_cls}" src="{E(src)}" alt="{E(name)}" decoding="async">'
+                    f'<img class="kz-marquee-img{img_cls}" src="{E(src)}" alt="{E(name)}"{wh} decoding="async">'
                     f'</span>')
         return f'<span class="kz-marquee-text">{E(name)}</span>'
 
@@ -2762,7 +2777,8 @@ def render_home() -> str:
     <!-- HERO REEL -->
     <section class="kz-reel-section">
       <div class="kz-reel">
-        <video class="kz-reel-video" muted loop playsinline preload="metadata"
+        <video class="kz-reel-video" muted loop playsinline preload="none"
+               poster="assets/video/hero-intro-poster.jpg{asset_v('assets/video/hero-intro-poster.jpg')}"
                data-play-inview aria-label="Kaizan product overview">
           <source src="assets/video/hero-intro.mp4{asset_v('assets/video/hero-intro.mp4')}" type="video/mp4">
         </video>
@@ -9527,7 +9543,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
       <!-- Phones: the reel sits here, above the trial form (the full-width reel
            section further down is hidden on phones). -->
       <div class="kz-reel kz-hero-reel-m">
-        <video class="kz-reel-video" autoplay muted loop playsinline preload="metadata"
+        <video class="kz-reel-video" muted loop playsinline preload="none"
                poster="assets/video/hero-intro-poster.jpg{asset_v('assets/video/hero-intro-poster.jpg')}"
                data-play-inview data-play-resume data-start="0.8" aria-label="Kaizan product overview">
           <source src="assets/video/hero-intro.mp4{asset_v('assets/video/hero-intro.mp4')}" type="video/mp4">
@@ -9544,7 +9560,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     <!-- HERO REEL -->
     <section class="kz-reel-section">
       <div class="kz-reel">
-        <video class="kz-reel-video" muted loop playsinline preload="metadata" width="1920" height="1080"
+        <video class="kz-reel-video" muted loop playsinline preload="none" width="1920" height="1080"
                poster="assets/video/hero-intro-poster.jpg{asset_v('assets/video/hero-intro-poster.jpg')}"
                data-play-inview data-start="0.8" aria-label="Kaizan product overview">
           <source src="assets/video/hero-intro.mp4{asset_v('assets/video/hero-intro.mp4')}" type="video/mp4">
