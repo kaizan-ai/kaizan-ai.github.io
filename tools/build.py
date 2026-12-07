@@ -9205,9 +9205,9 @@ def _mv_health():
             '<circle cx="48" cy="48" r="38" fill="none" stroke="#427B68" stroke-width="10" stroke-linecap="round" '
             'stroke-dasharray="200.6 238.8" transform="rotate(-90 48 48)"/></svg>'
             '<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;'
-            'justify-content:center;gap:2px"><div style="font-size:24px;font-weight:800;color:#1C1917;'
-            'letter-spacing:-0.02em">8.4</div><div style="font-size:10px;font-weight:700;color:#427B68;'
-            'background:#DCE7E3;padding:2px 8px;border-radius:999px">Thriving</div></div></div>')
+            'justify-content:center;gap:1px"><div style="font-size:24px;font-weight:800;color:#1C1917;'
+            'letter-spacing:-0.02em;line-height:1">8.4</div><div style="font-size:8px;font-weight:700;color:#427B68;'
+            'background:#DCE7E3;padding:1px 6px;border-radius:999px;line-height:1.3">Thriving</div></div></div>')
     return _mv_panel('#06D6A0', _mv_card('<div style="font-size:13px;font-weight:700;color:#1C1917">Health Score</div>' + ring,
                                          '12px 16px', 'width:100%;box-sizing:border-box;'), center=True)
 
