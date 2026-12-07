@@ -1265,6 +1265,10 @@ def page_head(title: str, depth: int, description: str = '', extra_head: str = '
     # so caches stay warm between deploys but refresh immediately on change.
     # (Previously disabled, which left visitors on stale CSS/JS after deploys.)
     tokens_v = asset_v('assets/css/tokens.css')
+    # tokens.css is ~2 KB: inline it so it isn't a separate render-blocking request.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import minify as _minify
+    tokens_inline = _minify.minify_css((ROOT / 'assets' / 'css' / 'tokens.css').read_text(encoding='utf-8'))
     site_css_v = asset_v('assets/css/site.css')
     site_js_v = asset_v('assets/js/site.js')
     consent_js_v = asset_v('assets/js/consent.js')
@@ -1281,7 +1285,7 @@ def page_head(title: str, depth: int, description: str = '', extra_head: str = '
         <link rel="icon" type="image/png" sizes="16x16" href="{p}assets/img/favicon-16x16.png{asset_v('assets/img/favicon-16x16.png')}">
         <link rel="apple-touch-icon" sizes="180x180" href="{p}assets/img/apple-touch-icon.png{asset_v('assets/img/apple-touch-icon.png')}">
         <link rel="mask-icon" href="{p}assets/img/safari-pinned-tab.svg" color="#FFB900">
-        <link rel="stylesheet" href="{p}assets/css/tokens.css{tokens_v}">
+        <style>{tokens_inline}</style>
         <link rel="stylesheet" href="{p}assets/css/site.css{site_css_v}">
         <script defer src="{p}assets/js/site.js{site_js_v}"></script>
         {extra_head}
@@ -1645,7 +1649,7 @@ def footer_html(depth: int) -> str:
         <div class="kz-footer-brand logo-light">
           <a class="kz-nav-logo" href="/">
             <img class="icon" src="{p}assets/img/kaizan-icon.png{asset_v('assets/img/kaizan-icon.png')}" alt="">
-            <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan">
+            <img class="word" src="{p}assets/img/kaizan-logo.png" alt="Kaizan" width="147" height="26">
           </a>
           <p class="blurb">Client success software for agencies, consultancies and professional services firms.</p>
           <p class="footer-address">Covent Garden, London · Madison Avenue, New York</p>
@@ -1673,6 +1677,10 @@ def _png_dims(path):
             head = fh.read(24)
         if head[:8] == b'\x89PNG\r\n\x1a\n':
             return struct.unpack('>II', head[16:24])
+        if str(path).endswith('.svg'):
+            m = re.search(r'viewBox="[\d.\s-]*?([\d.]+)\s+([\d.]+)"', Path(path).read_text(errors='ignore'))
+            if m:
+                return round(float(m.group(1))), round(float(m.group(2)))
     except OSError:
         pass
     return None
@@ -2325,7 +2333,7 @@ def playbooks_sections_html() -> str:
           <div style="position: absolute; left: 0; top: 60px; width: 440px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 24px 48px rgba(23,21,17,0.12); padding: 28px; z-index: 2; animation: cardFloat 5.5s ease-in-out infinite;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
               <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #000000;">Renewal playbook</h3>
-              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
+              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
             </div>
             <div style="display: flex; flex-direction: column; gap: 10px;">
               <div style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;">
@@ -2350,7 +2358,7 @@ def playbooks_sections_html() -> str:
           <div id="bubbleOriginA" style="position: absolute; right: 36px; top: 0px; width: 1px; height: 1px;"></div>
           <div style="position: absolute; right: 0px; top: 0px; width: 150px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 3;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Owner</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Owner</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Jordan Lee</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">JL</div>
           </div>
@@ -2393,12 +2401,12 @@ def playbooks_sections_html() -> str:
               <div style="width: 28px; height: 70%; background: #E8432B; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .2s;"></div>
               <div style="width: 28px; height: 35%; background: #FFB900; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .3s;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">Risk distribution</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">Risk distribution</div>
           </div>
 
           <div style="position: absolute; right: 10px; top: 56px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#7FB59E 0% 82%, #EDE4C6 82% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">82%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Renewal confidence</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Renewal confidence</div>
           </div>
 
         </div>
@@ -2482,7 +2490,7 @@ def playbooks_sections_html() -> str:
 
           <div style="position: absolute; right: 12px; top: 60px; width: 148px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 4;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Assigned to</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Assigned to</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Priya Shah</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #FFB900; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">PS</div>
           </div>
@@ -2529,12 +2537,12 @@ def playbooks_sections_html() -> str:
               <div style="width: 28px; height: 55%; background: #171511; border-radius: 6px 6px 0 0;"></div>
               <div style="width: 28px; height: 40%; background: #FFB900; border-radius: 6px 6px 0 0;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">CARE score by client</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">CARE score by client</div>
           </div>
 
           <div style="position: absolute; right: -10px; top: 164px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#2F5FE0 0% 64%, #EDE4C6 64% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">64%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Expansion rate</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Expansion rate</div>
           </div>
 
           <div style="position: absolute; left: 10px; top: 394px; width: 430px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 26px 26px 20px; z-index: 2;">
@@ -2554,7 +2562,7 @@ def playbooks_sections_html() -> str:
               <span style="position: absolute; left: 80%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #FFB900;"></span>
               <span style="position: absolute; left: 95%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #171511;"></span>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #8C8878; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #8C8878; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #8C8878; font-size: 11px;">Maximum</div></div></div>
+            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #66625A; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #66625A; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #66625A; font-size: 11px;">Maximum</div></div></div>
           </div>
 
         </div>
@@ -2939,8 +2947,8 @@ def _cs_stats_band_html() -> str:
 def _cs_lets_talk_html() -> str:
     """'Let's talk' closer - 3 benefit cards + a Book a demo CTA."""
     cards = [
-        ('var(--kz-yellow)', '#FFFFFF', 'Protects the revenue you already have'),
-        ('#7FB59E', '#FFFFFF', 'Gives your team their week back'),
+        ('var(--kz-yellow)', '#171511', 'Protects the revenue you already have'),
+        ('#7FB59E', '#171511', 'Gives your team their week back'),
         ('#2F5FE0', '#FFFFFF', 'Unlocks growth inside existing accounts'),
     ]
     cards_html = '\n'.join(
@@ -2980,7 +2988,7 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#8C8878;">Suggested: re-engage Stark Industries</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#66625A;">Suggested: re-engage Stark Industries</span></div>
           </div>'''),
         ('Client Health Score', 'Relationship health on every account', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:14px 18px;display:flex;flex-direction:column;align-items:center;gap:4px;">
@@ -2996,7 +3004,7 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Agenda drafted</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Metrics compiled</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#8C8878;">Deck exported</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#66625A;">Deck exported</span></div>
           </div>'''),
         ('Risk Watcher', "Early warnings before a client leaves", '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
@@ -3032,16 +3040,16 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
             <div style="display:flex;gap:14px;align-items:center;">
               <div style="width:36px;height:36px;border-radius:999px;background:#1FA591;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(31,165,145,.3);">JL</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
               <div style="width:36px;height:36px;border-radius:999px;background:#2F5FE0;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(47,95,224,.3);">AC</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">2 stakeholders gone quiet</div>
+            <div style="font-size:11px;color:#66625A;">2 stakeholders gone quiet</div>
           </div>'''),
         ('Ask Kaizan', 'Ask anything about any client and get cited answers', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
             <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
+            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#66625A;">[Oct 3 call]</span></div>
           </div>'''),
         ('My Voice', 'Writes emails in your tone of voice', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
@@ -3056,7 +3064,7 @@ def _cs_modules_html() -> str:
               <div style="width:4px;height:90%;background:var(--kz-yellow);border-radius:999px;"></div>
               <div style="width:4px;height:45%;background:#171511;border-radius:999px;"></div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">96% match to your tone</div>
+            <div style="font-size:11px;color:#66625A;">96% match to your tone</div>
           </div>'''),
     ]
     cards_html = '\n'.join(
@@ -8691,7 +8699,7 @@ def playbooks_sections_html() -> str:
           <div style="position: absolute; left: 0; top: 60px; width: 440px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 24px 48px rgba(23,21,17,0.12); padding: 28px; z-index: 2; animation: cardFloat 5.5s ease-in-out infinite;">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
               <h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #000000;">Renewal playbook</h3>
-              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
+              <span style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; background: #EDE8DA; padding: 6px 10px; border-radius: 999px;">Stage 3 of 5</span>
             </div>
             <div style="display: flex; flex-direction: column; gap: 10px;">
               <div style="display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid rgba(23,21,17,0.08); border-radius: 12px;">
@@ -8716,7 +8724,7 @@ def playbooks_sections_html() -> str:
           <div id="bubbleOriginA" style="position: absolute; right: 36px; top: 0px; width: 1px; height: 1px;"></div>
           <div style="position: absolute; right: 0px; top: 0px; width: 150px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 3;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Owner</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Owner</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Jordan Lee</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #7FB59E; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">JL</div>
           </div>
@@ -8759,12 +8767,12 @@ def playbooks_sections_html() -> str:
               <div style="width: 28px; height: 70%; background: #E8432B; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .2s;"></div>
               <div style="width: 28px; height: 35%; background: #FFB900; border-radius: 6px 6px 0 0; transform-origin: bottom; animation: barGrow .9s ease-out both; animation-delay: .3s;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">Risk distribution</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">Risk distribution</div>
           </div>
 
           <div style="position: absolute; right: 10px; top: 56px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#7FB59E 0% 82%, #EDE4C6 82% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">82%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Renewal confidence</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Renewal confidence</div>
           </div>
 
         </div>
@@ -8848,7 +8856,7 @@ def playbooks_sections_html() -> str:
 
           <div style="position: absolute; right: 12px; top: 60px; width: 148px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 16px 32px rgba(23,21,17,0.14); padding: 16px 16px 20px; text-align: center; z-index: 4;">
             <div style="position: absolute; top: -14px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 999px; background: #FFB900; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(23,21,17,0.18);"><svg width="14" height="12" viewBox="0 0 14 12" fill="none"><path d="M1.5 6.2L5 9.7L12.5 1.5" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #8C8878; margin: 6px 0 6px;">Assigned to</div>
+            <div style="font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: #66625A; margin: 6px 0 6px;">Assigned to</div>
             <div style="font-size: 14px; font-weight: 600; color: #000000; margin-bottom: 12px;">Priya Shah</div>
             <div style="width: 56px; height: 56px; margin: 0 auto; border-radius: 999px; background: #FFB900; color: #171511; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center;">PS</div>
           </div>
@@ -8895,12 +8903,12 @@ def playbooks_sections_html() -> str:
               <div style="width: 28px; height: 55%; background: #171511; border-radius: 6px 6px 0 0;"></div>
               <div style="width: 28px; height: 40%; background: #FFB900; border-radius: 6px 6px 0 0;"></div>
             </div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878; text-align: center;">CARE score by client</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A; text-align: center;">CARE score by client</div>
           </div>
 
           <div style="position: absolute; right: -10px; top: 164px; width: 170px; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 22px; z-index: 2; text-align: center;">
             <div style="width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 999px; background: conic-gradient(#2F5FE0 0% 64%, #EDE4C6 64% 100%); display: flex; align-items: center; justify-content: center;"><div style="width: 78px; height: 78px; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; color: #000000;">64%</div></div>
-            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8C8878;">Expansion rate</div>
+            <div style="font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #66625A;">Expansion rate</div>
           </div>
 
           <div style="position: absolute; left: 10px; top: 394px; width: 430px; max-width: 100%; background: #FFFFFF; border-radius: 16px; box-shadow: 0 20px 40px rgba(23,21,17,0.12); padding: 26px 26px 20px; z-index: 2;">
@@ -8920,7 +8928,7 @@ def playbooks_sections_html() -> str:
               <span style="position: absolute; left: 80%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #FFB900;"></span>
               <span style="position: absolute; left: 95%; top: 2px; width: 9px; height: 9px; border-radius: 999px; background: #171511;"></span>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #8C8878; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #8C8878; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #8C8878; font-size: 11px;">Maximum</div></div></div>
+            <div style="display: flex; justify-content: space-between; font-size: 12px; color: #171511;"><div><div style="font-weight: 600;">0</div><div style="color: #66625A; font-size: 11px;">Minimum</div></div><div style="text-align: center;"><div style="font-weight: 600;">6.8</div><div style="color: #66625A; font-size: 11px;">Peer average</div></div><div style="text-align: right;"><div style="font-weight: 600;">10</div><div style="color: #66625A; font-size: 11px;">Maximum</div></div></div>
           </div>
 
         </div>
@@ -9117,8 +9125,8 @@ def _cs_stats_band_html() -> str:
 def _cs_lets_talk_html() -> str:
     """'Let's talk' closer - 3 benefit cards + a Book a demo CTA."""
     cards = [
-        ('var(--kz-yellow)', '#FFFFFF', 'Protects the revenue you already have'),
-        ('#7FB59E', '#FFFFFF', 'Gives your team their week back'),
+        ('var(--kz-yellow)', '#171511', 'Protects the revenue you already have'),
+        ('#7FB59E', '#171511', 'Gives your team their week back'),
         ('#2F5FE0', '#FFFFFF', 'Unlocks growth inside existing accounts'),
     ]
     cards_html = '\n'.join(
@@ -9158,7 +9166,7 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">Reply drafted - Acme Creative</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:12px;">QBR brief compiled - Northwind</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#8C8878;">Suggested: re-engage Stark Industries</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;display:flex;align-items:center;justify-content:center;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.4.3.5.8.5 1.3V16h6v-.8c0-.5.1-1 .5-1.3A6 6 0 0012 3z" stroke="#8C8878" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span style="font-size:12px;color:#66625A;">Suggested: re-engage Stark Industries</span></div>
           </div>'''),
         ('Client Health Score', 'Relationship health on every account', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:14px 18px;display:flex;flex-direction:column;align-items:center;gap:4px;">
@@ -9174,7 +9182,7 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Agenda drafted</span></div>
             <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:var(--kz-yellow);display:flex;align-items:center;justify-content:center;"><svg width="12" height="10" viewBox="0 0 12 10" fill="none"><path d="M1 5L4.2 8.2L11 1" stroke="#171511" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span style="font-size:13px;">Metrics compiled</span></div>
-            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#8C8878;">Deck exported</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="width:24px;height:24px;border-radius:999px;background:#EDE4C6;"></span><span style="font-size:13px;color:#66625A;">Deck exported</span></div>
           </div>'''),
         ('Risk Watcher', "Early warnings before a client leaves", '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:10px;justify-content:center;">
@@ -9210,16 +9218,16 @@ def _cs_modules_html() -> str:
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
             <div style="display:flex;gap:14px;align-items:center;">
               <div style="width:36px;height:36px;border-radius:999px;background:#1FA591;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(31,165,145,.3);">JL</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">PS</div>
               <div style="width:36px;height:36px;border-radius:999px;background:#2F5FE0;color:#FFFFFF;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(47,95,224,.3);">AC</div>
-              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#8C8878;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
+              <div style="width:36px;height:36px;border-radius:999px;background:#D8D2BE;color:#66625A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;">NW</div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">2 stakeholders gone quiet</div>
+            <div style="font-size:11px;color:#66625A;">2 stakeholders gone quiet</div>
           </div>'''),
         ('Ask Kaizan', 'Ask anything about any client and get cited answers', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;gap:8px;justify-content:center;">
             <div style="align-self:flex-end;max-width:80%;background:#171511;color:#FFFBF0;font-size:11px;padding:7px 11px;border-radius:999px 999px 4px 999px;">Is Acme at risk?</div>
-            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#8C8878;">[Oct 3 call]</span></div>
+            <div style="max-width:88%;background:#EDE4C6;color:#171511;font-size:11px;line-height:1.4;padding:7px 11px;border-radius:999px 999px 999px 4px;">Yes - sentiment dropped 18% <span style="color:#66625A;">[Oct 3 call]</span></div>
           </div>'''),
         ('My Voice', 'Writes emails in your tone of voice', '''
           <div style="width:100%;height:150px;background:#FFFFFF;border-radius:12px;box-shadow:0 16px 32px rgba(23,21,17,.1);padding:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
@@ -9234,7 +9242,7 @@ def _cs_modules_html() -> str:
               <div style="width:4px;height:90%;background:var(--kz-yellow);border-radius:999px;"></div>
               <div style="width:4px;height:45%;background:#171511;border-radius:999px;"></div>
             </div>
-            <div style="font-size:11px;color:#8C8878;">96% match to your tone</div>
+            <div style="font-size:11px;color:#66625A;">96% match to your tone</div>
           </div>'''),
     ]
     cards_html = '\n'.join(
@@ -10337,7 +10345,7 @@ def label_tool_logos():
         if f.relative_to(ROOT).parts[0] in skip:
             continue
         html = f.read_text(encoding='utf-8')
-        new = _IMG_EMPTY_ALT.sub(lambda m: m.group(0)[:-5] + f'alt="{LOGO_ALT[m.group(2)]}"' if m.group(2) in LOGO_ALT else m.group(0), html)
+        new = _IMG_EMPTY_ALT.sub(lambda m: m.group(0)[:-6] + f'alt="{LOGO_ALT[m.group(2)]}"' if m.group(2) in LOGO_ALT else m.group(0), html)
         # The Kaizan icon on its own is the logo; beside the wordmark image it stays decorative.
         new = re.sub(r'(<img\b[^>]*kaizan-icon\.png[^>]*?)\balt=""([^>]*>)(?!\s*<img[^>]*kaizan-logo)',
                      r'\1alt="Kaizan logo"\2', new)

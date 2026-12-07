@@ -1064,12 +1064,14 @@ button { font-family: inherit; }
 .kz-carousel-arrow.is-next { right: max(10px, calc(var(--kz-gutter) - 56px)); }
 .kz-carousel-arrow:hover:not(:disabled) { background: var(--kz-yellow); border-color: var(--kz-yellow); }
 .kz-carousel-arrow:disabled { opacity: .3; cursor: default; }
-.kz-carousel-dots { display: flex; justify-content: center; gap: 9px; margin-top: 8px; }
+.kz-carousel-dots { display: flex; justify-content: center; gap: 0; margin-top: 0; }
 .kz-carousel-dot {
   width: 8px; height: 8px; border-radius: 999px; border: none; padding: 0;
   background: rgba(0,0,0,.16); cursor: pointer; transition: width .2s, background .2s;
 }
 .kz-carousel-dot.is-active { width: 24px; background: var(--kz-yellow); }
+/* 24px minimum touch target; the visible dot stays 8px (padding + background-clip) */
+.kz-carousel-dot { box-sizing: content-box; padding: 8px; margin: 0 -2px; background-clip: content-box; }
 @media (max-width: 900px) {
   .kz-quotes-title { font-size: 30px; }
   .kz-carousel-arrow { display: none; }
