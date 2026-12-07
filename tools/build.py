@@ -1797,8 +1797,9 @@ PEOPLE_PHOTOS = {
 }
 
 
-def portrait(name, role, co=None, tone='warm', size='', layout='', depth=0, photo=None, quote=None):
-    anon = anon_for(name, quote)
+def portrait(name, role, co=None, tone='warm', size='', layout='', depth=0, photo=None, quote=None, named=False):
+    # named=True: always show the real name and photo (the 'What our clients say' carousel).
+    anon = None if named else anon_for(name, quote)
     if anon:
         title, letter = anon
         cls = ['kz-portrait', f'tone-{tone}']
@@ -2735,7 +2736,7 @@ def render_home() -> str:
     }
 
     def _qcard(cq):
-        _anon = anon_for(cq['name'], cq['q'])
+        _anon = None   # 'What our clients say' shows real names, photos and logos
         logo = '' if _anon else company_logo.get(cq['co'], '')
         h = logo_h.get(cq['co'], 52)
         inner = (f'<img class="kz-qcard-logo" '
@@ -2748,7 +2749,7 @@ def render_home() -> str:
         return (f'<figure class="kz-qcard">'
                 f'{logo_html}'
                 f'<div class="kz-qcard-body"><q>{E(cq["q"])}</q></div>'
-                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, quote=cq["q"])}</figcaption>'
+                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, named=True)}</figcaption>'
                 f'{more}'
                 f'</figure>')
 
@@ -4090,7 +4091,7 @@ def render_customers() -> str:
           <div class="kind">{E(kind)}</div>
           <q>{E(q)}</q>
           <div class="foot">
-            {portrait(name, role, tone=tone, size='xs', depth=1, quote=q)}
+            {portrait(name, role, tone=tone, size='xs', depth=1, named=True)}
             <span class="read">Read case study →</span>
           </div>
         </a>''' for co, kind, metric, tone, q, name, role, slug in cases[1:]
@@ -4119,7 +4120,7 @@ def render_customers() -> str:
         <div class="stats">{feat_panel_stats}</div>
         <a class="read" href="#">Read the case study →</a>
       </div>
-      {portrait('Mark Raymond', 'Co-founder · AIP', tone='warm', size='2xl', layout='stacked', depth=1, quote=feat[4])}
+      {portrait('Mark Raymond', 'Co-founder · AIP', tone='warm', size='2xl', layout='stacked', depth=1, named=True)}
     </section>
 
     <!-- MORE STORIES -->
@@ -4169,7 +4170,7 @@ def render_case_study(slug: str) -> str:
         <h1 class="head">{E(c['headline'])}</h1>
         <div class="metric">{E(c['metric'].upper())}</div>
       </div>
-      {portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='2xl', layout='stacked', depth=2, quote=c['quote'])}
+      {portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='2xl', layout='stacked', depth=2, named=True)}
     </section>
 
     <!-- STATS -->
@@ -4179,7 +4180,7 @@ def render_case_study(slug: str) -> str:
     <section class="kz-case-body">
       <div class="pull">
         <q>{E(c['quote'])}</q>
-        <div class="kz-mt-md">{portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='sm', depth=2, quote=c['quote'])}</div>
+        <div class="kz-mt-md">{portrait(c['name'], f"{c['role']} · {c['co']}", tone=c['tone'], size='sm', depth=2, named=True)}</div>
       </div>
       <div class="sections">{body_html}</div>
     </section>
@@ -4250,7 +4251,7 @@ def render_insights() -> str:
           <h2 class="title">{E(feat['t'])}</h2>
           <p class="excerpt">{E(feat['d'])}</p>
           <div class="foot">
-            <span class="meta">{E(feat['author'])} · {E(feat['date'])} · {E(feat['meta'])}</span>
+            <span class="meta">{E(feat['date'])} · {E(feat['meta'])}</span>
             <a class="read" href="#">Read post →</a>
           </div>
         </div>
@@ -4439,7 +4440,7 @@ def render_blog_feature(post: dict) -> str:
     body = ''.join(secs)
     film = re.search(r'<figure class="kz-post-video kz-film" id="([^"]+)"', body)
     minutes = max(1, round(post.get('words', 0) / 230))
-    meta = ([f'By {E(post["author"])}'] if post.get('author') else []) + [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
+    meta = [E(post.get('date', '')), f'{minutes} min read'] + (['Includes a film (just over two minutes)'] if film else [])
     watch = (f'<a class="kz-feat-watch" href="#{film.group(1)}"><span class="kz-feat-watch-ic" aria-hidden="true"></span>'
              'Watch the film</a>') if film else ''
     label = blog.TOPICS.get(post['topic'], ('',))[0]
@@ -4538,7 +4539,7 @@ def render_blog_post(post: dict) -> str:
     label = blog.TOPICS.get(post['topic'], ('',))[0]
     # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
     by = (post.get('author') or '').strip()
-    parts = ([f'By {E(by)}'] if by else []) + [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
+    parts = [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
         note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
         parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
@@ -4879,11 +4880,6 @@ def render_about() -> str:
 
     <!-- ESSAY -->
     <article class="kz-essay">
-      <aside class="kz-about-byline">
-        <img class="photo" src="../assets/img/people/glen-calvert.png" alt="Glen Calvert" loading="lazy">
-        <div class="name">Glen Calvert</div>
-        <div class="meta">Co-founder &amp; CEO, Kaizan</div>
-      </aside>
       <div class="kz-essay-body">
 
         <p class="kz-essay-pull">
@@ -9522,7 +9518,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     }
 
     def _qcard(cq):
-        _anon = anon_for(cq['name'], cq['q'])
+        _anon = None   # 'What our clients say' shows real names, photos and logos
         logo = '' if _anon else company_logo.get(cq['co'], '')
         h = logo_h.get(cq['co'], 52)
         inner = (f'<img class="kz-qcard-logo" style="height:{h}px" '
@@ -9536,7 +9532,7 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
                 f'{logo_html}'
                 f'<span class="kz-qcard-mark" aria-hidden="true">“</span>'
                 f'<q>{E(cq["q"])}</q>'
-                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, quote=cq["q"])}</figcaption>'
+                f'<figcaption>{portrait(cq["name"], cq["role"], depth=0, named=True)}</figcaption>'
                 f'{more}'
                 f'</figure>')
 
@@ -9650,13 +9646,8 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     <!-- INTEGRATIONS + FAQ -->
     {_cs_integrations_faq_html()}
 
-    <!-- BLOG AUTHOR (target of https://kaizan.ai/#james-caples in the blog schema) -->
-    <section class="kz-section" id="james-caples" style="padding-top:32px;padding-bottom:32px;">
-      <p class="kz-lede" style="max-width:760px;margin:0 auto;text-align:center;">
-        Our blog is written by James Caples, Client Success Manager at Kaizan.
-        <a href="blog/">Read the blog</a>.
-      </p>
-    </section>
+    <!-- Anchor only: target of https://kaizan.ai/#james-caples in the blog schema. No visible byline. -->
+    <span id="james-caples"></span>
 
     {footer_html(0)}
     '''
