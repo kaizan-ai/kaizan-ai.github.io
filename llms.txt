@@ -35,7 +35,7 @@
 - [Client Service Hall of Fame](https://kaizan.ai/hall-of-fame/): Kaizan Award winners share the habits, rules and lessons behind great client relationships.
 - [Leo Berggren · Client Service Hall of Fame](https://kaizan.ai/hall-of-fame/leo-berggren/): Leo Berggren, Client Development Manager at Tradedoubler and Kaizan Growth Leader for October 2026, on the habits behind great client service.
 - [Stephanie Pereira · Client Service Hall of Fame](https://kaizan.ai/hall-of-fame/stephanie-pereira/): Stephanie Pereira, Customer Success Manager at SearchLab and Kaizan Account Excellence for September 2026, on the habits behind great client service.
-- [Client Success Software for Professional Services](https://kaizan.ai/): Client success software for digital agencies, consultancies and professional services firms with 150 to 10,000+ employees. Protect and grow client revenue.
+- [Client Success Software for Professional Services](https://kaizan.ai/): The client success platform built for client service teams. Our agents know your clients' goals, predict account growth, and work with your team to maximize client ROI, revenue, and margins.
 - [Client Tool Integrations: Free Standard Set](https://kaizan.ai/integrations/): All standard Kaizan integrations are free: Teams, Slack, HubSpot, Salesforce, Google Meet and more unify client data, plus the API and custom builds.
 - [Knowledge Hub](https://kaizan.ai/knowledge-hub/): FAQs on client success and account management: client intelligence, onboarding, retention, client health, reporting, expansion, metrics and AI.
 - [Licence Agreement](https://kaizan.ai/license-agreement/): The terms on which Kaizan Limited supplies the Kaizan software.
