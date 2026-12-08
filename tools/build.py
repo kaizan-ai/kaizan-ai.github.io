@@ -8959,14 +8959,14 @@ def _cs_hero_copy_html(depth: int, home: bool = False) -> str:
     # the SEO landing page keeps the original copy.
     if home:
         h1 = 'Protect and grow revenue from the clients you already have'
-        lede = ('Client success software for digital agencies, consultancies and professional services '
-                'firms with 150 to 10,000+ employees. One secure client memory, CARE relationship '
-                'scores and clear next actions for every account team, while improving margins.')
+        lede = ('The client success platform built for client service teams. Our agents know your '
+                'clients\' goals, predict account growth, and work with your team to maximize '
+                'client ROI, revenue, and margins.')
     else:
         h1 = 'Protect and grow revenue from the clients you already have'
-        lede = ('Client success software for digital agencies, consultancies and professional services '
-                'firms with 150 to 10,000+ employees. One secure client memory, CARE relationship '
-                'scores and clear next actions for every account team, while improving margins.')
+        lede = ('The client success platform built for client service teams. Our agents know your '
+                'clients\' goals, predict account growth, and work with your team to maximize '
+                'client ROI, revenue, and margins.')
     return f'''<div class="kz-hero-copy kz-hero-copy--v2">
         <div class="kz-hero-deco" aria-hidden="true">
           <div class="kz-hero-bubble kz-hero-bubble--blue"><span></span><span></span></div>
@@ -10230,10 +10230,9 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
     # The homepage (keep_nav) keeps the short brand title; /client-success-software/ is the
     # main commercial page and gets its own keyword-led title and description.
     html = page_head('Client Success Software for Professional Services' if keep_nav else 'Client Success Software for Professional Services', 0,
-                     'Client success software for digital agencies, consultancies and professional '
-                     'services firms with 150 to 10,000+ employees. Protect and grow client revenue.' if keep_nav else
-                     'Client success software for digital agencies, consultancies and professional services '
-                     'firms with 150 to 10,000+ employees. Protect and grow client revenue.',
+                     'The client success platform built for client service teams. Our agents know your '
+                     'clients\' goals, predict account growth, and work with your team to maximize '
+                     'client ROI, revenue, and margins.',
                      extra_head=extra_head) + body + page_foot()
     # page_head(depth=0) writes every asset link (favicons, tokens.css,
     # site.css, site.js) as root-relative ("assets/..."), which is only
