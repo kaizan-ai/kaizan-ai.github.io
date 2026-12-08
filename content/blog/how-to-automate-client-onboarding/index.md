@@ -6,19 +6,17 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A seven-step client onboarding automation workflow for agencies and professional services firms: owners, timings, scripts to copy, and what breaks.
 cover: how-to-automate-client-onboarding-flow.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 howto: "The client onboarding automation workflow, step by step"
 howto_section: "The client onboarding automation workflow, step by step"
 tags: [client onboarding, automation, workflow, agencies, professional services, playbook]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Automating client onboarding means using workflow tools and triggers, not more headcount, to handle the repeatable parts of bringing on a new client: sending the intake form, scheduling the kickoff, provisioning access, and confirming scope. The kickoff call, the scope conversation, and the first escalation stay with a person.
 
-If you run a marketing agency, consultancy, or any professional services firm where a new client triggers the same dozen tasks every time, this guide shows how to automate client onboarding processes with the actual client onboarding automation workflow. Seven steps, who owns each one, how long it takes, the wording to copy, and what breaks if you automate the wrong part.
+If you run a marketing agency, consultancy, or any professional services firm where a new client triggers the same dozen tasks every time, this guide shows how to automate [client onboarding process](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-process-30-60-90/)es with the actual client onboarding automation workflow. Seven steps, who owns each one, how long it takes, the wording to copy, and what breaks if you automate the wrong part.
 
 This is written for the person who owns the process (Head of Operations, COO) and the person who owns the relationship (Head of Client Service). Where the two want different things from client onboarding automation, we say so.
 
@@ -121,7 +119,9 @@ Automation tools are usually what teams combine across these seven steps.
 | 6. Internal kickoff | Populate the project board from a template | Asana, ClickUp, Monday |
 | 7. Health check | Track relationship health from day one | [Kaizan](https://kaizan.ai/product/), calendar automation for the 30/60/90 review cadence |
 
-No single tool does all seven. Most firms connect two or three Existing tools with Zapier or Make, and those handoffs often need to move data between the CRM and Other systems. That is usually faster than buying a dedicated onboarding stack, though a Dedicated tool can make sense when security, permissions, and compliance need tighter control. If onboarding is the only thing you're automating, start there before you shop for a dedicated onboarding platform.
+No single tool does all seven. Most firms connect two or three Existing tools with Zapier or Make, and those handoffs often need to move data between the CRM and Other systems. That is usually faster than buying a dedicated onboarding stack, though a Dedicated tool can make sense when security, permissions, and compliance need tighter control. If onboarding is the only thing you're automating, start there before you shop for a [dedicated onboarding platform](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/).
+
+For more, see our guide to [tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
 
 ## A worked example (illustrative)
 
@@ -210,4 +210,4 @@ Start with one repetitive task inside the onboarding flow rather than trying to 
 
 ---
 
-Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://www.kaizan.ai/us/) is built to take that admin off the team, so the hours go on the parts of onboarding that need a person. [Book a demo](https://www.kaizan.ai/us/pricing/) to see what a day-one health check looks like on your own accounts.
+Firms that automate the admin side of client onboarding free up the exact hours client teams need for the parts that matter: the kickoff call, the first real conversation about what success looks like, and catching the first sign that something's off before it becomes a renewal problem. [Kaizan](https://kaizan.ai/) is built to take that admin off the team, so the hours go on the parts of onboarding that need a person. [Book a demo](mailto:hello@kaizan.ai) to see what a day-one health check looks like on your own accounts.

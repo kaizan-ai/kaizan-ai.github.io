@@ -6,14 +6,12 @@ category: POV
 topic: playbooks-and-templates
 excerpt: The QBR definition, plus EBR and MBR: three reviews, three questions, three audiences. Here is which review each client tier needs, and when.
 cover: qbr-vs-ebr-vs-mbr-hero.png
-date_modified: 2026-12-03
-update_note: FAQ and wording refreshed
 draft: false
-date_modified: 2026-12-02
 tags: [qbr, ebr, mbr, business reviews, client tiers, client success]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 The QBR definition in one line: a QBR is the quarterly (or monthly, for your biggest accounts) review of value delivered against a client's own goals. An EBR is that same relationship pushed up a level: a strategic conversation with the executive sponsor, run once or twice a year, built to make the case for renewal or growth rather than to walk through the last ninety days. An MBR is usually internal, a monthly check on delivery metrics, though a few teams run a lighter version of it with the client between QBRs. The table below settles which one you need and when, before the rest of this guide gets into where each one wins, where it breaks, and how to pick a cadence by account tier instead of running one format for every client.
 
 |  | QBR | EBR | MBR |
@@ -52,7 +50,7 @@ The table above settles who's in the room and how often. This one settles what a
 | First useful output | A next-quarter plan with named owners and dates | A renewal or scope expansion decision | A fixed delivery issue |
 | Reports up to | Head of Client Service | The client's executive sponsor, and your own leadership | Delivery lead, internally |
 
-The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. [The predictive model for client relationships](https://www.kaizan.ai/us/product/) exists to cut that reconstruction time by scoring client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
+The prep-time row is the one worth sitting with. None of this time is the actual meeting. It's the hour or two beforehand spent reconstructing three months of calls and emails from memory, a RAG spreadsheet and whatever made it into someone's notes, when the job should be to ensure stakeholders have a current picture instead of relying on memory, which is also the exact point where a quiet risk goes missing. [The predictive model for client relationships](https://kaizan.ai/product/) exists to cut that reconstruction time by scoring client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, so the review starts from a current shared view that supports better communication and collaboration instead of a memory exercise.
 
 ## Where each one wins for the upcoming quarter, and where it breaks
 
@@ -72,7 +70,7 @@ An MBR wins as the habit that keeps a QBR honest: a monthly internal look at whe
 
 ![A grid showing the QBR, EBR and MBR cadence for Tier 1, Tier 2 and Tier 3 accounts.](qbr-ebr-mbr-cadence-by-tier.png)
 
-This is the decision most QBR guides skip, because most of them write for one account at a time. A Head of Client Service is running a whole book, and the honest answer to "how often should we run these" depends on the tier, not a fixed rule.
+This is the decision most QBR guides skip, because most of them write for one account at a time. A [Head of Client Service](https://kaizan.ai/for/client-service-director/) is running a whole book, and the honest answer to "how often should we run these" depends on the tier, not a fixed rule.
 
 **Tier 1, your top accounts by revenue or risk.** Monthly QBR, an EBR once or twice a year, and an internal MBR feeding both; the higher-touch cadence should match the account's value, risk, and growth potential. This is the only tier where all three genuinely coexist, and it's usually a small slice of the book, maybe 10 to 20% of retained accounts.
 
@@ -146,4 +144,4 @@ A review is the wrong choice when it slips into defence or turns into a status m
 
 ---
 
-If you want to see what a QBR, an EBR or an MBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://kaizan.ai/).
+If you want to see what a QBR, an EBR or an MBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](mailto:hello@kaizan.ai).

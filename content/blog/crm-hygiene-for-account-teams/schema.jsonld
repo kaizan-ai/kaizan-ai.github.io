@@ -248,7 +248,7 @@
           "@type": "HowToStep",
           "position": 4,
           "name": "Turn on automatic capture for the fields that decay fastest",
-          "text": "Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations connect by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. The relationship health score is scored against [CARE](https://www.kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith."
+          "text": "Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations connect by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. The relationship health score is scored against CARE, Kaizan's predictive model for client relationships. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith."
         },
         {
           "@type": "HowToStep",

@@ -2,8 +2,6 @@
 title: Client Onboarding Metrics Linked to First-Year Retention
 meta_title: Onboarding Metrics Linked to Retention
 meta_description: "Client onboarding metrics benchmark: the call, risk and CSAT cadence that separates growing accounts from shrinking ones. Score your own."
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 date: 2026-11-10
 author: James Caples, Client Success Manager
 category: BENCHMARK
@@ -13,10 +11,9 @@ cover: client-onboarding-metrics-top-vs-bottom-cohort.png
 draft: false
 tags: [onboarding metrics, client retention, benchmark, client health, account management, client attrition]
 cover_alt: "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts."
-meta_description: "Client onboarding metrics benchmark: the call, risk and CSAT cadence that separates growing accounts from shrinking ones. Score your own."
-date_modified: 2026-12-02
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Client onboarding metrics are the handful of early cadence and coverage numbers, contact frequency with decision-makers, account-level call volume, how often risk gets surfaced, how often CSAT gets measured, that separate accounts heading toward growth from accounts heading toward client loss. In Kaizan's own data, the gap between the two groups opens in the first months of a relationship and rarely closes on its own.
 
 **Five findings worth acting on**
@@ -113,7 +110,7 @@ A COO at one agency client, describing why this kind of signal-watching matters 
 
 **Citation:** Kaizan, *The Client Service Benchmark 2026* (2026), drawn from 11M+ anonymised client conversations across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
-If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE](https://www.kaizan.ai/us/product/), the predictive model for client relationships, scores each relationship on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, using more than 20 signals taken automatically from call and email data rather than asking an account team to log them by hand.
+If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE](https://kaizan.ai/product/), the predictive model for client relationships, scores each relationship on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, using more than 20 signals taken automatically from call and email data rather than asking an account team to log them by hand.
 
 ## Frequently asked questions
 

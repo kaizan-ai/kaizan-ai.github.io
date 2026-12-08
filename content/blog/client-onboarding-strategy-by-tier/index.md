@@ -7,14 +7,12 @@ topic: playbooks-and-templates
 excerpt: Run three onboarding tracks instead of one, sized to what each account is worth: strategic, core and standard, each with its own owner, timeline and automation.
 meta_description: "A client onboarding strategy by tier: three tracks sized to account value (strategic, core, standard), each with its own owner, timeline and automation."
 cover: client-onboarding-three-lane-timeline.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 tags: [client onboarding, client tiers, onboarding strategy, account management, segmentation, client success]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 *A client onboarding strategy by tier runs three onboarding tracks instead of one, sized to what each account is worth: a high-touch track for strategic accounts, a guided track for the core book, and a standard, templated track for the rest. The tier decides who owns onboarding, how long it runs, and what's automated versus handled by a person.*
 
 Most onboarding guides describe one process and assume every new client deserves the same 90 days. In practice, giving your smallest client the same senior attention as your flagship account means overspending on the small account, underspending on the big one, or both. In the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/), 45% of marketers cited an agency's lack of proactivity as their top reason for conducting a review. Onboarding is the first test of exactly that, and the resourcing has to match the stakes, which are not the same for every client.
@@ -75,15 +73,19 @@ The tier-by-stage matrix below is the artefact to agree before anything else get
 
 ![A three-lane timeline showing the check-in cadence and milestones for the strategic, core and standard onboarding tracks over 90 days.](client-onboarding-three-lane-timeline.png)
 
+For more, see our guide to [client onboarding questionnaire](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-questionnaire/).
+
 ## Client onboarding best practices: size the stakes before you tier
 
 The best-practice argument for tiering is a numbers argument, not a service-design preference. Professional services firms retain about 79% of clients a year, according to [First Page Sage (November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/). Treat that as directional, since retention figures vary by source and methodology, but the implication is consistent: a typical firm loses roughly one account in five annually, even before a bad year.
 
 That revenue isn't lost evenly. It concentrates in accounts that were never given a chance to form a real relationship in the first 90 days, which is exactly the population a generic, one-size onboarding produces, weakening client retention as well as increasing revenue risk.
 
-Here's an illustrative worked example, built for this guide rather than drawn from a single client's real numbers (every input below is a stated assumption, not a survey finding): a 300-person agency with 40% of its headcount client-facing (120 people), running a portfolio worth $20M a year. At 21% average attrition, that's $4.2M of revenue at risk annually before anyone intervenes. If the top tier holds a reasonably typical 35-40% of total portfolio revenue across perhaps 12-15 accounts, as is common in agencies that already tier by value, that's upward of $1.4M-$1.7M riding on a small enough group of relationships that giving them a different first 90 days, rather than the same templated kickoff as everyone else, is not a hard case to make internally.
+Here's an illustrative worked example, built for this guide rather than drawn from a single client's real numbers (every input below is a stated assumption, not a survey finding): a 300-person agency with 40% of its headcount client-facing (120 people), running a portfolio worth $20M a year. At 21% average attrition, that's $4.2M of revenue at risk annually before anyone intervenes. If the top tier holds a reasonably typical 35-40% of total portfolio revenue across 12 to 15 accounts, as is common in agencies that already tier by value, that's upward of $1.4M-$1.7M riding on a small enough group of relationships that giving them a different first 90 days, rather than the same templated kickoff as everyone else, is not a hard case to make internally.
 
 A firm can test what's recoverable once it is actively managing that risk rather than discovering it late. The same math scales whether a firm sits at the 150-employee end of this range or the 10,000-employee end; only the absolute dollars change, not the argument for treating the top band of accounts differently from day one, because investing differently by tier supports long term success and business growth, not just immediate revenue protection.
+
+For more, see our guide to [client segmentation](https://kaizan.ai/blog/playbooks-and-templates/client-segmentation/).
 
 ## A worked example, end to end: one Tier 1 onboarding
 
@@ -144,13 +146,17 @@ A few measures worth tracking, with key performance indicators tied to the four 
 
 The baseline to set before you start: your current onboarding completion rate and time to first win today, by tier, measured before you introduce the new tracks. We weren't able to source published data isolating onboarding completion rate as its own metric for this guide, since Kaizan's own software operates across the full relationship rather than owning the onboarding phase specifically, so this baseline has to come from your own current process. Track it at day 30, 60 and 90 for one full quarter before judging whether the tiered version moved it.
 
+For more, see our guide to [measuring client health](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
+
 ## What to automate and what must stay human
 
 **Automate, regardless of tier:** the welcome sequence and kickoff scheduling; document collection and e-signature chasing; the day-30 and day-90 status update draft, plus client surveys at key milestones to collect feedback automatically (both as drafts a person reviews, not items that send themselves); calendar invites for every check-in in the plan; CRM and project-tool updates that mirror onboarding milestones, so the information isn't trapped in one person's inbox.
 
-**Keep human, and scale by tier:** who delivers the kickoff and the 90-day review; stakeholder mapping itself, which an automated contact import can seed but shouldn't finish, since the judgement about who actually holds influence versus who simply has a title doesn't come from a CRM field; gathering feedback on a client's tone in the first 30 days, and stepping in with personalised support when the signals show friction, exactly the kind of signal associated with first-year retention and isn't yet reliably automatable; and the decision to escalate or slow down, since a system can flag that a decision-maker has gone quiet for two weeks, but a person still has to decide what that means for this specific relationship.
+**Keep human, and scale by tier:** who delivers the kickoff and the 90-day review; [stakeholder mapping](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) itself, which an automated contact import can seed but shouldn't finish, since the judgement about who actually holds influence versus who simply has a title doesn't come from a CRM field; gathering feedback on a client's tone in the first 30 days, and stepping in with personalised support when the signals show friction, exactly the kind of signal associated with first-year retention and isn't yet reliably automatable; and the decision to escalate or slow down, since a system can flag that a decision-maker has gone quiet for two weeks, but a person still has to decide what that means for this specific relationship.
 
 Tier 3 is where the [automation-to-human ratio](/blog/playbooks-and-templates/how-to-automate-client-onboarding/) should be most aggressive. If an account manager is spending meaningful personal time hand-holding a Tier 3 kickoff, the templated track has failed, and the fix is a better template, not more hours.
+
+For more, see our guide to [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/).
 
 ## Pitfalls
 
@@ -191,4 +197,6 @@ Tiering the first 90 days only works if the tiers themselves are agreed before a
 
 Once clients are onboarded, the harder question starts: after the first 90 days, does every account team actually have the visibility it needs across the full portfolio, by tier, to support client success without waiting for a client to raise it? That's the problem Kaizan is built to solve, scoring every relationship with the predictive model for client relationships and surfacing the next action before a renewal conversation goes wrong, not after.
 
-[Book a demo with Kaizan](https://kaizan.ai/) to see how client intelligence picks up where tiered onboarding leaves off.
+[Book a demo with Kaizan](mailto:hello@kaizan.ai) to see how client intelligence picks up where tiered onboarding leaves off.
+
+For more, see our guide to [strategic client management](https://kaizan.ai/blog/playbooks-and-templates/key-principles-in-strategic-client-management/).

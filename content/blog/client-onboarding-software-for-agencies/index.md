@@ -11,10 +11,10 @@ tags: [client onboarding, client software, agencies, onboarding software, client
 meta_title: "Client Onboarding Software: Do Agencies Need It? (2026)"
 meta_description: "Most agencies don't need client onboarding software until they run about 10 concurrent onboardings. Rocketlane, GUIDEcx, Dock and Arrows compared."
 keywords: [client onboarding software, client onboarding process, client onboarding tools, client onboarding for agencies, Rocketlane, GUIDEcx, Dock, Arrows, onboarding vs client intelligence]
-date_modified: 2026-11-05
 meta_author: James Caples
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Most don't. The real trigger is running more than roughly 10 concurrent onboardings with more than one internal team involved, not firm size or ambition. Below that line, a well-built template inside the project management tool you already pay for will usually outperform a new subscription.
 
 Client onboarding software is a category of tool that moves a new client from signed contract to live engagement: shared task lists, document collection, a client-facing portal, and a timeline everyone can see. Most agencies and professional services firms don't need one. The honest trigger is volume and headcount, not ambition: once you're running more than roughly 10 concurrent onboardings with more than one internal team touching each one, a spreadsheet and an inbox stop being able to hold it, and a dedicated tool earns its cost. Below that line, a good template inside the project management tool you already pay for usually beats buying something new.
@@ -98,6 +98,8 @@ Most product pages in this category list the same twenty features. Here's what e
 | We can't prove how much time onboarding costs | Time tracking and capacity reporting |
 | Account directors are buried in admin | Automated reminders, document chasing, and fewer repetitive tasks |
 | Security review is coming | Role-based permissions, SSO, audit logs |
+
+For more, see [MCP vs API](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and [stakeholder mapping](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/).
 
 ## The Client Onboarding Software And Project Management Tool Compared
 
@@ -203,6 +205,8 @@ Kaizan sits on the other side of that boundary. It's client success software (or
 
 The two categories are complements, not alternatives. If you're also running delivery inside Asana, Jira, Notion, ClickUp, Monday or Wrike once onboarding ends, Kaizan reads project status, tasks and milestones from those same tools and folds them, alongside wider relationship context, into each client's ongoing health signal, so the handoff from "onboarded" to "being actively managed" doesn't lose the context the onboarding tool built. If you don't need onboarding software at all per the decision test above, that's fine too: Kaizan's own onboarding is built to need none of the structure this article is about. New clients connect their calendar and inbox by OAuth and are live the same day, with CARE scores and findings back within 14 days on a [free trial](https://kaizan.ai/14-day-free-trial/), because the product it's replacing is the RAG spreadsheet, not a project plan.
 
+For more, see [measuring client health](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [build your own](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/) and [Kaizan integrations](https://kaizan.ai/integrations/).
+
 ## Automating Client Onboarding With The Tools You Already Have
 
 If the decision test sent you here, you don't need a line item for onboarding software. You need a lightweight client onboarding solution for agencies below the threshold, built inside the tool your delivery team already opens every day.
@@ -241,6 +245,7 @@ If the decision test above put you in the "you need a tool" bucket, use the comp
 
 Either way, once your new clients are live, the harder and longer-running question starts: do you know what's actually happening across every client relationship, before the client has to tell you? That's the problem client intelligence software like Kaizan is built to solve, not during onboarding, but for the years of the relationship that follow it.
 
-[Book a demo with Kaizan](https://kaizan.ai/) to see how client intelligence picks up where onboarding software leaves off.
+[Book a demo with Kaizan](mailto:hello@kaizan.ai) to see how client intelligence picks up where onboarding software leaves off.
 
 Related guides: [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/), [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/), [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/) for what happens after day 30. See the [Kaizan product](https://kaizan.ai/product/) and [pricing](https://kaizan.ai/pricing/).
+

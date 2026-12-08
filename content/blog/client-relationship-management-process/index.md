@@ -8,16 +8,14 @@ topic: playbooks-and-templates
 excerpt: A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, log conversations, escalate risk, renew.
 meta_description: "A seven-step client relationship management process for retainer accounts: build the record, map stakeholders, capture conversations, escalate risk, renew."
 cover: client-relationship-management-process-seven-steps.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 howto: "The client relationship management process in seven steps"
 howto_section: "The client relationship management process in seven steps"
 tags: [client relationship management, crm process, client relationships, account management, renewals, playbook]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 A client relationship management process is the sequence a client-facing team follows to capture, act on, and review every client interaction, from the first stakeholder meeting through renewal. Most guides to this process describe five steps built for a sales pipeline: generate a lead, convert it, retain it, upsell it, support it. For a service firm running retainer accounts, that process is the wrong shape. It ends at the sale. The seven steps below start there and keep running for the life of the account: build the record, map stakeholders, capture every conversation, close the loop on commitments, review health on a fixed cycle, escalate risk early, and feed the renewal back into the record.
 
 **Key takeaways**
@@ -33,6 +31,8 @@ A client relationship management process is the sequence a client-facing team fo
 This process is for client-facing teams managing ongoing, multi-stakeholder relationships: agencies, consultancies, and other professional services firms running retainer or rolling-contract accounts, where the same client relationship has to be actively managed for years, not closed once. If your team runs six, sixteen, or sixty concurrent client relationships and the honest answer to "what's going on with [client]?" takes more than a minute to pull together, this is the process gap.
 
 It is not the right frame for a one-off transactional sale, where the relationship genuinely does end at purchase. That is where the broader client relationship management cycle fits: attract and convert, then support, retain, and grow the account over time, which is a reasonable model for transactional contexts even if ongoing service accounts need a different operating rhythm. The two get confused constantly because both sit under customer relationship management (CRM), but a sales pipeline and an ongoing client relationship are different jobs, run on different timelines, with different owners.
+
+For more, see our guide to [CRM for service businesses](https://kaizan.ai/blog/client-software/crm-for-service-businesses/).
 
 ## The client relationship management process in seven steps
 
@@ -106,7 +106,7 @@ Score every account against the same dimensions every time (see [measuring clien
 
 ![Two columns comparing what a CRM or RAG spreadsheet captures with what the conversation layer holds.](crm-fields-vs-conversation-layer.png)
 
-A spreadsheet built on memory is backward-looking by design. It tells you what an account manager remembers feeling a few weeks ago, not what is actually happening in the account right now. Kaizan's predictive model for client relationships, [described on the product page](https://www.kaizan.ai/us/product/#health-model), runs this review continuously across four dimensions (client satisfaction, activity with stakeholders, relationship strength and expansion opportunities), with the underlying evidence attached to every score, which is the version of this step most teams are trying to reach when they outgrow the spreadsheet.
+A spreadsheet built on memory is backward-looking by design. It tells you what an account manager remembers feeling a few weeks ago, not what is actually happening in the account right now. Kaizan's predictive model for client relationships, [described on the product page](https://kaizan.ai/product/#health-model), runs this review continuously across four dimensions (client satisfaction, activity with stakeholders, relationship strength and expansion opportunities), with the underlying evidence attached to every score, which is the version of this step most teams are trying to reach when they outgrow the spreadsheet.
 
 **Script to copy**, a 15-minute review agenda per account:
 
@@ -187,6 +187,8 @@ Keeping the record clean is the first thing to automate; our guide to [CRM hygie
 
 This is the practical dividing line most teams land on once they've run the process for a few cycles: the capture and the paperwork get automated, offloading repetitive tasks, while the judgement calls stay with the people who own the relationship.
 
+For more, see our guide to [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/).
+
 ## Pitfalls, and what fixes each one
 
 - **Symptom:** account health is "whatever the account manager says it is" at the Friday update. **Fix:** Step 5's fixed-cadence scoring against the same dimensions every time, not a verbal gut check.
@@ -239,4 +241,4 @@ Yes. The standard five-step process (generate, convert, retain, upsell, support)
 
 ---
 
-If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](https://kaizan.ai/).
+If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](mailto:hello@kaizan.ai).
