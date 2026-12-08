@@ -23,7 +23,7 @@ lead_magnets:
     cover: lead-magnet-requirements-cover.png
     url: https://drive.google.com/file/d/1z4UlZerflHCvN-sg_FUk9SzSWceHw17z/view
     blurb: "A checklist of the conversation data a churn model needs, and how to tell if yours is ready."
-    ready: false
+    ready: true
 ---
 Client attrition prediction software, also called client churn prediction software, scores the likelihood that a client relationship ends before the client says a word. On conversation data specifically, that means it reads what gets said on calls, in emails, and in chat threads, not what gets clicked inside a product. That distinction is the whole story for professional services firms, because there is no login screen to measure.
 

@@ -21,7 +21,7 @@ lead_magnets:
     cover: lead-magnet-plan-template-cover.png
     url: https://docs.google.com/spreadsheets/d/1RNGSRyTsgyIw_Y2bm0GnRAvnBiJIjoRBYX1z4AE6qgI/edit
     blurb: "A client success plan template, section by section, with a worked example."
-    ready: false
+    ready: true
 ---
 A client roadmap, also called a client success plan, is a living, one-page document for a single account: the client's own stated goals, who the key stakeholders are, the milestones and metrics that prove progress, the risks being tracked, and who owns the next review. Use it in place of a status report that only tracks what you delivered, not what it bought the client.
 

@@ -19,7 +19,7 @@ lead_magnets:
     cover: lead-magnet-tier-worksheet-cover.png
     url: https://drive.google.com/file/d/1NFPCaui08S-XEh_tXcMK1kf16Y211md6/view
     blurb: "A one-page worksheet for defining your client tiers before you design onboarding for each."
-    ready: false
+    ready: true
 ---
 *A client onboarding strategy by tier runs three onboarding tracks instead of one, sized to what each account is worth: a high-touch track for strategic accounts, a guided track for the core book, and a standard, templated track for the rest. The tier decides who owns onboarding, how long it runs, and what's automated versus handled by a person.*
 

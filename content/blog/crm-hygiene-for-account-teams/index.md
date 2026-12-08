@@ -22,7 +22,7 @@ lead_magnets:
     cover: lead-magnet-audit-cover.png
     url: https://drive.google.com/file/d/102gN3GyOBcYq4sWkEy_sgmt2rKOMtiv1/view
     blurb: "An audit sheet and scorecard for the fields that decay fastest, with an owner for each."
-    ready: false
+    ready: true
 ---
 CRM hygiene for account teams means keeping the fields that actually drive decisions accurate and current: stakeholder contacts, deal or account stage, last-touch dates, and risk or health flags. It decays because updating those fields competes with an actual client conversation for the same few minutes, and the conversation wins.
 

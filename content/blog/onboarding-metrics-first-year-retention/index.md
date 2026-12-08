@@ -20,7 +20,7 @@ lead_magnets:
     cover: lead-magnet-chart-pack-cover.png
     url: https://drive.google.com/file/d/1IcIWJZZQuLf4q66OmI0ZbEi-PMNv7hSy/view
     blurb: "The benchmark charts for call, risk and CSAT cadence, ready to use in your own review."
-    ready: false
+    ready: true
 ---
 Client onboarding metrics are the handful of early cadence and coverage numbers, contact frequency with decision-makers, account-level call volume, how often risk gets surfaced, how often CSAT gets measured, that separate accounts heading toward growth from accounts heading toward client loss. In Kaizan's own data, the gap between the two groups opens in the first months of a relationship and rarely closes on its own.
 

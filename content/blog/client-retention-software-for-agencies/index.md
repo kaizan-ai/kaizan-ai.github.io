@@ -25,7 +25,7 @@ lead_magnets:
     cover: lead-magnet-checklist-cover.png
     url: https://drive.google.com/file/d/1h9f8afQ0L81gj0xqv8po2uJLwPWbC2Y6/view
     blurb: "A features checklist and ROI worksheet to score retention tools against your own client count."
-    ready: false
+    ready: true
 ---
 Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a retainer renewal is in danger. If you lead client service, the practical question is which of your clients are at risk this quarter and what your team should do before the renewal conversation. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.
 
