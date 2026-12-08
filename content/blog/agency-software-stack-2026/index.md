@@ -21,6 +21,7 @@ lead_magnets:
   - key: audit
     title: "Agency Tech Stack Audit Worksheet"
     format: Sheet
+    cover: lead-magnet-audit-cover.png
     url: https://docs.google.com/spreadsheets/d/1uZ6LsXludEREtGcz1Fy-hEqJpVk74Dff_9Xgl-JKIfI/edit
     blurb: "A worksheet for finding the tools nobody opens and the jobs your stack leaves uncovered."
     ready: false

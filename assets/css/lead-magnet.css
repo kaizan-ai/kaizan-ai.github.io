@@ -1,7 +1,7 @@
 /* Gated lead-magnet card inside a blog post (see tools/blog.py lead_magnet_html, assets/js/lead-magnet.js).
    Same look as the white-paper strip (assets/css/wp-strip.css), sized for the article column.
    Brand tokens are hard-coded so it does not depend on other stylesheets. */
-.lm-card { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 28px; align-items: start; background: #000; color: #FFFBF0; border-radius: 16px; padding: 28px; margin: 32px 0; scroll-margin-top: 90px; }
+.lm-card { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 28px; align-items: start; background: #000; color: #FFFBF0; border-radius: 16px; padding: 28px; margin: 32px 0; scroll-margin-top: 90px; }
 .lm-card:not(:has(.lm-card__cover)) { grid-template-columns: 1fr; }
 .lm-card__cover img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid rgba(255,251,240,.18); box-shadow: 0 6px 18px rgba(0,0,0,.5); }
 .lm-card__chip { display: inline-block; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: #000; background: #FFB900; border-radius: 999px; padding: 3px 10px; font-weight: 600; }
@@ -25,7 +25,7 @@
 .lm-thanks[hidden] { display: none; }
 .lm-thanks a, .lm-alt a { color: #FFFBF0; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
 .lm-alt { margin: 14px 0 0; font-size: 13px; color: rgba(255,251,240,.7); }
-@media (max-width: 640px) { .lm-card { grid-template-columns: 1fr; padding: 22px 18px; gap: 18px; } .lm-card__cover { max-width: 140px; } .lm-card .lm-card__title { font-size: 21px; } }
+@media (max-width: 640px) { .lm-card { grid-template-columns: 1fr; padding: 22px 18px; gap: 18px; } .lm-card__cover { max-width: 320px; } .lm-card .lm-card__title { font-size: 21px; } }
 /* Article-body paragraph styles would otherwise turn these dark-on-dark. */
 .lm-card p { text-align: left; }
 .lm-card .kz-consent { color: rgba(255,251,240,.7); font-size: 12px; line-height: 1.55; }

@@ -18,6 +18,7 @@ lead_magnets:
   - key: questionnaire
     title: "Churn Prediction Vendor Questionnaire"
     format: PDF
+    cover: lead-magnet-questionnaire-cover.png
     url: https://drive.google.com/file/d/1Ize74mtIS9sTscZuDiTKUfyx0giSY-Y-/view
     blurb: "The twelve vendor questions as a questionnaire you can send before a demo."
     ready: false

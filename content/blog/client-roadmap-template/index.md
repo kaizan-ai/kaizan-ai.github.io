@@ -18,6 +18,7 @@ lead_magnets:
   - key: plan-template
     title: "Client Success Plan Template"
     format: Doc
+    cover: lead-magnet-plan-template-cover.png
     url: https://docs.google.com/document/d/1s-ZUJZkCuTadhyuFaRw57gHV1CnkFys7-vdJJ3p2dIY/edit
     blurb: "A client success plan template, section by section, with a worked example."
     ready: false

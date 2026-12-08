@@ -18,6 +18,7 @@ lead_magnets:
   - key: scorecard
     title: "Client Onboarding Software Evaluation Scorecard"
     format: Sheet
+    cover: lead-magnet-scorecard-cover.png
     url: https://docs.google.com/spreadsheets/d/1YAfmM67y_GziCgYXEFVFw-XiP5Wj4NuLHBz4b5RaoIM/edit
     blurb: "A weighted scorecard to compare onboarding tools on portal, integrations, true price and fit."
     ready: false

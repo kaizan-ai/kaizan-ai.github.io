@@ -17,12 +17,14 @@ lead_magnets:
   - key: migration
     title: "Switching-from-Gainsight migration checklist"
     format: Doc
+    cover: lead-magnet-migration-cover.png
     url: https://docs.google.com/document/d/1CBw5INZ-3FG6rzceswbWh0DvmL257aGh932Eub14LKk/edit
     blurb: "A step-by-step checklist for moving from, or running alongside, an enterprise client success platform."
     ready: false
   - key: cost
     title: "Enterprise CS platform vs Kaizan: 3-year cost calculator"
     format: Sheet
+    cover: lead-magnet-cost-cover.png
     url: https://docs.google.com/spreadsheets/d/1nYirznJJ7S7h5a2aCMFiZShHtu5pnOPlb9BahF5TyNA/edit
     blurb: "A calculator comparing three-year cost at your team size and client count."
     ready: false

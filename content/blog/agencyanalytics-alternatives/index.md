@@ -15,6 +15,7 @@ lead_magnets:
   - key: framework
     title: "Client Reporting vs Client Health: One-Page Framework"
     format: Doc
+    cover: lead-magnet-framework-cover.png
     url: https://docs.google.com/document/d/1Ne_k-RV_VqriGLAp3jY8ijB2OX4sbewppTdbmBlU_Xc/edit
     blurb: "A one-page framework for deciding what belongs in reporting and what belongs in client health."
     ready: false

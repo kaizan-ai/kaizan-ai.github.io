@@ -20,6 +20,7 @@ lead_magnets:
   - key: checklist-pack
     title: "Client Onboarding Checklist and Workflow Pack"
     format: Pack
+    cover: lead-magnet-checklist-pack-cover.png
     url: https://docs.google.com/spreadsheets/d/1B532IRpQPdsFGekGAxqmghfEO-Fzeam33YMGWzuuY4s/edit
     blurb: "The 30-60-90 checklist, owners and workflow as a copyable pack."
     ready: false
