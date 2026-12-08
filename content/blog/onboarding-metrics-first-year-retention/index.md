@@ -16,9 +16,9 @@ update_note: "Internal links and sources added"
 lead_magnets:
   - key: chart-pack
     title: "Client Onboarding Metrics Benchmark chart pack"
-    format: Pack
+    format: PDF
     cover: lead-magnet-chart-pack-cover.png
-    url: https://claude.ai/artifact/2L5WwiwBLxMkWavHaHjCrK
+    url: https://drive.google.com/file/d/1IcIWJZZQuLf4q66OmI0ZbEi-PMNv7hSy/view
     blurb: "The benchmark charts for call, risk and CSAT cadence, ready to use in your own review."
     ready: false
 ---

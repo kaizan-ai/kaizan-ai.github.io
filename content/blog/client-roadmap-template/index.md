@@ -17,9 +17,9 @@ update_note: "Internal links and sources added"
 lead_magnets:
   - key: plan-template
     title: "Client Success Plan Template"
-    format: Doc
+    format: Sheet
     cover: lead-magnet-plan-template-cover.png
-    url: https://docs.google.com/document/d/1s-ZUJZkCuTadhyuFaRw57gHV1CnkFys7-vdJJ3p2dIY/edit
+    url: https://docs.google.com/spreadsheets/d/1RNGSRyTsgyIw_Y2bm0GnRAvnBiJIjoRBYX1z4AE6qgI/edit
     blurb: "A client success plan template, section by section, with a worked example."
     ready: false
 ---

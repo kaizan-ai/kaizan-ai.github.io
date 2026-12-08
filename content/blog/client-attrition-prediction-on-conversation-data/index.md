@@ -21,7 +21,7 @@ lead_magnets:
     title: "Churn Model Data Requirements Checklist"
     format: PDF
     cover: lead-magnet-requirements-cover.png
-    url: https://drive.google.com/file/d/1O4Gnpiqnc5CXX-8FvHsCwCL5cWXvolZr/view
+    url: https://drive.google.com/file/d/1z4UlZerflHCvN-sg_FUk9SzSWceHw17z/view
     blurb: "A checklist of the conversation data a churn model needs, and how to tell if yours is ready."
     ready: false
 ---

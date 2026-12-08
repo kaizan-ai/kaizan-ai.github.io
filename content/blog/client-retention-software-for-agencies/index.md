@@ -23,7 +23,7 @@ lead_magnets:
     title: "Client Retention Software: ROI and Features Checklist"
     format: PDF
     cover: lead-magnet-checklist-cover.png
-    url: https://drive.google.com/file/d/1ThoFfDFo9Jejw9VCyRGuUPSoyc3myxem/view
+    url: https://drive.google.com/file/d/1h9f8afQ0L81gj0xqv8po2uJLwPWbC2Y6/view
     blurb: "A features checklist and ROI worksheet to score retention tools against your own client count."
     ready: false
 ---
