@@ -127,6 +127,8 @@ This is the marketing and advertising agency default. See the variants below for
 
 ## Variants by firm type
 
+![Page 1 of the marketing agency, creative agency and consultancy versions of the questionnaire side by side.](client-onboarding-questionnaire-three-variants.png)
+
 Group 4 is where a marketing client onboarding questionnaire, a creative agency version and a consulting version genuinely diverge, and these onboarding questions for new clients are the ones to swap by firm type. The other 34 questions hold for all three; swap in the relevant six below.
 
 **Creative agency variant (replaces questions 19-24):**

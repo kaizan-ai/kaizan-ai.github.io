@@ -40,6 +40,16 @@ A good QBR follows the same eight-part structure, because the shape of a good QB
 7. **Action items and next steps.** Owners and dates for next quarter, plus space for the client's own priorities.
 8. **Appendix: agency metrics sheet.** A one-page reference the account team fills in before the meeting and keeps on file, including the performance data used in the review.
 
+![The ten slides of the standard QBR deck, from cover to the before-you-send checklist, shown with sample data.](qbr-template-pack-standard-deck.png)
+
+The pack comes in four firm-type versions, each keeping the same ten-slide spine and changing the numbers it leads with.
+
+![Title slides of the marketing agency, creative agency, consultancy and SaaS QBR decks side by side.](qbr-template-pack-firm-type-variants.png)
+
+For smaller accounts, there is also a five-slide quarterly check-in.
+
+![The five-slide quarterly check-in deck: cover, how the account is doing, numbers against target, risks and asks, and next steps.](qbr-quarterly-check-in-preview.png)
+
 [[lead-magnet: template-pack]]
 
 ## How to use the QBR template, step by step
@@ -77,6 +87,10 @@ Only fill this section in when the relationship can support it. A growth pitch d
 ### Agreed actions
 
 Every action needs an owner and a date, not a general sense of direction. Leave space on the slide for the client's own priorities for next quarter too, and write those down verbatim in the room rather than paraphrasing them afterward. A QBR that only records your own commitments is a status update with better formatting. Capture any unresolved open questions before the meeting ends.
+
+Here is what a filled-in version looks like in three places: an amber health box with its reason, a missed target with the honest explanation, and the stakeholder who is at risk.
+
+![Three close-ups from the filled example QBR: an amber relationship strength box with its reason, a missed lead target with the cause, and the Finance Director marked at risk.](qbr-filled-example-close-ups.png)
 
 ## Common mistakes when filling in a QBR template
 

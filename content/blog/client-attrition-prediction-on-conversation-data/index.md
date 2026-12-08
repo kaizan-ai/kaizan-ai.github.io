@@ -180,6 +180,8 @@ Before any model produces a usable score, four things need to be in place.
 
 For a head of AI or technology taking this to a client security review, that last point is usually the one that decides the conversation. [Kaizan's security practices](https://kaizan.ai/security/) are set out on its security page.
 
+![Preview of the churn model data requirements checklist, with four areas to check: conversation history, labelled outcomes, system integration and data handling.](churn-data-checklist-preview.png)
+
 [[lead-magnet: requirements]]
 
 ## Common mistakes, and what they cost

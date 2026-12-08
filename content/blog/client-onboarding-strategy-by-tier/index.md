@@ -203,6 +203,8 @@ Track stakeholder coverage, decision-maker contact frequency and how often satis
 
 Tiering the first 90 days only works if the tiers themselves are agreed before anyone builds a single email template. Start with a one-page tier definition worksheet, criteria, what each tier gets by day, and what's deliberately withheld below Tier 1, because that worksheet is the basis of a strong client onboarding process, before touching the onboarding plan itself.
 
+![Preview of page 1 of the client tier definition worksheet: criteria, owner and first-90-day service for Strategic, Core and Standard tiers.](tier-worksheet-preview.png)
+
 [[lead-magnet: tier-worksheet]]
 
 Once clients are onboarded, the harder question starts: after the first 90 days, does every account team actually have the visibility it needs across the full portfolio, by tier, to support client success without waiting for a client to raise it? That's the problem Kaizan is built to solve, scoring every relationship with the predictive model for client relationships and surfacing the next action before a renewal conversation goes wrong, not after.

@@ -67,7 +67,7 @@ Agree communication channels early too, so the client knows where updates, appro
 
 The [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ client conversations across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet against their target frequency is worth escalating on its own, even when the rest of the account looks healthy.
 
-![An example client stakeholder map showing each contact, their role, a decision-maker flag and a target contact frequency.](client-onboarding-stakeholder-map-example.png)
+![An example client stakeholder map showing each contact, their role, a decision-maker flag, the target contact frequency and whether each contact is on target or overdue.](client-onboarding-stakeholder-map-example.png)
 
 For more, see our guide to [client onboarding questionnaire](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-questionnaire/).
 

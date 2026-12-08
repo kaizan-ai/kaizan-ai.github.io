@@ -32,6 +32,8 @@ Client onboarding metrics are the handful of early cadence and coverage numbers,
 - **The CSAT gap most reports describe is a measurement-frequency gap, not a satisfaction gap.** Where sentiment is actually measured, top and bottom cohorts score identically (7.1 out of 10). Top accounts just get measured about 2.9x more often (41 vs 14 CSAT measurements a year).
 - **Stakeholder count and inbound activity scale together, not separately.** Top accounts engage 1.71x more stakeholders and generate 2.91x more client-initiated email threads, while the ratio of clients to internal team members holds identical across both groups (9.12).
 
+![Grouped bar charts of nine onboarding measures, top cohort against bottom cohort, in three panels: contact cadence, signals captured and relationship reach.](onboarding-benchmark-hero-chart.png)
+
 ## Method
 
 The figures below come from [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ anonymised client conversations, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.

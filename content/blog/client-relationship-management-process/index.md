@@ -249,6 +249,8 @@ Yes. The standard five-step process (generate, convert, retain, upsell, support)
 
 ---
 
+![Preview of the one-page CRM process map: seven steps from the first client record to renewal, each with an owner and a cadence.](crm-process-map-preview.png)
+
 [[lead-magnet: process-map]]
 
 If you want to see what Steps 3 through 6 look like with automatic capture instead of manual logging, on your own client accounts, [book a demo](mailto:hello@kaizan.ai).

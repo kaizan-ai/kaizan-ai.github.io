@@ -255,6 +255,8 @@ They are used interchangeably in most conversations, and for this guide you can 
 
 ---
 
+![Preview of page 1 of the CRM hygiene audit: six fields to mark clean, stale or missing, and a baseline count for the pod.](crm-hygiene-audit-preview.png)
+
 [[lead-magnet: audit]]
 
 Want to see what automatic capture looks like against your own book of accounts? [Book a demo](mailto:hello@kaizan.ai).

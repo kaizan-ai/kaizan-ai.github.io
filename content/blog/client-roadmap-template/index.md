@@ -45,6 +45,10 @@ It also answers the objection every Head of Client Service has before they've fi
 
 Who should own it is worth settling before anyone writes a word. The account lead owns the plan day to day; a Head of Client Service owns the standard it's held to across the book, which [account tiers](/blog/playbooks-and-templates/client-segmentation/) get which depth of plan, and what triggers escalation when a plan shows a repeated risk, with each deliverable or milestone needing a clear owner and clear ownership to avoid stalled work. Many agencies already run tiering under names like Bronze, Silver and Gold, or Growth, Core and Strategic, and client success plans follow the same tiers; whichever labels your firm uses, the plan's depth should follow the tier, not a single template forced across every account regardless of size.
 
+Here is the whole set at a glance.
+
+![The five parts of the client success plan template: the blank template, the Growth, Core and Strategic examples, and the shared goals worksheet.](client-roadmap-template-contents.png)
+
 [[lead-magnet: plan-template]]
 
 ## Client roadmap vs account plan vs QBR: what's the difference
@@ -128,7 +132,7 @@ A single retainer, one agency contact, one client-side day-to-day contact, aroun
 
 A cross-functional retainer with three active client-side stakeholders (a CMO, a Head of Brand, a Marketing Ops Manager) and three named goals, each with its own metric, at roughly $42,000 a month. This is the tier where most agencies' own internal process starts to strain, because one account lead is now juggling three relationships with three different cadences of contact, on top of the delivery work itself. The filled example includes a risk that most monthly status reports would never catch: the client's CMO mentioned a competitor agency by name, unprompted, on an unrelated call about campaign creative. Nobody flagged it to the account lead in writing. It only surfaced because the plan's risk section asks, explicitly, for anything raised in passing, not just formal complaints. The plan treats that mention as a signal worth a proactive response: bringing a value recap to the next check-in, framed around the board-level ROI story the client has already asked for, rather than waiting to see if the comment repeats itself.
 
-![A filled client roadmap for a Core account, showing three stakeholders, three named goals with metrics, and a competitor-mention risk.](client-roadmap-core-account-example.png)
+![The stakeholder map and risk section of the Core account example, showing three client stakeholders and a competitor-mention risk.](client-roadmap-core-account-example.png)
 
 ### Strategic account
 
