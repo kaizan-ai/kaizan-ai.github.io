@@ -10,11 +10,23 @@ meta_description: "Gainsight customer success platform alternatives for agencies
 cover: gainsight-alternatives-side-by-side.png
 cover_alt: "Table comparing Gainsight, Totango, ChurnZero, Vitally, Planhat and Kaizan on the data each captures, who maintains it and time to value."
 draft: false
-date_modified: 2026-12-03
-update_note: "Pricing sources and statistics rechecked"
 tags: [gainsight alternatives, client success software, client success, agencies, professional services, totango]
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: migration
+    title: "Switching-from-Gainsight migration checklist"
+    format: Doc
+    url: https://docs.google.com/document/d/1CBw5INZ-3FG6rzceswbWh0DvmL257aGh932Eub14LKk/edit
+    blurb: "A step-by-step checklist for moving from, or running alongside, an enterprise client success platform."
+    ready: false
+  - key: cost
+    title: "Enterprise CS platform vs Kaizan: 3-year cost calculator"
+    format: Sheet
+    url: https://docs.google.com/spreadsheets/d/1nYirznJJ7S7h5a2aCMFiZShHtu5pnOPlb9BahF5TyNA/edit
+    blurb: "A calculator comparing three-year cost at your team size and client count."
+    ready: false
 ---
-
 The Gainsight customer success platform is built for SaaS companies with product usage data feeding every health score. Agencies and professional services firms don't have that telemetry: the signal that matters for whether a client stays lives in calls, emails and meetings, not in login logs. If you lead client service and that's your starting point, Totango (rebranded to Odie in September 2026), ChurnZero, Vitally, Planhat and Kaizan are the alternatives worth putting side by side, and each one wins in a different setup.
 
 ![Verdict summary: Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are built around product usage data, while Kaizan is built around client conversations.](gainsight-alternatives-for-agencies-verdict.png)
@@ -22,7 +34,7 @@ The Gainsight customer success platform is built for SaaS companies with product
 **Key takeaways**
 
 - Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are all built around product usage telemetry: logins, feature adoption, in-app events. Planhat is the closest to agency-friendly, but still assumes a data warehouse behind it. Agencies and professional services firms rarely have that data, so the health signal lives in conversations instead.
-- Totango rebranded to Odie in September 2026, replacing a three-product lineup with two products. PricingSaaS reports starting prices of $500 a month and $1,500 a month, converted at 1.3381 (22 July 2026).
+- Totango rebranded to Odie in September 2026, replacing a three-product lineup with two products. PricingSaaS reports starting prices of $500 a month and $1,500 a month, converted at 1.3381 (22 July 2026) ([PricingSaaS](https://pricingsaas.com/companies/totango/diffs/2026W38)).
 - None of these five platforms publish full list pricing. Buyer-reported figures below come from third-party cost trackers, not vendor list prices, range widely, and should be re-verified with each vendor before they go into a business case.
 - Kaizan includes unlimited users. [Get a quote](https://kaizan.ai/pricing/) for your own client count.
 - A 14-day free trial on your own data answers "will my team actually use this" before anyone signs anything.
@@ -62,7 +74,7 @@ Planhat calls itself a "customer platform" rather than a customer success platfo
 
 ### Kaizan
 
-Kaizan is client success software built for marketing, advertising and other professional services firms that run many high-touch client relationships across dispersed teams. Instead of ingesting product telemetry, it reads the client's calls, emails and messages directly, builds one permissioned, always-current record for each client, and scores the relationship against [CARE](https://www.kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships, across client satisfaction, activity with stakeholders, relationship strength and expansion opportunities. It's the platform on this page designed around conversations as the primary data source, which is what makes it worth a separate comparison rather than a seventh row on a generic "client success software" list.
+Kaizan is client success software built for marketing, advertising and other professional services firms that run many high-touch client relationships across dispersed teams. Instead of ingesting product telemetry, it reads the client's calls, emails and messages directly, builds one permissioned, always-current record for each client, and scores the relationship against [CARE](https://kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships, across client satisfaction, activity with stakeholders, relationship strength and expansion opportunities. It's the platform on this page designed around conversations as the primary data source, which is what makes it worth a separate comparison rather than a seventh row on a generic "client success software" list.
 
 ## Why "enterprise client success software" doesn't quite fit an agency
 
@@ -72,7 +84,7 @@ That's the real reason "Gainsight for agencies" searches so often end in disappo
 
 One COO at a performance marketing agency put it plainly when discussing what their account teams actually run on day to day: "We realised we weren't allowed to access our own data for anything other than [our analytics tool's] dashboarding solution," she told her Kaizan team, describing the workaround her data team had built just to ask basic questions of their own client data, a pattern of general-purpose dashboards that don't speak the language of account management: client, stakeholder, risk phrase, decision-maker, not event, feature, session. This isn't unique to one firm. It's the default state of an agency's data stack, and it's exactly the gap a usage-telemetry platform can't close.
 
-The practical consequence shows up in the research. [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers now cite an agency's lack of proactivity as their top reason for putting a review in motion. Proactivity isn't a product-adoption metric. It's a conversation-quality metric: did the team flag the risk before the client did, did they bring market intelligence the client didn't already have, did the relationship deepen or just continue. None of that lives in a usage log.
+The practical consequence shows up in the research. [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers cited an agency's lack of proactivity as their top reason for putting a review in motion. Proactivity isn't a product-adoption metric. It's a conversation-quality metric: did the team flag the risk before the client did, did they bring market intelligence the client didn't already have, did the relationship deepen or just continue. None of that lives in a usage log.
 
 ## Side-by-side: what each platform actually measures
 
@@ -84,7 +96,7 @@ The practical consequence shows up in the research. [RSW/US 2024 Agency New Busi
 | Who maintains it | A dedicated CS Ops admin (part-time to 1 FTE) | CS Ops, lighter than Gainsight | CS Ops or RevOps | Client success team, lighter admin load | RevOps or CS Ops | No dedicated admin required; captured automatically |
 | What it predicts | Renewal risk and expansion from usage trends | Client attrition and expansion via the Unison AI engine | Client attrition, via engagement and billing signals | Account health and renewal risk | Account health, commercial and services risk together | Relationship health across satisfaction, stakeholder activity, relationship strength and expansion opportunities |
 | Reporting | Deep, configurable dashboards; steep learning curve | Pre-built SuccessBLOCs dashboards | In-app and CS dashboards | Clean, modern dashboards | Combined commercial and CS dashboards | Portfolio view plus per-client dashboards, built for account teams, not CS Ops |
-| Integrations | Salesforce, SAP, product analytics, broad marketplace | Salesforce, HubSpot, Slack, Zendesk, Intercom | CRM, billing, in-app messaging | Salesforce, HubSpot, Stripe, Segment, Snowflake | CRM, finance systems, data warehouses | Google and Microsoft calendar and email, Slack, Teams, Zoom, Salesforce, HubSpot, [MCP](https://www.kaizan.ai/integrations/) |
+| Integrations | Salesforce, SAP, product analytics, broad marketplace | Salesforce, HubSpot, Slack, Zendesk, Intercom | CRM, billing, in-app messaging | Salesforce, HubSpot, Stripe, Segment, Snowflake | CRM, finance systems, data warehouses | Google and Microsoft calendar and email, Slack, Teams, Zoom, Salesforce, HubSpot, [MCP](https://kaizan.ai/integrations/) |
 | Price model | Per seat | Per seat / flat platform fee since the Odie rebrand | Per seat | Custom, typically per seat | Platform fee plus per-client rate | Per client covered, unlimited users |
 | Time to first win | Weeks of implementation and data modelling before first useful output | Faster than Gainsight; still needs clean usage data | Needs product-event tracking in place first | Faster setup, same data prerequisite | Needs a data integration project first | Connect in minutes through OAuth, with pre-meeting briefs from the first day and the first CARE scores within about a week; a 14-day free trial on your own data |
 
@@ -122,7 +134,7 @@ Planhat's combined CS, CRM and PSA data model is the closest fit to how a profes
 
 ### Kaizan: wins on conversation-first agencies, and here's when to choose something else instead
 
-Kaizan wins specifically where the health signal lives in calls, emails and meetings rather than product usage, where the team has no dedicated CS Ops function to run an enterprise platform, and where firms want every user covered without a per-seat bill. [CARE](https://www.kaizan.ai/product/#health-model) scores client satisfaction, stakeholder activity, relationship strength and expansion opportunities directly from those conversations, which is why one client put it simply: "I never felt so much in control of our clients as I do now" (Head of International Client Development, Agency Client I).
+Kaizan wins specifically where the health signal lives in calls, emails and meetings rather than product usage, where the team has no dedicated CS Ops function to run an enterprise platform, and where firms want every user covered without a per-seat bill. [CARE](https://kaizan.ai/product/#health-model) scores client satisfaction, stakeholder activity, relationship strength and expansion opportunities directly from those conversations, which is why one client put it simply: "I never felt so much in control of our clients as I do now" (Head of International Client Development, Agency Client I).
 
 Honestly, choose one of the platforms above instead when the business in question is a software company with meaningful product telemetry, an existing CS Ops team built to run playbook automation, and hundreds or thousands of seat-based accounts where usage data genuinely predicts renewal risk. Kaizan isn't built to ingest product event streams or run in-app engagement campaigns, and it won't pretend to.
 
@@ -144,6 +156,8 @@ Moving off an enterprise usage-telemetry platform, or adding a conversation-base
 6. **Retire the spreadsheet on a fixed date.** Running both in parallel indefinitely guarantees neither gets fully trusted.
 7. **Review the first month's scores with the team**, flag anything that reads wrong, and correct it early while trust is still being built.
 
+[[lead-magnet: migration]]
+
 ## What this actually costs over three years
 
 None of Gainsight, ChurnZero or Vitally publish full list pricing, and Odie's figures are as reported by PricingSaaS, so every figure here is a buyer-reported estimate from third-party cost trackers, not a vendor quote, and should be re-verified directly with each vendor before it goes into a business case. For Kaizan, [get a quote](https://kaizan.ai/pricing/) for your own client count.
@@ -164,9 +178,11 @@ The gap narrows or widens depending on team size and seat count, not client coun
 
 **Related reading:** [best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/) and [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/).
 
+[[lead-magnet: cost]]
+
 ## How we checked this
 
-Product descriptions and feature claims for Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are drawn from each vendor's own site and current third-party review and cost-tracking sites, checked the week of 5 November 2026. Pricing for all five is buyer-reported or vendor-estimated, not list price, because none of them publish full pricing; treat every figure as a starting point to verify with the vendor directly, not a quote. Kaizan's product description is taken directly from [kaizan.ai/product](https://www.kaizan.ai/product/), current as of the same date. We'll revisit this page when any of the five vendors next changes its pricing or packaging.
+Product descriptions and feature claims for Gainsight, Totango/Odie, ChurnZero, Vitally and Planhat are drawn from each vendor's own site and current third-party review and cost-tracking sites, checked the week of 5 November 2026. Pricing for all five is buyer-reported or vendor-estimated, not list price, because none of them publish full pricing; treat every figure as a starting point to verify with the vendor directly, not a quote. Kaizan's product description is taken directly from [kaizan.ai/product](https://kaizan.ai/product/), current as of the same date. We'll revisit this page when any of the five vendors next changes its pricing or packaging.
 
 ## Frequently asked questions
 
@@ -190,4 +206,4 @@ For a software company with real product telemetry, an existing CS Ops team, and
 
 ---
 
-If you lead client service and want to see how a conversation-based view would score your own accounts, run it against a 14-day free trial and [book a demo](https://www.kaizan.ai/pricing/).
+If you lead client service and want to see how a conversation-based view would score your own accounts, run it against a 14-day free trial and [book a demo](mailto:hello@kaizan.ai).

@@ -9,9 +9,16 @@ excerpt: The right alternative to AgencyAnalytics, compared with current pricing
 cover: reporting-layer-vs-client-health-layer.png
 draft: false
 tags: [agencyanalytics, reporting tools, client health, relationship intelligence, agencies]
-date_modified: 2026-12-02
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: framework
+    title: "Client Reporting vs Client Health: One-Page Framework"
+    format: Doc
+    url: https://docs.google.com/document/d/1Ne_k-RV_VqriGLAp3jY8ijB2OX4sbewppTdbmBlU_Xc/edit
+    blurb: "A one-page framework for deciding what belongs in reporting and what belongs in client health."
+    ready: false
 ---
-
 AgencyAnalytics is a client reporting dashboard, not a relationship health tool. If you are searching for an alternative to AgencyAnalytics because you simply want another reporting dashboard, Databox, Swydo, DashThis, Whatagraph and Looker Studio are real alternatives to AgencyAnalytics, compared below with current pricing. If you are here because a dashboard looked fine three weeks before a client gave notice, the dashboard was not broken. It was never built to see that. This guide covers both: honest reporting-tool alternatives, and the relationship intelligence layer that catches what reporting cannot.
 
 ![Verdict: AgencyAnalytics and its alternatives report campaign results, while a relationship intelligence layer shows whether the client relationship is healthy.](agencyanalytics-alternatives-verdict.png)
@@ -26,7 +33,7 @@ AgencyAnalytics is a client reporting dashboard, not a relationship health tool.
 | DashThis | Marketing reporting dashboard | Fast, simple automated reports | From $49/month (annual) |
 | Whatagraph | Marketing reporting dashboard | Visual, cross-channel storytelling reports | From $812/month (annual) |
 | Looker Studio | Marketing reporting dashboard | Free, DIY dashboards | Free |
-| Kaizan | Client success / relationship intelligence platform | Client health, risk and stakeholder visibility, across the relationship rather than the campaign | [Get a quote](https://kaizan.ai/pricing/) |
+| Kaizan | Client success platform | Client health, risk and stakeholder visibility, across the relationship rather than the campaign | [Get a quote](https://kaizan.ai/pricing/) |
 
 Kaizan is not a reporting-dashboard alternative to AgencyAnalytics. It answers a different question. More on that below.
 
@@ -56,7 +63,7 @@ All five do some version of the job AgencyAnalytics does: turn marketing data in
 
 A reporting dashboard answers "how did the campaign perform." It cannot answer "is this client about to leave," because that answer rarely lives in campaign data. It lives in what gets said, and what stops getting said, in calls, emails and meetings.
 
-[RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers now cite a lack of proactivity from their agency as the top reason they start a review. Proactivity is not a reporting problem. A client does not feel unheard because a dashboard loaded slowly. They feel unheard because nobody on the account team noticed what they were saying, or said something back before they had to raise it themselves.
+[RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers cited a lack of proactivity from their agency as the top reason they start a review. Proactivity is not a reporting problem. A client does not feel unheard because a dashboard loaded slowly. They feel unheard because nobody on the account team noticed what they were saying, or said something back before they had to raise it themselves.
 
 Kaizan's own analysis of 11M+ client conversations, published in the Client Service Benchmark 2026, found something counterintuitive: top-performing accounts surface about 2.2 times more risk phrases per year (15.3 against 6.9) than the weakest accounts, not fewer. A quiet risk register on an active account is a warning sign, not a green light. In a small sample of 26 struggling accounts, 38% (10 of 26) had surfaced the same warning sign repeatedly in conversation. Struggling accounts are rarely silent. They are usually telling someone, and nobody is capturing it anywhere a reporting dashboard would show.
 
@@ -130,6 +137,8 @@ A Managing Director at Agency Client G described the problem this split solves b
 
 Running both does not mean paying twice for the same thing. A reporting tool and Kaizan rarely duplicate each other's data: one is pulling from ad platforms, the other from conversations. Most agencies that keep a reporting tool treat it as the client's scheduled stat sheet, and treat Kaizan as the internal layer the account team and leadership use between those reports, to catch what the next scheduled report is three weeks too slow to show.
 
+For more, see [client retention software](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/) and [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/).
+
 ## Switching or adding: a short migration checklist
 
 1. Keep your reporting tool if clients already see and like it, including any customisable reports. Nothing here requires ripping it out.
@@ -139,6 +148,8 @@ Running both does not mean paying twice for the same thing. A reporting tool and
 5. Decide who owns the weekly look at relationship health, separate from whoever owns the monthly client report.
 6. Retire any manual RAG spreadsheet only once the new layer has covered a full reporting cycle, so nothing falls through the gap.
 
+[[lead-magnet: framework]]
+
 ## What this actually costs
 
 AgencyAnalytics' Core plan runs $20 to $25 per client, per month, in USD, with Enterprise volume pricing available from 25 clients. Kaizan includes unlimited users at no extra cost; get a quote for your own client count. Figures checked November 2026; confirm current pricing and any local-currency quote directly with each vendor before budgeting. Across alternatives, pricing models vary widely, so check limits on clients, dashboards, and connected accounts, compare key pricing metrics alongside plan caps and feature access, note where vendors switch to custom pricing for larger teams, and, for smaller agencies, confirm whether advanced features sit behind higher tiers or whether a free plan or free trial changes the near-term cost.
@@ -147,7 +158,7 @@ As one illustrative example (not a guarantee, and not specific to any one firm):
 
 ## How we assessed this
 
-The right alternative to AgencyAnalytics depends entirely on which question you're trying to answer, so we compared each reporting tool's current public pricing and review scores (G2, Capterra, Software Advice) as published in November 2026, also considering robust reporting capabilities and specialised reporting fit by tool type, and checked Kaizan's own methodology and client outcome figures directly against its live site in the same month. Written by James Caples, Client Success Manager at Kaizan. Pricing changes; always confirm current rates before budgeting a switch.
+The right alternative to AgencyAnalytics depends entirely on which question you're trying to answer, so we compared each reporting tool's current public pricing and review scores (G2, Capterra, Software Advice) as published in November 2026, also considering full reporting capabilities and specialised reporting fit by tool type, and checked Kaizan's own methodology and client outcome figures directly against its live site in the same month. Written by James Caples, Client Success Manager at Kaizan. Pricing changes; always confirm current rates before budgeting a switch.
 
 ## Frequently asked questions
 

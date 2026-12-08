@@ -8,14 +8,19 @@ topic: playbooks-and-templates
 excerpt: A 40-question client onboarding questionnaire for agencies, with a reason for every question, a filled example, and variants for creative and consulting firms.
 meta_description: "A 40-question client onboarding questionnaire for agencies: a reason for every question, a filled example and variants for creative and consulting firms."
 cover: onboarding-stakeholder-map.png
-date_modified: 2026-12-03
-update_note: Wording and sources rechecked
 draft: false
-date_modified: 2026-12-02
 tags: [client onboarding, onboarding questionnaire, new client onboarding, stakeholder map, agencies, account management]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: questionnaire-pack
+    title: "Client Onboarding Questionnaire Pack"
+    format: Pack
+    url: https://drive.google.com/drive/folders/19HCg111OL-1Zi2pxEgtGG1U1y-WA-EaU
+    blurb: "The 40-question questionnaire and its variants as editable files."
+    ready: false
 ---
-
 A client onboarding questionnaire is a structured set of questions an agency sends a new client before or during kickoff, covering goals, stakeholders, brand, working style and reporting. This one has 40 questions in seven groups, with a filled example beside each blank and variants for marketing, creative and consulting firms.
 
 Most onboarding questionnaires online stop at 15 questions, because anything longer gets abandoned. That's the wrong trade-off. The problem with a short questionnaire isn't length. It's that nobody tells the account team which question actually matters and why. Below, every one of the 40 questions carries a one-line reason it's there, so a [junior account manager](/for/account-manager/) can cut the list to what the engagement needs without guessing which ten to drop.
@@ -29,6 +34,8 @@ Most onboarding questionnaires online stop at 15 questions, because anything lon
 - **A decision guide** for when to send a short form first and when the full questionnaire earns its length, collecting essential information and information upfront so you can spot risks, understand client information, avoid rework, reduce misunderstandings, and set realistic expectations before project work starts.
 
 Pre-filling what you already know from the sales team saves time, reduces client effort, and makes [the onboarding process](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/) feel more organised and professional from the start of the client relationship. When you use a shorter cut, keep it to 10 to 15 targeted questions that take less than 15 minutes, while still creating realistic expectations for the work ahead.
+
+[[lead-magnet: questionnaire-pack]]
 
 ## How to use it
 
@@ -242,4 +249,4 @@ Review answers against project outcomes and update the questionnaire when gaps s
 
 ---
 
-For the step that comes before this one, see our guide to the client onboarding process for agencies, and for the step that comes after, our piece on client onboarding software covers whether a tool is worth adding once the questionnaire is filled in.
+For the step that comes before this one, see our guide to the client onboarding process for agencies, and for the step that comes after, our piece on [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/) covers whether a tool is worth adding once the questionnaire is filled in.

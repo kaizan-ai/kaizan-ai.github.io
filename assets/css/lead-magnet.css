@@ -1,0 +1,35 @@
+/* Gated lead-magnet card inside a blog post (see tools/blog.py lead_magnet_html, assets/js/lead-magnet.js).
+   Same look as the white-paper strip (assets/css/wp-strip.css), sized for the article column.
+   Brand tokens are hard-coded so it does not depend on other stylesheets. */
+.lm-card { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr); gap: 28px; align-items: start; background: #000; color: #FFFBF0; border-radius: 16px; padding: 28px; margin: 32px 0; scroll-margin-top: 90px; }
+.lm-card:not(:has(.lm-card__cover)) { grid-template-columns: 1fr; }
+.lm-card__cover img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid rgba(255,251,240,.18); box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+.lm-card__chip { display: inline-block; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: #000; background: #FFB900; border-radius: 999px; padding: 3px 10px; font-weight: 600; }
+.lm-card .lm-card__title { margin: 12px 0 8px; font-size: 24px; line-height: 1.2; font-weight: 700; color: #FFFBF0; }
+.lm-card .lm-card__blurb { margin: 0 0 18px; font-size: 15px; line-height: 1.55; color: rgba(255,251,240,.82); }
+.lm-form[hidden] { display: none; }
+.lm-form { display: grid; gap: 12px; max-width: 460px; }
+.lm-field { display: block; }
+.lm-field > span:first-child { display: block; font-size: 12px; margin-bottom: 6px; color: rgba(255,251,240,.76); }
+.lm-field input, .lm-field select { width: 100%; height: 46px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid rgba(255,251,240,.22); background: rgba(255,251,240,.06); color: #FFFBF0; font: inherit; font-size: 15px; }
+.lm-field select option { color: #000; }
+.lm-field.has-error input, .lm-field.has-error select { border-color: #ff6b60; }
+.lm-err { display: none; margin-top: 6px; font-size: 12px; color: #ff6b60; }
+.lm-field.has-error .lm-err { display: block; }
+.lm-form button { height: 46px; padding: 0 22px; border: 0; border-radius: 8px; background: #FFB900; color: #000; font: inherit; font-weight: 600; cursor: pointer; }
+.lm-form button:disabled { opacity: .7; cursor: default; }
+.lm-form .kz-consent { margin: 2px 0 0; }
+.lm-fail { display: none; margin: 0; font-size: 13px; color: #ff6b60; }
+.lm-fail.is-visible { display: block; }
+.lm-thanks { margin: 0; padding: 14px 16px; border-radius: 8px; background: rgba(255,251,240,.08); font-size: 15px; line-height: 1.5; color: #FFFBF0; }
+.lm-thanks[hidden] { display: none; }
+.lm-thanks a, .lm-alt a { color: #FFFBF0; text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+.lm-alt { margin: 14px 0 0; font-size: 13px; color: rgba(255,251,240,.7); }
+@media (max-width: 640px) { .lm-card { grid-template-columns: 1fr; padding: 22px 18px; gap: 18px; } .lm-card__cover { max-width: 140px; } .lm-card .lm-card__title { font-size: 21px; } }
+/* Article-body paragraph styles would otherwise turn these dark-on-dark. */
+.lm-card p { text-align: left; }
+.lm-card .kz-consent { color: rgba(255,251,240,.7); font-size: 12px; line-height: 1.55; }
+.lm-card .kz-consent a { color: #FFFBF0; }
+.lm-card .lm-alt { color: rgba(255,251,240,.7); }
+.lm-card .lm-thanks { color: #FFFBF0; }
+.lm-card .lm-fail { color: #ff6b60; }

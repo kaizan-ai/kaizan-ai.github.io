@@ -6,10 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
 meta_description: "A quarterly business review template for agencies: the eight-part agenda, what a good answer looks like in each section and common mistakes."
-date_modified: 2026-12-03
-update_note: FAQ added and statistics rechecked
 draft: false
-date_modified: 2026-12-02
 howto: "How to use the QBR template, step by step"
 howto_section: "How to use the QBR template, step by step"
 tags: [quarterly business review, qbr, qbr template, agencies, client success, client health]
@@ -17,8 +14,16 @@ brand: false
 youtube: 1k0iVtvYF-8
 video_title: "QBR Template for Agencies: An Auto-Built 8-Slide QBR Deck"
 video_duration: PT46S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: template-pack
+    title: "QBR Template Pack (six decks)"
+    format: Pack
+    url: https://drive.google.com/drive/folders/1NzYMh3HlIsfXdNdQXMKKgI-Xs4Ub65nW
+    blurb: "Six QBR decks, each with the eight-part agenda filled in."
+    ready: false
 ---
-
 A quarterly business review template is the agenda and slide structure an agency uses to run a QBR: a relationship health check, the quarter's numbers against target, wins and risks, stakeholder coverage, and next quarter's agreed actions. Most quarterly business review templates online are generic slide galleries built for any industry. This one is built specifically for agencies and professional services firms.
 
 ## What key metrics a quarterly business review template contains
@@ -33,6 +38,8 @@ A good QBR follows the same eight-part structure, because the shape of a good QB
 6. **Where this account can grow.** Growth signals and a suggested next step for each.
 7. **Action items and next steps.** Owners and dates for next quarter, plus space for the client's own priorities.
 8. **Appendix: agency metrics sheet.** A one-page reference the account team fills in before the meeting and keeps on file, including the performance data used in the review.
+
+[[lead-magnet: template-pack]]
 
 ## How to use the QBR template, step by step
 
@@ -98,6 +105,8 @@ The same pattern shows up in how teams keep the health snapshot current between 
 
 If you don't run Kaizan, the next best thing is a standing weekly habit rather than a quarterly scramble: a fixed 15 minutes, same day each week, spent logging what changed on your top accounts since the last check. One Senior Client Partner, Agency Client C, described exactly that kind of lighter, ongoing rhythm: "I use the sentiment tracking a lot in our weekly agency growth meetings to track sentiment. It's really, really invaluable." A QBR built on top of a weekly habit helps track progress with less time spent on manual prep. One built once a quarter, cold, starts from a guess.
 
+For more, see our guide to [client success plan template](https://kaizan.ai/blog/playbooks-and-templates/client-roadmap-template/).
+
 ## Frequently asked questions
 
 **How do I fill in the quarterly business review template?**
@@ -126,4 +135,4 @@ Treating it as a status read-out, filling it in from memory the night before, sk
 
 ---
 
-If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](https://kaizan.ai/).
+If you want your next quarterly business review built from the actual call and email history on the account instead of a memory-based spreadsheet, [book a demo](mailto:hello@kaizan.ai).

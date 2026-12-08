@@ -4569,6 +4569,10 @@ def render_blog_post(post: dict) -> str:
         extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
         extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post), ld_author_person()]))
+    if 'class="lm-card"' in post.get('body', ''):
+        # Gated lead-magnet card(s): styles in the head, form handler deferred.
+        extra += (f'\n        <link rel="stylesheet" href="{relpath(3)}assets/css/lead-magnet.css{asset_v("assets/css/lead-magnet.css")}">'
+                  f'\n        <script defer src="{relpath(3)}assets/js/lead-magnet.js{asset_v("assets/js/lead-magnet.js")}"></script>')
     if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
@@ -5895,7 +5899,7 @@ def pricing_section(demo_href: str = '/demo/') -> str:
         <h1 class="kzp-h1">Get a Quote</h1>
         <p class="kzp-sub">The app and agents that deliver outcomes on every client. Access to Client Memory for your own tools and agents. And our team when you want something built. Annual subscription with unlimited users. Tell us about your clients and we will send a quote built on your own figures.</p>
         <div class="kzp-badges">
-          <span class="kzp-tag">✓ Free 14 day trial on your own data</span>
+          <span class="kzp-tag">✓ Free 14-day trial on your own data</span>
           <span class="kzp-tag">✓ Unlimited users on every plan</span>
         </div>
         <div class="kzp-packs">{cards}</div>
@@ -5903,7 +5907,7 @@ def pricing_section(demo_href: str = '/demo/') -> str:
           <a class="kzp-btn kzp-btn-primary" href="{demo_href}" target="_blank" rel="noopener">Get a quote</a>
           <a class="kzp-btn kzp-btn-outline" href="/14-day-free-trial/">Start your free trial</a>
         </div>
-        <p class="kzp-foot">Every engagement starts with a free 14 day trial. Your quote and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
+        <p class="kzp-foot">Every engagement starts with a free 14-day trial. Your quote and business case are prepared on your own figures. Fair use limits apply on storage, API calls and integration volumes.</p>
       </div>
     </section>'''
 
@@ -5914,7 +5918,7 @@ def us_pricing_section() -> str:
 
 
 PRICING_DESC = ('Get a quote for Kaizan client success software: app and agents, Client Memory and '
-                'professional services, unlimited users, free 14 day trial.')
+                'professional services, unlimited users, free 14-day trial.')
 
 
 PRICING_HELPERS = [
@@ -8167,7 +8171,7 @@ def us_dates(html: str) -> str:
 
 
 _US_BLOG_LINK_RE = re.compile(
-    r'(<a\b[^>]*?\bhref=")https://(?:www\.)?kaizan\.ai(?:/((?:pricing|product|integrations|security|faq|white-paper|resources|blog|for|demo|about|'
+    r'(<a\b[^>]*?\bhref=")https://(?:www\.)?kaizan\.ai(?:/((?:pricing|product|integrations|security|faq|14-day-free-trial|white-paper|resources|blog|for|demo|about|'
     r'customers|case-studies|knowledge-hub|hall-of-fame|referral-partners|client-success-software|care-framework|privacy-policy)[^"]*))?/?"')
 
 

@@ -8,24 +8,31 @@ topic: playbooks-and-templates
 excerpt: A client onboarding process maps a new account from signed contract to steady-state delivery across 30, 60 and 90 days. Steps, owners, scripts and a worked example.
 meta_description: "A client onboarding process maps a new account from signed contract to steady-state delivery in 30, 60 and 90 days. Owners, scripts and a worked example."
 cover: client-onboarding-process-30-60-90-timeline.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 tags: [client onboarding, onboarding process, 30-60-90 plan, agencies, stakeholder mapping, client success]
 brand: false
 youtube: LT8leFXe3vM
 video_title: "Client Onboarding Process: Tracking a 30-60-90 Day Plan"
 video_duration: PT35S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: checklist-pack
+    title: "Client Onboarding Checklist and Workflow Pack"
+    format: Pack
+    url: https://docs.google.com/spreadsheets/d/1B532IRpQPdsFGekGAxqmghfEO-Fzeam33YMGWzuuY4s/edit
+    blurb: "The 30-60-90 checklist, owners and workflow as a copyable pack."
+    ready: false
 ---
-
 A client onboarding process, also called a client onboarding workflow, is the structured plan that takes a new account from signed contract to steady-state delivery, usually mapped across 30, 60 and 90 days. Done well, it locks scope in writing, maps every stakeholder on the client side, and gets the team proactively flagging risks before the client has to raise them first. This guide is for agencies, consultancies and other professional services firms running retainer or project-based client relationships. It gives you the steps, who owns each one, how long it takes, the exact wording to copy, and a worked example.
+
+For more, see our guide to [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/).
 
 ## When this applies, and when it doesn't
 
 Run the full version below for new clients when a new client signs, when an existing client moves to a materially different scope (a new service line, a new region, a new budget tier), or when the account lead on a live relationship changes and the client notices the gap. Compress it to a one-week version for a small project-based engagement with a single stakeholder and a fixed end date. The plan still holds: lock scope, name the decision-maker, agree how you'll report, and schedule the first proactive check-in, so everyone stays on the same page. You're just running all four in week one instead of spreading them across 90 days.
 
-Skip it, and the pattern is well documented: 45% of marketing decision-makers now cite a lack of proactivity from their agency as the top trigger for a review, according to the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
+Skip it, and the pattern is well documented: 45% of marketing decision-makers cited a lack of proactivity from their agency as the top trigger for a review, according to the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/). Most of that proactivity gap opens in the first 90 days, before anyone has a cadence, a stakeholder map, or a written definition of what success looks like.
 
 ## Before day 1: the handover from sales and the kickoff call (Week 0)
 
@@ -57,9 +64,11 @@ The first 30 days are the core of an effective onboarding process: turn a signed
 
 Agree communication channels early too, so the client knows where updates, approvals, and requests will happen.
 
-The stakeholder map deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ client conversations across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet against their target frequency is worth escalating on its own, even when the rest of the account looks healthy.
+The [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) deserves more care than it usually gets because it helps keep client expectations clear across stakeholders. [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ client conversations across a 12-month, anonymised sample, found that top-performing and bottom-performing accounts engage almost exactly the same share of the decision-makers they've identified: 52.7% against 50.0%. The gap isn't who gets covered. It's how often: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month than the bottom cohort, with identical headcount on both sides. The practical takeaway for week one: don't just list every stakeholder, set a contact frequency target next to each one, and track whether you're hitting it. A decision-maker who has gone quiet against their target frequency is worth escalating on its own, even when the rest of the account looks healthy.
 
 ![An example client stakeholder map showing each contact, their role, a decision-maker flag and a target contact frequency.](client-onboarding-stakeholder-map-example.png)
+
+For more, see our guide to [client onboarding questionnaire](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-questionnaire/).
 
 ## Days 31-60: building the cadence and the first health baseline
 
@@ -110,6 +119,8 @@ The following is an illustrative composite, built from the pattern above rather 
 **Day 70.** [The first QBR](/blog/playbooks-and-templates/qbr-agenda-and-format/) runs. Three of four 30-day success criteria are confirmed met; the fourth (reporting cadence) is shown resolved since day 28.
 
 **Day 90.** The account moves to steady-state with a named owner, a confirmed cadence, and a written note on what nearly went wrong (the undocumented in-person review promise) for the next onboarding to support continuous improvement.
+
+For more, see our guide to [client success plan template](https://kaizan.ai/blog/playbooks-and-templates/client-roadmap-template/).
 
 ## Scripts, wording, and a client onboarding checklist to copy
 
@@ -167,6 +178,8 @@ On the call, I'd like to cover anything that's surprised you, one thing we could
 [Account Director]
 ```
 
+[[lead-magnet: checklist-pack]]
+
 ## How to tell whether the onboarding worked
 
 Track three things from day 1, not day 90, or there's no baseline for continuous improvement to measure against whether the onboarding experience worked:
@@ -189,6 +202,8 @@ Use automation tools to automate the capture, not the relationship.
 
 The case for automating capture specifically, rather than leaving it to whoever remembers, comes through clearly in how practitioners describe the alternative. A Senior Client Partner at one agency client described the shift: "I immediately found it incredibly useful, initially because I was so used to frantically scribbling notes in meetings. So the fact that that part was taken away from me was really useful" (Senior Client Partner, Agency Client B). And on handing off an account mid-relationship, a Managing Partner at another agency client pointed to the time saved when a senior person doesn't have to sit through a whole call to get what they need: "Senior team time that's saved by not having to be on every call. You just jump in and watch that 30-second clip rather than have to be on the whole thing to still get the same outcome" (Managing Partner, Agency Client A). That's the test worth applying to any part of this plan: if a human has to remember to do it, it will eventually get skipped; if a system captures it automatically and a human decides what to do about it, it holds up.
 
+For more, see our guide to [automate client onboarding](https://kaizan.ai/blog/playbooks-and-templates/how-to-automate-client-onboarding/).
+
 ## Pitfalls: where this process breaks, and the fix
 
 These are common issues when onboarding clients.
@@ -204,6 +219,8 @@ These are common issues when onboarding clients.
 | A new account lead inherits the account with no usable history of what happened before them | Capture meetings and decisions as they happen rather than relying on handover notes written weeks later, when memory has already faded |
 
 That last pattern is common enough to be worth naming on its own. Teams that rely on individual memory and ad hoc notes for institutional knowledge consistently find the gap surfaces at the worst moment, when someone leaves or a new person picks up an account mid-stream. The fix isn't a better handover document. It's not needing one, because the history was captured as it happened rather than reconstructed from memory afterwards.
+
+For more, see our guide to [build your own](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/).
 
 ## Frequently asked questions
 
@@ -232,4 +249,4 @@ Yes, teams can automate reminders, document collection, and project management u
 
 ---
 
-If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](https://kaizan.ai/).
+If you want to see what an onboarding this structured looks like running on your own accounts, [book a demo](mailto:hello@kaizan.ai).

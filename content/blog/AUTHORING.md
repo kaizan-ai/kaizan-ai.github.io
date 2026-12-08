@@ -103,3 +103,36 @@ More text. **Bold**, *italic*, and [a link](https://kaizan.ai). Lists:
 - Put every image in the post folder and reference it by filename.
 - One idea per post; lead with the excerpt sentence.
 - Don't edit anything under `/blog/` or `/assets/` directly — those are generated.
+
+## Lead magnets (gated downloads)
+
+A post can offer a gated download (sheet, PDF, doc, deck or pack). The reader enters a work
+email and job title (same HubSpot form as the white paper), the asset opens in a new tab and an
+inline thank-you shows. Declare the asset in frontmatter, then place it in the body.
+
+```yaml
+lead_magnets:
+  - key: audit                     # unique within the post; becomes the anchor #lead-magnet-audit
+    title: "CRM Hygiene Audit and COO Scorecard"
+    format: PDF                    # PDF | Sheet | Doc | Deck | Pack
+    url: https://drive.google.com/file/d/.../view   # must be shared as "anyone with the link"
+    cover: lead-magnet-cover.png   # optional, a file in the post folder
+    blurb: "One sentence on what the reader gets."
+    ready: false                   # false (default) builds nothing; set true once the asset is final
+```
+
+In the body, put the block on a line of its own:
+
+```
+[[lead-magnet: audit]]
+```
+
+To link to a block in running text, use `[[lead-magnet-link: audit | the scorecard]]` (this post) or
+`[[lead-magnet-link: what-is-a-qbr/run-of-show | the run-of-show checklist]]` (another post's block).
+While the target is `ready: false` the link renders as plain text, so nothing dead ships.
+
+Notes: the card is styled by `assets/css/lead-magnet.css` and submits via `assets/js/lead-magnet.js`
+(HubSpot portal 144688314; the asset name goes in `context.pageName` as `"<post title> | <asset title>"`;
+a `lead_magnet_download` event is pushed to `dataLayer`). Without JavaScript the card shows a "Get it by
+email" mailto link. Booking CTAs ("Book a demo") are written as `[Book a demo](mailto:hello@kaizan.ai)`;
+the build turns them into the book-a-demo popup trigger on both the UK and US pages.

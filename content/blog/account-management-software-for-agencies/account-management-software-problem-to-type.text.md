@@ -2,7 +2,7 @@
 
 | If your problem is | You need | Tools in this guide |
 |---|---|---|
-| We lose clients without warning | 1. Client intelligence platform | Kaizan |
+| We lose clients without warning | 1. Client success platform | Kaizan |
 | Deals and contacts live in the sales pipeline | 2. CRM | Salesforce, HubSpot, Zoho CRM, Pipedrive, monday CRM |
 | We run a handful of very large strategic accounts | 3. Key account management software | DemandFarm, Kapta |
 | We run a SaaS client success team on product usage | 4. Client success software | Gainsight, Planhat |

@@ -4,21 +4,26 @@ meta_title: "Client Churn Prediction Software: How It Works"
 meta_description: "Client churn prediction software, or attrition prediction, reads calls, emails and chat to flag at-risk retainers early. See how it works and how to start."
 cover_alt: "Four-stage diagram of client attrition prediction: signal capture, feature extraction, the model, and alerting with a next action."
 date: 2026-11-10
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 author: James Caples, Client Success Manager
 category: POV
 topic: client-health
 excerpt: Client churn prediction software for services firms reads calls, emails and chat, not product logins. See how it works, how to measure it and how to start.
 cover: client-attrition-prediction-pipeline-diagram.png
 draft: false
-date_modified: 2026-12-02
 tags: [attrition prediction, conversation data, client health, predictive analytics, retention, professional services]
 youtube: JaRptiEo2u4
 video_title: "How Churn Prediction Works: One Account, Quiet Call to Risk Flag"
 video_duration: PT49S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
+lead_magnets:
+  - key: requirements
+    title: "Churn Model Data Requirements Checklist"
+    format: PDF
+    url: https://drive.google.com/file/d/1O4Gnpiqnc5CXX-8FvHsCwCL5cWXvolZr/view
+    blurb: "A checklist of the conversation data a churn model needs, and how to tell if yours is ready."
+    ready: false
 ---
-
 Client attrition prediction software, also called client churn prediction software, scores the likelihood that a client relationship ends before the client says a word. On conversation data specifically, that means it reads what gets said on calls, in emails, and in chat threads, not what gets clicked inside a product. That distinction is the whole story for professional services firms, because there is no login screen to measure.
 
 **Who this is for:** heads of AI and technology weighing whether to build this in-house or buy it, and heads of client service who need the business case for an attrition model that actually fits how an agency or consultancy works.
@@ -65,7 +70,7 @@ Every client who leaves takes recurring revenue with them, whether or not anyone
 Two findings from Kaizan's analysis of client accounts, drawn from calls and emails, change how that risk should be read.
 
 - **Accounts that go on to grow show more risk conversation, not less.** Top-performing accounts surface about 2.2 times more risk phrases per year than bottom-performing ones (15.3 versus 6.9). The healthiest relationships are not the quiet ones. A quiet risk register on an active account is a warning sign, not a green light.
-- **Struggling accounts often say something first.** In a small sample of 26 struggling accounts, 38% (10 of 26) raised the same warning sign repeatedly across multiple periods before the relationship soured, which tracks with [what one agency found once it could see the warning](https://www.kaizan.ai/us/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://www.kaizan.ai/us/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
+- **Struggling accounts often say something first.** In a small sample of 26 struggling accounts, 38% (10 of 26) raised the same warning sign repeatedly across multiple periods before the relationship soured, which tracks with [what one agency found once it could see the warning](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
 
 Acting on these signals while there is still time, rather than after the retainer renewal is already lost, is where the revenue is protected. The calculation further down shows how to model that for your own book of clients.
 
@@ -111,7 +116,7 @@ A risk score becomes useful the moment it reaches a person with the context to a
 
 These two get used interchangeably, and they are related but not the same thing. Client attrition prediction is a single output: a risk score, usually expressed as a probability or a band. Health scoring is a diagnostic: it breaks a relationship into the dimensions that make it strong or fragile, so a team sees which one needs attention, not just that something is wrong.
 
-In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [CARE](https://www.kaizan.ai/us/product/#health-model), the predictive model for client relationships, scores every client relationship across four dimensions (client satisfaction, activity with stakeholders, relationship strength and expansion opportunities) using more than 20 signals. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
+In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships, scores every client relationship across four dimensions (client satisfaction, activity with stakeholders, relationship strength and expansion opportunities) using more than 20 signals. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
 
 If a tool only gives a risk score with no breakdown underneath it, a team can see that an account is in trouble but not what to do about it. That is the gap a pure client attrition-prediction tool leaves, and the gap health scoring closes.
 
@@ -174,6 +179,8 @@ Before any model produces a usable score, four things need to be in place.
 
 For a head of AI or technology taking this to a client security review, that last point is usually the one that decides the conversation. [Kaizan's security practices](https://kaizan.ai/security/) are set out on its security page.
 
+[[lead-magnet: requirements]]
+
 ## Common mistakes, and what they cost
 
 - **Training only on accounts that already left.** This produces a model that recognises failure after the fact and struggles to generalise to accounts struggling in a new way. Train on the full spread: retained, grown, and lost.
@@ -219,4 +226,4 @@ No, and it should not try to. Surveys and QBRs are useful checkpoints. Client at
 
 ---
 
-To see how Kaizan scores attrition risk on your own conversation data, [book a demo](https://kaizan.ai/)
+To see how Kaizan scores attrition risk on your own conversation data, [book a demo](mailto:hello@kaizan.ai)

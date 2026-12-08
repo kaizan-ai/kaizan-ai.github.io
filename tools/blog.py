@@ -98,13 +98,34 @@ def parse_frontmatter(text: str):
         return {}, text
     raw, body = m.group(1), m.group(2)
     meta = {}
-    for line in raw.splitlines():
-        line = line.rstrip()
+    lines = raw.splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i].rstrip()
+        i += 1
         if not line or line.lstrip().startswith('#'):
             continue
-        if ':' not in line:
+        if ':' not in line or line[0] in ' \t':
             continue
         key, _, value = line.partition(':')
+        if not value.strip():
+            # A block list of mappings (e.g. lead_magnets):  "  - key: value" / "    key: value"
+            items, cur = [], None
+            while i < len(lines) and (not lines[i].strip() or lines[i][0] in ' \t'):
+                sub = lines[i].strip()
+                i += 1
+                if not sub or sub.startswith('#'):
+                    continue
+                if sub.startswith('- '):
+                    cur = {}
+                    items.append(cur)
+                    sub = sub[2:].strip()
+                if cur is not None and ':' in sub:
+                    k, _, v = sub.partition(':')
+                    cur[k.strip()] = _coerce(v)
+            if items:
+                meta[key.strip()] = items
+                continue
         meta[key.strip()] = _coerce(value)
     return meta, body
 
@@ -618,7 +639,112 @@ def _videos(html: str, slug: str) -> str:
     return re.sub(r'<p>\s*<img\b[^>]*src="([^"]+\.mp4[^"]*)"[^>]*>\s*</p>', vid, html)
 
 
-def md_to_html(body_md: str, slug: str) -> str:
+# ─────────────────────────────────────────────────────────────────────
+# Gated lead magnets (see AUTHORING.md, "Lead magnets")
+# ─────────────────────────────────────────────────────────────────────
+
+LEAD_MAGNET_ROLES = ['Head of Client Services / CS', 'Client Success Manager', 'Account Director / Manager',
+                     'Founder / CEO', 'Head of AI / CTO', 'VP / Commercial Leader', 'Marketing / Operations',
+                     'Agency Leader', 'Other']
+_LM_FORMATS = {'PDF', 'Sheet', 'Doc', 'Deck', 'Pack'}
+_LM_BLOCK = re.compile(r'^\[\[lead-magnet:\s*([\w-]+)\s*\]\]\s*$', re.M)
+_LM_LINK = re.compile(r'\[\[lead-magnet-link:\s*([\w/-]+?)\s*\|\s*([^\]]+?)\s*\]\]')
+_LM_SITE = 'https://kaizan.ai'
+_all_magnets_cache = {}
+
+
+def _is_ready(m: dict) -> bool:
+    return m.get('ready') is True
+
+
+def _all_magnets() -> dict:
+    """{slug: (topic, {key: magnet})} for every post, so a post can link to another post's block."""
+    if not _all_magnets_cache and CONTENT_DIR.is_dir():
+        for f in sorted(CONTENT_DIR.glob('*/index.md')):
+            meta, _ = parse_frontmatter(f.read_text(encoding='utf-8'))
+            ms = meta.get('lead_magnets') if isinstance(meta.get('lead_magnets'), list) else []
+            _all_magnets_cache[f.parent.name] = (str(meta.get('topic', '')), {m.get('key'): m for m in ms})
+    return _all_magnets_cache
+
+
+def lead_magnet_html(slug: str, post_title: str, m: dict) -> str:
+    """The gated download card for one lead magnet: cover, title, format chip, blurb, work-email +
+    job-title form, consent line. assets/js/lead-magnet.js posts to HubSpot and opens m['url']."""
+    esc = lambda t: (str(t).replace('&', '&amp;').replace('"', '&quot;').replace('<', '&lt;').replace('>', '&gt;'))
+    key, title = str(m['key']), str(m.get('title', ''))
+    fmt = str(m.get('format', 'PDF'))
+    if fmt not in _LM_FORMATS:
+        print(f"  [blog] WARN {slug}: lead magnet '{key}' format '{fmt}' not in {sorted(_LM_FORMATS)}")
+    cover = ''
+    if m.get('cover') and (CONTENT_DIR / slug / str(m['cover'])).is_file():
+        name = str(m['cover'])
+        size = _img_size(CONTENT_DIR / slug / name)
+        dims = f' width="{size[0]}" height="{size[1]}"' if size else ''
+        cover = (f'<div class="lm-card__cover"><img src="../../../assets/img/blog/{slug}/{name}{_img_v(CONTENT_DIR / slug / name)}"'
+                 f'{dims} alt="" loading="lazy" decoding="async"></div>')
+    options = ''.join(f'<option>{esc(r)}</option>' for r in LEAD_MAGNET_ROLES)
+    uid = f'lm-{slug}-{key}'
+    mail = ('mailto:hello@kaizan.ai?subject=' + re.sub(r'[^A-Za-z0-9._~-]', lambda c: '%%%02X' % ord(c.group(0)), f'Please send me: {title}'))
+    return (f'<aside class="lm-card" id="lead-magnet-{esc(key)}" data-lm-key="{esc(key)}" data-lm-post="{esc(slug)}" '
+            f'data-lm-url="{esc(m.get("url", ""))}" data-lm-title="{esc(title)}" data-lm-page="{esc(post_title + " | " + title)}" aria-label="Free download: {esc(title)}">'
+            f'{cover}<div class="lm-card__body">'
+            f'<span class="lm-card__chip">{esc(fmt)}</span>'
+            f'<p class="lm-card__title">{esc(title)}</p>'
+            f'<p class="lm-card__blurb">{esc(m.get("blurb", ""))}</p>'
+            f'<form class="lm-form" novalidate>'
+            f'<label class="lm-field" for="{uid}-email"><span>Work email</span>'
+            f'<input id="{uid}-email" type="email" name="email" placeholder="you@company.com" required autocomplete="email">'
+            f'<span class="lm-err" role="alert"></span></label>'
+            f'<label class="lm-field" for="{uid}-role"><span>Job title</span>'
+            f'<select id="{uid}-role" name="role" required><option value="" disabled selected>Select your role</option>{options}</select>'
+            f'<span class="lm-err" role="alert"></span></label>'
+            f'<button type="submit">Get the {esc(fmt.lower() if fmt != "PDF" else "PDF")} &rarr;</button>'
+            f'<p class="kz-consent kz-consent--dark">By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our <a href="https://kaizan.ai/privacy-policy/">Privacy Policy</a> for information on how to unsubscribe and our privacy practices.</p>'
+            f'<p class="lm-fail" role="alert">Something went wrong. Please try again.</p>'
+            f'</form>'
+            f'<p class="lm-thanks" role="status" hidden>Thank you. <strong>{esc(title)}</strong> is opening in a new tab. '
+            f'If it did not open, <a href="{esc(m.get("url", ""))}" target="_blank" rel="noopener">open it here</a>.</p>'
+            f'<p class="lm-alt">Prefer email? <a href="{mail}">Get it by email</a>.</p>'
+            f'</div></aside>')
+
+
+def _expand_lead_magnets(body_md: str, slug: str, meta: dict | None):
+    """Resolve [[lead-magnet: key]] blocks and [[lead-magnet-link: [post/]key | anchor]] links.
+    Returns (markdown with block markers, [card html])."""
+    mine = {m.get('key'): m for m in ((meta or {}).get('lead_magnets') or []) if isinstance(m, dict)}
+    cards = []
+
+    def block(mt):
+        m = mine.get(mt.group(1))
+        if m is None:
+            raise SystemExit(f"[blog] {slug}: [[lead-magnet: {mt.group(1)}]] has no matching lead_magnets entry")
+        if not _is_ready(m):
+            return ''
+        missing = [k for k in ('key', 'title', 'url', 'blurb') if not m.get(k)]
+        if missing:
+            raise SystemExit(f"[blog] {slug}: lead magnet '{mt.group(1)}' is ready but missing {missing}")
+        cards.append(lead_magnet_html(slug, str((meta or {}).get('title', slug)), m))
+        return f'\nKZLEADMAGNET{len(cards) - 1}X\n'
+
+    def link(mt):
+        ref, anchor = mt.group(1), mt.group(2)
+        tslug, _, key = ref.rpartition('/')
+        tslug = tslug or slug
+        topic, magnets = _all_magnets().get(tslug, ('', {}))
+        m = (mine if tslug == slug else magnets).get(key)
+        if m is None:
+            raise SystemExit(f"[blog] {slug}: [[lead-magnet-link: {ref}]] has no matching lead magnet")
+        if not _is_ready(m):
+            return anchor  # block not live yet: plain text, no dead link
+        href = f'#lead-magnet-{key}' if tslug == slug else f'{_LM_SITE}/blog/{topic}/{tslug}/#lead-magnet-{key}'
+        return f'[{anchor}]({href})'
+
+    body_md = _LM_BLOCK.sub(block, body_md)
+    body_md = _LM_LINK.sub(link, body_md)
+    return body_md, cards
+
+
+def md_to_html(body_md: str, slug: str, meta: dict | None = None) -> str:
     # Editorial markers such as <!-- permission pending: ... --> stay in the source only.
     body_md = re.sub(r'<!--\s*permission pending.*?-->\n?', '', body_md, flags=re.S)
     # Internal review notes (VERIFY / ADD STAT / TODO) must never ship. Strip them, then fail
@@ -626,6 +752,7 @@ def md_to_html(body_md: str, slug: str) -> str:
     body_md = re.sub(r'[ \t]*<!--\s*(?:VERIFY|ADD STAT|TODO)\b.*?-->[ \t]*\n?', '', body_md, flags=re.S | re.I)
     if re.search(r'<!--\s*(?:VERIFY|ADD STAT|TODO)\b', body_md, re.I):
         raise SystemExit(f"[blog] {slug}: internal VERIFY/ADD STAT/TODO comment would reach the output")
+    body_md, cards = _expand_lead_magnets(body_md, slug, meta)
     html = markdown2.markdown(body_md, extras=MARKDOWN_EXTRAS)
     html = re.sub(r'<img\b[^>]*>', lambda m: _rewrite_img(m, slug), html)
     html = _videos(str(html), slug)
@@ -633,6 +760,8 @@ def md_to_html(body_md: str, slug: str) -> str:
     html = _image_texts(str(html), slug, held)
     html = _decorate(html)
     html = re.sub(r'<!--kz-imgtext-(\d+)-->', lambda m: held[int(m.group(1))], html)
+    # Lead-magnet cards go in last, so the post-body treatment never touches their markup.
+    html = re.sub(r'<p>\s*KZLEADMAGNET(\d+)X\s*</p>', lambda m: cards[int(m.group(1))], str(html))
     return html.strip()
 
 
@@ -716,7 +845,7 @@ def load_posts(include_drafts: bool = False) -> list:
             iso_date=iso,
             date=format_date(iso),
             cover_asset=_cover_asset(slug, meta, md_path.parent),
-            body=md_to_html(body_md, slug),
+            body=md_to_html(body_md, slug, meta),
             canonical=meta.get('canonical', ''),
             tags=meta.get('tags', []),
             # A "feature" post gets a full-screen hero (the `hero` image) and a closing panel
