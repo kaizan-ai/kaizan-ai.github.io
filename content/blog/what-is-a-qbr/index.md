@@ -7,17 +7,15 @@ topic: playbooks-and-templates
 excerpt: A QBR is a structured client review of value against goals. Learn what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show.
 meta_description: "What is a QBR? A structured client review of value against goals. See the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
 cover: qbr-cycle-diagram.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 tags: [qbr, quarterly business review, client success, agency, ebr]
 brand: false
 youtube: fT0dKyEQL8Q
 video_title: "What Is a QBR? A Sample Agency QBR, Start to Finish"
 video_duration: PT49S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 So, what is a QBR? A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
 
 That covers the dictionary answer, and it is the short version for anyone who asks to have a QBR defined in one line (a QBR define search usually wants exactly this). The rest of this guide covers what actually makes a QBR worth running: what belongs on the agenda, how it differs from [an EBR or an MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/), what one looks like when it works on a real account, how to measure whether yours are working, and a [30-minute run of show](/blog/playbooks-and-templates/qbr-agenda-and-format/) you can use this quarter.
@@ -250,4 +248,6 @@ It drifts into whichever format is easiest to build that week, usually a deliver
 
 ---
 
-If you want to see what a QBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](https://kaizan.ai/).
+If you want to see what a QBR looks like when it's built from the actual call and email history instead of a memory-based spreadsheet, on your own client accounts, [book a demo](mailto:hello@kaizan.ai).
+
+For more, see [business reviews in the Knowledge Hub](https://kaizan.ai/knowledge-hub/#business-reviews-qbrs).

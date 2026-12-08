@@ -12,8 +12,9 @@ tags: [attrition prediction, attrition management software, vendor evaluation, c
 youtube: zK9PrLbwagY
 video_title: "Churn Prediction Software: Can It Explain Why a Score Dropped?"
 video_duration: PT44S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Attrition management software, also called churn management software, scores the risk that a client leaves, but two different kinds of model hide under that label. Usage-data models watch what a client does inside a product: logins, features, seats. Conversation-data models watch what a client says in calls, emails and chat. Ask any vendor which one they built, before you ask about price.
 
 ## The Two Kinds Of Churn Management Software, Hiding Under One Label
@@ -43,6 +44,8 @@ The table below is the fast version of this whole article. Everything after it i
 
 If your firm bills for people's time and expertise rather than software seats, a usage-data model has nothing to watch. If your firm ships a product with its own telemetry, a conversation-data model is reading half the relationship. Most buyers land clearly on one side once they ask the question directly, which is exactly why so few client attrition-prediction vendor pages ask it.
 
+For more, see our guide to [how attrition prediction works](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/).
+
 ## Where each one wins, and where each breaks
 
 ### Choose a usage-data model when your clients live inside your product
@@ -68,6 +71,8 @@ A second agency leader described the practical effect of moving from gut feel to
 Most firms need exactly one churn management software model, not two. The overlap case is narrower than vendors in this space like to suggest, but it is real: a company that sells software with genuine usage telemetry and also runs a high-touch services or implementation team alongside it. A platform business with embedded client success teams managing ongoing client relationships is the clearest example. There, a usage-data model can watch the product side, and a conversation-data model can watch the relationship side, and the two answer different questions about the same account, with dedicated client success software sometimes sitting alongside attrition prediction rather than replacing it.
 
 For a pure services business, running both is rarely worth the cost. A usage-data model with no usage to score will return a flat or meaningless signal, and a second tool is a second thing for the account team to check, log into and trust. If your firm's clients do not use a shared product, the usage-data half of a "run both" stack is dead weight.
+
+For more, see our guide to [client retention software](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 ## The Question List: What To Ask Any Churn Management Software Vendor
 
@@ -98,7 +103,7 @@ These are the questions worth asking every vendor on a shortlist, including chur
 
 ### On data handling and governance
 
-This is the section a Head of AI or Technology lead will not let a vendor skip, and the one a client attrition-prediction vendor page is least likely to answer unprompted.
+This is the section a [Head of AI](https://kaizan.ai/for/head-of-ai/) or Technology lead will not let a vendor skip, and the one a client attrition-prediction vendor page is least likely to answer unprompted.
 
 9. **Is our data ever used to train someone else's model?** The answer you want is a flat no, with per-tenant isolation and a zero-retention agreement with any underlying foundation model provider. Kaizan, for example, runs zero-retention contracts with its model providers and never aggregates client data into a shared or foundation model ([kaizan.ai/security](https://kaizan.ai/security/)).
 10. **What certifications and audits back that up?** SOC 2 Type II, ISO 27001, GDPR and CCPA compliance, and a quarterly third-party penetration test are the baseline for any vendor handling client communications at scale. Ask for the report, not just the logo.

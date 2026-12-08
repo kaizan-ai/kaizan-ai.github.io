@@ -9,14 +9,13 @@ excerpt: CRM hygiene decays because updating a field competes with a client conv
 cover: crm-hygiene-decay-curve.png
 cover_alt: "Illustrative chart of the share of a CRM field still accurate over twelve months, shown as a shaded range between a slow and a fast decay line rather than one confident line."
 draft: false
-date_modified: 2026-12-03
-update_note: "Statistics, quotes and integration claims rechecked"
 tags: [crm hygiene, crm data quality, account management, client health, salesforce, hubspot]
 youtube: s_lnLAsZc58
 video_title: "Update Your CRM Automatically From Client Calls | CRM Hygiene"
 video_duration: PT39S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 CRM hygiene for account teams means keeping the fields that actually drive decisions accurate and current: stakeholder contacts, deal or account stage, last-touch dates, and risk or health flags. It decays because updating those fields competes with an actual client conversation for the same few minutes, and the conversation wins.
 
 **Key takeaways**
@@ -27,6 +26,8 @@ CRM hygiene for account teams means keeping the fields that actually drive decis
 - A reminder email does not fix this. Cutting how much of the update depends on someone remembering to type it in does.
 
 If you are the Head of Ops or COO who owns how the CRM gets used, this guide is written for you: each step below names an owner and a time. Some teams search for this as CRM data hygiene, hoping for a checklist. There is one below. But a checklist alone will not hold, because the reason CRM records decay is rarely the fields themselves. It is what account managers are triaging against every time a field asks for two minutes they do not have.
+
+For more, see our guide to [CRM for service businesses](https://kaizan.ai/blog/client-software/crm-for-service-businesses/).
 
 ## When this applies, and when it doesn't
 
@@ -40,16 +41,15 @@ The instinct when a CRM goes stale is to blame the data: duplicate contacts, dea
 
 ### The data decay curve, with a caveat
 
-Industry estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, put decay as high as 70% a year (Landbase, 9 April 2026), with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
+The clearest evidence is what poor data costs. In Validity's [State of CRM Data Management 2025](https://validity.com/resource-center/the-state-of-crm-data-management-in-2025), a survey of 602 CRM users, 37% said they had lost revenue as a direct result of poor data quality. Estimates of how fast CRM and contact data decays are all over the place. The most commonly repeated benchmark puts B2B contact data decay at around 2% a month, compounding to roughly 22% a year, a figure that traces back to older MarketingSherpa research and has been recycled across dozens of vendor blogs since. Other sources, measuring differently or counting faster-moving fields like job titles and phone numbers, put decay as high as 70% a year (Landbase, 9 April 2026), with outdated contact information and outdated data among the most common forms of decay. We could not find a single rigorous, independently audited source for either end of that range. Most of the research comes from vendors selling data-cleaning or enrichment tools, which is reason enough to treat any specific percentage as directional. What is not in dispute across any source we reviewed: the gap between what a CRM says and what is actually true about a relationship grows every month nobody actively closes it, and it grows faster the busier an account team gets, leaving them working from outdated information.
 
 ![A decay curve showing how CRM data accuracy falls over time, with the range of published estimates from roughly 22% to 70% a year.](crm-hygiene-decay-curve.png)
 
 ### Why account managers don't update the CRM
 
-Treat this as the real diagnosis, not an excuse. Manual CRM data entry is a well-known drag on sales teams, and the mechanism is the same one we hear from client service teams: admin and an actual client conversation are competing for the same few minutes, and whichever one has a human waiting on the other end of it wins. That is how dirty data and incomplete data build up in a busy CRM system.
+Treat this as the real diagnosis, not an excuse. Manual CRM data entry is a well-known drag on sales teams, and the mechanism is the same one we hear from client service teams (the 2026 [Salesforce State of Sales report](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/reports/sales/salesforce-state-of-sales-report-2026.pdf) found sales reps spend only 40% of their week selling): admin and an actual client conversation are competing for the same few minutes, and whichever one has a human waiting on the other end of it wins. That is how dirty data and incomplete data build up in a busy CRM system.
 
 We hear the same pattern directly from agencies we work with. A Head of Operations at one mid-size agency described the project management tool her team was supposed to be keeping current as the single biggest drag on her client service team that year, not because the tool was wrong, but because keeping it updated had become a second job nobody had time for:
-
 
 > "That's the thing that's really holding back our client services team. They're like, I'm not doing planning, I'm doing project management, and they shouldn't be anymore."
 >
@@ -57,19 +57,19 @@ We hear the same pattern directly from agencies we work with. A Head of Operatio
 
 The same operations leader had already tried the obvious fix, asking the team to save client reports to a shared drive so new starters could find them, and watched it fail exactly where every manual hygiene initiative fails:
 
-
 > "Is there any way that we could save all our reports that we send over email in SharePoint? And I was like, I mean, technically, yes, but no one's going to..."
 >
 > \- Head of Operations, Agency Client A
 
 A Chief Operating Officer at another agency described the same gap from the budget side, where the cost of a tool that still requires manual logging shows up as unused seats rather than bad data:
 
-
 > "We are paying for a lot of licences and they are not [being] used."
 >
 > \- Chief Operating Officer, Agency Client B
 
 None of these are discipline problems. They are the predictable result of asking a busy person to manually transcribe something a system could capture on its own, when automated tools could remove much of that burden.
+
+For more, see our guide to [build your own](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/).
 
 ## The CRM data hygiene audit: what to actually keep clean
 
@@ -120,7 +120,7 @@ Share the audit results from step 2 without blame. The framing that works: "This
 
 **Owner:** Head of Ops / COO, with whoever owns the CRM admin. **Time:** Half a day to connect; ongoing after that with no manual work.
 
-Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations connect by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. The relationship health score is scored against [CARE](https://www.kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith.
+Stakeholder contact, last-touch date, and sentiment or risk signal are the three fields most likely to be stale and most capturable from conversation data without anyone typing anything. If you run Kaizan alongside Salesforce or HubSpot, this step is largely a connection, not a project: both integrations connect by OAuth. In HubSpot, the sync covers deals, contacts, notes, activity, and custom properties. The relationship health score is scored against [CARE](https://kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships. Every call, email, and chat thread tied to an account is captured and attributed automatically, and the evidence behind a risk flag links back to the specific conversation that triggered it, so nobody has to take a score on faith.
 
 **Failure mode:** Automating the fields that were never the problem (deal stage, retainer renewal date, which the CRM already handles well) and leaving the ones that actually decay, stakeholder and sentiment, as manual fields. Automation only helps if it targets where the hygiene problem actually lives.
 
@@ -191,6 +191,8 @@ For scale, time that used to go into exactly this kind of manual update is the f
 
 **Keep human:** Even with automation supporting effective crm hygiene, deciding whether a flagged risk is serious enough to escalate, deciding how to word a difficult client conversation, deciding whether a scope expansion signal is worth a pitch this quarter, and owning the relationship itself. A system that notices faster than a person could is an advantage. A system that decides instead of a person is a liability nobody signed up for.
 
+For more, see [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/) and [client management software](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/).
+
 ## Pitfalls
 
 - **Auditing everything at once.** Symptom: the project stalls in week two with half the book checked. Fix: pick five fields, not fifty, while prioritising data hygiene, per step 1.
@@ -223,8 +225,6 @@ Over time, that matters. Patterns become easier to see, handovers get smoother, 
 **How do you prove CRM hygiene is working?**
 Track a small scorecard over time: duplicate rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures. If those numbers are improving, your hygiene efforts are probably having a real effect.
 
-For a practical framework, the scorecard in step 6 is a good place to start.
-
 **What tasks should I automate to improve CRM hygiene?**
 Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual. Keep judgement calls, such as whether to escalate a risk, with a named human.
 
@@ -242,4 +242,4 @@ They are used interchangeably in most conversations, and for this guide you can 
 
 ---
 
-Want to see what automatic capture looks like against your own book of accounts? [Book a demo](https://www.kaizan.ai/).
+Want to see what automatic capture looks like against your own book of accounts? [Book a demo](mailto:hello@kaizan.ai).

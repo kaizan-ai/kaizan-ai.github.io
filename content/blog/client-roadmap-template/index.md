@@ -7,18 +7,14 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A client success plan template for agencies: what belongs in a client roadmap, how it differs from an account plan and a QBR, and three filled examples.
 cover: client-roadmap-core-account-example.png
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 draft: false
-date_modified: 2026-12-02
 howto: "How to write a client roadmap template: section by section"
 howto_section: "How to write a client roadmap template: section by section"
 tags: [client roadmap, client roadmap template, account management, client health, stakeholder map, agencies]
 brand: false
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
-<!-- VERIFY: primary keyword not in Content Plan; title tag lengthened to 56 chars -->
-
 A client roadmap, also called a client success plan, is a living, one-page document for a single account: the client's own stated goals, who the key stakeholders are, the milestones and metrics that prove progress, the risks being tracked, and who owns the next review. Use it in place of a status report that only tracks what you delivered, not what it bought the client.
 
 This guide covers what belongs in a client success plan template (the client roadmap), how it differs from an account plan and [a QBR deck](/blog/playbooks-and-templates/what-is-a-qbr/), three filled examples at different account sizes, the client-facing version you can build jointly, how to tell whether the plan is actually working, and how to keep the whole thing current without someone updating it by hand every month.
@@ -35,7 +31,7 @@ This is written for Heads of Client Service running a book of retained accounts,
 
 A client roadmap, or client success plan, is a single document, per client, that holds what the relationship is actually trying to achieve, who the people are on both sides are, and what's at risk, aligning the client and internal teams around clear goals and measurable outcomes across the relationship life cycle, reviewed on a set cadence rather than written once at onboarding and left to go stale. It replaces the account lead's memory, and the monthly RAG spreadsheet, as the place the relationship actually lives.
 
-The case for writing one down at all starts with what happens when nobody does. The [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers now cite a lack of proactivity from their agency as the single biggest trigger for a review. A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
+The case for writing one down at all starts with what happens when nobody does. The [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/) found that 45% of marketers cited a lack of proactivity from their agency as the single biggest trigger for a review. A client roadmap is one of the few mechanisms that forces proactivity into a cadence rather than leaving it to whichever account lead happens to be paying close attention that month.
 
 It also answers the objection every Head of Client Service has before they've finished reading this far: does this replace the spreadsheet, or is it one more thing on top of it? Done properly, a client roadmap is the spreadsheet's replacement, not its neighbour. The monthly RAG tracker gives you a colour. A roadmap gives you the goal the colour is being measured against, the person who said it mattered, and what you're doing about the risk behind a status that just turned amber.
 
@@ -55,6 +51,8 @@ All three get used loosely enough that teams end up building one when they need 
 | Fails when | Written once at onboarding and never reopened | Treated as a sales forecast with no delivery input | Built from memory the night before, instead of from the plan |
 
 The cleanest way to hold the distinction: an account plan is about growth potential, a QBR is about one quarter, and a client roadmap is the living record that feeds both of them and ties day-to-day work back to business goals. A QBR built without an up-to-date roadmap behind it is usually built from whoever's memory is freshest. An account plan without one is usually a revenue forecast with no evidence behind it. None of the client roadmaps you'll write this year should look identical to each other either; a single retainer and a multi-region strategic account need the same seven fields, but not the same depth inside them, which is exactly what the three filled examples below are built to show.
+
+For more, see [QBR vs EBR vs MBR](https://kaizan.ai/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/) and [QBR agenda](https://kaizan.ai/blog/playbooks-and-templates/qbr-agenda-and-format/).
 
 ## How to write a client roadmap template: section by section
 
@@ -191,7 +189,7 @@ And Mark Raymond, Co-founder of Anything Is Possible, summed up what continuous 
 >
 > \- Mark Raymond, Co-founder, Anything Is Possible
 
-The plan stays current because the conversations the team is already having keep it updated, not because someone blocks out an afternoon to edit a document. You can see how the [predictive model for client relationships](https://www.kaizan.ai/us/product/#health-model) and [AI Assistant](https://www.kaizan.ai/us/product/#ai-assistant) do this automatically on your own accounts.
+The plan stays current because the conversations the team is already having keep it updated, not because someone blocks out an afternoon to edit a document. You can see how the [predictive model for client relationships](https://kaizan.ai/product/#health-model) and [AI Assistant](https://kaizan.ai/product/#ai-assistant) do this automatically on your own accounts.
 
 ## Frequently asked questions
 
@@ -218,4 +216,4 @@ Not the internal version, which carries risk flags and account economics the cli
 
 ---
 
-If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](https://kaizan.ai/).
+If you want your client roadmaps to stay current without anyone blocking out time to update them, on your own accounts, [book a demo](mailto:hello@kaizan.ai).

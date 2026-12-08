@@ -12,14 +12,13 @@ tags: [client service, tech stack, client success tools, client success software
 meta_title: "Client Service Tech Stack: 25 Client Success Tools by Job"
 meta_description: "The client service tech stack in four jobs (capture, record, score, act): 25 client success tools compared, with what to use at 10, 50 and 200 clients."
 keywords: [client service tech stack, client success tools, client success management tools, account management software for agencies, client success CRM, client success automation, client health score]
-date_modified: 2026-12-03
-update_note: Quotes anonymised and statistics rechecked
 meta_author: James Caples
 youtube: 6UZFTGUMESI
 video_title: "Client Service Tech Stack: Call to Health Score to Follow-Up"
 video_duration: PT41S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship. This guide is the hub for the rest of our [client software guides](https://kaizan.ai/blog/client-software/), including [software for consultancies](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) and [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 **Client success tools** are the software that captures, scores, acts on and reports what's actually happening inside a client relationship: the calls, the emails, the quiet stakeholder, the risk nobody wrote down. This guide sorts the market into four jobs, compares 25 tools against each one, and gives you a way to choose that starts with your problem, not a vendor's feature list.
@@ -32,6 +31,8 @@ Most agencies and professional services firms don't have a tools problem. They h
 - A CRM and client success software solve different problems. One is the record. The other tells you what's happening inside the record, and what to do about it.
 - At 10 clients a spreadsheet works. At 50 it starts lying to you. At 200 someone is guessing.
 - Pricing in this category runs from free tiers for solo capture tools to five figures a year for enterprise client success software, and the right model (per seat, per client, per account) depends on how many people touch each client.
+
+For more, see [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/) and [the agency software stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/).
 
 ## What The Client Service Tech Stack Is, And What It Isn't
 
@@ -116,7 +117,7 @@ This list sorts 25 tools by the job they do, not by marketing category, because 
 | Tool | Best for | Pricing model | Real limitation |
 | --- | --- | --- | --- |
 | **HubSpot** | Firms wanting CRM, marketing and service in one suite | Free CRM tier; paid tiers scale per seat | Client health and relationship scoring aren't native; needs an add-on or integration |
-| **Salesforce** | Enterprises with complex sales and service processes | Per-seat, quote-based at scale | Powerful but heavy to configure; account health is a bolt-on, not core |
+| **Salesforce** | Enterprises with complex sales and service processes | Per-seat, quote-based at scale | Capable but heavy to configure; account health is a bolt-on, not core |
 
 ### Score And Health: Client Success Management Tools
 
@@ -241,6 +242,8 @@ At another client agency, the shift showed up in a specific recurring task. A Gr
 
 A fair counter-example, if you're building the case for change internally: this only works when the whole account team adopts it together. A partial rollout, where only one or two people on a client use the system while the rest still work from memory and a shared inbox, produces a patchy health score that's less trustworthy than the spreadsheet it replaced, because half the conversations never get captured. The fix isn't the tool; it's rolling out to a whole pod or client team at once rather than one person at a time.
 
+For more, see our guide to [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/).
+
 ## Frequently Asked Questions
 
 **What is the best account management software for agencies?** There isn't a single best account management software for every agency, because the right one depends on the job you're missing: capture, system of record, scoring, or automation. For agencies specifically, where the signal lives in calls and email rather than product usage data, a platform built to manage the client journey in conversation-driven relationships (like Kaizan) tends to fit better than a software-first CS tool built around usage logs.
@@ -261,4 +264,4 @@ A fair counter-example, if you're building the case for change internally: this 
 
 **Will this replace our RAG spreadsheet?** It should, for the accounts it covers, but trust has to be earned first. Run the platform in parallel with the spreadsheet for the first two to three weeks, confirm the health scores match what the team already knows is true, then retire the spreadsheet account by account rather than all at once.
 
-Head of client service? See which of your clients are at risk, and how Kaizan fits into the score-and-health lane of your own stack. [Book a demo](https://kaizan.ai/pricing/).
+Head of client service? See which of your clients are at risk, and how Kaizan fits into the score-and-health lane of your own stack. [Book a demo](mailto:hello@kaizan.ai).

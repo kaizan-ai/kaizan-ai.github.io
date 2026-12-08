@@ -12,14 +12,13 @@ tags: [client retention, retention software, client success, client attrition, a
 meta_title: "Client Retention Software for Agencies: 5 Tools Compared"
 meta_description: "Client retention software for agencies: five tools compared (Gainsight, ChurnZero, Totango, Planhat, Kaizan), plus cost of attrition."
 keywords: [client retention software, client retention software for agencies, client retention management software, attrition prediction, Gainsight alternatives, ChurnZero, Totango, Planhat]
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
 meta_author: James Caples
 youtube: kjXvOX8FVwQ
 video_title: "Customer Retention Software: Catching a Risk Before the QBR"
 video_duration: PT43S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 Client retention software is any platform built to keep the clients a business already has, by tracking relationship health, flagging risk early and prompting action before a retainer renewal is in danger. If you lead client service, the practical question is which of your clients are at risk this quarter and what your team should do before the renewal conversation. For agencies and other service firms, the tools that actually work score relationship health from real conversations (emails, calls, meetings), not from product logins or a quarterly survey.
 
 **What you need to know before you buy:**
@@ -193,19 +192,19 @@ The pricing models in this category differ more than the sticker prices do. Four
 
 Retainer-based agencies run roughly 18% annual client attrition on average, against roughly 42% for project-based firms, and the gap widens as agencies grow; top-performing retainer shops hold client attrition to 8–10%. Professional-services firms overall retain around [79% of clients in a typical year (First Page Sage, November 2026)](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/). A firm running 20% annual attrition on a $10 million client portfolio is putting $2 million of revenue at risk every single year, and high attrition erodes client lifetime value while making growth from the existing client base harder, before any software changes that number; retaining existing clients is usually cheaper than replacing them with new clients.
 
-### A worked example, using Kaizan's own published ROI model
+### A worked example: an illustrative ROI model
 
-Kaizan's ROI model estimates how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion, and recovering capacity. Running the model's default assumptions (a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition) and scaling the client-facing team and client count proportionally for larger firms gives a sense of how the model moves with firm size:
+This illustrative model shows how client retention software can increase client lifetime value by protecting revenue, supporting scope expansion and recovering capacity. It assumes a 150-employee firm with a 20-person client-delivery team, 40 clients, £60,000 average annual client value and 15% typical attrition, then scales the client-facing team and client count in proportion for larger firms, to show how the benefit moves with firm size. All figures are in pounds sterling (£), because the inputs, including average client value and staff cost, are UK figures.
 
 | Company size | Client-facing team (modelled) | Clients (modelled) | Modelled annual benefit, before platform cost | Revenue protected from client attrition | Revenue added via scope expansion | Capacity recovered |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 employees | 20 | 40 | £426,240/yr | £162,000 | £115,200 | £149,040 (+2.9 FTE) |
 | 1,000 employees | 133 | 267 | £2,841,426/yr | £1,081,350 | £768,960 | £991,116 (+19.2 FTE) |
-| 10,000 employees | 500 (model maximum) | 2,000 (model maximum) | £17,586,000/yr | £8,100,000 | £5,760,000 | £3,726,000 (+72.0 FTE) |
+| 10,000 employees | 500 (assumed ceiling) | 2,000 (assumed ceiling) | £17,586,000/yr | £8,100,000 | £5,760,000 | £3,726,000 (+72.0 FTE) |
 
 ![Modelled annual benefit of retention software at 150, 1,000 and 10,000 employees, split into three sources.](client-retention-software-modelled-benefit.png)
 
-**These figures come from running Kaizan's own ROI model in its "Expected" scenario, not from an estimate. The 150-employee row uses the model's own defaults; the 1,000 and 10,000-employee rows scale the client-delivery-team size and client count proportionally to headcount, holding average client value and attrition constant, and the 10,000-employee row is capped at the model's own maximum inputs (500 client-facing staff, 2,000 clients). All three rows are shown before platform cost. This is an illustrative model, not a forecast for any specific firm; run your own numbers with your own client count and average client value.**
+**This is an illustrative model, not a forecast for any specific firm. The 150-employee row uses the default assumptions above; the 1,000 and 10,000-employee rows scale the client-delivery team and client count in proportion to headcount, holding average client value and attrition constant, and the 10,000-employee row is capped at 500 client-facing staff and 2,000 clients, so it is a floor. All three rows are in pounds sterling and shown before platform cost. run your own numbers with your own client count and average client value.**
 
 ## Which option fits which firm, at 10, 50 and 200 people
 
@@ -216,6 +215,8 @@ Kaizan's ROI model estimates how client retention software can increase client l
 **A 200+ person firm or multi-office network.** Portfolio-level reporting across several account directors and offices becomes the deciding requirement. This is also the point where Gainsight-style enterprise platforms genuinely get evaluated alongside Kaizan, and the one question that settles it is simple: does the client at the other end of the relationship log into a product, or do they talk to a person. Consultancies running a [PSA and CRM alongside client retention software](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) face the same question. One Kite Factory client, running 65 client accounts with 45 active at any one time, described the shift plainly:
 
 > "We have 65 clients, 45 which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels, that helps us shortcut some of the stuff we've done manually." - James Smith, CEO, The Kite Factory
+
+For more, see [how client churn prediction works](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/) and [how one agency caught at-risk clients earlier](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/).
 
 ## FAQs
 

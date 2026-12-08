@@ -11,13 +11,13 @@ tags: [agency software, software stack, client management, psa, client intellige
 meta_title: "Agency Tools Stack 2026: Software by Job, Pitch to Retention"
 meta_description: "The 2026 agency tools stack across eight jobs, from new business to retention: all-in-one vs best-of-breed, and cost at 20, 80 and 200 people."
 keywords: [agency software stack, agency tools, digital agency software, software for creative agencies, all-in-one agency software, agency tech stack, marketing agency tools, PSA software]
-date_modified: 2026-11-05
 meta_author: James Caples
 youtube: K7fq48PjFLQ
 video_title: "Agency Software Stack 2026: The Client Success Layer"
 video_duration: PT48S
+date_modified: 2026-12-08
+update_note: "Internal links and sources added"
 ---
-
 A digital agency needs software across eight jobs: new business and CRM, onboarding, project and delivery management, creative production and review, time and resourcing, finance and invoicing, client reporting, and client intelligence for retention. Most agencies run six to ten tools covering these jobs, not one platform that does everything.
 
 This guide sorts digital agency software and other agency tools by the job each one does, from the first pitch to the retainer renewal conversation, so you can find the gap in your own stack instead of reading another flat top-10 list. We've mapped the tools by lifecycle stage, built a cost comparison by headcount, and been explicit about where even the best all-in-one suites stop.
@@ -29,6 +29,8 @@ This guide sorts digital agency software and other agency tools by the job each 
 - Software for creative agencies needs two things most general agency stacks skip: a proper review and approval layer, and creative-specific storage that a generic file drive doesn't handle well.
 - Client data almost always ends up scattered across three systems that each think they're the source of truth: the CRM, the project tool, and whoever's inbox the last important email landed in. We cover where it should actually live further down.
 - We compare tools across every job in the stack below, not just one category, with a cost view at 20, 80 and 200 people and a seven-step way to choose.
+
+For more, see our guide to [software for consultancies](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/).
 
 ## What "Agency Software Stack" Actually Means
 
@@ -198,6 +200,8 @@ One head of client service we spoke with described this exact gap directly: her 
 
 **The honest answer to where client data should live:** the CRM should own deal and contract data. The project tool should own task and delivery data. Neither should be forced to also own the unstructured, conversational layer, every call, every email thread, every Slack message, that actually determines whether a relationship is healthy. That layer needs its own system: one that reads from the CRM and the project tool rather than competing with them, captures conversations automatically rather than relying on manual notes, and gives every person on the account the same permissioned, always-current picture of the client, regardless of who originally took the call, while supporting day-to-day manage client work without forcing account teams back into inboxes. That's the job client intelligence software does, and it's the eighth category in the stack map above, covered next.
 
+For more, see our guide to [how The Kite Factory unified its client data](https://kaizan.ai/blog/client-software/kite-factory-unify-client-data/).
+
 ## The Agency Tools Compared, Category By Category
 
 ![Tools compared in the agency software stack guide.](agency-software-stack-tool-strip.png)
@@ -212,7 +216,7 @@ We're not ranking one flat top-12 list of agency tools here; we're comparing cat
 | Time, resourcing and capacity | Harvest, Toggl | Free to $20/user/month | Backward-looking by default; forecasting capacity is a separate, often paid, feature |
 | Finance, billing and invoicing | QuickBooks, Xero, or a PSA's native billing | $15 to $90+/month | Retainer billing and revenue recognition often need the PSA layer on top |
 | Client reporting | AgencyAnalytics, Databox, Google Looker Studio | Free to $79+/month | Shows the numbers; rarely adds the narrative a client actually wants |
-| All-in-one / PSA | Scoro, Productive, Function Point, Workamajig | $10 to $29+/user/month | Good-enough everywhere, rarely best-in-class in any one job |
+| All-in-one / PSA | Scoro, Productive, Function Point, Workamajig | $10 to $29+/user/month | Good-enough everywhere, rarely the strongest in any one job |
 | Client intelligence and retention | Kaizan | Get a quote. Unlimited users | Scope: this layer doesn't run delivery or hold the sales pipeline, it watches the relationship on top of whatever does |
 
 ### CRM And New Business: HubSpot, Salesforce, Pipedrive
@@ -328,6 +332,8 @@ Most agencies have never actually audited their own stack; tools get added proje
 - **What would actually break if we cancelled it tomorrow?** If the honest answer is "nothing, we'd just go back to the spreadsheet," that's useful information either way.
 - **Is the cost per user still proportionate to the value per user?** A tool bought for a 10-person team at $15 a seat looks very different at 80 seats if usage never scaled with headcount.
 
+For more, see [MCP vs API](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and [build your own](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/).
+
 ## FAQs
 
 **What tools does a digital agency need?** A digital agency needs software across eight jobs: new business and CRM, onboarding, project and delivery management, creative production and review, time and resourcing, finance and invoicing, client reporting, and client intelligence for retention. Most agencies run six to ten tools covering these jobs, not one platform that does everything.
@@ -352,4 +358,4 @@ Most agencies have never actually audited their own stack; tools get added proje
 
 Most agencies reading this already know which job in their stack is weakest; this guide exists to confirm it rather than talk you out of what you already suspected. Use the lifecycle map, the cost tables and the seven-step process above to shortlist honestly, because choosing the right tools matters more than adding more software, and run the audit before you add anything new rather than after.
 
-If the gap you found is the one most stacks leave wide open, knowing whether a client relationship is strengthening or slipping before the client has to tell you, that's the problem [Kaizan](https://kaizan.ai/) is built to close. [Book a demo](https://kaizan.ai/) to see how a client intelligence layer sits across the CRM and project tools you already run, fitting alongside crm systems rather than replacing them.
+If the gap you found is the one most stacks leave wide open, knowing whether a client relationship is strengthening or slipping before the client has to tell you, that's the problem [Kaizan](https://kaizan.ai/) is built to close. [Book a demo](mailto:hello@kaizan.ai) to see how a client intelligence layer sits across the CRM and project tools you already run, fitting alongside crm systems rather than replacing them.
