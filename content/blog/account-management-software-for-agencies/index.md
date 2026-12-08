@@ -22,6 +22,7 @@ lead_magnets:
     title: "Account Management Software Evaluation Scorecard"
     format: Sheet
     cover: lead-magnet-scorecard-cover.png
+    social: lead-magnet-scorecard-social.png
     url: https://docs.google.com/spreadsheets/d/1juTJiNpc4z09JwO5AXRF1XHTPuCp4apaeBDWUq76Y8E/edit
     blurb: "A scorecard for comparing account management tools against the features that matter to your team."
     ready: false

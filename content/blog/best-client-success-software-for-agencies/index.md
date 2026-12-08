@@ -16,6 +16,7 @@ lead_magnets:
     title: "Client Success Software RFP Checklist and Vendor Scorecard"
     format: Sheet
     cover: lead-magnet-rfp-cover.png
+    social: lead-magnet-rfp-social.png
     url: https://docs.google.com/spreadsheets/d/1LYKQwQ-n48oRcDXO6NOel7INT__MCsoDg-1RqfndDag/edit
     blurb: "An RFP checklist and vendor scorecard for shortlisting client success tools."
     ready: false

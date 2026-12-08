@@ -21,6 +21,7 @@ lead_magnets:
     title: "QBR Template Pack (six decks)"
     format: Pack
     cover: lead-magnet-template-pack-cover.png
+    social: lead-magnet-template-pack-social.png
     url: https://drive.google.com/drive/folders/1NzYMh3HlIsfXdNdQXMKKgI-Xs4Ub65nW
     blurb: "Six QBR decks, each with the eight-part agenda filled in."
     ready: false

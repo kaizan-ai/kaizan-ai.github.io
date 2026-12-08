@@ -18,7 +18,8 @@ lead_magnets:
     title: "Client Onboarding Metrics Benchmark chart pack"
     format: PDF
     cover: lead-magnet-chart-pack-cover.png
-    url: https://drive.google.com/file/d/1IcIWJZZQuLf4q66OmI0ZbEi-PMNv7hSy/view
+    social: lead-magnet-chart-pack-social.png
+    url: https://drive.google.com/file/d/1oU2h6GMymjSx0YWEMGrtqnD_HxTyk201/view
     blurb: "The benchmark charts for call, risk and CSAT cadence, ready to use in your own review."
     ready: true
 ---

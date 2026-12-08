@@ -18,6 +18,7 @@ lead_magnets:
     title: "Client Onboarding Questionnaire Pack"
     format: Pack
     cover: lead-magnet-questionnaire-pack-cover.png
+    social: lead-magnet-questionnaire-pack-social.png
     url: https://drive.google.com/drive/folders/19HCg111OL-1Zi2pxEgtGG1U1y-WA-EaU
     blurb: "The 40-question questionnaire and its variants as editable files."
     ready: false

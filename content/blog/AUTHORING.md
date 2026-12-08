@@ -117,6 +117,7 @@ lead_magnets:
     format: PDF                    # PDF | Sheet | Doc | Deck | Pack
     url: https://drive.google.com/file/d/.../view   # must be shared as "anyone with the link"
     cover: lead-magnet-cover.png   # optional, a file in the post folder
+    social: lead-magnet-social.png  # optional 1200x630 share image, a file in the post folder; exposed as data-lm-social on the card
     blurb: "One sentence on what the reader gets."
     ready: false                   # false (default) builds nothing; set true once the asset is final
 ```

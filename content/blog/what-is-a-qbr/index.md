@@ -20,6 +20,7 @@ lead_magnets:
     title: "QBR Agenda Template and 30-Minute Run-of-Show Checklist"
     format: Doc
     cover: lead-magnet-run-of-show-cover.png
+    social: lead-magnet-run-of-show-social.png
     url: https://docs.google.com/document/d/1imh8Fmtux3r3nHZGfSRI0bQjpT1_Ch9-iMCzFBjOsKI/edit
     blurb: "A QBR agenda and a minute-by-minute run-of-show for a 30-minute review."
     ready: false

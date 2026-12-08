@@ -20,6 +20,7 @@ lead_magnets:
     title: "CRM Process Map and Checklist"
     format: Doc
     cover: lead-magnet-process-map-cover.png
+    social: lead-magnet-process-map-social.png
     url: https://docs.google.com/document/d/1vl2S2odp2mmBx8Rchsf4c4jz4eFf5woViRm8kvxNptE/edit
     blurb: "The seven-step process on one page, with owners, timings and a checklist per step."
     ready: false

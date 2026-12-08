@@ -18,6 +18,7 @@ lead_magnets:
     title: "Switching-from-Gainsight migration checklist"
     format: Doc
     cover: lead-magnet-migration-cover.png
+    social: lead-magnet-migration-social.png
     url: https://docs.google.com/document/d/1CBw5INZ-3FG6rzceswbWh0DvmL257aGh932Eub14LKk/edit
     blurb: "A step-by-step checklist for moving from, or running alongside, an enterprise client success platform."
     ready: false

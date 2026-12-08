@@ -20,7 +20,8 @@ lead_magnets:
     title: "CRM Hygiene Audit and COO Scorecard"
     format: PDF
     cover: lead-magnet-audit-cover.png
-    url: https://drive.google.com/file/d/102gN3GyOBcYq4sWkEy_sgmt2rKOMtiv1/view
+    social: lead-magnet-audit-social.png
+    url: https://drive.google.com/file/d/15ELTzaOaaK3VORGa9C52KdUWd_XNfXku/view
     blurb: "An audit sheet and scorecard for the fields that decay fastest, with an owner for each."
     ready: true
 ---

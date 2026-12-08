@@ -17,7 +17,8 @@ lead_magnets:
     title: "Client Tier Definition Worksheet"
     format: Doc
     cover: lead-magnet-tier-worksheet-cover.png
-    url: https://drive.google.com/file/d/1NFPCaui08S-XEh_tXcMK1kf16Y211md6/view
+    social: lead-magnet-tier-worksheet-social.png
+    url: https://drive.google.com/file/d/1AAsg-xnn1a8X9yKirsBGLwgaFIgGM49e/view
     blurb: "A one-page worksheet for defining your client tiers before you design onboarding for each."
     ready: true
 ---

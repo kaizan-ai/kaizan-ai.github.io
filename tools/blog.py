@@ -682,11 +682,15 @@ def lead_magnet_html(slug: str, post_title: str, m: dict) -> str:
         dims = f' width="{size[0]}" height="{size[1]}"' if size else ''
         cover = (f'<div class="lm-card__cover"><img src="../../../assets/img/blog/{slug}/{name}{_img_v(CONTENT_DIR / slug / name)}"'
                  f'{dims} alt="" loading="lazy" decoding="async"></div>')
+    social = ''
+    if m.get('social') and (CONTENT_DIR / slug / str(m['social'])).is_file():
+        sname = str(m['social'])
+        social = f' data-lm-social="{_LM_SITE}/assets/img/blog/{slug}/{esc(sname)}"'
     options = ''.join(f'<option>{esc(r)}</option>' for r in LEAD_MAGNET_ROLES)
     uid = f'lm-{slug}-{key}'
     mail = ('mailto:hello@kaizan.ai?subject=' + re.sub(r'[^A-Za-z0-9._~-]', lambda c: '%%%02X' % ord(c.group(0)), f'Please send me: {title}'))
     return (f'<aside class="lm-card" id="lead-magnet-{esc(key)}" data-lm-key="{esc(key)}" data-lm-post="{esc(slug)}" '
-            f'data-lm-url="{esc(m.get("url", ""))}" data-lm-title="{esc(title)}" data-lm-page="{esc(post_title + " | " + title)}" aria-label="Free download: {esc(title)}">'
+            f'data-lm-url="{esc(m.get("url", ""))}"{social} data-lm-title="{esc(title)}" data-lm-page="{esc(post_title + " | " + title)}" aria-label="Free download: {esc(title)}">'
             f'{cover}<div class="lm-card__body">'
             f'<span class="lm-card__chip">{esc(fmt)}</span>'
             f'<p class="lm-card__title">{esc(title)}</p>'

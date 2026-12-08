@@ -23,6 +23,7 @@ lead_magnets:
     title: "Client Service Tech Stack Audit worksheet"
     format: Sheet
     cover: lead-magnet-audit-cover.png
+    social: lead-magnet-audit-social.png
     url: https://docs.google.com/spreadsheets/d/15qB584sz-b0sEO746xm00HW37zARSDcNd8-IBBtWVrA/edit
     blurb: "A worksheet to list every tool your client team pays for, what job it does and which jobs nothing covers yet."
     ready: false
