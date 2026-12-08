@@ -235,7 +235,7 @@ Over time, that matters. Patterns become easier to see, handovers get smoother, 
 **How do you prove CRM hygiene is working?**
 Track a small scorecard over time: duplicate rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures. If those numbers are improving, your hygiene efforts are probably having a real effect.
 
-For a practical framework, the scorecard in step 6 is a good place to start.
+For a practical framework, [[lead-magnet-link: audit | the scorecard in step 6]] is a good place to start.
 
 **What tasks should I automate to improve CRM hygiene?**
 Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual. Keep judgement calls, such as whether to escalate a risk, with a named human.
