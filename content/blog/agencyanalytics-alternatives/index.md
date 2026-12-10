@@ -15,7 +15,7 @@ update_note: "Pricing re-checked"
 ---
 AgencyAnalytics is a client reporting dashboard, not a relationship health tool. If you are searching for an alternative to AgencyAnalytics because you simply want another reporting dashboard, Databox, Swydo, DashThis, Whatagraph and Looker Studio are real alternatives to AgencyAnalytics, compared below with current pricing. If you are here because a dashboard looked fine three weeks before a client gave notice, the dashboard was not broken. It was never built to see that. This guide covers both: honest reporting-tool alternatives, and the relationship intelligence layer that catches what reporting cannot.
 
-![Verdict: AgencyAnalytics and its alternatives report campaign results, while a relationship intelligence layer shows whether the client relationship is healthy.](agencyanalytics-alternatives-verdict.png)
+![Starting prices checked Dec 2026: Databox from $79/month, Swydo from €69/month, DashThis from $44/month, Whatagraph from €699/month, Kaizan priced per client on quote.](agencyanalytics-alternatives-verdict.png)
 
 **At a glance**
 

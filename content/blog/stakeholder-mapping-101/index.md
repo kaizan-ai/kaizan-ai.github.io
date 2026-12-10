@@ -139,6 +139,8 @@ Once you’ve identified your stakeholders, their interests, and their levels of
 
 This will naturally produce clusters of stakeholders with a similar significance, helping you spot stakeholder groups and where different groups may need different follow-up. For example, high-value clients who are very influential and very interested in your services might be plotted in the top-right quadrant, while clients who provide low revenue end up in a low-influence, low-interest bottom-left quadrant.
 
+![Influence and interest grid: manage closely, keep satisfied, keep informed and monitor, with example client roles.](stakeholder-mapping-influence-interest-grid.png)
+
 Plotting on two different criteria is important, as it gives more nuance than trying to categorise clients on a single scale from least to most important. For example, a small client will relate to you differently if they actively rely on your services rather than if your business is just viewed as one more expense. A small, reliant business and a larger client that only uses you occasionally might both seem to have medium importance, but benefit from very different handling as clients; mapping stakeholders based on influence and interest helps tailor that handling, clarify what they need from you as a company, and surface different opportunities.
 
 ### 6. Develop Your Stakeholder Management Strategy

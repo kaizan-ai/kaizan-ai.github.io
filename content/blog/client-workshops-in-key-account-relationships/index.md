@@ -6,7 +6,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: Client workshops can play a significant role in building strategic relationships in the B2B context. When conducted thoughtfully, workshops can help foster trust…
 cover: img-1.png
-cover_alt: "Black Kaizan title card reading The role of Client Workshops in Enterprise Relationships, with Enterprise in yellow"
+cover_alt: "Kaizan title card: Client workshops in key account management."
 draft: false
 author: James Caples, Client Success Manager
 meta_title: "Client Workshops in Key Account Management"
@@ -53,6 +53,8 @@ Client workshops come in different forms, each designed to serve a specific purp
 5. **Feedback and Improvement Workshop:** These workshops are focused on gathering feedback from clients about their experiences with the company’s services or processes. It helps identify areas for improvement and enhancements, and can surface input from clients or users to improve offerings.
 
 6. **Client Onboarding Workshop:** Client onboarding workshops assist new clients with proper onboarding at the beginning of the relationship. They cover essential information, practical details, procedures, and best practices to ensure a smooth set-up. They usually sit in the first 30 days of a [30-60-90 day onboarding plan](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/).
+
+![Six types of client workshop: training, strategic planning, problem-solving, innovation, feedback and onboarding, each with its purpose.](client-workshops-six-types.png)
 
 ## The value of Client Workshops
 

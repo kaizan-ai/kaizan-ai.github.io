@@ -45,7 +45,7 @@ Make a copy, then paste the 30 questions into Google Forms, Typeform, or whateve
 4. **Score by theme, not as one number.** A 4.2 overall average can sit on top of a 2.4 out of 5 for strategic value. Keep the themes separate on your dashboard or spreadsheet.
 5. **Run every result through the action plan template within five working days.** A client feedback survey nobody acts on trains clients to stop filling it in. Section D of the template has the action plan.
 
-<!-- ASSET NEEDED: client-feedback-survey-theme-scores.png: theme-score graphic showing a 4.2 overall average hiding a 2.4 strategic-value score (design brief in Notion page 39 "Asset Briefs and Leftovers"; size/alt per that brief) -->
+![A 4.2 out of 5 overall survey score can hide a 2.4 score for strategic value.](client-feedback-survey-theme-scores.png)
 
 The filled example in Section C of the template shows what a completed return looks like for six representative questions, next to the blank version, so your team isn't guessing what a 'good' or 'concerning' answer looks like on the first send.
 

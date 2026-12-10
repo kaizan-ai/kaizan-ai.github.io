@@ -79,6 +79,8 @@ Run three methods in parallel, weighted toward conversation:
 
 One stat worth building the whole programme around, from [Kaizan's Client Service Benchmark 2026](/white-paper/): on accounts where client satisfaction is actually measured, top-performing and bottom-performing accounts score identically, 7.1 out of 10 in both groups. The real gap is in how often it gets measured, not how satisfied clients are: top accounts were measured 41 times a year against 14, roughly three times as often. The lesson for a voice of the client programme: measuring more often matters more than measuring better.
 
+![Two firms with the same CSAT of 7.1: one measures 41 times a year, the other 14.](voice-of-the-client-measurement-frequency.png)
+
 ## Step 3: Run the Voice of the Client Survey Clients Will Actually Answer
 
 **Owner:** Account Director sends it, Head of Client Service owns the template. **Time:** 15 minutes to send, per client, per quarter.

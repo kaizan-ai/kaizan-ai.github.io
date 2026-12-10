@@ -172,6 +172,8 @@ Pricing and feature claims above were checked against each vendor's own publishe
 4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed.
 5. **QBR and account brief prep.** Compiling the deck or the brief from real conversation history, reviewed before the meeting, not generated live in it.
 
+![Three client success automations: call to internal recap, risk phrase to a human decision, and drafted follow-up to review and CRM update.](client-service-tech-stack-automation-flows.png)
+
 What should stay human, at every stage: the decision to escalate a relationship, the judgement call in a difficult conversation, and anything going to a client that hasn't been read by a person first. Automation should clear the admin around those moments and help teams anticipate client needs sooner, not replace the moments themselves.
 
 ## Client Success CRM, Spreadsheet Or Platform: What To Use At 10, 50 And 200 Clients
@@ -183,6 +185,8 @@ There's no universal answer here, but there are real thresholds where the tool t
 **At around 50 clients:** the spreadsheet starts lying. Updates lag, RAG statuses go stale between the monthly review cycle, and the first account director departure costs the firm real institutional knowledge. This is usually the point where firms add a dedicated **client success CRM** or client success layer on top of their existing CRM, because the system of record alone can't answer "how is this relationship doing" and the spreadsheet can't keep up with the volume or support the entire client journey.
 
 **At around 200 clients:** a manual process breaks. A portfolio view becomes non-negotiable, because no individual leader can hold 200 relationships in their head, and the firm needs automatic capture, scoring and alerting just to know where to look each week. This is also typically where multi-team segmentation and tiered account permissions start to matter, because a 200-client portfolio usually spans several teams or offices.
+
+![Decision flowchart: around 10 clients use a spreadsheet, around 50 a CRM with health fields, around 200 a client success platform.](client-service-tech-stack-crm-decision.png)
 
 Kaizan is built for firms with somewhere between 150 and 10,000+ employees, where client-facing teams are large enough and client counts high enough that a manual process genuinely can't keep up. Smaller firms can work with it too, in the right circumstances, typically when they're running a high volume of touchpoints across a dispersed team even at a smaller headcount, but the feature set is built with that 150-plus range in mind.
 

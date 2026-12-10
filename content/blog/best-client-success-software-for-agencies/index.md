@@ -216,6 +216,8 @@ Every tool on this list keeps its full pricing behind a sales call (Odie's repor
 
 That per-seat-versus-per-client distinction is the practical difference most agencies feel first. An agency adding a fourth account director to cover client growth pays more for a per-seat tool regardless of whether client count changed, and Kaizan, with unlimited users, does not add a seat to count. That matters when the goal is to grow client accounts efficiently, not just add headcount.
 
+![Per-seat pricing rises with headcount; per-client pricing with unlimited users stays flat as the account team grows.](best-client-success-software-cost-at-scale.png)
+
 ## How to choose, in seven steps
 
 1. **Name the problem before the tool.** "We find out a client is unhappy too late" and "our team spends too long on status updates" point to different priorities inside the same category.

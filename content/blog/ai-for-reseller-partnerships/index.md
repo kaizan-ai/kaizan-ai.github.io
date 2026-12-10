@@ -95,6 +95,8 @@ Businesses are increasing their use of AI across day-to-day operations to increa
 
 Let’s take a look at some of the ways in which AI can be utilised when working with resellers:
 
+![Four ways AI supports reseller partnerships, with human oversight on top.](ai-for-reseller-partnerships-four-ways.png)
+
 ## Performance Monitoring and Alerts
 
 AI algorithms can monitor reseller performance metrics in real-time, automatically identify deviations from predefined targets or benchmarks, and send alerts or notifications to relevant stakeholders. This enables proactive monitoring and timely intervention to address performance issues, maintain compliance, and ensure that resellers are meeting their obligations. The same idea sits behind [client attrition prediction on conversation data](/blog/client-health/client-attrition-prediction-on-conversation-data/): the signals that a relationship is drifting usually show up in calls and emails before they show up in the numbers.

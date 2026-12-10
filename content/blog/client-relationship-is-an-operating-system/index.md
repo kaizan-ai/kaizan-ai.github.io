@@ -52,6 +52,8 @@ Software replacing relationship managers was never the future. **People plus age
 
 That headline number decomposes into four dimensions. Together they spell CARE.
 
+![CARE score splitting into four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, with example signals for each.](client-relationship-operating-system-care-model.png)
+
 ## C: Client satisfaction
 
 How the client actually feels about you and the work, read from the sentiment behind every interaction, not the formal review. It also covers every commitment made: the client memory remembers what was promised, so you never miss a commitment and the client never has to chase. The reality of the relationship, not the version that surfaces in a status call.

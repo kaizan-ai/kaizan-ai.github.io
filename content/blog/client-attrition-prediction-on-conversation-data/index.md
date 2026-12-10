@@ -123,6 +123,8 @@ Take an anonymised account from Kaizan's own client portfolio, Agency Client A, 
 
 That silence was the flag, not a reassurance.
 
+![Agency Client A: overall CARE score fell from 1.5 to 1.4; Client Satisfaction 0.7, Activity with Stakeholders 2.5, Relationship Strength 2.1, Expansion Opportunities 0.4; conversation volume near zero in the latest window.](client-attrition-prediction-worked-example.png)
+
 *Video summary:* the clip follows one account from a run of quiet conversations to a risk flag. The account's score drops, the missing conversation volume is what stands out, and the platform recommends who to re-engage and when.
 
 > "We're trying to be proactive in predicting which clients might be a churn risk, and Kaizan is a huge part of helping to identify that."

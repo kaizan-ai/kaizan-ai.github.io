@@ -9,6 +9,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: Why AI is becoming the foundation of Client Services: automating routine work, surfacing client-health signals earlier and freeing teams to be proactive.
 cover: img-1.png
+cover_alt: "Kaizan title card: the new frontier of client services is AI first."
 draft: false
 date_modified: 2026-12-10
 update_note: CARE, quote and FAQ added
@@ -40,7 +41,6 @@ AI automation exists to support Client Services teams by improving their product
 
 Offering exceptional Client Services is the bare minimum of every organisation. Organisations are already pulling ahead by using bespoke AI tools to maintain competitive advantage. In a world of increased automation, advancing technology and reduced human interaction, there’s never been more of a necessity to use a sophisticated and dynamic approach to Client Services. AI can help organisations of every size improve their client experience and deliver more personalised Client Services. For whoever owns AI in the business, the test is simple: does the tool learn from your own client conversations, with data handling you can sign off? ([Kaizan for Heads of AI](/for/head-of-ai/)). For where this is heading next, see [the future of client service](/blog/ai-for-client-service/future-of-client-service/) and [AI automation for client services](/blog/ai-for-client-service/ai-automation-for-client-services/).
 
-<!-- ASSET NEEDED: img-1.png (cover/hero, also needed for og:image and BlogPosting.image): Kaizan title card for "The New Frontier of Client Services Is AI First"; cover: img-1.png is referenced in frontmatter but the file does not exist in this folder -->
 
 ## AI-First Client Services FAQs
 

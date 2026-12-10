@@ -4,6 +4,7 @@ date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
+cover: quarterly-business-review-template-hero.png
 excerpt: How to structure and fill in a quarterly business review for an agency: the eight-part agenda, what a good answer looks like in each section, and common mistakes.
 meta_description: "A quarterly business review template for agencies: the eight-part agenda, what a good answer looks like in each section and common mistakes."
 draft: false
@@ -18,7 +19,6 @@ date_modified: 2026-12-10
 update_note: "Sources and links added"
 cover_alt: "Eight-part quarterly business review template for agencies, from health snapshot to agreed actions"
 ---
-<!-- ASSET NEEDED: quarterly-business-review-template-hero.png: og:image / cover for the 8-part QBR template (from Lia); then add `cover:` frontmatter -->
 A quarterly business review template is the agenda and slide structure an agency uses to run a QBR: a relationship health check, the quarter's numbers against target, wins and risks, stakeholder coverage, and next quarter's agreed actions. Most quarterly business review templates online are generic slide galleries built for any industry. This one is built specifically for agencies and professional services firms.
 
 ## What key metrics a quarterly business review template contains

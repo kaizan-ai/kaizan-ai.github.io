@@ -35,6 +35,8 @@ An inactive client is not the same as an unhappy one. Unhappy clients complain. 
 
 Individually, each of these is easy to explain as a busy quarter. Together, and over time, they are worth a conversation. But silence is not the whole story. In Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), slower client replies did not show up as a reliable warning sign before a client confirmed a cut. What did show up was what clients said: in the 8 weeks before a cut, 42% of what clients said was risk, against 29% before growth, and Kaizan's client signals showed delivery complaints rising 3 or more weeks before the client confirmed a cut, in 93% of accounts (compared with accounts heading for growth). So treat a quiet client as a prompt to re-engage, and listen hardest to what they say when they do talk.
 
+![What going quiet looks like: slower replies, postponed meetings, fewer attendees, no questions. Before a cut: risk talk 42% vs 29% in the 8 weeks before; delivery complaints rising 3+ weeks before a cut in 93% of accounts.](re-engage-inactive-client-signals.png)
+
 ## Why re-engaging inactive clients matters
 
 The commercial case is simple. Keeping existing clients is usually cheaper than winning new ones, and an inactive client is a paying relationship you have already earned and are now at risk of losing for free. Every account that quietly lapses is revenue you had, walking out without a conversation.

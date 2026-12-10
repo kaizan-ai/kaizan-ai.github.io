@@ -72,6 +72,8 @@ Good writing is specific. Slop is generic, and it is generic because a general a
 
 Give it real material and the output changes in a way you can see immediately. It names the client. It uses your number rather than a placeholder. It writes in the register your last five emails were written in. Most of the small tells that make something read as machine-written come from vagueness, and vagueness is what disappears when the model has access to the facts.
 
+![Two renewal emails: a generic AI draft with placeholders, and a draft from AI connected to client history that names the client and cites what was said in June.](how-to-use-ai-before-after-renewal-email.png)
+
 ## How to set this up well
 
 A few habits keep the quality high.

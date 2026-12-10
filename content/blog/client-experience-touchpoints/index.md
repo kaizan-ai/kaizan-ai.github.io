@@ -68,6 +68,8 @@ Every time and place that a client might interact with your company across multi
 
 - Ongoing client support.
 
+![Agency client touchpoint map across six stages: awareness, pitch, kickoff and onboarding, delivery, QBR and retainer renewal.](client-experience-touchpoints-map.png)
+
 Every one of these interactions has the potential to do good or harm to your relationship with the client. Whether they’re reading an article by your CEO, scrolling through your Instagram profile, or talking to one of your support team, the client will adjust or affirm their opinion of you. If you don’t shape these touchpoints, then you leave that impression out of your control.
 
 ## How to Approach Client Touchpoint Optimisation

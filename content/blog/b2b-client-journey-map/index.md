@@ -9,7 +9,7 @@ category: POV
 topic: playbooks-and-templates
 excerpt: How a B2B client journey map helps professional services firms understand and improve their clients' experience.
 cover: img-1.png
-cover_alt: "Black Kaizan title card reading How a B2B Customer Journey Map Can Be Utilised in Professional Services"
+cover_alt: "Kaizan title card: B2B client journey map for professional services, stages and template."
 draft: false
 date_modified: 2026-12-10
 update_note: Stages and template added

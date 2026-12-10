@@ -62,6 +62,8 @@ On top of that memory sits CARE, Kaizan's predictive model for client relationsh
 - **Relationship Strength.** Whether trust is building or quietly eroding.
 - **Expansion Opportunities.** Whether the conditions are right to grow, and whether your team is acting on them.
 
+![CARE: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities.](client-relationship-care-four-tiles.png)
+
 These scores are derived from client language and interaction data to produce real time insights.
 
 CARE is not a report card written after the fact. It shows where a relationship is heading while you can still change the direction.

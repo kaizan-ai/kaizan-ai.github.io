@@ -63,6 +63,8 @@ The comparison people use is a USB-C cable. One standard connector, so anything 
 | What comes back | A format built for other software to process | A form the AI can reason about and act on |
 | Combining several requests | Only in sequences someone anticipated and built a report for | The AI works out the sequence in the moment |
 
+![Without MCP, four AI tools and five systems need 20 point-to-point builds; with MCP as a hub, they need 9 connections.](mcp-vs-api-20-builds-vs-9.png)
+
 ## Where the caveman oversimplified: what the analogy leaves out
 
 In our AI for Cavemen reel, the friend already knows the answer. Not quite.

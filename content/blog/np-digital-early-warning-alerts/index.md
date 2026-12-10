@@ -35,6 +35,8 @@ Kaizan's own benchmark research across its client base backs this up, separate f
 
 Kaizan's newer Project Proof analysis points the same way. Across 302 client accounts at 22 organisations (February to November 2026), Kaizan's client signals showed delivery complaints rising three or more weeks before the client confirmed a budget cut, in 93% of the accounts that went on to cut, when compared with accounts heading for growth. In the eight weeks before a cut, 42% of what clients said was risk, against 29% before growth. These are patterns seen before a cut, not proof that one causes the other, and they are portfolio-wide findings, not NP Digital figures. *(Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026.)*
 
+![93% of accounts that went on to cut showed delivery complaints rising 3+ weeks before the cut, compared with accounts heading for growth. Kaizan analysis of 302 client accounts across 22 organisations, Feb to Nov 2026.](np-digital-early-warning-93-percent-stat-card.png)
+
 For NP Digital, that meant real risk sitting in individual inboxes and call notes, invisible at the account level until it became a retention conversation nobody wanted to have.
 
 ## What Changed for NP Digital
