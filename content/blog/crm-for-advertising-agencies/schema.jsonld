@@ -14,16 +14,16 @@
           "name": "What should an advertising agency track in its CRM beyond deals?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to. That structure also supports client segmentation when one agency serves multiple brands under the same client, making personalised marketing more relevant and helping teams send personalised messages based on the right account context. Purchase history only matters where the relationship includes commercial or campaign-spend context; otherwise, keep the focus on account structure, contacts, delivery signals, and renewals.",
+            "text": "An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to.",
             "inLanguage": "@@LANG@@"
           }
         },
         {
           "@type": "Question",
-          "name": "Can Salesforce or HubSpot handle a client-brand-marketing campaigns hierarchy out of the box?",
+          "name": "Can Salesforce or HubSpot handle a client, brand and campaign hierarchy out of the box?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, with configuration. Salesforce can model parent-child relationships, multiple brands and shared stakeholders through custom objects, while HubSpot's default company, contact and deal model is usually too flat for agencies and needs custom objects or associations. In both, the harder question is whether the team will keep the structure consistent and owned. Salesforce is highly flexible and can model complex parent-child relationships, multiple brands, regional entities, and shared stakeholders. That makes it a strong fit if your agency structure is layered or unusual. HubSpot can also work, but its default company-contact-deal model is often too flat for agency environments with holding groups, multiple brands, and overlapping decision-makers. Even in HubSpot CRM, out-of-the-box objects are often insufficient, so agencies usually need custom associations or custom objects. The right platform should also support the sales process and give clear sales pipeline visibility without forcing unrelated brands into a single record. The best choice depends on your business objectives and the marketing features you actually need. In both systems, the issue usually is not whether the platform can technically store the structure. It is whether your team can use that structure consistently without creating messy data, duplicate accounts, or unclear ownership.",
+            "text": "Yes, with configuration. Salesforce can model parent-child relationships, multiple brands and shared stakeholders through custom objects. HubSpot's default company, contact and deal model is usually too flat for agencies, so it needs custom objects (Enterprise tier) or associations. In both, the harder question is whether the team will keep the structure consistent, with one clear owner per record.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -32,7 +32,7 @@
           "name": "Can a CRM predict which advertising clients will leave?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A CRM can flag renewal risk, but only as far as it captures what is happening in the relationship. Static fields alone cannot predict who will leave, because they move only when someone updates them. Pairing structured records with signals from ongoing client communications lets teams act on account risk earlier. A better CRM strategy combines the two, which also helps marketing efforts indirectly.",
+            "text": "A CRM can flag renewal risk, but only as far as it captures what is happening in the relationship. Static fields alone cannot predict which clients will leave, because they move only when someone updates them. Pairing structured records with signals from ongoing client conversations lets teams act on account risk earlier.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -41,7 +41,7 @@
           "name": "Should a renewal be tracked at the client level or the brand level?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Track the renewal at the level of the contract being renewed. If the master agreement is with the client, keep the renewal at client level; if the active contract sits with the brand, place it there. That choice decides who owns the follow-up, which notice period applies and when the renewal gets seen. This choice affects pipeline management, ownership, and follow-up for current and potential clients only when the agency is upselling or expanding the account.",
+            "text": "Track the renewal at the level of the contract being renewed. If the master agreement is with the client, keep the renewal at client level; if the active contract sits with the brand, place it there. That choice decides who owns the follow-up, which notice period applies and when the renewal gets seen.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -115,7 +115,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -139,7 +139,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",

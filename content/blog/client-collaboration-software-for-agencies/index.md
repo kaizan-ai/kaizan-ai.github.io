@@ -11,8 +11,8 @@ tags: [client collaboration software, client portal, client dashboard, client tr
 meta_title: "Client Collaboration Software: 8 Client Portals Compared"
 meta_description: "Client collaboration software for agencies: 8 portals and tools compared on price and fit, plus what clients should see and what to keep internal."
 keywords: [client collaboration software, client portal software, client portals for agencies, client dashboard software, client tracking, SuiteDash, Clinked, Copilot, Moxo]
-date_modified: 2026-12-03
-update_note: Pricing and statistics rechecked
+date_modified: 2026-12-10
+update_note: "CARE wording and links updated"
 meta_author: James Caples
 ---
 
@@ -34,7 +34,7 @@ Client collaboration software is the shared workspace between a service team and
 
 Vendors sell the two as one product, often positioning it as a collaboration platform or client collaboration platform, which is why shortlists go wrong. Buyers compare portal polish and miss the question underneath: what do you do with everything your team learns about the client that never belongs in a portal?
 
-Project management tools organise your team's work and sometimes add client seats. CRMs record contacts and deals. Neither is built for the client-facing surface, and neither tracks how the relationship is going. Our guide to client management software for agencies sorts the full market by type. This page covers the collaboration and portal slice.
+Project management tools organise your team's work and sometimes add client seats. CRMs record contacts and deals. Neither is built for the client-facing surface, and neither tracks how the relationship is going. Our guide to [client management software for agencies](/blog/client-software/client-management-software-for-agencies/) sorts the full market by type. This page covers the collaboration and portal slice.
 
 ## What Should Clients See, And What Should Stay Internal?
 
@@ -67,7 +67,7 @@ Proactivity lives in this lane too. 45% of marketers cite agency lack of proacti
 
 > “You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working.”
 >
-> Head of International Client Development, Agency Client I
+> Head of International Client Team, Agency Client I
 
 ## The 8 Best Client Collaboration Tools For Agencies, Compared
 
@@ -114,7 +114,7 @@ Teamwork is project management built for client work, helping teams assign tasks
 
 ### Kaizan
 
-Kaizan is client success software, and it serves the internal lane. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
+Kaizan is client success software, and it serves the internal lane: think of it as the [client intelligence engine](/blog/client-software/build-your-own-client-intelligence-engine/) behind the portal. It captures every client meeting, email and chat into a permissioned client memory, scores each relationship against CARE, Kaizan's predictive model for client relationships, supports resource management with clearer internal visibility, and gives the account team the next action to take. Integrations cover Gmail, Outlook, Microsoft Teams, Zoom, Slack, HubSpot and Salesforce ([Kaizan integrations](https://kaizan.ai/integrations/)). Security includes SOC 2 Type II, zero retention and per-role access ([Kaizan product](https://kaizan.ai/product/)).
 
 Kaizan does not host a client-facing portal. It sits behind whichever portal you choose, and it drafts the weekly client update from real conversations to help remote teams maintain seamless collaboration behind the portal so it stays current. Kaizan includes unlimited users, and starts with a [free 14-day trial](https://kaizan.ai/14-day-free-trial/) on your own data (get a quote).
 
@@ -134,7 +134,7 @@ Three limits apply. We did not run hands-on tests of every product for this edit
 
 A client dashboard comes in two kinds. The client-facing dashboard lives in the portal and shows progress and results. The internal dashboard is the one your leadership uses on Monday morning, and it answers a different question: which clients are healthy, which are at risk and why.
 
-A useful internal client dashboard software view shows every client in the book with a health score, the risks behind it, stakeholder coverage and the retainer renewal outlook, helping project managers and leadership monitor project progress and relationship risk together. Click a row and you see the conversations underneath. Kaizan scores health across four dimensions: client satisfaction, activity with stakeholders, relationship and interaction quality, and expansion opportunities, alongside the key metrics behind them. We explain the method in [how to measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
+A useful internal client dashboard software view shows every client in the book with a health score, the risks behind it, stakeholder coverage and the retainer renewal outlook, helping project managers and leadership monitor project progress and relationship risk together. Click a row and you see the conversations underneath. Kaizan scores health with CARE, its predictive model for client relationships, across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, with the conversation evidence behind each one. We explain the method in [how to measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
 
 The score earns trust because it comes from conversation evidence, not from a survey. In our benchmark, top and bottom accounts score identically on CSAT where it is measured (7.1 against 7.1). The difference is frequency: top accounts are measured 41 times a year against 14 for bottom accounts. Satisfaction surveys miss the early signal. Conversations carry it.
 
@@ -249,7 +249,7 @@ Adoption follows effort. The entire team will only use the portal if it removes 
 
 ## Next Step
 
-See the internal lane working on your own accounts with a free 14-day Kaizan trial.
+See the internal lane working on your own accounts with a [free 14-day Kaizan trial](/14-day-free-trial/).
 
 Pick the lane first. Then pick the tool.
 

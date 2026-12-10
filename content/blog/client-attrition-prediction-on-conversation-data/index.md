@@ -14,8 +14,9 @@ tags: [attrition prediction, conversation data, client health, predictive analyt
 youtube: JaRptiEo2u4
 video_title: "How Churn Prediction Works: One Account, Quiet Call to Risk Flag"
 video_duration: PT49S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+keywords: [client attrition prediction, client health, conversation data, predictive analytics]
+date_modified: 2026-12-10
+update_note: "Project Proof findings added"
 ---
 Client attrition prediction software, also called client churn prediction software, scores the likelihood that a client relationship ends before the client says a word. On conversation data specifically, that means it reads what gets said on calls, in emails, and in chat threads, not what gets clicked inside a product. That distinction is the whole story for professional services firms, because there is no login screen to measure.
 
@@ -60,10 +61,11 @@ A plain CRM is not on this list. A CRM stores what happened on a call if someone
 
 Every client who leaves takes recurring revenue with them, whether or not anyone was watching for the warning.
 
-Two findings from Kaizan's analysis of client accounts, drawn from calls and emails, change how that risk should be read.
+Three findings from Kaizan's analysis of client accounts, drawn from calls and emails, change how that risk should be read.
 
 - **Accounts that go on to grow show more risk conversation, not less.** Top-performing accounts surface about 2.2 times more risk phrases per year than bottom-performing ones (15.3 versus 6.9). The healthiest relationships are not the quiet ones. A quiet risk register on an active account is a warning sign, not a green light.
 - **Struggling accounts often say something first.** In a small sample of 26 struggling accounts, 38% (10 of 26) raised the same warning sign repeatedly across multiple periods before the relationship soured, which tracks with [what one agency found once it could see the warning](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/): clients who leave rarely leave without warning. The problem is that nobody was listening across every call, every email, and every account at once. Catching that moment, and [re-engaging before a client goes quiet for good](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/), is where most of the value sits.
+- **What changes before a cut is the mix of what clients say.** In the 8 weeks before a cut, 42% of what clients said was risk, against 29% before growth. Kaizan's client signals also showed delivery complaints rising 3 or more weeks before the client confirmed a cut, in 93% of accounts (compared with accounts heading for growth, not with every account). This sits alongside the first finding: healthy accounts raise more risks in total, but in the run-up to a cut, risk and delivery complaints take over a bigger share of the conversation. Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. These signals came before a cut; they don't cause one or guarantee it.
 
 Acting on these signals while there is still time, rather than after the retainer renewal is already lost, is where the revenue is protected. The calculation further down shows how to model that for your own book of clients.
 
@@ -83,7 +85,7 @@ Raw conversation does not predict anything on its own. It has to be turned into 
 
 - **Sentiment trend** over 30, 60, and 90 days, not a single sentiment snapshot. A client who was warm and has gone neutral is a stronger signal than one who has always been blunt.
 - **Risk mention frequency and trajectory.** A risk raised once is not alarming. The same concern raised across four consecutive weeks is.
-- **Response time and communication recency.** Days since the last meaningful contact, excluding automated emails. These are not reliable early warnings on their own, so read them alongside sentiment and risk mentions.
+- **Response time and communication recency.** Days since the last meaningful contact, excluding automated emails. These are not reliable early warnings on their own: in Kaizan's analysis of 302 client accounts, we didn't find evidence that slower client replies came before a cut. Read them alongside sentiment and risk mentions.
 - **Stakeholder coverage.** Is the relationship running through one person or several. This is context for the other signals, not a standalone warning.
 
 ### The model
@@ -109,7 +111,7 @@ A risk score becomes useful the moment it reaches a person with the context to a
 
 These two get used interchangeably, and they are related but not the same thing. Client attrition prediction is a single output: a risk score, usually expressed as a probability or a band. Health scoring is a diagnostic: it breaks a relationship into the dimensions that make it strong or fragile, so a team sees which one needs attention, not just that something is wrong.
 
-In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships, scores every client relationship across four dimensions (client satisfaction, activity with stakeholders, relationship strength and expansion opportunities) using more than 20 signals. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
+In practice, the best attrition prediction is a byproduct of good health scoring, not a replacement for it. [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships, scores every client relationship across four dimensions (Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities) using more than 20 signals. It is a forward-looking view of where a relationship is heading, not a retrospective score. A risk read calibrated against an organisation's own retained, grown, and lost accounts sits on top of that same scoring, so the attrition signal comes with the why already attached, not just a number.
 
 If a tool only gives a risk score with no breakdown underneath it, a team can see that an account is in trouble but not what to do about it. That is the gap a pure client attrition-prediction tool leaves, and the gap health scoring closes.
 
@@ -120,6 +122,8 @@ Take an anonymised account from Kaizan's own client portfolio, Agency Client A, 
 ![Watch one account go from quiet conversations to a risk flag](video.mp4)
 
 That silence was the flag, not a reassurance.
+
+![Agency Client A: overall CARE score fell from 1.5 to 1.4; Client Satisfaction 0.7, Activity with Stakeholders 2.5, Relationship Strength 2.1, Expansion Opportunities 0.4; conversation volume near zero in the latest window.](client-attrition-prediction-worked-example.png)
 
 *Video summary:* the clip follows one account from a run of quiet conversations to a risk flag. The account's score drops, the missing conversation volume is what stands out, and the platform recommends who to re-engage and when.
 
@@ -177,7 +181,7 @@ For a head of AI or technology taking this to a client security review, that las
 - **Training only on accounts that already left.** This produces a model that recognises failure after the fact and struggles to generalise to accounts struggling in a new way. Train on the full spread: retained, grown, and lost.
 - **Reading quiet accounts as healthy accounts.** The data says the opposite. A relationship with almost no conversation activity is one nobody has eyes on, which is a different problem from a relationship that is genuinely fine.
 - **Relying on a survey for the how-do-they-feel signal.** Where CSAT is actually measured, happy and struggling accounts often score close to identical. The real gap is how often anyone bothers to ask. A quarterly survey cannot catch a risk that develops over three weeks.
-- **Scoring the account but not the stakeholders inside it.** A relationship that looks fine in aggregate can still be running through a single contact on each side. That is a structural vulnerability a headline risk score will not show.
+- **Scoring the account but not the stakeholders inside it.** A relationship that looks fine in aggregate can still be running through a single contact on each side. That is a continuity risk worth knowing about, even though in Kaizan's analysis single-threading on its own did not show up as a warning sign before a cut. Read it as context for the other signals, not as a prediction.
 - **Shipping a score with no owner.** If a flagged account does not land on someone's desk with a suggested next step, the prediction changes nothing.
 
 ## How to get started in 30 days
@@ -187,7 +191,7 @@ For a head of AI or technology taking this to a client security review, that las
 3. **Week 3: calibrate against known outcomes.** Flag the accounts everyone already knows are shaky, and the ones everyone is confident about. Check whether the scores agree with what the team already knows. Disagreement here is useful information, not a failure.
 4. **Week 4: trial the action loop on five accounts.** Pick a small number of flagged accounts, assign an owner to each, and run the recommended next action. The point of the trial is to prove the loop from signal to action works before rolling it across the whole portfolio.
 
-**Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/) and the [Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/).
+**Related reading:** [early contact frequency benchmarks](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/), [how one agency group spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), [what a client health score is](https://kaizan.ai/knowledge-hub/), [how to measure client health with AI](/blog/client-health/measuring-client-health-with-ai/) and the [Client Service Benchmark 2026](/white-paper/).
 
 ## Frequently asked questions
 

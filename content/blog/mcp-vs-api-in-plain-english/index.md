@@ -1,26 +1,24 @@
 ---
 title: "MCP vs API in Plain English: What It Means for Client Data"
-meta_title: "MCP vs API in Plain English"
-meta_description: "MCP vs API in plain English: how each connects AI tools to client data, when to use which, and what it means for client success software."
+meta_title: "MCP vs API in Plain English: What It Means for Client Data"
+meta_description: "MCP vs API in plain English: how each connects AI tools to client data, when to use which, and what to ask vendors about access and security."
 keywords: [MCP vs API, Model Context Protocol, client data API, AI integrations]
 author: James Caples, Client Success Manager
 date: 2026-09-03
-date_modified: 2026-12-02
-author: James Caples
 category: POV
 topic: client-software
 excerpt: MCP vs API, explained without the tech jargon: why the difference decides whether your AI is a shortcut or a second brain for your client relationships.
 cover_alt: "Cartoon caveman between two stone tablets, one labelled API ('You ask') and one labelled MCP ('AI know how use thing'), beside the title 'MCP vs API'"
 cover: cover.png
 draft: false
-date_modified: 2026-12-03
-update_note: "Client quote anonymised and wording tightened"
+date_modified: 2026-12-10
+update_note: "Links, title and description updated"
 tags: [mcp, api, artificial-intelligence, client-intelligence, ai-for-cavemen]
 ---
 
 MCP and an API both connect software, but they do different jobs. An API is a fixed set of requests that a developer builds for one specific pair of systems. MCP is a shared standard that lets an AI read what a system offers and combine several of those requests itself, which is what makes questions about [client relationships](https://kaizan.ai/blog/client-software/client-relationship-is-an-operating-system/) answerable.
 
-Here is the same thing in full sentences, with no technical background needed. If you lead AI or technology, it also covers what to ask your vendors about access, security and prompt injection.
+Here is the same thing in full sentences, with no technical background needed. If you [lead AI or technology](/for/head-of-ai/), it also covers what to ask your vendors about access, security and prompt injection.
 
 ## The question everyone is actually asking
 
@@ -65,9 +63,11 @@ The comparison people use is a USB-C cable. One standard connector, so anything 
 | What comes back | A format built for other software to process | A form the AI can reason about and act on |
 | Combining several requests | Only in sequences someone anticipated and built a report for | The AI works out the sequence in the moment |
 
+![Without MCP, four AI tools and five systems need 20 point-to-point builds; with MCP as a hub, they need 9 connections.](mcp-vs-api-20-builds-vs-9.png)
+
 ## Where the caveman oversimplified: what the analogy leaves out
 
-In the reel, the friend already knows the answer. Not quite.
+In our AI for Cavemen reel, the friend already knows the answer. Not quite.
 
 Your AI still has to go and look things up, using tools somebody built. What changes is that it works out which of those tools to use, and in what order, in the moment, rather than following a script written by someone who was guessing at your job.
 
@@ -82,6 +82,8 @@ With MCP, you just ask. In your own words.
 A Senior Client Partner at one of our client agencies, Agency Client A, put it like this:
 
 > "I probably on a daily basis interrogate Kaizan, take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
+>
+> \- Senior Client Partner, Agency Client A
 
 That is the real payoff. Not another report. The ability to go digging through a whole client history without knowing in advance what you are looking for.
 
@@ -89,11 +91,11 @@ That is the real payoff. Not another report. The ability to go digging through a
 
 **MCP does not replace APIs.** It mostly sits on top of them. The API still moves the data. MCP is what makes that data make sense to an AI, and what saves you a bespoke build for every tool you want to connect.
 
-**It does not replace your security questions.** If anything, ask more of them. When the AI is choosing what to access rather than following a fixed script, you want to know exactly what it can and cannot reach.
+**It does not replace your security questions.** If anything, ask more of them, starting with [who owns your client data](/blog/client-software/your-data-is-yours/). When the AI is choosing what to access rather than following a fixed script, you want to know exactly what it can and cannot reach.
 
 **Ask specifically about prompt injection.** This is the one risk that is genuinely new. Because the AI reads text to decide what to do next, text it reads can try to instruct it. A malicious line buried in a document or an email can attempt to talk your AI into fetching something it should not, or sending it somewhere it should not go. A hardcoded integration cannot be talked into anything. Ask any vendor how they handle this before you connect anything.
 
-**It is only as good as what is underneath.** Connect an AI to a folder of raw meeting transcripts and you get a fast way to search transcripts. Connect it to a system that has already tracked every commitment, scored every relationship and flagged every risk, and you get something far more useful.
+**It is only as good as what is underneath.** Connect an AI to a folder of raw meeting transcripts and you get a fast way to search transcripts. Connect it to a system that has already tracked every commitment, scored every relationship and flagged every risk, and you get something far more useful. (If you are weighing up building that layer yourself, see [build your own client intelligence engine](/blog/client-software/build-your-own-client-intelligence-engine/).)
 
 ## What this looks like with Kaizan: the MCP server
 

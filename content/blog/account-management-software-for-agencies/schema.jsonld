@@ -93,8 +93,8 @@
       "@type": "SoftwareApplication",
       "@id": "@@ROOT@@/#kaizan-product",
       "name": "Kaizan",
-      "applicationCategory": "Client intelligence platform",
-      "description": "Best for: Agencies and professional services firms running retained client portfolios. Client intelligence platform; priced by number of clients.",
+      "applicationCategory": "Client success software",
+      "description": "Best for: Agencies and professional services firms running retained client portfolios. Client success software; priced per client, quote-based, unlimited users.",
       "url": "@@ROOT@@/product/",
       "publisher": {
         "@id": "https://kaizan.ai/#organization"
@@ -303,7 +303,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Account Management Software for Agencies (2026 Compared)",
-      "description": "What account management software is, how it differs from a CRM, the features worth paying for, and 10 tools compared with 2026 pricing for agencies.",
+      "description": "Account management software for agencies: how it differs from a CRM, the features worth paying for, a one-page account plan and 10 tools compared by type.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -391,7 +391,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -402,7 +403,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "What account management software is, how it differs from a CRM, the features worth paying for, and 10 tools compared with 2026 pricing for agencies.",
+      "description": "Account management software for agencies: how it differs from a CRM, the features worth paying for, a one-page account plan and 10 tools compared by type.",
       "abstract": "Account management software is the system that tracks a client relationship after the sale closes: who the stakeholders are, how healthy the relationship is, what's been promised, and what's at risk. For agencies and professional services firms, the best tools go beyond a CRM's contact record to cover health scoring, stakeholder coverage and portfolio-wide risk. A client relationship lives in meetings and inboxes, not deal stages. This guide is for a Head of Client Service building the case for a tool, or a Head of Ops/COO who has to defend the cost and the adoption risk.",
       "image": [
         "https://kaizan.ai/assets/img/blog/account-management-software-for-agencies/account-management-software-10-tools-by-type.png"

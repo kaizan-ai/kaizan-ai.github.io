@@ -8,15 +8,14 @@ category: POV
 topic: qa
 excerpt: How AI helps client service teams spread across markets stay aligned on clients and stakeholders with different requirements.
 cover: img-1.png
-cover_alt: "Title card beside the title Using AI to increase alignment in multi-market Client Service teams"
+cover_alt: "Title card: AI for multi-market client service teams: Q&A on alignment, with the quote “I never felt so much in control of our clients as I do now.” from the Head of International Client Development, Agency Client I."
 draft: false
 meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A."
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Heading, links and intro tidied
 ---
 
 Looking after an expanding multi-market client service team which traverses a global footprint is no easy task. Layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes it even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
-
-Looking after an expanding team which traverses a global footprint is no easy task. Layering in the complexity of client service management with clients and stakeholders with different requirements and ways of working makes it even more challenging. But, with new Client Services (CS) Platforms coming to market which improve the way CS managers engage with clients, managing the professional services side of the business is becoming easier. Multi-market client teams create challenges, but managing CS teams where there is a significant amount of remote working compounds the problem and creates risks with visibility and alignment.
 
 With offices across Europe, Australia and the US and a footprint of more than 90 markets, performance marketing and technology company, Tradedoubler, are no strangers to the challenges of managing a team spread across multiple regions. Adding to that complexity are teams who work across the same client and multiple regions!
 
@@ -37,10 +36,10 @@ A. One of the notable areas for us has been understanding client sentiment bette
 
 A. Definitely, implementing AI has helped improve professionalism. We want to be as organised and action driven as possible. Having an AI tool, such as Kaizan, means we can focus more on the dialogue with the client. We are finding as Kaizan generates a transcript of every client meeting and includes the summary and actions from those meetings, it has allowed the team to have that extra focus time. Also, being able to send out timely follow up notes from all our meetings which include clear actions not only makes everyone accountable but also shows professionalism.
 
-**Q. It’s a great point, adding that level of professionalism into every interaction is important to maintaining healthy client relationships and client excellence. Obviously healthy relationships are associated with client retention and increased revenues so it’s a win-win. How are you finding the data points you’re getting from AI supporting your CS teams?**
+## Q. It’s a great point, adding that level of professionalism into every interaction is important to maintaining healthy client relationships and client excellence. Obviously healthy relationships are associated with client retention and increased revenues so it’s a win-win. How are you finding the data points you’re getting from AI supporting your CS teams?
 
 A. We definitely find that we can improve client relationships with objective data points and we can get those data points from Kaizan. It’s not all complex data either, some of those data points allow us to understand how much time we spend on our clients and how often we interact with them which is super important to know. We want to remain relevant and be top of mind with our clients so being able to monitor our client interactions is super important. Given how global we are, with some of our clients we have a lot of contacts client side and it’s important that we touch base with all of them, AI allows us to track whether we’re doing a good job of maintaining those relationships.
 
-Read more about Tradedoubler: [how Tradedoubler is quantifying client conversations](https://kaizan.ai/blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/) and [Tradedoubler’s 20 percent efficiency gain](https://kaizan.ai/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/). See how Kaizan supports [performance marketing teams](https://kaizan.ai/for/performance/). Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Read more about Tradedoubler: [how Tradedoubler is quantifying client conversations](https://kaizan.ai/blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/) and [Tradedoubler’s 20 percent efficiency gain](https://kaizan.ai/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/). See how Kaizan supports [performance marketing teams](https://kaizan.ai/for/performance/). Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
-**Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
+**Related reading:** [stakeholder mapping for multi-contact accounts](/blog/playbooks-and-templates/stakeholder-mapping-101/), [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), [a Managing Partner on client service](/blog/qa/cs-leader-qa-hannah-carthy-verkeer/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

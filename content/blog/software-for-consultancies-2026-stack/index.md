@@ -10,10 +10,10 @@ cover_alt: "Five cards showing the five jobs of a consultancy software stack: wi
 draft: false
 tags: [consultancy software, client success, psa, tech stack, client retention]
 meta_title: "Software for Consultancies 2026: 12 Tools by Job to Be Done"
-meta_description: "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients."
+meta_description: "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients and a worked ROI model."
 keywords: [software for consultancy, software for consultancy firms, consulting software, professional services management software, PSA software, consultancy tech stack, client success for consultancies]
-date_modified: 2026-12-03
-update_note: "Statistics, quotes and sources rechecked"
+date_modified: 2026-12-10
+update_note: "Quotes, wording and schema updated"
 meta_author: James Caples
 ---
 
@@ -29,13 +29,13 @@ Software for consultancy firms covers five jobs: winning work, planning and staf
 
 ## What Software For Consultancy Firms Is, And What It Is Not
 
-Software for consultancy firms is consulting software, or management software for consultants, used to run the cycle from first meeting to retainer renewal. It is not one product. Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category. Professional services management software covers the middle jobs, so software for consultants that stops there leaves the fifth job, keeping clients, on a spreadsheet. For the wider picture across every kind of client-service team, see the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/).
+Software for consultancy firms is the set of tools a consulting business uses from first meeting through project delivery and retainer renewal. It is not one product. The phrase gets applied to CRM software, project management software, billing suites and AI assistants as if they were interchangeable. They are not. Each does one job, and buying the wrong type for your problem is the most expensive mistake in the category. Professional services management software covers the middle jobs, so software for consultants that stops there leaves the fifth job, keeping clients, on a spreadsheet. For the wider picture across every kind of client-service team, see the [client service tech stack](https://kaizan.ai/blog/client-software/client-service-tech-stack/), and for agencies specifically, [the agency software stack in 2026](/blog/client-software/agency-software-stack-2026/).
 
 This guide sorts the market by the job each tool does, so you can match your problem to a type before you compare vendors. I wrote it for CEOs and CFOs who sign off the spend, and for COOs who carry the rollout. If you are the CEO or CFO, the question to take away is which clients are at risk, what the evidence is, and what protecting that revenue costs.
 
 ### What Professional Services Management Software Does
 
-Professional services management software, often called professional services automation, runs the delivery and money side of a services business. It handles resource planning, resource management, resource allocation, time capture, project budgets, project accounting, financial management, financial forecasting, invoicing, profitability reporting, financial reporting and profitability by engagement. A PSA answers "are we staffed, are we billing, are we improving project profitability, and are project margins holding up." It does not answer "is this client happy, and will they renew."
+Professional services management software, often called professional services automation, runs the delivery and money side of a services business. It handles resource planning, time capture, project budgets, project accounting, invoicing and profitability reporting by engagement. A PSA answers "are we staffed, are we billing, and are project margins holding up." It does not answer "is this client happy, and will they renew."
 
 That second question sits outside most PSA data models. The signals live in client emails, calls and messages. That gap is the reason this guide treats keeping clients as its own job. [What CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/) explains the same gap from the CRM side.
 
@@ -53,19 +53,19 @@ Here is the stack map, with key features grouped by the jobs each tool supports.
 
 ### Win Work: CRMs And Proposal Tools
 
-A CRM holds contacts, companies and deals, and it helps teams track the sales pipeline and handle pipeline management. It tells you what is in the pipeline, who owns it, and keeps records for existing clients and multiple clients in one place. HubSpot and Salesforce dominate here. Both do the job well for sales. But as CRM software, neither was built to interpret client communication from a client's inbox, so relationship data still depends on people typing it in.
+A CRM holds contacts, companies and deals. It tells you what is in the pipeline, who owns it, and keeps client records in one place. HubSpot and Salesforce dominate here. Both do the job well for sales. But as CRM software, neither was built to interpret client communication from a client's inbox, so relationship data still depends on people typing it in.
 
 ### Plan: Resource And Capacity Tools
 
-Resource management software and planning tools show who is free, who is overbooked, what next month looks like, and whether you have enough team capacity, the right skills, and stronger resource allocation across upcoming work. Float is a dedicated option, and the best tools also support different billing model needs, including fixed fee and time and materials work. Many PSA suites include planning, so check what you already own before you buy a separate tool.
+Resource management software and planning tools show who is free, who is overbooked, what next month looks like, and whether you have the capacity and skills for upcoming work. Float is a dedicated option. Many PSA suites include planning, so check what you already own before you buy a separate tool.
 
 ### Deliver: Project Management Software And Work Management
 
-Work management tools run tasks, timelines and approvals as a project management system or project management software solution. monday.com is a common choice. These tools organise delivery across project planning, task management, and client collaboration. They help coordinate multiple clients, but they do not tell you whether the client on the other end is satisfied with it.
+Work management tools run tasks, timelines and approvals. monday.com is a common choice. These tools organise delivery, but they do not tell you whether the client on the other end is satisfied with it.
 
 ### Bill: PSA, Time Tracking And Invoicing
 
-This is the largest group and the one most associated with software for consultants, often functioning as accounting software for project-based firms. It splits into full suites (Kantata, Deltek Vantagepoint, Scoro, Productive, Accelo) and lighter time and invoicing tools (Harvest). Suites tie time to budgets and margin, while adding expense tracking, expense management, billable hours, and connected financial data for clearer profitability. Lighter tools capture hours and send invoices.
+This is the largest group and the one most associated with software for consultants. It splits into full suites (Kantata, Deltek Vantagepoint, Scoro, Productive, Accelo) and lighter time and invoicing tools (Harvest). Suites tie time and expenses to budgets and margin. Lighter tools capture hours and send invoices.
 
 ### Keep: Client Success Software
 
@@ -95,9 +95,9 @@ Account teams rate every client red, amber or green once a month. The rating ref
 ![Before and after view of a monthly RAG spreadsheet replaced by an evidence-based client portfolio.](software-for-consultancies-spreadsheet-vs-portfolio.png)
 
 
-> "monthly rag reports... They rely often on people's memory."
+> "You're relying on human error and you're relying on them not looking at things with rose colored glasses. Kaizan is impartial and will say, hey, look guys, this guy's not happy."
 >
-> Head of Client Services, Agency Client A
+> COO, Agency Client A
 
 A rating built on memory arrives late and skews optimistic. People do not volunteer bad news about their own accounts.
 
@@ -129,9 +129,9 @@ Revenue in a consultancy concentrates. Leaders know it, and they cannot see it m
 
 For a CFO, that is concentration risk with no early-warning system. For a CEO, it is the question that arrives from the board: which clients are at risk, and what is your evidence? Another leader we work with framed it as a revenue question:
 
-> "Client health is a very big indicator for hitting those revenue numbers. And that's what I need to know."
+> "I just want to know, is my revenue at risk? Client health is a very big indicator for hitting those revenue numbers. And that's what I need to know."
 >
-> Executive, Agency Client C
+> CEO, Agency Client E
 
 Industry data adds context. First Page Sage reports 79% client retention for professional services ([First Page Sage, November 2026](https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/)). Treat any single benchmark as directional, because retention is measured differently from firm to firm.
 
@@ -145,7 +145,7 @@ If your people have to type it, it will be wrong or missing. Look for automatic 
 
 ### Scoring: An Evidence-Based Health Score
 
-A score should come from conversation evidence, not opinion. Our approach is CARE, the predictive model for client relationships. It scores every relationship across four dimensions: Client satisfaction, Activity with stakeholders, Relationship strength and Expansion opportunities, using more than 20 signals. It shows where a relationship is heading before the retainer renewal conversation. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
+A score should come from conversation evidence, not opinion. Our approach is CARE, the predictive model for client relationships. It scores every relationship across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, using more than 20 signals. It shows where a relationship is heading before the retainer renewal conversation. Whatever tool you pick, ask how the score is built and what evidence sits behind each number.
 
 ### Alerting: Early Warnings With A Next Step
 
@@ -153,11 +153,11 @@ An alert without an action is noise. Good alerts name the account, the signal (s
 
 ### Reporting And Portfolio View
 
-Leadership needs one page: revenue at risk, scope expansion in flight, which accounts need attention this week. A PSA gives you a financial portfolio view, with financial reporting that helps finance teams see changes in real time instead of waiting for month-end. Client success software gives you a relationship portfolio view. You need both, and the connected reporting should support project profitability and profitability reporting, not just portfolio summaries.
+Leadership needs one page: revenue at risk, scope expansion in flight, which accounts need attention this week. A PSA gives you a financial portfolio view. Client success software gives you a relationship portfolio view. You need both.
 
 ### Integrations
 
-A new tool earns a place by connecting to the ones you run. Check HubSpot, Salesforce, Microsoft Teams, Slack, Zoom, Google Meet, Gmail and Outlook, plus your project tools. Kaizan connects to monday.com, Asana and Notion, plus HubSpot and Salesforce, and offers an API and MCP for everything else, so it adds a layer without replacing your stack ([integrations](https://kaizan.ai/integrations/)). Connected project and financial data also improves financial management across systems.
+A new tool earns a place by connecting to the ones you run. Check HubSpot, Salesforce, Microsoft Teams, Slack, Zoom, Google Meet, Gmail and Outlook, plus your project tools. Kaizan connects to monday.com, Asana and Notion, plus HubSpot and Salesforce, and offers an API and MCP for everything else, so it adds a layer without replacing your stack ([integrations](https://kaizan.ai/integrations/)).
 
 ### Permissions And Security: Engagement-Level Access
 
@@ -216,7 +216,7 @@ Pricing models are listed rather than dollar figures for most tools, because thi
 
 ### Deltek Vantagepoint
 
-**What it is:** project-based ERP and PSA. **Best for:** firms that want accounting, projects and CRM under one roof, especially consulting firms managing multiple service lines. **Pricing:** quote-based. **Limitation:** scope, implementation effort, and for larger teams, whether it supports multi entity reporting as they grow. **Verdict:** a heavyweight for the Bill job. Billable utilisation fell to 66.4% in 2025, down from 68.9% in 2024, below the 75% threshold SPI considers optimal (SPI Professional Services Maturity Benchmark 2026, via [Deltek](https://www.deltek.com/en-gb/blog/professional-services-benchmarks)), which is why COOs invest here.
+**What it is:** project-based ERP and PSA. **Best for:** firms that want accounting, projects and CRM under one roof, especially consulting firms managing multiple service lines. **Pricing:** quote-based. **Limitation:** scope and implementation effort. **Verdict:** a heavyweight for the Bill job. Billable utilisation fell to 66.4% in 2025, down from 68.9% in 2024, below the 75% threshold SPI considers optimal (SPI Professional Services Maturity Benchmark 2026, via [Deltek](https://www.deltek.com/en-gb/blog/professional-services-benchmarks)), which is why COOs invest here.
 
 ### Accelo
 
@@ -301,20 +301,20 @@ This is a model, not a forecast, and no one has published hard data on outcomes 
 
 **At 50 people**, add resource planning and a PSA, because utilisation and margin start to leak as the firm takes on more projects. Relationships now span several partners. Spreadsheet RAG reports begin to fail, and a lighter client-health process is worth building.
 
-**At 200 people and above**, this is the point where a consulting business needs connected systems, not separate point tools, and all five jobs, with the fifth no longer optional. Concentration risk is visible in the board pack, and no single person knows every account. This is where the Keep layer earns its place, and where Kaizan fits best, at roughly 150 or more people.
+**At 200 people and above**, this is the point where you need all five jobs, with the fifth no longer optional. Concentration risk is visible in the board pack, and no single person knows every account. This is where the Keep layer earns its place, and where Kaizan fits best, at roughly 150 or more people.
 
 ## What Changed When Firms Added A Client Success Layer
 
 Three firms describe the shift in their own words.
 
 
-> "We've had numerous occasions where we've been able to spot and identify high-risk clients that potentially were going to leave."
+> "Kaizan provides a view of the real-time sentiment and service levels across our clients."
 >
-> Managing Director, Agency Client G
+> Mark Raymond, Co-founder, Anything Is Possible
 
 > "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 >
-> Derek Grant, Head of Tradedoubler Business Unit
+> Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit
 
 > "It is the one tool that whenever we have efficiency discussions or cost cutting discussions or budget discussions, it is never even on the table to discuss Kaizan."
 >
@@ -326,7 +326,7 @@ One boundary example matters for consultancies. A global consultancy we work wit
 
 ### What Software Does A Consultancy Need?
 
-Software for consultancy firms covers five core jobs as its key features: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.
+Software for consultancy firms covers five jobs: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.
 
 ### How Much Does Software For A Consultancy Cost?
 

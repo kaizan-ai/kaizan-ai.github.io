@@ -178,7 +178,7 @@ def _rewrite_img(match: re.Match, slug: str) -> str:
     return tag
 
 
-_CALLOUT_H2 = re.compile(r'^(the short (answer|version)|key takeaways|tl;?dr|in short)\b', re.I)
+_CALLOUT_H2 = re.compile(r'^(the short (answer|version)|key takeaways|highlights from the interview|tl;?dr|in short)\b', re.I)
 _FAQ_H2 = re.compile(r'\b(frequently asked questions|faqs?)\s*$', re.I)
 
 
@@ -335,7 +335,9 @@ def _logo_cell(cell_html: str) -> str:
             rest = text[len(name):].strip()
             rest_html = f'<span class="kz-tl-note">{rest}</span>' if rest else ''
             if _logo_ratio(path) >= 2:
-                logo = f'<img class="kz-tl-wm" src="{src}" alt="{text[:len(name)]}">'
+                # alt="" plus visible-to-extractors text: a bare <img alt> is dropped by text extraction,
+                # which left these cells empty.
+                logo = f'<img class="kz-tl-wm" src="{src}" alt=""><span class="kz-sr-only">{text[:len(name)]}</span>'
             else:
                 logo = f'<img class="kz-tl-icon" src="{src}" alt="">{text[:len(name)]}'
             return f'<span class="kz-tl">{logo}</span>{rest_html}'

@@ -1,0 +1,18 @@
+{
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "@@PAGE@@#howto",
+      "name": "How to run a voice of the client programme",
+      "inLanguage": "@@LANG@@",
+      "mainEntityOfPage": {"@id": "@@PAGE@@"},
+      "step": [
+        {"@type": "HowToStep", "position": 1, "name": "Write the charter before you collect anything", "text": "Write down what the programme is for, which accounts it covers, who owns it and how often it is reviewed."},
+        {"@type": "HowToStep", "position": 2, "name": "Choose your voice of the client research methods", "text": "Run structured conversation, a short infrequent survey and unprompted feedback in parallel, weighted toward conversation."},
+        {"@type": "HowToStep", "position": 3, "name": "Run the survey clients will actually answer", "text": "Keep it to four questions, sent from a person, asked the same way every time."},
+        {"@type": "HowToStep", "position": 4, "name": "Tag and analyse client feedback", "text": "Log every theme in one table with four columns: Theme, Evidence, Owner and Action."},
+        {"@type": "HowToStep", "position": 5, "name": "Close the loop and act on what you heard", "text": "Assign an owner and a deadline, tell the client what changed, and roll patterns up to the portfolio each month."}
+      ]
+    }
+  ]
+}

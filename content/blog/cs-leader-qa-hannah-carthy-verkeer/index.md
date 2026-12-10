@@ -9,7 +9,10 @@ category: POV
 topic: qa
 excerpt: A Managing Partner at a digital marketing agency on running a digital marketing agency and keeping client service on track.
 cover: img-1.png
+cover_alt: "Title card: Client success leader Q&A, Hannah Carthy, MD at Verkeer, on client service"
 draft: false
+date_modified: 2026-12-10
+update_note: Related Q&A links added
 ---
 
 **Managing Partner, Agency Client Q**
@@ -33,5 +36,7 @@ There’s a couple of different ways: firstly for our client services to take ca
 ## What does the future of client service look like? What changes do you expect?
 
 That’s a difficult one as 12 months ago we probably wouldn’t have imagined AI playing such a role already, I think for us the key is going to be that clients feel the same care and attention whilst we find ways to scale that up without increasing head count.
+
+**More client service leader Q&As:** [a co-founder on frictionless client experience](https://kaizan.ai/blog/qa/cs-leader-qa-mark-raymond/) and [AI for multi-market client service teams](https://kaizan.ai/blog/qa/qa-ai-multi-market-alignment/).
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
