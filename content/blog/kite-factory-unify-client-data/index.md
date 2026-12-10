@@ -87,6 +87,8 @@ One of the biggest gains has been the level and frequency of information availab
 >
 > \- Managing Partner, Operations, Agency Client K
 
+![Quote card: “The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.” Gabriella Krite, Managing Partner of Operations, The Kite Factory](kite-factory-unify-client-data-visibility-quote.png)
+
 With all client conversations captured and analysed, teams can:
 
 • quickly understand the status of any client  

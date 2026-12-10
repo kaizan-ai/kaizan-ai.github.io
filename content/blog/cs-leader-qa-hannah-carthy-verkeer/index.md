@@ -9,6 +9,7 @@ category: POV
 topic: qa
 excerpt: A Managing Partner at a digital marketing agency on running a digital marketing agency and keeping client service on track.
 cover: img-1.png
+cover_alt: "Title card: Client success leader Q&A, Hannah Carthy, MD at Verkeer, on client service"
 draft: false
 date_modified: 2026-12-10
 update_note: Related Q&A links added
