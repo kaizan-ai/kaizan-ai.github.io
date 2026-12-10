@@ -7,12 +7,13 @@ category: POV
 topic: playbooks-and-templates
 excerpt: Strategic client management is an ongoing process that involves building and maintaining strong relationships with clients to achieve business objectives. It requires a…
 meta_title: "Strategic Client Management: Key Principles"
-meta_description: "What strategic client management is, why it matters, the main challenges from time to expectations, and how to build the strategy."
+meta_description: "Strategic client management explained: what it is, why it matters for retention and growth, the five main challenges and how account managers build the skills."
 cover: img-1.png
 cover_alt: "Black Kaizan title card with the words Key Principles in Strategic Client Management, with Strategic highlighted in yellow"
 draft: false
 schema: true
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Benchmark data and links added
 author: James Caples
 ---
 
@@ -46,7 +47,7 @@ In practice, this means identifying key clients and creating a structured method
 
 - Creating a strategic plan for how to develop the relationship with the client, including resources and goals.
 
-- Monitoring the relationship on an ongoing basis to reduce risk and generate actionable insights from data while identifying opportunities to expand.
+- Monitoring the relationship on an ongoing basis, for example with [client health scoring](/blog/client-health/measuring-client-health-with-ai/), to reduce risk and generate actionable insights from data while identifying opportunities to expand.
 
 Identifying key clients usually starts with [client segmentation](https://kaizan.ai/blog/playbooks-and-templates/client-segmentation/), and a [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) is a practical way to build each client’s profile.
 
@@ -82,7 +83,7 @@ One way to overcome this challenge is to create a daily or weekly schedule and s
 
 Another option is to use a prioritisation grid to differentiate important tasks from urgent ones, then focus on important over urgent whenever you can.
 
-There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/) is client success software powered by AI, created for client service teams. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients. It also tracks customer success KPIs such as client sentiment, time since last contact and stakeholder coverage across the book.
+There are many tools designed to increase the productivity of client service teams, they all vary and offer a range of different features. [Kaizan](https://kaizan.ai/) is client success software powered by AI, created for client service teams. Kaizan automatically captures meeting minutes and generates a meeting summary with action items which can be emailed directly to clients. It also tracks client success signals such as client sentiment, time since last contact and stakeholder coverage across the book, and [CARE](/product/#health-model), Kaizan's predictive model for client relationships, scores each account on Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities.
 
 ### Client expectations
 
@@ -90,7 +91,7 @@ It can be difficult to meet all of a client’s expectations. They may have unre
 
 An important part of overcoming this challenge is to set realistic expectations with the client from the beginning. Be clear about what you do and don’t provide, how quickly you can respond to requests, and your team’s availability. If the client has employees working around the clock and you don’t, then they need to know what hours they can get hold of your team to troubleshoot an issue or answer an urgent question.
 
-Keep the client updated on the progress of their account. That way, they’ll know what to expect and when. This prevents uncertainty, which most people find uncomfortable, or the client filling gaps with their own desires and assuming that these will be met.
+Keep the client updated on the progress of their account, and use a regular [quarterly business review](/blog/playbooks-and-templates/what-is-a-qbr/) to check progress against their goals. That way, they’ll know what to expect and when. This prevents uncertainty, which most people find uncomfortable, or the client filling gaps with their own desires and assuming that these will be met.
 
 Even within the boundaries you’ve set, you need to understand what assumptions and expectations the client will have, and work to these when it’s practical. If they expect a follow-up email after each call, then it’s better to take a few minutes to do that than to leave them frustrated. And if there are expectations you won’t meet, then being aware of them means that you can warn the client of this and manage the fallout.
 
@@ -100,7 +101,7 @@ Keep track of what you’ve said that you will do, as your words also set expect
 
 Strategic client management is all about building effective working relationships. Account managers need to build and maintain strong relationships with their clients, acting as a strategic advisor for important client relationships. This allows them to understand the clients’ needs, build trust with them, and anticipate problems before they happen.
 
-This means keeping in touch with the client on a regular basis, and working across cross functional teams when needed to keep the relationship strong; this keeps the connection alive and provides the client with an opportunity to bring up small concerns that might otherwise be left to drag on. It reinforces the positive bond between you, and with it the loyalty that you want to foster from clients.
+This means keeping in touch with the client on a regular basis, and working across cross functional teams when needed to keep the relationship strong; this keeps the connection alive and provides the client with an opportunity to bring up small concerns that might otherwise be left to drag on. It reinforces the positive bond between you, and with it the loyalty that you want to foster from clients. Cadence matters here: in Kaizan's [Client Service Benchmark 2026](/white-paper/), the strongest client accounts had 5.8 calls a month against 2.3 for the weakest, about 2.5 times as many.
 
 A structured [client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/) helps keep this consistent, and a [client advisory board](https://kaizan.ai/blog/playbooks-and-templates/create-a-client-advisory-board/) gives key clients a formal voice. This is partly about getting to know the client’s representatives on a personal level. Take the time to ask about them, not just the business, and to show an interest in them as people. This will help to humanise the interactions and to create a connection that’s about more than client and provider.
 
@@ -188,6 +189,6 @@ Identifying key clients usually starts with client segmentation. A stakeholder m
 
 There are four routes: reading, going to events, gaining hands-on experience and taking a rounded approach that combines them. Experience across a wide range of clients and sectors is often the most valuable. Whatever you read or attend, apply what you learn to real accounts.
 
-Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Stakeholder analysis and [client workshops](https://kaizan.ai/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) are good places to put these principles into practice. Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

@@ -23,7 +23,7 @@
           "name": "Who should own CRM hygiene?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CRM hygiene should be owned by someone with the authority to enforce process, not just fix records after the fact. In most firms that means a RevOps, Sales Ops or client service operations lead, with each account's named owner answerable for the records and risk flags on their own accounts. That owner should set clear data entry standards so teams capture information the same way from the start. They should also maintain data governance policies so records stay consistent over time.",
+            "text": "CRM hygiene should be owned by someone with the authority to enforce process, not just fix records after the fact. In most firms, that means a client service operations lead, with each account's named owner answerable for the records and risk flags on their own accounts. That owner should set clear data entry standards so teams capture information the same way from the start. They should also maintain data governance policies so records stay consistent over time.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -32,7 +32,7 @@
           "name": "What if a client ignores a warning or recommendation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That happens. A score or alert is not there to force a reaction. It is there to help your team spot risk earlier, respond more consistently, and keep a record of what was raised and when. Even if the client does nothing, cleaner records still support the sales process and preserve context for the team. Over time, that matters. Patterns become easier to see, handovers get smoother, and you are less reliant on memory or scattered notes.",
+            "text": "That happens. A score or alert is not there to force a reaction. It is there to help your team spot risk earlier, respond more consistently, and keep a record of what was raised and when. Even if the client does nothing, cleaner records still support renewal and new-business work and preserve context for the team. Over time, that matters. Patterns become easier to see, handovers get smoother, and you are less reliant on memory or scattered notes.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -41,7 +41,7 @@
           "name": "How do you prove CRM hygiene is working?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Track a small scorecard over time: duplicate rate, bounce rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures, month after month, without a manual push. If those numbers keep improving, your hygiene efforts are probably working. Improved data accuracy often shows up later in conversion rates and client satisfaction, not just cleaner fields. For teams that want a practical framework, this guide to measuring CRM data quality is useful.",
+            "text": "Track a small scorecard over time: duplicate rate, field fill rate, response times, and time spent updating records manually. The best proof is movement in data completeness alongside those measures. If those numbers are improving, your hygiene efforts are probably having a real effect.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -50,7 +50,7 @@
           "name": "What tasks should I automate to improve CRM hygiene?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual. Keep judgement calls, such as whether to escalate a risk, with a named human. Automation should also support data enrichment for missing account and stakeholder details. It should flag incomplete records before they affect reporting or follow-up. You can also automate ownership rules, lifecycle updates, and prompts to close out inactive opportunities so records stay usable without relying on memory.",
+            "text": "Start with the work your team forgets or avoids: duplicate detection, reminder nudges, field validation, stale-record alerts, and activity logging. These are repetitive, easy to standardise, and often the first source of data decay when left manual. Keep judgement calls, such as whether to escalate a risk, with a named human. Automation should also flag incomplete records before they affect reporting or follow-up. You can also automate ownership rules and prompts to close out inactive opportunities so records stay usable without relying on memory.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -142,7 +142,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -166,7 +166,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -260,7 +262,7 @@
           "@type": "HowToStep",
           "position": 6,
           "name": "Set a review cadence and a scorecard",
-          "text": "Pick a cadence, monthly is typical, and a small set of numbers to check: percentage of accounts with a current stakeholder record, percentage with a sentiment or risk flag updated in the last 30 days, and the number of accounts where no senior contact has happened in over six weeks. This is the scorecard that makes hygiene visible to leadership without anyone combing through individual records."
+          "text": "Pick a cadence, monthly is typical, and a small set of numbers to check: percentage of accounts with a current stakeholder record, percentage with a sentiment or risk flag updated in the last 30 days, and the number of accounts where no senior contact has happened in over six weeks. This is the scorecard that makes hygiene visible to leadership without anyone combing through individual records. To see where the review sits in the wider account routine, use our client relationship management process."
         }
       ]
     },

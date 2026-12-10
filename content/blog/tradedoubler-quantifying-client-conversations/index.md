@@ -7,14 +7,14 @@ category: POV
 topic: ai-for-client-service
 excerpt: A Director of AI shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.
 meta_title: "Tradedoubler: Quantifying Client Conversations"
-meta_description: "A Director of AI at Tradedoubler on standardising client data across markets and turning client feedback into product decisions."
+meta_description: "How Tradedoubler's Director of AI uses Kaizan to standardise client data across markets, quantify client feedback and turn conversations into product decisions."
 cover: img-1.png
 cover_alt: "Title card with the headline 'Most AI Strategies Are Missing the Most Valuable Data Source: Client Conversations' and the Kaizan logo."
 draft: false
 tags: [affiliate-marketing, client-relationship, artificial-intelligence, ai-strategy, ai]
 schema: true
-date_modified: 2026-12-03
-update_note: Wording and claims rechecked
+date_modified: 2026-12-10
+update_note: FAQ, quote and internal links added
 ---
 
 **A Director of AI, Agency Client O, shares how AI is helping standardise global operations, quantify client feedback, and turn conversations into structured data for product and business decisions.**
@@ -168,6 +168,8 @@ This opens up new possibilities for:
 
 - more advanced internal AI workflows
 
+If you are planning how agents will reach that data, our explainer on [MCP versus API](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) covers the two main routes.
+
 For AI leaders, this represents a shift from isolated tools to **connected systems built on client data.**
 
 ## **The Impact**
@@ -190,10 +192,28 @@ This enables them to:
 
 For AI leaders, the ability to turn unstructured communication into structured intelligence is becoming a key competitive advantage.
 
-That creates stronger strategies built from client evidence.
+That creates stronger strategies built from client evidence. The commercial side shows up too, as Tradedoubler's VP Operations puts it:
+
+> “Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit.”
+>
+> \- Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
 >
 > \- Director of AI, Agency Client O
 
-**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
+## Tradedoubler And Kaizan FAQs
+
+### How Does Tradedoubler Use Kaizan?
+
+Tradedoubler uses Kaizan to turn client conversations across its markets into structured data. Teams can see how often an issue or piece of positive feedback comes up, at client, country and team level, and use that to support product and business decisions.
+
+### What Problem Did Tradedoubler Need To Solve?
+
+Each country ran its own processes and client relationships, so client insight was local and largely anecdotal. Leaders found it hard to tell how widespread an issue was, which themes mattered most and where to act first.
+
+### How Can Client Conversation Data Support AI Agents?
+
+The structured dataset Kaizan builds from client conversations can feed internal AI agents and proofs of concept, giving them real client context to work from. For the build-or-buy view of that data layer, see our guide to [building your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/).
+
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), [how Tradedoubler targets 20% greater operational efficiency](https://kaizan.ai/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

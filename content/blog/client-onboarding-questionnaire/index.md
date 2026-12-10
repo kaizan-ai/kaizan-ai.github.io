@@ -1,6 +1,6 @@
 ---
 title: "Client Onboarding Questionnaire: 40 Questions for New Agency Clients"
-meta_title: "Client Onboarding Questionnaire: 40 Questions"
+meta_title: "Client Onboarding Questionnaire: 40 Questions for Agencies"
 date: 2026-11-10
 author: James Caples, Client Success Manager
 category: POV
@@ -11,8 +11,8 @@ cover: onboarding-stakeholder-map.png
 draft: false
 tags: [client onboarding, onboarding questionnaire, new client onboarding, stakeholder map, agencies, account management]
 brand: false
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "FAQ and wording improved"
 ---
 A client onboarding questionnaire is a structured set of questions an agency sends a new client before or during kickoff, covering goals, stakeholders, brand, working style and reporting. This one has 40 questions in seven groups, with a filled example beside each blank and variants for marketing, creative and consulting firms.
 
@@ -74,7 +74,7 @@ In a new client questionnaire, this section captures business goals and project 
 
 13. Who is the day-to-day contact, and how much authority do they actually have to approve work? *A contact without approval authority means every deliverable has a hidden second round of sign-off.*
 14. Who else needs to see or sign off on deliverables before they go live? *The list almost always has more names on it than the org chart suggests.*
-15. Who is the most senior person who cares about this account, even if we rarely speak to them directly? *This is the person whose opinion decides renewal, whether or not they're on the weekly call. It maps directly to the stakeholder-coverage question in the section below.*
+15. Who is the most senior person who cares about this account, even if we rarely speak to them directly? *This is the person whose opinion decides renewal, whether or not they're on the weekly call. It maps directly to the stakeholder-coverage question in the section below, and it is the first line of a [stakeholder map](/blog/playbooks-and-templates/stakeholder-mapping-101/).*
 16. How does this client prefer to make decisions: a single approver, group consensus, or committee sign-off? *Changes how much lead time to build into every deadline.*
 17. Is there anyone on the client side who was against bringing us on, and why? *Knowing this before the first review meeting changes how that meeting gets handled.*
 18. Who should we never go around, and who should we escalate to if something goes wrong? *Written down once, so it isn't improvised during an actual escalation.*
@@ -139,7 +139,7 @@ Group 4 is where a marketing client onboarding questionnaire, a creative agency 
 
 ## Client onboarding form or questionnaire: which to use and when
 
-A client onboarding form and a client onboarding questionnaire solve different problems, and most firms only need the second one to realise that. A form collects facts: logins, billing contacts, brand asset links, and well-built onboarding forms can use conditional logic to show only relevant questions for a more personalised experience. A questionnaire collects judgement: goals, politics, risk appetite, what success actually means to the person who'll decide renewal. Treating them as the same document is why so many onboarding questionnaires read like intake forms and miss everything that predicts churn.
+A client onboarding form and a client onboarding questionnaire solve different problems, and most firms only need the second one to realise that. A form collects facts: logins, billing contacts, brand asset links, and well-built onboarding forms can use conditional logic to show only relevant questions for a more personalised experience. A questionnaire collects judgement: goals, politics, risk appetite, what success actually means to the person who'll decide renewal. Treating them as the same document is why so many onboarding questionnaires read like intake forms and miss everything that predicts client loss.
 
 | Situation | Use a form | Use this questionnaire |
 | --- | --- | --- |
@@ -179,14 +179,13 @@ Notice what this example does: it names a number (blended CAC), a reporting cade
 - **Sending it to one contact only.** A single client contact answers from their own vantage point. Group 3 in particular needs input from whoever runs delivery on the client side, not just the commercial lead.
 - **Filing the answers and never looking at them again.** An onboarding questionnaire that lives in a folder is indistinguishable from one that was never filled in. The value is in the team actually reading the client responses before the first few client calls, and reviewing how the questionnaire performs over time to spot early relationship risks and improve the overall client experience.
 
-- **Accepting a vague answer without a follow-up.** "Brand awareness" is not an answer to question 8. Preparing follow up questions for the kickoff helps you get to the real answer without repeating what they already told you, and repeated vague answers are feedback on the questionnaire itself and should trigger periodic revisions based on performance.
-- **Accepting a vague answer without a follow-up.** "Brand awareness" is not an answer to question 8. A follow-up question ("and who reports that number upward, and how often") usually gets the real one.
+- **Accepting a vague answer without a follow-up.** "Brand awareness" is not an answer to question 8. A follow-up question ("and who reports that number upward, and how often") usually gets the real one. If the same question keeps drawing vague answers across clients, rewrite the question.
 
 ### How to keep it current without manual updating
 
 The honest limitation of any static questionnaire, Word doc or Google Form included, is that the answers are only ever as current as the day someone filled them in. A stakeholder listed in question 13 moves teams in month four. A decision-maker named in question 15 goes quiet and nobody updates the file.
 
-This is the specific gap a [client success software](https://kaizan.ai/) is built to close rather than a static document. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In CARE, Kaizan's the predictive model for client relationships, this maps to the Activity with Stakeholders dimension, specifically Key Stakeholder Coverage against target: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
+This is the specific gap [client success software](/client-success-software/) is built to close, and a static document cannot. Kaizan keeps a permissioned, always-current record for each client built from every call, email and message, so the stakeholder map built from your onboarding answers updates itself as the relationship changes, instead of going stale the week after kickoff. In [CARE](/blog/client-health/measuring-client-health-with-ai/), Kaizan's predictive model for client relationships, this maps to the Activity with Stakeholders dimension: whether the people you named in Group 3 are still the ones actually being engaged, and how recently. A questionnaire answer is a snapshot. A live stakeholder-coverage score is the same question, answered continuously.
 
 ![Questionnaire answers 13 to 18 feeding a stakeholder map of sponsor, decision-maker, approver and day-to-day contact](onboarding-stakeholder-map.png)
 
@@ -210,34 +209,14 @@ Project specific questions should also clarify how you'll measure success and wh
 No, for the same reason it isn't the same as an onboarding form. A client intake form is typically the shortest, most factual version of this conversation, used mainly in legal, financial or healthcare contexts. This questionnaire is built for the judgement calls an account team needs, not just the facts a system of record needs.
 
 **How do I fill it in?**
-Review notes from the sales team first so the client does not have to repeat basic answers already shared. A concise new client questionnaire is easier to complete in a timely manner when known details are already carried over.
+Start with the sales team's notes and pre-fill what you already know, so the client does not repeat themselves. Send Groups 1 to 3 to the commercial contact and Groups 4 to 7 to the delivery lead, set a two-week deadline, and read the answers before the kickoff call so the call is spent on follow-up questions.
 
 **Can the onboarding questionnaire be customised for different client segments?**
-Yes. In fact, it should be customised if you work with different client types, service packages, or project scopes.
-
-A startup hiring you for brand development won't need the same intake questions as a tier 1 client onboarding for full-service marketing support.
-
-Customisation helps you:
-
-- avoid irrelevant questions
-- collect more accurate information
-- improve the client experience
-- reduce friction during onboarding
-
-You can customise by:
-
-- duplicating a core version and editing sections by client type
-- adding or removing questions based on service
-- adjusting the language depending on the client's familiarity or industry
-- creating versions for one-time projects vs. ongoing retainers
-
-Customisation can also include ready to use templates and conditional logic to create a personalised experience so different client segments only see relevant questions.
-
-The key is to standardise the structure while tailoring the content.
+Yes. Customise it if you work with different client types, service packages or project scopes: a startup hiring you for brand development won't need the same questions as a tier 1 client onboarding for full-service marketing support. Keep one core version, add or remove questions by service, adjust the language to the client's industry, and keep separate versions for one-off projects and ongoing retainers. Standardise the structure and tailor the content.
 
 **How do I keep it current?**
-Review answers against project outcomes and update the questionnaire when gaps start affecting delivery or reporting.
+Revisit the answers at every quarterly review and whenever a stakeholder or the scope changes. Compare them with project outcomes: if a missing answer keeps causing delivery or reporting problems, add or rewrite that question. Track whether onboarding worked with [onboarding metrics tied to first-year retention](/blog/client-health/onboarding-metrics-first-year-retention/), and keep stakeholder answers in a live client record so they don't go stale.
 
 ---
 
-For the step that comes before this one, see our guide to the client onboarding process for agencies, and for the step that comes after, our piece on [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/) covers whether a tool is worth adding once the questionnaire is filled in.
+For the step that comes before this one, see our guide to the [client onboarding process for agencies](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/), and for the step that comes after, our piece on [client onboarding software](https://kaizan.ai/blog/client-software/client-onboarding-software-for-agencies/) covers whether a tool is worth adding once the questionnaire is filled in.

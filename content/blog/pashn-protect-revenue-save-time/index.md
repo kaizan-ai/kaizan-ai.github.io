@@ -10,6 +10,8 @@ topic: agency-profitability
 excerpt: The founder of a specialist media agency on where the industry is heading and how AI helps protect revenue and save time.
 cover: img-1.png
 draft: false
+date_modified: 2026-12-10
+update_note: FAQ and sources added
 tags: [client-success, artificial-intelligence, marketing, productivity, revenue-management]
 ---
 
@@ -43,7 +45,9 @@ The Founder’s view on client relationships cuts straight to the thing most age
 >
 > \- Founder, Agency Client P
 
-Meaningful connections aren’t built on check-ins and status updates. They’re built on actually understanding how a client feels about the work, the relationship, and the direction things are heading. Most agencies find out too late. The ones that don’t have a structural advantage.
+Meaningful connections aren’t built on check-ins and status updates. They’re built on actually understanding how a client feels about the work, the relationship, and the direction things are heading. Most agencies [find out too late](/blog/client-health/client-attrition-prediction-on-conversation-data/). The ones that don’t have a structural advantage.
+
+Kaizan’s own data points the same way. In an analysis of 302 client accounts across 22 organisations (February to November 2026), Kaizan’s read of positive client sentiment rose in the weeks before a renewal or upsell. The lead time was short, about two weeks, and the finding shows what came before a renewal, not what caused it, but it is the kind of underlying signal the Founder is describing.
 
 ## What agencies can and can’t control
 
@@ -73,7 +77,7 @@ The moment that stands out most from the Founder’s experience is a specific on
 >
 > \- Founder, Agency Client P
 
-That framing matters. Client relationships don’t break down because of business problems alone. They break down because the human side of the relationship gets lost. Kaizan surfaces the signal early enough to respond to both.
+That framing matters. Client relationships don’t break down because of business problems alone. They break down because the human side of the relationship gets lost. Kaizan surfaces the signal early enough to respond to both, the same pattern [Gravity Global describes in spotting client drift](/blog/client-health/gravity-global-spotting-client-drift/).
 
 ## The thing that has the biggest impact
 
@@ -90,5 +94,19 @@ Presence in meetings. Follow-through after them. Those are the two things that d
 The Founder’s final word on Kaizan is characteristically direct. He’d recommend it to anyone in a broad agency. Just not to his immediate competitors.
 
 The agencies that stay closer to their clients, catch problems earlier, and give their teams the visibility they need to act will be the ones that last. That’s not a prediction. For PASHN, it’s already happening.
+
+## Frequently Asked Questions
+
+### How Does PASHN Use Kaizan?
+
+PASHN's team uses Kaizan to keep everyone across the outcomes of client meetings without anyone having to circulate notes, and to read client sentiment so problems can be addressed before they happen. The Founder says the biggest impact is the time it gives back, both to be more present in meetings and to follow through afterwards.
+
+### How Did Kaizan Help With A Client Whose Sentiment Was Declining?
+
+The team sensed a decline in sentiment on one client. Kaizan helped them understand what was happening and put it into a human context rather than a purely business frame, so they could manage the issue and put it right.
+
+### Why Does Client Sentiment Matter For Agency Retention?
+
+As the Founder puts it, there is an underlying sentiment that is often missed in client relationships, and if you can figure it out early, you can address problems before they happen. A media agency can't control a client's budget, but it can influence whether the client comes back.
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

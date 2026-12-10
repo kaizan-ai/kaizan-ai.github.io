@@ -329,7 +329,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -424,11 +425,6 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://us.fitgap.com/products/clinked",
-          "name": "Fitgap"
-        },
-        {
-          "@type": "CreativeWork",
           "url": "https://assembly.com/pricing",
           "name": "Assembly pricing"
         },
@@ -449,11 +445,6 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://agiled.app/statistics/client-retention-statistics",
-          "name": "First Page Sage via Agiled"
-        },
-        {
-          "@type": "CreativeWork",
           "url": "https://assembly.com/updates/copilot-is-now-assembly",
           "name": "Assembly: Copilot is now Assembly"
         }
@@ -462,9 +453,11 @@
         "@@ROOT@@/integrations/",
         "@@ROOT@@/product/",
         "@@ROOT@@/pricing/",
-        "@@ROOT@@/blog/measuring-client-health-client-service-using-ai/",
-        "@@ROOT@@/blog/the-client-relationship-is-bigger-than-your-inbox/",
-        "@@ROOT@@/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/"
+        "@@ROOT@@/blog/client-health/measuring-client-health-with-ai/",
+        "@@ROOT@@/blog/client-software/client-relationship-bigger-than-your-inbox/",
+        "@@ROOT@@/blog/playbooks-and-templates/stakeholder-mapping-101/",
+        "@@ROOT@@/blog/client-software/client-management-software-for-agencies/",
+        "@@ROOT@@/blog/client-software/build-your-own-client-intelligence-engine/"
       ],
       "mentions": [
         {

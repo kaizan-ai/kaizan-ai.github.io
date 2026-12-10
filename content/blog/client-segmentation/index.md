@@ -7,13 +7,14 @@ category: POV
 topic: playbooks-and-templates
 excerpt: A practical guide to client segmentation for client services and account teams. Learn the main models, a step by step method, and how to match a service level to each segment.
 meta_title: "Client Segmentation Models and How to Segment"
-meta_description: "The main client segmentation models, a step by step method for how to segment clients, and how to match a service model to each segment."
+meta_description: "The main client segmentation models, a step-by-step method for segmenting clients, and a service model for each segment, with cadence and owner by tier."
 cover: cover.png
 cover_alt: "Black and yellow title card for a practical client segmentation model for account teams"
 draft: false
-tags: [client-segmentation, how-to-segment-clients, client-segmentation-model, client-segmentation-strategy, client-success-segmentation]
+tags: [client segmentation, how to segment clients, client segmentation models, client tiering, client success segmentation]
 schema: true
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Service model table and benchmark data added
 ---
 
 Most client services teams treat every account the same way until something forces them not to. A big client threatens to leave, a small one quietly eats a month of the team's time, and suddenly the question is unavoidable: which clients actually deserve which level of attention?
@@ -24,9 +25,9 @@ This guide covers what client segmentation is, the models worth knowing, a step 
 
 ## What is client segmentation?
 
-Client segmentation is a client segmentation process that helps you group clients or clients into distinct groups based on shared characteristics, so you can serve each group with the right level of attention, the right service model, and the right commercial focus. The characteristics might be revenue, growth potential, lifecycle stage, health, or the way a client prefers to work with you. Combining multiple dimensions across your client base often produces more valuable insights than relying on one variable alone.
+Client segmentation is the process of grouping clients into distinct groups based on shared characteristics, so you can serve each group with the right level of attention, the right service model, and the right commercial focus. The characteristics might be revenue, growth potential, lifecycle stage, health, or the way a client prefers to work with you. Combining multiple dimensions across your client base often produces more valuable insights than relying on one variable alone.
 
-The point is not to rank clients from best to worst. It is to recognise that a client worth 200,000 a year and a client worth 5,000 a year have different needs, different risks, and different economics, and that treating them identically wastes effort on one and starves the other.
+The point is not to rank clients from best to worst. It is to recognise that a client worth £200,000 a year and a client worth £5,000 a year have different needs, different risks, and different economics, and that treating them identically wastes effort on one and starves the other.
 
 Client groups are not the same as client personas: segments describe groups, while personas describe individuals.
 
@@ -34,7 +35,7 @@ Good segmentation gives you three things: a clear service model for each group, 
 
 ## Why client segmentation matters for client services teams
 
-For account managers, client success teams, and agencies, segmentation is really a resourcing decision dressed up as an analysis. It shapes how the business allocates time for business growth, sharpens marketing, and focuses marketing efforts alongside client services resourcing. Every hour spent over servicing a small account is an hour not spent protecting a strategic one.
+For account managers, client success teams, and agencies, segmentation is really a resourcing decision dressed up as an analysis. For a CEO or CFO it is also a margin decision: it decides where senior time, the most expensive hours in the business, actually goes, and whether it lands on the accounts that drive revenue and growth. Every hour spent over servicing a small account is an hour not spent protecting a strategic one.
 
 Segmentation also changes the commercial conversation. When you can see that a handful of clients drive most of your revenue, and that a second group has high potential but low current spend, you stop managing a flat list of accounts and start managing a portfolio. That shift is where revenue retention comes from: protecting the base, and expanding the accounts with room to grow.
 
@@ -46,7 +47,7 @@ There is no single correct model. The right one depends on what decision you are
 
 ### 1. Value or tier based segmentation
 
-The most common starting point. It is a value based approach, similar to how many businesses prioritise existing clients by financial contribution or client lifetime. You rank clients by revenue or fees and [group them into tiers](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/), often something like strategic, key, and growth accounts, plus a long tail of smaller clients. Another value based method is RFM segmentation, which scores clients on recency, frequency, and monetary value.
+The most common starting point. It is a value based approach, similar to how many businesses prioritise existing clients by financial contribution or client lifetime. You rank clients by revenue or fees and [group them into tiers](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/), often something like strategic, key, and growth accounts, plus a long tail of smaller clients (see [key principles in strategic client management](/blog/playbooks-and-templates/key-principles-in-strategic-client-management/) for how to run the top tier). Another value based method is RFM segmentation, which scores clients on recency, frequency, and monetary value.
 
 **Best for:** allocating senior time and setting service levels. It is simple, it is defensible to leadership, and everyone understands it.
 
@@ -64,7 +65,7 @@ A two by two that plots current value against future potential. You end up with 
 
 Groups clients by where they are in the relationship: onboarding, early results, established, renewal, at risk. Each stage needs a different play.
 
-**Best for:** designing the client journey and knowing which motion to run at any given moment.
+**Best for:** designing the [client journey](/blog/playbooks-and-templates/b2b-client-journey-map/) and knowing which motion to run at any given moment.
 
 ### 4. Health or risk based segmentation
 
@@ -72,7 +73,7 @@ Groups clients by relationship health, usually a blend of signals like engagemen
 
 **Best for:** retention. It tells your team where to intervene before a renewal conversation goes wrong, and where to provide personalised support for accounts with distinct needs before attrition risk becomes obvious.
 
-**Watch out for:** it is only as good as the signals feeding it. Health scores built on a single data point, or on gut feel, tend to mislead.
+**Watch out for:** it is only as good as the signals feeding it. Health scores built on a single data point, or on gut feel, tend to mislead. Quiet is not the same as healthy, either: in Kaizan's [Client Service Benchmark 2026](/white-paper/), top accounts surfaced 2.2x more risks in conversation than bottom accounts. A quiet risk register on an active account is a warning sign, not a green light. Kaizan's own model, [CARE](/blog/client-health/measuring-client-health-with-ai/), is a predictive model for client relationships that reads health across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities.
 
 ### 5. Needs or behaviour based segmentation
 
@@ -88,7 +89,7 @@ You can run a first pass on this in an afternoon. Making it stick takes a little
 
 1. **Decide what the segmentation is for.** Resourcing, retention, and growth pull the model in different directions. Name the decision before you touch the data, because it determines which variables matter.
 
-2. **Choose your dimensions.** Keep it to two or three. Revenue and growth potential is a strong default. Adding health as a third layer works well, but common options also include demographic segmentation and geographic segmentation depending on the use case. For example, demographics can use age, gender, and income, while geographic segmentation sorts clients by location, region, or climate. More than three and the segments stop being usable.
+2. **Choose your dimensions.** Keep it to two or three. Revenue and growth potential is a strong default. Adding health as a third layer works well, but common options also include demographic segmentation and geographic segmentation depending on the use case. For a B2B client book, the useful versions are firmographic (sector, company size, ownership) and geographic (region or market). More than three and the segments stop being usable.
 
 3. **Gather the data.** This is where most segmentation efforts stall. Revenue is easy. Potential, health, and behaviour live in the relationship itself: in the calls, the emails, the tone of the last three conversations, the questions a client keeps asking. Good client data can also come from CRM records, purchase history, client feedback, and other demographic information where relevant. Pulling that together by hand across a full book of accounts is slow, and it goes stale the moment you finish.
 
@@ -98,11 +99,24 @@ You can run a first pass on this in an afternoon. Making it stick takes a little
 
 6. **Review on a cadence.** Clients move. A client can climb from long tail to strategic in two quarters, or slide from healthy to at risk in two weeks. Re-segment quarterly at least, and let health signals move a client between segments in close to real time, because this is an ongoing process.
 
+### A Service Model By Segment
+
+The table below is an illustrative starting point for a four-segment book. Set the cadence against your own margins and team size.
+
+| Segment | Contact cadence | Owner | Review rhythm | Commercial goal |
+| --- | --- | --- | --- | --- |
+| Strategic (high value, high potential) | Weekly working contact, plus a monthly senior sponsor touchpoint | Account Director with an executive sponsor | Quarterly business review | Protect and grow scope |
+| Key (high value, lower potential) | Fortnightly | Account Director | Quarterly review | Protect and renew |
+| Growth (lower value, high potential) | Fortnightly, against a written growth plan | Account Manager with Director oversight | Half-yearly growth review | Invest to expand the retainer |
+| Core and long tail | Monthly, or as the work needs | Account Manager or a pooled team | Annual review | Serve efficiently |
+
+Contact cadence is one of the clearest differences between accounts that grow and accounts that drift. In Kaizan's Client Service Benchmark 2026, top-cohort accounts had 5.8 calls a month against 2.3 for bottom-cohort accounts, about 2.5 times as many, measured at account level. For the review formats in the fourth column, see [QBR vs EBR vs MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/).
+
 ## The role of client success software in segmentation
 
 The hard part of segmentation is rarely the model. It is using regular analysis to keep the inputs accurate and current across an entire book of clients, from current clients to the broader client base, rather than treating it as a one-off review.
 
-Revenue numbers are simple to pull. The customer success metrics that actually shape retention and growth, engagement, sentiment, client feedback, the strength of a relationship, the risks surfacing in conversations, are buried in the day to day interactions your team is already having. That is exactly the data that goes uncaptured, or gets written down in someone's notes and never seen again, even though it should be shaping personalised experiences through live insight.
+Revenue numbers are simple to pull. The client success metrics that actually shape retention and growth, engagement, sentiment, client feedback, the strength of a relationship, the risks surfacing in conversations, are buried in the day to day interactions your team is already having. That is exactly the data that goes uncaptured, or gets written down in someone's notes and never seen again, even though it should be shaping personalised experiences through live insight.
 
 This is where client success software changes the exercise. When the health and engagement signals from every client conversation are captured and structured automatically, segmentation stops being a quarterly manual project and becomes a live view of your book. Clients move between segments as the relationship actually changes, not months later when someone gets round to updating the spreadsheet. Kaizan is built for exactly this: turning the interactions across your client relationships into the client intelligence that helps teams master client segmentation and decide which accounts to protect, which to grow, and which are quietly at risk, including service recommendations or actions for distinct client groups.
 
@@ -141,6 +155,10 @@ Aim for three to five. Fewer and the groups are too blunt to act on. More and yo
 ### What Are Common Client Segmentation Mistakes?
 
 The common mistakes are segmenting on revenue alone, creating too many segments, having no service model behind the segments, setting it and forgetting it, and relying on gut feel for soft variables like potential and health.
+
+### What Service Model Should Each Client Segment Get?
+
+Give each segment its own contact cadence, owner, review rhythm and commercial goal. A common pattern: strategic accounts get weekly contact, an Account Director and a quarterly business review; growth accounts get a written growth plan; the long tail gets a pooled team and an annual review. Set the levels against your own margins.
 
 ### How Does Client Segmentation Help Re-Engage Inactive Clients?
 

@@ -14,9 +14,11 @@ brand: false
 youtube: 1k0iVtvYF-8
 video_title: "QBR Template for Agencies: An Auto-Built 8-Slide QBR Deck"
 video_duration: PT46S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Sources and links added"
+cover_alt: "Eight-part quarterly business review template for agencies, from health snapshot to agreed actions"
 ---
+<!-- ASSET NEEDED: quarterly-business-review-template-hero.png: og:image / cover for the 8-part QBR template (from Lia); then add `cover:` frontmatter -->
 A quarterly business review template is the agenda and slide structure an agency uses to run a QBR: a relationship health check, the quarter's numbers against target, wins and risks, stakeholder coverage, and next quarter's agreed actions. Most quarterly business review templates online are generic slide galleries built for any industry. This one is built specifically for agencies and professional services firms.
 
 ## What key metrics a quarterly business review template contains
@@ -40,7 +42,7 @@ A quarterly business review template is only as good as what goes into it. Here'
 
 Rate each of the four boxes green, amber or red, and write one line explaining why. Not "amber because things are a bit quiet," but the specific thing that's true: *decision-maker hasn't been on a call this quarter*, or *client flagged budget pressure twice this quarter*. The reason is the useful part because it helps identify the issue clearly. The colour is just a flag to the reader that a reason exists.
 
-If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto the predictive model for client relationships, which scores every account on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, not a monthly guess.
+If you run Kaizan, this slide doesn't need to be rebuilt from memory each quarter. It maps directly onto [CARE](https://kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships, which scores every account on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities continuously from the real conversation history, not a monthly guess.
 
 ### The quarter in numbers
 
@@ -50,11 +52,11 @@ Use charts only where they make changes in trend easier to read.
 
 ### Wins and challenges
 
-Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. In Kaizan's own research, about 38% (10 of 26) of accounts that later struggled had raised the same concern more than once before anyone treated it as a risk on paper. This is a small sample of 26, so treat it as a pattern to watch rather than a rule. The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
+Three wins, three challenges, each tied to measurable outcomes and backed by one sentence of detail. The challenges column is the one agencies are tempted to thin out. Don't. A QBR that only ever shows good news reads as curated, and clients notice. In Kaizan's own research (the [Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/)), about 38% (10 of 26) of accounts that later struggled had raised the same concern more than once before anyone treated it as a risk on paper. This is a small sample of 26, so treat it as a pattern to watch rather than a rule. The accounts that stayed are usually the ones where that kind of signal made it onto a slide instead of staying in a transcript nobody reread.
 
 ### Stakeholder coverage
 
-List every stakeholder on your target map, even the ones who've gone quiet, and mark each one Engaged, Needs attention, or At risk based on when they last had a meaningful interaction with your team. This is the section most agencies fill in optimistically, listing who they'd like to be talking to rather than who they're actually talking to. Kaizan's benchmark data found that the gap between the strongest and weakest client relationships isn't usually about which decision-makers an account team has identified. Both groups map roughly the same stakeholders. The strongest accounts just get almost twice as many calls and emails with the actual decision-maker as the weakest ones. The fix is frequency, not a longer contact list.
+List every stakeholder on your [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/), even the ones who've gone quiet, and mark each one Engaged, Needs attention, or At risk based on when they last had a meaningful interaction with your team. This is the section most agencies fill in optimistically, listing who they'd like to be talking to rather than who they're actually talking to. Kaizan's benchmark data found that the gap between the strongest and weakest client relationships isn't usually about which decision-makers an account team has identified. Both groups map roughly the same stakeholders. The strongest accounts just get roughly twice as much contact with the actual decision-maker as the weakest ones: 1.8 times the calls and 2.1 times the emails. The fix is frequency, not a longer contact list.
 
 ### Risks and mitigations
 
@@ -101,7 +103,7 @@ For more, see our guide to [client success plan template](https://kaizan.ai/blog
 ## Frequently asked questions
 
 **How do I fill in the quarterly business review template?**
-Start with a qbr agenda, then gather the most relevant metrics and feedback, and fill each slide with evidence tied to the quarter's goals. Your quarterly business review presentation should be tailored to the audience and the client rather than copied from account to account. End with a final slide that captures key takeaways, next steps, and any action plan agreed in the room.
+Start with a QBR agenda, then gather the most relevant metrics and feedback, and fill each slide with evidence tied to the quarter's goals. Your quarterly business review presentation should be tailored to the audience and the client rather than copied from account to account. End with a final slide that captures key takeaways, next steps, and any action plan agreed in the room.
 
 **How do I keep the QBR template current without redoing it from scratch every quarter?**
 Keep the account plan updated between reviews so the next QBR starts from current information instead of being rebuilt from scratch. A simple one pager or single slide summary can be refreshed weekly to track company goals and revenue changes. Teams that prefer a presentation-based workflow can maintain it in PowerPoint or Google Slides. Whichever of the quarterly business review templates you use, the same quarterly check in template shape keeps every account's review comparable, and [QBR vs EBR vs MBR](/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/) explains which cadence to pair it with.

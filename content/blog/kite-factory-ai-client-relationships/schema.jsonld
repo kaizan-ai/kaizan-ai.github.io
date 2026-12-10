@@ -32,6 +32,22 @@
       "mentions": [
         {
           "@id": "@@PAGE@@#the-kite-factory"
+        },
+        {
+          "@type": "Person",
+          "name": "James Smith",
+          "jobTitle": "CEO",
+          "worksFor": {
+            "@id": "@@PAGE@@#the-kite-factory"
+          }
+        },
+        {
+          "@type": "Person",
+          "name": "Gabriella Krite",
+          "jobTitle": "Head of Operations",
+          "worksFor": {
+            "@id": "@@PAGE@@#the-kite-factory"
+          }
         }
       ],
       "associatedMedia": [

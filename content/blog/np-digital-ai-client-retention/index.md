@@ -9,17 +9,16 @@ topic: client-health
 excerpt: A senior leader at NP Digital shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.
 cover: img-1.png
 draft: false
-date_modified: 2026-12-03
-update_note: Quotes anonymised and wording updated
+date_modified: 2026-12-10
+update_note: Retention wording and link added
 tags: [digital-marketing-agency, digital-marketing, ai, client-retention, client-relationship]
 cover_alt: "Title card beside the title How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention."
 meta_description: "How a Managing Director at NP Digital says AI gives client teams one view of every client relationship, with some managers saving hours a month."
-date_modified: 2026-12-02
 ---
 
 **A senior leader at NP Digital shares how AI is helping client teams gain visibility across relationships, save time, and protect revenue.**
 
-The short version: NP Digital brought signals from across its client conversations into one client memory, saved some managers up to eight hours a month, and spotted high-risk clients earlier.
+The short version: NP Digital brought signals from across its client conversations into one client memory, saved some managers up to eight hours a month, and spotted high-risk clients earlier, which protects revenue from the accounts it already has.
 
 ## Watch the full conversation
 
@@ -130,7 +129,7 @@ This early visibility gives teams the opportunity to address concerns, strengthe
 
 While operational efficiency is valuable, the most significant business impact for NP Digital has been improved client retention.
 
-For agencies, retaining existing clients is one of the most important drivers of long-term revenue.
+For agencies, retaining existing clients is one of the most important drivers of long-term revenue. For the tools built for this job, see our comparison of [client retention software for agencies](/blog/client-software/client-retention-software-for-agencies/).
 
 By identifying risks earlier and highlighting opportunities to strengthen relationships, Kaizan helps NP Digital protect and grow client partnerships.
 

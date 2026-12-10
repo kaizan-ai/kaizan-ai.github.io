@@ -12,7 +12,8 @@ draft: false
 meta_title: "Stakeholder Mapping for Client Relationships"
 meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring stakeholders."
 schema: true
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Benchmark data, links and FAQ added
 howto: "How to create a stakeholder map"
 ---
 
@@ -48,7 +49,7 @@ The process of stakeholder mapping includes, in outline:
 
 This gives you an understanding not only of who your stakeholders are but how they can affect you and what you should do about it. We go into more detail on these and other steps below.
 
-For client service and success teams, this means identifying clients or groups of clients, mapping out their interests and impacts, developing ways to better manage client journeys, gaining wider stakeholder coverage within a business and so improving client relationships.
+For client service and success teams, this means identifying clients or groups of clients, mapping out their interests and impacts, developing ways to better manage [client journeys](https://kaizan.ai/blog/playbooks-and-templates/b2b-client-journey-map/), gaining wider stakeholder coverage within a business and so improving client relationships.
 
 ## Why is Stakeholder Mapping and Stakeholder Analysis Important?
 
@@ -74,7 +75,7 @@ The first step is to identify who your stakeholders are. This step involves cond
 
 In a project context, it helps to separate internal and external stakeholders so you can assess their influence and involvement clearly.
 
-A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. You can extract a list directly from your CRM or client success software like Kaizan.
+A client team’s approach to stakeholder mapping will be different from that of a project. Instead of examining a wide spread of interested parties, you would focus on clients, including existing clients and new stakeholders that emerge during an account’s lifecycle. The best moment to build the first version is during onboarding, as set out in our [30-60-90 day client onboarding process](https://kaizan.ai/blog/playbooks-and-templates/client-onboarding-process-30-60-90/). You can extract a list directly from your CRM or client success software like Kaizan.
 
 ### 2. Identify Your Stakeholders’ Interests
 
@@ -112,7 +113,7 @@ If you’re looking at clients rather than a project, then categorisation is lik
 
 Any of these approaches can be useful as a stakeholder mapping framework. For more on dividing clients into groups, see our guide to [client segmentation](https://kaizan.ai/blog/playbooks-and-templates/client-segmentation/). What matters is to divide them on criteria that are meaningful for you, and to group stakeholders based on shared characteristics that will be useful in deciding how to work with them.
 
-## 4. Identify Your Stakeholders’ Level of Influence and Interest
+### 4. Identify Your Stakeholders’ Level of Influence and Interest
 
 Once you’ve categorised your stakeholders, you need to identify their influence and interest levels. This will help you determine how much weight to give their interests when making decisions.
 
@@ -168,7 +169,9 @@ Like any plan, it shouldn’t become a shackle that stops you adapting to circum
 
 Once you’ve implemented your stakeholder management strategy, you need to monitor your stakeholder relationships. Client success software, such as [Kaizan](https://kaizan.ai/), can provide valuable insights on stakeholder coverage, engagement time, sentiment analysis and date of last contact based on communication data collected from emails and calls with clients, helping teams gain valuable insights for stakeholder relationship management. This data is valuable in understanding the depth of key stakeholder relationships and how you might need to improve them.
 
-You can also create a feedback loop, or a voice of the customer program, to collect feedback from your stakeholders on a regular basis and use it to improve your stakeholder management strategy. Set regular time aside to assess feedback from clients or other stakeholders and see what it tells you about the effectiveness of your strategy, while also helping uncover reputational risks. Are there important communications that are missing or misguided?
+What should you look for in that data? [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/white-paper/) found that top-performing and bottom-performing accounts cover almost the same share of the decision-makers they have identified (52.7% against 50.0%). The difference is frequency: top accounts run 1.81x more decision-maker calls and 2.06x more decision-maker emails per month. They also engage 1.71x more client stakeholders overall (242 against 142). So a good map does not stop at naming the decision-maker; it sets a contact target next to each person and tracks whether you hit it. Kaizan's [CARE model](https://kaizan.ai/product/#health-model) scores this as Activity with Stakeholders, one of its four dimensions.
+
+You can also create a feedback loop, or a voice of the client programme, to collect feedback from your stakeholders on a regular basis and use it to improve your stakeholder management strategy. Set regular time aside to assess feedback from clients or other stakeholders and see what it tells you about the effectiveness of your strategy, while also helping uncover reputational risks. Are there important communications that are missing or misguided?
 
 Review the stakeholder map regularly. For a client success team, clients can and should move from one part of the grid to another as you get them invested in your company’s services and relationships evolve.
 
@@ -200,6 +203,10 @@ It is a two-dimensional grid with influence on one axis and interest on the othe
 
 Review it regularly, because clients move around the grid as relationships evolve. Client success software can help by showing stakeholder coverage, sentiment and date of last contact from your emails and calls. See how it works in our [client success software](/client-success-software/) overview.
 
-If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+### How Many Client Stakeholders Should An Account Team Engage?
+
+There is no fixed number, but breadth and frequency both matter. In Kaizan's Client Service Benchmark 2026, top-performing accounts engaged 1.71x more client stakeholders than bottom-performing ones (242 against 142). Both groups covered about half of the decision-makers they had identified; the top accounts simply contacted them more often, with 1.81x more decision-maker calls each month.
+
+If you lead a client service team, see how Kaizan supports [client service directors](https://kaizan.ai/for/client-service-director/). Want to see this on your own client data? [Start a free 14-day trial of Kaizan](https://kaizan.ai/14-day-free-trial/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

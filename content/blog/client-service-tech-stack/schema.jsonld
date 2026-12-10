@@ -435,7 +435,7 @@
           "name": "What is client success automation, and which workflows should we automate first?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Customer success automation means using software to handle the repeatable admin around a client relationship: capturing calls, drafting follow-ups, updating the CRM, flagging risk. Start with capture and internal summaries, since nothing client-facing goes out unreviewed, and only automate drafted client-facing emails once you've confirmed accuracy on internal-only tasks first, with the goal of improving client retention as well as reducing admin.",
+            "text": "Client success automation means using software to handle the repeatable admin around a client relationship: capturing calls, drafting follow-ups, updating the CRM, flagging risk. Start with capture and internal summaries, since nothing client-facing goes out unreviewed, and only automate drafted client-facing emails once you've confirmed accuracy on internal-only tasks first, with the goal of improving client retention as well as reducing admin.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -462,7 +462,7 @@
           "name": "How much do client success tools cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat, like Kaizan, are priced per client under management with unlimited users, so the cost follows your client count rather than your headcount. Talk to us for a price built on your own figures.",
+            "text": "Capture-only tools run free to roughly $20 per seat a month. Mid-market platforms are often quote-based, from several hundred to a few thousand dollars a month. Enterprise CS platforms typically run into five figures a year. Platforms priced per client rather than per seat follow your client count rather than your headcount. Kaizan includes unlimited users; get a quote for your own client count.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -489,7 +489,7 @@
           "name": "How long does it take to roll out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For automatic-capture platforms, integrations typically connect within a day and recent history backfills within the first two weeks, so a health score monitoring client satisfaction and client health across the portfolio is live almost immediately. Full team adoption, where account managers rely on drafted follow-ups and the system genuinely replaces old habits, more commonly takes 30 to 45 days.",
+            "text": "For automatic-capture platforms, integrations typically connect within a day and recent history backfills within the first two weeks, so a health score monitoring client satisfaction and client health across the portfolio is live almost immediately. Full team uptake, where account managers rely on drafted follow-ups and the system genuinely replaces old habits, more commonly takes 30 to 45 days.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -498,7 +498,7 @@
           "name": "Will this replace our RAG spreadsheet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It should, for the accounts it covers, but trust has to be earned first. Run the platform in parallel with the spreadsheet for the first two to three weeks, confirm the health scores match what the team already knows is true, then retire the spreadsheet account by account rather than all at once. See how Kaizan fits into the score-and-health lane of your own stack. Book a demo.",
+            "text": "It should, for the accounts it covers, but trust has to be earned first. Run the platform in parallel with the spreadsheet for the first two to three weeks, confirm the health scores match what the team already knows is true, then retire the spreadsheet account by account rather than all at once.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -526,19 +526,19 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Count clients, not seats, when you price it out",
-          "text": "A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: Kaizan is priced by number of clients, so unlimited users don't add to the bill. Per-client cost follows your client count, not your headcount. Run your own numbers."
+          "text": "A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: cost follows your client count, not your headcount, and Kaizan includes unlimited users. Run your own numbers."
         },
         {
           "@type": "HowToStep",
           "position": 4,
           "name": "Weigh manual entry against automatic capture honestly",
-          "text": "A tool that depends on someone remembering to log a call will see the adoption numbers above within a quarter: roughly half of it simply won't happen."
+          "text": "A tool that depends on someone remembering to log a call will see logging slip within a quarter: some of it simply won't happen."
         },
         {
           "@type": "HowToStep",
           "position": 5,
           "name": "Trial on a small number of real accounts for two weeks",
-          "text": ", not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether data quality is good enough to trust the output, and whether the team actually opens the thing."
+          "text": "Not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether data quality is good enough to trust the output, and whether the team actually opens the thing."
         },
         {
           "@type": "HowToStep",
@@ -550,7 +550,7 @@
           "@type": "HowToStep",
           "position": 7,
           "name": "Score the shortlist against your own criteria",
-          "text": ", not a vendor comparison page."
+          "text": "Not a vendor comparison page."
         }
       ]
     },
@@ -646,7 +646,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -682,7 +684,7 @@
         "client success automation",
         "client health score"
       ],
-      "wordCount": 4838,
+      "wordCount": 5631,
       "inLanguage": "@@LANG@@",
       "isAccessibleForFree": true,
       "audience": {

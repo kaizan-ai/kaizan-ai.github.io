@@ -7,13 +7,14 @@ author: James Caples, Client Success Manager
 category: POV
 topic: client-health
 excerpt: A Group Account Director at Gravity Global shares how AI helps client teams catch the quiet signals of a slipping relationship, confirm their instincts, and protect the time for human work that keeps clients close.
-meta_description: "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship and confirming instinct with data."
+meta_description: "A Gravity Global Group Account Director on spotting the quiet signals of a slipping client relationship, confirming instinct with data and protecting time."
 cover: cover.png
+cover_alt: "Kaizan title card: How Gravity Global uses AI to see a client relationship slipping before it is too late"
 draft: false
-update_note: Quotes anonymised and wording updated
+update_note: Wording and data updated
 tags: [client-relationship, artificial-intelligence, advertising, client-retention, account-management]
 schema: true
-date_modified: 2026-12-03
+date_modified: 2026-12-10
 ---
 
 **A Group Account Director at Gravity Global says tools like Kaizan help client teams spot the quiet signals of a slipping relationship early, back up instinct with data, cut manual admin, and protect the time for the human work that keeps clients close.**
@@ -65,6 +66,8 @@ That is when the difference between healthy collaboration and a transactional re
 
 This is the real cost of doing more with less. When your attention is stretched across a full book of clients, the quiet signals are the first thing to slip past you. By the time the problem is obvious, you are already on the back foot.
 
+Kaizan's own data points the same way. In an analysis of 302 client accounts across 22 organisations (February to November 2026), 42% of what clients said in the 8 weeks before a budget cut was risk, against 29% before growth. The signals are usually in the conversation; the hard part is noticing them across a full book. For the wider pattern, see [how client teams move from reactive to proactive](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/).
+
 ## Instinct is good. Confirmation is better.
 
 Experienced account directors and other experts are not short on instinct, but even they benefit from confirmation. They can usually feel when something is off. She was clear that the value of the right visibility is not that it replaces that instinct, but that it sharpens and confirms it.
@@ -85,23 +88,23 @@ Part of the value is validation. Sometimes, she noted, it is not just about know
 
 The post-call recaps came up again and again, and not for the reason you might expect.
 
-They are useful after a meeting, yes. But she said their real power shows up when there is a diary clash and she cannot attend. Instead of booking yet another call so a colleague can download everything, she can open the recap, get up to speed on what was said, the actions, the next steps, and AI Helpers that automate follow-up actions, and step straight into action.
+They are useful after a meeting, yes. But she said their real power shows up when there is a diary clash and she cannot attend. Instead of booking yet another call so a colleague can download everything, she can open the recap, get up to speed on what was said, the actions and the next steps, and step straight into action.
 
 > "I can go into the recap and get myself up to speed with everything that's been said, the actions, the next steps. I don't have to set up yet another call for my colleagues to download all the information. I can step into action immediately."
 >
 > \- Group Account Director, Agency Client M
 
-Because the platform captures and unifies every client interaction to create structured memory, with integrations across CRMs and other tools, that context runs broader than a single meeting. It gives teams more structure without limiting creativity, and supports the wider systems they rely on, so they can also tap into other APIs as needs grow. It covers the account, the market, and the competitors. She found that especially valuable for onboarding, whether it is a new recruit finding their feet or someone already in the agency moving from one client to another and needing to get up to speed fast on the wider company context and the specific project context.
+Because the platform captures every client interaction into one client memory, that context runs broader than a single meeting. It covers the account, the market, and the competitors. She found that especially valuable for onboarding, whether it is a new recruit finding their feet or someone already in the agency moving from one client to another and needing to get up to speed fast on the wider company context and the specific project context.
 
 ## The scoring she cannot stop checking
 
-If there was one thing she returned to most, it was the client health scoring from CARE, the predictive model for client relationships. She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
+If there was one thing she returned to most, it was the client health scoring from [CARE](https://kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships. She admitted, with a laugh, that she is a little obsessed with it. How are we doing? Has anything changed? What have I not thought about? And most importantly, what can I do to make it better?
 
 > "I've got to be honest, I'm quite obsessed with the scoring. How are we doing? Has anything changed? What can I do to make it better?"
 >
 > \- Group Account Director, Agency Client M
 
-That last question is the whole point. A score only earns its place if it prompts an action and, in addition, helps AI Helpers surface scope expansion opportunities for clients. Being able to look at a dashboard and understand at a glance the number behind how a client is doing gives you clearer visibility and a better shot at client success, so you can spot what might matter sooner and catch risk earlier rather than after the drift sets in. In one way, that is what the platform is for: proactive upsell and early risk detection for every client.
+That last question is the whole point. A score only earns its place if it prompts an action. CARE scores each relationship on four dimensions, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, so a change points to where to act: a risk to address or a growth opportunity to raise. Being able to look at a dashboard and understand at a glance how a client is doing gives you clearer visibility, so you can spot what might matter sooner and catch risk earlier rather than after the drift sets in.
 
 ## Like having a knowledgeable colleague
 
@@ -115,7 +118,7 @@ That is the version of AI worth building. It supports the client team, keeps the
 
 In a world of more with less, that is what stops a relationship from going quiet before you ever see it coming.
 
-**Related reading:** [how another agency caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and the [client health playbook](https://kaizan.ai/resources/client-health-playbook/).
+**Related reading:** [how another agency caught at-risk clients](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/), [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/) and the [client health playbook](https://kaizan.ai/resources/client-health-playbook/).
 
 ## Frequently asked questions
 

@@ -4,8 +4,8 @@
       "@type": "WebPage",
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
-      "name": "Your Data Is Yours. That's Our Policy.",
-      "description": "Why client data stays yours: no training of models on your data, customisable and portable.",
+      "name": "Your Data Is Yours: Kaizan's Data Policy for Client Success Software",
+      "description": "How Kaizan treats your client data: UK-only data residency, no model training on your data, and why your client intelligence stays yours, not ours.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -33,7 +33,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Kaizan CEO Glen Calvert on why client data stays yours: no training of models on your data, customisable and portable, with security and DPA details linked.",
+      "description": "How Kaizan treats your client data: UK-only data residency, no model training on your data, and why your client intelligence stays yours, not ours.",
       "image": [
         "https://kaizan.ai/assets/img/blog/your-data-is-yours/cover.png"
       ],
@@ -80,7 +80,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -104,7 +104,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "FAQPage",

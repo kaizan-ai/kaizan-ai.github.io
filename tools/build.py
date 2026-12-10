@@ -1076,7 +1076,7 @@ def ld_author_person() -> dict:
     """The one blog author (James Caples, Client Success Manager). The @id resolves to the
     element id="james-caples" on the homepage."""
     return {'@type': 'Person', '@id': LD_AUTHOR_ID, 'name': 'James Caples',
-            'jobTitle': 'Client Success Manager',
+            'jobTitle': 'Client Success Manager', 'url': LD_AUTHOR_ID,
             'worksFor': {'@id': LD_ORG_ID},
             'workLocation': {'@type': 'Place', 'address': {
                 '@type': 'PostalAddress', 'addressLocality': 'London', 'addressCountry': 'GB'}},
@@ -1091,6 +1091,8 @@ def _plain_text(html_fragment: str) -> str:
 
 def _heading_blocks(body: str) -> list:
     """[(level, heading text, html up to the next heading)] for a rendered post body."""
+    # Card numbers ("01", "02") and timeline labels ("Step 3") are decoration, not text of the step.
+    body = re.sub(r'<span class="kz-(?:card-n|flow-label)">.*?</span>', '', body, flags=re.S)
     parts = re.split(r'<h([1-6])[^>]*>(.*?)</h\1>', body, flags=re.S)
     return [(int(parts[i]), _plain_text(parts[i + 1]), parts[i + 2]) for i in range(1, len(parts) - 2, 3)]
 
@@ -1138,7 +1140,13 @@ def ld_post_faq(post: dict):
             # Rendered accordions put the answer in <div class="kz-faq-a">; take only that, so the "+"
             # toggle icon and any text after the last item (a closing CTA) stay out of the schema.
             m = re.search(r'<div class="kz-faq-a">(.*?)</div></details>', content, re.S)
-            pairs.append((text, _plain_text(m.group(1) if m else content)))
+            ans = m.group(1) if m else content
+            # The last answer must stop at its own text: a divider, a "Related reading" line or a closing
+            # CTA paragraph that follows the FAQ is not part of the answer.
+            ans = re.split(r'<hr\b|<p>\s*(?:<strong>|<em>)?\s*(?:Related reading|More client service leader)'
+                           r'|<p>(?:(?!</p>).)*?Want to see this on your own'
+                           r'|<p>[^<]*(?:<a [^>]*>)?[^<]*(?:Start a free 14-day trial|start a 14-day free trial|book a demo)', ans, maxsplit=1, flags=re.I)[0]
+            pairs.append((text, _plain_text(ans)))
     if not pairs:
         return None
     return {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'inLanguage': LD_LANG,
@@ -1231,6 +1239,9 @@ def blog_schema_nodes(post: dict) -> list:
         if n.get('@type') == 'Person' and n.get('@id') in ('https://kaizan.ai/#pravin-paratey',
                                                             'https://kaizan.ai/#lia-grant', 'https://kaizan.ai/#glen-calvert'):
             continue   # the blog has one author, James Caples
+        if n.get('@type') == 'Person' and n.get('@id') == LD_AUTHOR_ID:
+            n.setdefault('url', LD_AUTHOR_ID)         # the author node always carries jobTitle and url
+            n.setdefault('jobTitle', 'Client Success Manager')
         if n.get('@type') == 'BlogPosting':
             n['author'] = {'@id': LD_AUTHOR_ID}
             n['datePublished'] = post['iso_date']
@@ -4536,7 +4547,9 @@ def render_blog_post(post: dict) -> str:
     label = blog.TOPICS.get(post['topic'], ('',))[0]
     # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
     by = (post.get('author') or '').strip()
-    parts = [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
+    # Author first (James Caples is the one blog author; the link target is the homepage anchor the schema @id uses).
+    parts = [f'By <a href="{LD_AUTHOR_ID}">James Caples</a>, Client Success Manager',
+             f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
         note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
         parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')

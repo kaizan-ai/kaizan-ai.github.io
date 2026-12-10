@@ -1,8 +1,8 @@
 ---
 title: "AI for Reseller Partnerships: How to Optimise Reseller Relationships"
-meta_description: "How AI can strengthen reseller partnerships: spot partner health signals, reduce channel conflict and keep reseller relationships on track."
+meta_description: "How AI can strengthen reseller partnerships: monitor partner performance and health signals, reduce channel conflict and keep reseller relationships on track."
 keywords: [AI for reseller partnerships, reseller relationship management, channel partner management, partner health]
-meta_title: "AI for Reseller Partnerships"
+meta_title: "AI for Reseller Partnerships: Track Partner Health"
 author: James Caples, Client Success Manager
 date: 2023-07-18
 category: POV
@@ -11,7 +11,8 @@ excerpt: The value of reseller partnerships, the key benefits of working with a 
 cover: img-1.png
 cover_alt: "Kaizan title card in white and yellow type on a black and yellow background reading How Can AI Be Used to Optimise Partnerships With Resellers?"
 draft: false
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: FAQs, sources and links updated
 ---
 
 In this article we’ll explore the value of reseller partnerships for businesses and the key benefits of working with a reseller. We’ll also discuss the ways in which to optimise a reseller partnership and how AI can be leveraged to extract maximum value.
@@ -90,17 +91,17 @@ Mitigating the risks associated with working with a reseller requires careful pl
 
 ## How can AI be leveraged when working with a reseller?
 
-Businesses are increasing their use of AI across day-to-day operations to increase efficiency, save time and reduce costs.
+Businesses are increasing their use of AI across day-to-day operations to increase efficiency, save time and reduce costs. In McKinsey's [State of AI in 2026](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) survey (1,719 participants, May to June 2026), nearly nine in ten respondents said their organisation regularly uses AI in at least one business function, but only 44% said they are scaling it across the enterprise. Partner management is one of the places where that gap shows.
 
 Let’s take a look at some of the ways in which AI can be utilised when working with resellers:
 
 ## Performance Monitoring and Alerts
 
-AI algorithms can monitor reseller performance metrics in real-time, automatically identify deviations from predefined targets or benchmarks, and send alerts or notifications to relevant stakeholders. This enables proactive monitoring and timely intervention to address performance issues, maintain compliance, and ensure that resellers are meeting their obligations.
+AI algorithms can monitor reseller performance metrics in real-time, automatically identify deviations from predefined targets or benchmarks, and send alerts or notifications to relevant stakeholders. This enables proactive monitoring and timely intervention to address performance issues, maintain compliance, and ensure that resellers are meeting their obligations. The same idea sits behind [client attrition prediction on conversation data](/blog/client-health/client-attrition-prediction-on-conversation-data/): the signals that a relationship is drifting usually show up in calls and emails before they show up in the numbers.
 
 ## Automated Communication and Collaboration
 
-AI-powered chatbots or virtual assistants can be used to facilitate communication and collaboration with resellers. These intelligent systems can provide quick responses to common queries, offer service information, assist with order processing, and provide timely updates on service launches or marketing campaigns. AI-driven communication tools can streamline interactions, reduce response times, and enhance the overall reseller experience.
+AI-powered chatbots or virtual assistants can be used to facilitate communication and collaboration with resellers. These intelligent systems can provide quick responses to common queries, offer service information, assist with order processing, and provide timely updates on service launches or marketing campaigns. AI-driven communication tools can streamline interactions, reduce response times, and enhance the overall reseller experience, as long as the messages still sound like your team (see [how to use AI without sounding like AI](/blog/ai-for-client-service/how-to-use-ai-without-sounding-like-ai/)).
 
 ## Sentiment Analysis and Brand Monitoring
 
@@ -112,7 +113,7 @@ AI-powered training platforms can deliver personalised training content to resel
 
 ## AI and Human input to Optimise the Process
 
-It’s important to note that while AI can be a valuable tool in mitigating challenges, human oversight and decision-making remain crucial. AI should be seen as a supportive tool that complements human expertise and judgement in managing reseller partnerships effectively.
+It’s important to note that while AI can be a valuable tool in mitigating challenges, human oversight and decision-making remain crucial. AI should be seen as a supportive tool that complements human expertise and judgement in managing reseller partnerships effectively. Our guide to [AI automation for client services](/blog/ai-for-client-service/ai-automation-for-client-services/) covers where that line usually falls.
 
 In summary, reseller partnerships bring increased market reach, access to expertise, cost effective market entry, and brand expansion to service providers. These benefits make reseller partnerships a strategic and effective approach to expanding market presence and driving business growth. Whilst there are a number of considerations when working with resellers, AI powered technology can be used to optimise the partnership with resellers and to create a mutually beneficial relationship for both parties.
 
@@ -132,10 +133,10 @@ AI can monitor reseller performance against targets and send alerts when results
 
 ### Can AI Replace Human Oversight Of Resellers?
 
-No. The post is clear that AI is a supportive tool that complements human expertise and judgement. People still make the final decisions about how to manage each reseller partnership.
+No. AI is a supportive tool that complements human expertise and judgement: it can surface performance drift, sentiment and training gaps, but people still make the final decisions about how to manage each reseller partnership.
 
 ### How Can You Reduce Channel Conflict With Resellers?
 
-Channel conflict can arise when several resellers operate in the same market or compete with your direct sales. The post recommends clear expectations in a formal agreement, including pricing, margins and any exclusivity or territory restrictions. Regular communication and ongoing monitoring, supported by AI alerts, help you spot problems early.
+Channel conflict can arise when several resellers operate in the same market or compete with your direct sales. Set clear expectations in a formal agreement, including pricing, margins and any exclusivity or territory restrictions. Regular communication and ongoing monitoring, supported by AI alerts, help you spot problems early.
 
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

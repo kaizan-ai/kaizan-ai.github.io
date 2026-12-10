@@ -2,7 +2,7 @@
 title: "Why Agency Leaders Must Act on AI Now: Client Intelligence Is the Gap"
 meta_description: "Agency leaders who wait on AI will manage the fallout later. What client intelligence changes for retention, margin and client relationships."
 keywords: [AI for agency leaders, client intelligence, agency client retention, AI in agencies]
-meta_title: "Agency Leaders: Act on AI Now"
+meta_title: "Why Agency Leaders Must Act on AI Now"
 date: 2026-05-20
 author: James Caples, Client Success Manager
 category: POV
@@ -12,6 +12,8 @@ cover: img-1.png
 cover_alt: "Title card with the headline 'Agency leaders who don’t move now will be managing the fallout later' and the Kaizan logo."
 draft: false
 tags: [client-relationship, media, artificial-intelligence, ai, b2b-marketing]
+date_modified: 2026-12-10
+update_note: FAQ and internal links added
 ---
 
 The Head of Biddable Media, Agency Client N, works at a global B2B agency with clients across technology, manufacturing, and professional services. We sat down with him to talk about how AI is changing the way agencies work, what genuine client relationships look like, and why visibility across your book of business matters more than ever.
@@ -82,6 +84,24 @@ This is the kind of visibility Kaizan is built to give. Leaders like the Head of
 
 The thread running through everything the Head of Biddable Media says is this: the agency model is not collapsing. It’s sharpening. The teams that survive will be the ones that move into strategy, use AI as infrastructure rather than novelty, and build client relationships that go beyond comfortable.
 
-Transmission is already operating that way. The question is whether the rest of the industry catches up.
+His agency is already operating that way. The question is whether the rest of the industry catches up. For where this leaves the client service function, read our view on [the future of client service](/blog/ai-for-client-service/future-of-client-service/) and what an [AI-first client services team](/blog/ai-for-client-service/new-frontier-ai-first-client-services/) looks like in practice.
+
+## Frequently Asked Questions
+
+### Why Should Agency Leaders Act On AI Now?
+
+In this May 2026 interview, the Head of Biddable Media, Agency Client N, argued that AI is now a baseline rather than an advantage, and that agencies that do not adopt it within six months will struggle to survive. That is his opinion, not a forecast, but the shift he describes is structural: people move into strategy while AI handles execution.
+
+### Does AI Save Agency Teams Time Yet?
+
+Not yet, in his experience. He says AI has made his team more effective because they have the right tools, but it has not yet cut the hours. He expects time savings to follow as AI, and agent-to-agent interactions in particular, mature. For now the value is in better work, not faster work.
+
+### Is A Happy Client A Retained Client?
+
+Not necessarily. He warns that agencies can mistake a client who is happy and comfortable for one who is engaged, when the client may in fact be underwhelmed. Clients hire agencies to be challenged and given new ideas, so comfort without challenge is a retention risk, not a sign of loyalty.
+
+### What Is Client Intelligence, And Why Does It Matter To Agency Leaders?
+
+Client intelligence is a read on what is happening across every client interaction, drawn from the conversations themselves rather than from what teams or clients report upward. For a leader with a wide book of clients, it gives day-to-day visibility and depth without relying on subjective updates, which is the gap this interview describes.
 
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

@@ -5,7 +5,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals.",
+      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four dimensions, more than 20 signals.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -40,7 +40,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four lenses, more than 20 signals.",
+      "description": "CARE is Kaizan's predictive model for client relationships, built from the calls, emails and meetings your team already has: one score, four dimensions, more than 20 signals.",
       "image": [
         "https://kaizan.ai/assets/img/blog/client-relationship-is-an-operating-system/img-1.png"
       ],
@@ -111,7 +111,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "FAQPage",
@@ -127,16 +129,16 @@
           "name": "What is CARE?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale. The score is built from four lenses, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering more than twenty signals.",
+            "text": "CARE is Kaizan's predictive model for client relationships. It reads the calls, emails and interactions your team already has and resolves them into a single score on a calibrated scale. The score is built from four dimensions, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, covering 24 signals.",
             "inLanguage": "@@LANG@@"
           }
         },
         {
           "@type": "Question",
-          "name": "What are the four lenses of CARE?",
+          "name": "What are the four dimensions of CARE?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The four lenses spell CARE. Client Satisfaction reads how the client feels about the work. Activity with Stakeholders checks you are reaching the people who sign off the budget. Relationship Strength tracks whether trust is building or eroding. Expansion Opportunities shows where a client is ready to grow, gated behind the other three.",
+            "text": "The four dimensions spell CARE. Client Satisfaction reads how the client feels about the work. Activity with Stakeholders checks you are reaching the people who sign off the budget. Relationship Strength tracks whether trust is building or eroding. Expansion Opportunities shows where a client is ready to grow, without pushing growth into a stressed relationship.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -145,7 +147,7 @@
           "name": "How is the CARE score built?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CARE reads the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and project management movement. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.",
+            "text": "CARE reads the data you already have: meetings, email threads, Slack and Teams messages, calendar data, CRM updates and the commitments made along the way. The score is calibrated to be honest rather than flattering, so no score rises without concrete positive evidence.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -154,7 +156,7 @@
           "name": "What does CARE enable for client teams?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CARE drives four things: humans and AI Helpers working on accounts around the clock, coaching grounded in real interactions, like-for-like benchmarking of quality across every client, and portfolio reporting that assembles itself for leadership. Together they aim to mean fewer surprise client losses and stronger retention and expansion outcomes.",
+            "text": "CARE drives four things: people and AI Helpers working on accounts around the clock, coaching grounded in real interactions, like-for-like benchmarking of quality across every client, and portfolio reporting that assembles itself for leadership. Together they aim to mean fewer surprise client losses and stronger retention and expansion outcomes.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -163,7 +165,7 @@
           "name": "What does CARE change for the Kaizan API and MCP server?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Before CARE, an API call returned raw data such as transcripts, contacts and activity. Now the same endpoints return client intelligence: a calibrated, inspectable, continuously updated answer, decomposed into the exact signal driving it. Your own agents, BI tools and workflows can build on a relationship score instead of a pile of text.",
+            "text": "Before CARE, an API call returned raw data such as transcripts, contacts and activity. Now the same endpoints return client intelligence: a calibrated, inspectable, continuously updated answer, decomposed into the signals driving it. Your own agents, BI tools and workflows can build on a relationship score instead of a pile of text.",
             "inLanguage": "@@LANG@@"
           }
         }

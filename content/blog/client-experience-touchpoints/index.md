@@ -12,7 +12,8 @@ cover_alt: "Black Kaizan title card reading Client Experience Touchpoints: What 
 draft: false
 author: James Caples
 meta_description: "What client experience touchpoints are, with examples of client and digital touchpoints and four ways to optimise them across the client lifecycle."
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Links, examples and CARE added
 ---
 
 The concept of a touchpoint comes up so often in client success that it can easily be taken for granted. But it’s an important area to get right and it’s vital for a team to have a shared understanding of what it means.
@@ -33,11 +34,11 @@ In this article, we’ll cover:
 
 ## What is a Client Experience Touchpoint?
 
-A touchpoint refers to the various interactions and points of contact that a client has with a business or organisation throughout their journey, from initial awareness to post-purchase support. These touchpoints can occur through various channels and can be physical, such as visiting a store, or digital, such as interacting with a website.
+A touchpoint refers to the various interactions and points of contact that a client has with a business or organisation throughout their journey, from initial awareness to post-purchase support. These touchpoints can occur through various channels and can be physical, such as an in-person workshop or an office visit, or digital, such as interacting with a website.
 
 Optimising client experience touchpoints is crucial for building positive relationships with clients, increasing client satisfaction, and fostering long-term loyalty. On a deeper level, touchpoints are an opportunity for you to influence clients and prospective clients. A chance to share information, offer guidance, create a positive impression, or even drive them towards a purchase of your services.
 
-The client journey isn’t just the time that a client spends using your services. It’s their whole experience, or client journey, from becoming aware of a need you can fulfil through to making a purchase and beyond. Each touchpoint your company has along that journey presents an opportunity to make a positive impression on the client; every touchpoint serves as a chance to shape perception, drive purchases, and build loyalty.
+The client journey isn’t just the time that a client spends using your services. It’s their whole experience, or [client journey](/blog/playbooks-and-templates/b2b-client-journey-map/), from becoming aware of a need you can fulfil through to making a purchase and beyond. Each touchpoint your company has along that journey presents an opportunity to make a positive impression on the client; every touchpoint serves as a chance to shape perception, drive purchases, and build loyalty.
 
 A company should therefore aim to optimise its touchpoints for the best possible client experience. This can be done by ensuring that touchpoints are convenient, easy to use, meet client needs, and provide value to the client.
 
@@ -59,7 +60,11 @@ Every time and place that a client might interact with your company across multi
 
 - Self-service sign-ups
 
-- Onboarding
+- [Onboarding](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/) and kickoff
+
+- Status calls, reports and [QBRs](/blog/playbooks-and-templates/what-is-a-qbr/)
+
+- Change requests and briefs
 
 - Ongoing client support.
 
@@ -99,9 +104,9 @@ But how will you know how clients feel about your touchpoints and use client dat
 
 By listening to them.
 
-Actively seek client feedback at different touchpoints to understand their pain points and satisfaction levels. Use this feedback to improve your offering and services continually. This doesn’t mean recording every conversation and asking for feedback at every turn, it means using the information you have to hear the things that clients aren’t saying, as well as what they are sharing. A voice of the customer programme built on this kind of listening turns scattered comments into a steady source of improvements.
+Actively seek client feedback at different touchpoints to understand their pain points and satisfaction levels. Use this feedback to improve your offering and services continually. This doesn’t mean sending a survey after every interaction, it means using the information you have to hear the things that clients aren’t saying, as well as what they are sharing. A voice of the client programme built on this kind of listening turns scattered comments into a steady source of improvements.
 
-Data can be a valuable tool for improving your client experience touchpoints. Keep track of client interactions with your brand to better understand client behaviour. Use analytics to identify areas for improvement, including friction at specific stages; which touchpoints do they complain about or praise? Which ones do they complete and which do they give up on? Which do they interact with just before giving up on your services or before purchasing an upgrade? That helps you make informed decisions.
+Data can be a valuable tool for improving your client experience touchpoints. Keep track of client interactions with your brand to better understand client behaviour. Use analytics to identify areas for improvement, including friction at specific stages; which touchpoints do they complain about or praise? Which ones do they complete and which do they give up on? Which do they interact with just before giving up on your services or before purchasing an upgrade? That helps you make informed decisions. In client services, the touchpoints that carry the most weight are the calls, emails and meetings themselves. [CARE](/product/#health-model), Kaizan's predictive model for client relationships, reads those conversations and tracks Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, so a touchpoint that is slipping shows up while there is still time to act.
 
 Use these insights to optimise touchpoints and improve the overall client experience. Even if your touchpoints please clients, you need to keep finding ways to do better, as your competitors will be trying to outcompete you. The only way to stay on top is to repeatedly provide the best possible experience through a process of continuous improvement.
 
@@ -149,7 +154,7 @@ A client experience touchpoint is any interaction or point of contact a client h
 
 ### What Are Examples Of Client Touchpoints?
 
-Examples include your website, blogs, social channels, emails and newsletters, referrals, sales calls and service demos, self-service sign-ups, onboarding and ongoing client support. Every one of them can help or harm the relationship.
+Examples include your website, blogs, social channels, emails and newsletters, referrals, sales calls and service demos, self-service sign-ups, onboarding, status calls and QBRs, change requests and ongoing client support. Every one of them can help or harm the relationship.
 
 ### How Do You Optimise Client Touchpoints?
 
@@ -163,6 +168,6 @@ Optimising touchpoints improves client satisfaction, builds loyalty, reduces cli
 
 Listen to clients and track their interactions with your brand. Look at which touchpoints they complain about or praise, which they complete, and which they give up on.
 
-Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

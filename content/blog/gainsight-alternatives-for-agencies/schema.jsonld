@@ -51,7 +51,13 @@
         "@id": "@@PAGE@@#webpage"
       },
       "datePublished": "2026-11-10",
-      "articleSection": "Client software"
+      "articleSection": "Client software",
+      "keywords": [
+        "gainsight alternatives",
+        "gainsight customer success platform",
+        "client success software",
+        "agency client retention"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -111,7 +117,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "ItemList",
@@ -280,7 +288,7 @@
           "name": "What are the best Gainsight alternatives for agencies and professional services firms?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The main alternatives are Totango (now Odie), ChurnZero, Vitally, Planhat and Kaizan. The first four are built around product usage data that agencies rarely have. Kaizan is built around the calls, emails and meetings where an agency's client health signal actually lives, so it is the closest fit for relationship-led accounts.",
+            "text": "The Gainsight customer success platform is built for SaaS companies with product usage data feeding every health score. Agencies and professional services firms don't have that telemetry: the signal that matters for whether a client stays lives in calls, emails and meetings, not in login logs. If you lead client service and that's your starting point, Totango (rebranded to Odie in September 2026), ChurnZero, Vitally, Planhat and Kaizan are the alternatives worth putting side by side, and each one wins in a different setup.",
             "inLanguage": "@@LANG@@"
           }
         },

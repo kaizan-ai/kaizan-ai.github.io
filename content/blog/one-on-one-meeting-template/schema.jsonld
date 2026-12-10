@@ -1,0 +1,15 @@
+{
+  "@graph": [
+    {
+      "@type": "DigitalDocument",
+      "@id": "@@PAGE@@#template",
+      "name": "1 on 1 Meeting Template for Account Managers",
+      "description": "A Google Sheet with a blank 1:1 agenda, a filled illustrative example and a question bank for account directors.",
+      "encodingFormat": "application/vnd.google-apps.spreadsheet",
+      "isAccessibleForFree": true,
+      "author": { "@id": "https://kaizan.ai/#james-caples" },
+      "publisher": { "@id": "https://kaizan.ai/#organization" },
+      "url": "https://docs.google.com/spreadsheets/d/1i4jh8Iq2iKYSWeluw12bYVEHouZ9-_GK3OS_mKa4oUY/edit?usp=drivesdk"
+    }
+  ]
+}

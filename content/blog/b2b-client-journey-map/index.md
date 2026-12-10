@@ -1,6 +1,6 @@
 ---
 title: "B2B Client Journey Map for Professional Services: Stages and Template"
-meta_description: "How to build a B2B client journey map for professional services firms: stages, touchpoints, owners and the moments that decide retention."
+meta_description: "How to build a B2B client journey map for a professional services firm: the eight stages, a template, touchpoints, owners and the moments that decide retention."
 keywords: [client journey map, B2B client journey map, professional services client journey, client touchpoints]
 meta_title: "B2B Client Journey Map for Services Firms"
 author: James Caples, Client Success Manager
@@ -11,8 +11,8 @@ excerpt: How a B2B client journey map helps professional services firms understa
 cover: img-1.png
 cover_alt: "Black Kaizan title card reading How a B2B Customer Journey Map Can Be Utilised in Professional Services"
 draft: false
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
+date_modified: 2026-12-10
+update_note: Stages and template added
 ---
 
 A client journey map is a powerful tool for understanding your clients’ experiences. By visualising the steps that a client takes when interacting with your company, it can help you to understand and improve the service you provide.
@@ -21,9 +21,26 @@ A client journey map is a powerful tool for understanding your clients’ experi
 
 A B2B client journey map is a visual representation of the stages a client goes through when engaging with your firm, from initial awareness to purchase and post-purchase support. It can be a flow chart, an illustrated diagram or a process map, and it shows your service from the client’s point of view rather than your own.
 
+## The Stages of a B2B Client Journey in Professional Services
+
+Most agency and professional services client journeys run through eight stages. Use the table below as the template for your own map: keep one row per stage, then replace the examples with your own touchpoints, owners and signals.
+
+| Stage | What the client is trying to do | Typical touchpoints | Who owns it | Signal to watch |
+| --- | --- | --- | --- | --- |
+| 1. Awareness | Find firms that could solve the problem | Referrals, content, events, search | Marketing | Where good-fit prospects first hear of you |
+| 2. Consideration and pitch | Shortlist and compare | Credentials, chemistry meeting, pitch, proposal | New business | The questions the prospect keeps coming back to |
+| 3. Decision and contract | Agree scope, price and terms | Proposal, MSA and SOW, negotiation | New business, finance | Gaps between what was sold and what was signed |
+| 4. Onboarding | Get to a first win quickly | Kickoff, intake form, platform access, 30-60-90 plan | Account lead | Time from signature to first deliverable |
+| 5. Delivery and reporting | See the work and the results | Status calls, reports, emails, Slack | Account team | Tone, responsiveness, stakeholders who have gone quiet |
+| 6. Review | Judge whether the relationship is worth it | QBRs, feedback surveys | Account director | Risks raised, satisfaction trend |
+| 7. Renewal and growth | Extend, expand or leave | Retainer renewal, new briefs | Account director, leadership | Scope expansion or budget-cut signals |
+| 8. Advocacy | Recommend you | Case studies, referrals, reviews | Leadership, marketing | Willingness to be a reference |
+
+Stages 4 to 7 are where most professional services firms win or lose the account, and most of what happens there lives in calls and emails rather than in a CRM. For those stages, see how to run a [client onboarding process](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/), [what a QBR is for](/blog/playbooks-and-templates/what-is-a-qbr/), and how to [re-engage clients who have gone quiet](/blog/playbooks-and-templates/re-engage-inactive-clients/). Kaizan's [CARE model](/product/#health-model), its predictive model for client relationships, reads those conversations to show where each relationship is heading.
+
 ## Why Is Client Journey Mapping Important?
 
-According to the Aberdeen Group, companies that actively manage the client journey see their return on marketing investment [increase by 24.9% year-on-year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [reducing service costs by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf). Client journey mapping is an important tool as it allows businesses to see the experience from the client’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
+According to Aberdeen Group research (2016), companies that actively manage the client journey see their return on marketing investment [increase by 24.9% year-on-year](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf) while [reducing service costs by 21.2%](https://cdn2.hubspot.net/hubfs/32152/McorpCX%20Insights%20Files/Publications/Aberdeen_Customer%20Journey%20Mapping_Lead%20the%20Way%20to%20Advocacy.pdf). Client journey mapping is an important tool as it allows businesses to see the experience from the client’s perspective. This helps businesses identify flaws in the client experience and improve their processes.
 
 The question of perspective is a critical one. People working inside a business often have a strong grasp on what their processes look like *from the inside*. They understand why processes work the way they do, which ones look efficient to them, and how it feels to work with the process.
 
@@ -49,7 +66,7 @@ A focus on the client experience draws attention to inbound marketing, how it ca
 
 ### Improve the client experience and touchpoints
 
-[80% of clients](https://www.salesforce.com/news/stories/customer-engagement-research-2023/) consider the experience of dealing with a company as important as the service the company provides. Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
+[80% of customers](https://www.salesforce.com/news/stories/customer-engagement-research-2023/) say the experience a company provides is as important as its products and services (Salesforce, 2023). Client journey mapping puts emphasis on that experience and helps you to improve it. By considering the client’s feelings, you can build a process that’s designed for them.
 
 Mapping a client journey is also useful for identifying and eliminating the specific touchpoints that lose your company clients. [32% of customers](https://www.pwc.com/us/en/services/consulting/library/consumer-intelligence-series/future-of-customer-experience.html) say they would stop doing business with a brand they love after one bad experience (PwC, Experience is Everything, 2018, 12 countries), so identifying, understanding, and eliminating those negative experiences is invaluable.
 
@@ -129,6 +146,8 @@ There are a number of potential sources you could use, including:
 
 For client health data, see how to [measure client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/).
 
+### 4. Map The Client Touchpoints
+
 Three steps in, and it’s finally time to start the mapping itself.
 
 The first thing that you and your mapping group should do is to identify your client touchpoints. These are all the interactions your theoretical client has with your brand or services, any point where they might form an opinion of your business. This includes seeing ads, reading reviews, talking with your employees, using your website…
@@ -153,7 +172,7 @@ Next, map out the client’s emotions and needs at each stage of their journey.
 
 Though some people disparage talking about emotions, understanding them is crucial to success. Clients find rational reasons to explain their purchasing decisions, but those decisions are determined by how the client feels. If their experience with you is negative then they’re going to go to your competitors. If you can make them feel positive about working with you, then they’ll seek opportunities to do it again. Look at how clients feel about their experiences along the client journey and record this on the map.
 
-Clients’ emotions will be shaped by their needs and what you do to fulfil them. The better you can meet their needs, the more likely you are to impress them. While each client has an overarching need within the process, such as buying a new accounting system, they also have specific needs at different stages, such as receiving an accurate cost estimate or getting a quick response to their messages. It’s worth mapping out these needs to see which of them are being met.
+Clients’ emotions will be shaped by their needs and what you do to fulfil them. The better you can meet their needs, the more likely you are to impress them. While each client has an overarching need within the process, such as appointing a new agency or adviser, they also have specific needs at different stages, such as receiving an accurate cost estimate or getting a quick response to their messages. It’s worth mapping out these needs to see which of them are being met.
 
 Qualitative data such as call transcripts, emails, and open questions on surveys or questionnaires can be useful here, as they reflect needs and feelings better than numbers do.
 
@@ -201,6 +220,10 @@ The better you understand your client’s experiences, the better you can meet t
 
 A B2B client journey map is a visual representation of the stages a client goes through when engaging with your firm, from initial awareness to purchase and post-purchase support. It can be a flow chart, an illustrated diagram or a process map. It shows your service from the client's point of view rather than your own.
 
+### What Are the Stages of a B2B Client Journey?
+
+In professional services the client journey usually runs through eight stages: awareness, consideration and pitch, decision and contract, onboarding, delivery and reporting, review, renewal and growth, and advocacy. Map the touchpoints, owners and warning signals for each stage.
+
 ### Why Is Client Journey Mapping Important?
 
 It lets businesses see the experience from the client's perspective, which helps them identify flaws and improve their processes. The map also becomes a visual reference your teams can use to see where clients might be giving up. This supports better targeted marketing and sales strategies.
@@ -217,6 +240,6 @@ Start with the metrics you already have. Sources include procedure documents, cl
 
 Look at why each pain point happens and how you can reduce it. Then turn the agreed fixes into a plan using a [client roadmap template](/blog/playbooks-and-templates/client-roadmap-template/). You may also find easy wins that everyone can agree on straight away.
 
-Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
