@@ -7,7 +7,7 @@ author: James Caples, Client Success Manager
 category: POV
 topic: agency-profitability
 excerpt: A Vice President Operations at Tradedoubler shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.
-meta_description: "Tradedoubler's Vice President Operations on how AI standardises client operations, cuts admin and gives one view across 3,000+ advertisers in multiple markets."
+meta_description: "Tradedoubler's Vice President Operations on how AI standardises client operations, cuts admin and gives one view across 3,500+ advertisers in multiple markets."
 cover: img-1.png
 draft: false
 date_modified: 2026-12-10
@@ -24,7 +24,7 @@ Prefer to hear it in their own words? Watch the full interview on YouTube.
 <a class="kz-btn kz-btn-yellow" style="padding:14px 22px;" href="https://youtu.be/QbX3FSgDnf4" target="_blank" rel="noopener">Watch the full video →</a>
 
 
-Tradedoubler is a leading affiliate marketing platform with over **3,000 advertisers globally**, operating across multiple territories, languages, and stakeholder groups.
+Tradedoubler is a leading affiliate marketing platform with over **3,500 advertisers globally**, operating across multiple territories, languages, and stakeholder groups.
 
 At that scale, maintaining visibility, consistency, and efficiency across client operations is a significant challenge.
 
@@ -35,7 +35,7 @@ In this case study, Tradedoubler describes how implementing Kaizan AI is helping
 Using Kaizan, Tradedoubler is now able to:
 
 - **Work toward a target of 20% greater operational efficiency:** Reduce time spent on manual, repetitive administrative tasks.
-- **Gain a bird’s-eye view across 3,000+ advertisers:** Understand client activity across territories, languages, and teams.
+- **Gain a bird’s-eye view across 3,500+ advertisers:** Understand client activity across territories, languages, and teams.
 - **Standardise client servicing processes across teams:** Automate summaries, follow-ups, and action tracking.
 - **Identify revenue opportunities and risks earlier:** Prioritise high-impact partnerships and detect issues such as fraud.
 
@@ -199,7 +199,7 @@ Tradedoubler has set a target of 20% better efficiency across the business, whic
 
 ### How Does Tradedoubler Use Kaizan?
 
-Kaizan generates meeting summaries, action points and follow-ups automatically, gives operations leaders one view of client activity across 3,000+ advertisers, territories and languages, and helps teams spot revenue opportunities and risks such as tracking problems, underperforming partnerships and fraudulent publishers earlier.
+Kaizan generates meeting summaries, action points and follow-ups automatically, gives operations leaders one view of client activity across 3,500+ advertisers, territories and languages, and helps teams spot revenue opportunities and risks such as tracking problems, underperforming partnerships and fraudulent publishers earlier.
 
 ### Which Teams At Tradedoubler Use Kaizan?
 

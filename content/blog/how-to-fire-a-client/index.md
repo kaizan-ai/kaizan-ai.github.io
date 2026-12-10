@@ -184,7 +184,7 @@ Track these in the month after the exit, and again at the next quarterly review:
 - **Time to backfill the lost revenue**, if backfill is the plan. If it isn't, track the margin gain instead.
 - **How the exit was received externally**, through any reference checks, reviews, or industry chatter. A clean exit shouldn't cost you a reference.
 
-If none of these move, the scorecard may have been wrong, or the exit wasn't executed cleanly. Either way, that's worth a second look before you run the process again on the next account. For three illustrative patterns of what an exit does afterwards, see [what exits do to morale and margin](/blog/agency-profitability/what-exits-do-to-morale-and-margin/).
+If none of these move, the scorecard may have been wrong, or the exit wasn't executed cleanly. Either way, that's worth a second look before you run the process again on the next account. For three illustrative patterns of what an exit does afterwards, see [what exits do to morale and margin](/blog/agency-profitability/client-exit-morale-margin/).
 
 ## What To Automate, And What Must Stay Human
 

@@ -24,7 +24,7 @@ Not revenue. Not utilisation. The health of the relationship behind the revenue.
 
 Everyone knows it’s the asset. Nobody could measure it. So companies managed it the way they always have: a partner’s gut, a biannual NPS survey, a Friday “how are we feeling about this account” conversation, a RAG status someone typed into a slide an hour before the QBR. Lagging, subjective, and almost always too late.
 
-If you lead client service, this is the view you have been missing. Today that changes. **CARE goes into production for every Kaizan user.** One score, the four dimensions of client relationships, more than 20 signals, built from the calls, emails and interactions your team already has. Not whether a client is happy today. How the relationship is actually tracking.
+If you lead client service, this is the view you have been missing. Today that changes. **CARE goes into production for every Kaizan user.** One score, the four dimensions of client relationships, 24 signals, built from the calls, emails and interactions your team already has. Not whether a client is happy today. How the relationship is actually tracking.
 
 We built it to give client service leaders a measurable view of the asset that decides retention. Here’s why we built it, what it is, and what it unlocks.
 
@@ -46,7 +46,7 @@ CARE is that definition, made explicit and made shared. It gives humans and agen
 
 Software replacing relationship managers was never the future. **People plus agents, working from a shared definition of great.** That’s the future, and CARE is the operating layer that makes it real.
 
-## What CARE is: one score, four dimensions, more than 20 signals
+## What CARE is: one score, four dimensions, 24 signals
 
 [CARE](/product/#health-model) is Kaizan's predictive model for client relationships. It runs continuously on the communication your team already has, and it resolves to a single number on a calibrated scale, so "on track" and "at risk" mean the same thing across every account, every team, every office.
 

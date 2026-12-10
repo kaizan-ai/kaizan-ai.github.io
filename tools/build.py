@@ -1456,6 +1456,41 @@ def uk_usd_to_gbp(html: str) -> str:
     return html[:start] + body + html[end:]
 
 
+# Posts whose sterling figures are illustrative (not a UK-specific source): the /us/ page shows dollars,
+# converted at FX_USD_PER_GBP. Worked cost models (rows of computed totals) stay in sterling.
+US_GBP_TO_USD_POSTS = {'client-segmentation', 'executive-business-review', 'client-exit-morale-margin'}
+
+
+def us_gbp_to_usd(html: str) -> str:
+    """£X -> $Y in the visible text of a US post: 2 significant figures from 1,000 up, nearest 5 below."""
+    def conv(m):
+        val = float(m.group(1).replace(',', ''))
+        suf = m.group(2)
+        mult = {'k': 1e3, 'K': 1e3, 'm': 1e6, 'M': 1e6, '': 1}[suf]
+        usd = val * mult * FX_USD_PER_GBP
+        if suf:
+            from math import floor, log10
+            v = usd / mult
+            step = 10 ** (floor(log10(v)) - 1) if v >= 10 else 0.1
+            return f'${round(v / step) * step:g}{suf}'
+        if usd >= 1000:
+            from math import floor, log10
+            step = 10 ** (floor(log10(usd)) - 1)
+            return f'${int(round(usd / step) * step):,}'
+        return f'${int(round(usd / 5) * 5):,}'
+    pat = re.compile(r'£(\d[\d,]*(?:\.\d+)?)([kKmM]?)(?![\w])')
+    out, skip = [], 0
+    for part in re.split(r'(<[^>]+>)', html):
+        if part.startswith('<'):
+            tag = re.match(r'<(/?)(script|style)\b', part, re.I)
+            if tag:
+                skip += -1 if tag.group(1) else 1
+            out.append(part)
+        else:
+            out.append(part if skip > 0 else pat.sub(conv, part))
+    return ''.join(out)
+
+
 def nav_html(depth: int, active: str | None = None, with_mega: bool = True) -> str:
     p = relpath(depth)
     items_html = []
@@ -4547,9 +4582,8 @@ def render_blog_post(post: dict) -> str:
     label = blog.TOPICS.get(post['topic'], ('',))[0]
     # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
     by = (post.get('author') or '').strip()
-    # Author first (James Caples is the one blog author; the link target is the homepage anchor the schema @id uses).
-    parts = [f'By <a href="{LD_AUTHOR_ID}">James Caples</a>, Client Success Manager',
-             f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
+    # No visible author line: the author lives in the BlogPosting/Person schema and meta tags only.
+    parts = [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
     if post.get('date_modified') and post['date_modified'] != post['iso_date']:
         note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
         parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
@@ -8563,6 +8597,9 @@ def build_us_locale():
                         f'data-locale-switch href="{path}" hidden>View UK site<')
         # US spelling.
         us = _spell_text_nodes(us)
+        _mb = re.match(r'/blog/[^/]+/([^/]+)/$', path)
+        if _mb and _mb.group(1) in US_GBP_TO_USD_POSTS:
+            us = us_gbp_to_usd(us)
         if path.startswith('/blog/'):
             us = us_dates(us_blog_links(us)).replace('<meta property="og:locale" content="en_GB">',
                                                       '<meta property="og:locale" content="en_US">')
