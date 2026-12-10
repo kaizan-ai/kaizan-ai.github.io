@@ -88,6 +88,8 @@ That’s the reality inside most agencies. Client health tracking exists on pape
 
 With Kaizan attached to client communication, the guesswork disappeared.
 
+![Before and after: a client health sheet someone updates by hand, with stale and missing entries, versus alerts raised from what clients actually say on calls and in email. Illustrative clients and alerts.](lean-mean-client-obsessed-agencies-before-after-alerts.png)
+
 > “Kaizan has opened our eyes to the nuances of the client relationship, because we’re able to uncover data points that just weren’t available to us before. We have a much more granular view of what’s going on with every client relationship we have.”
 
 It also changed how the team works together.

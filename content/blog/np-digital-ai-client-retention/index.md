@@ -105,6 +105,8 @@ With Kaizan analysing communication data automatically, much of this manual work
 
 Some NP Digital managers report saving **up to eight hours a month**.
 
+![Key results card, NP Digital x Kaizan case study: up to 8 hours a month back per manager, and high-risk clients spotted earlier. Brandon Smith, Managing Director, NP Digital.](np-digital-ai-client-retention-results.png)
+
 > “This gives time back to the teams to focus on strategy, and that’s the most important thing in a healthy client relationship.”
 >
 > \- Managing Director, Agency Client G

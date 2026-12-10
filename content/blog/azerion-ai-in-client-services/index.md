@@ -6,7 +6,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: Azerion is a leading digital entertainment and media platform that scales the distribution, consumption and monetisation of digital gaming and entertainment content. As a…
 cover: img-1.png
-cover_alt: "Black Kaizan title card reading Digital Entertainment and Media Platform, Azerion, Discusses Implementing AI Operationally"
+cover_alt: "Hero card: Azerion on implementing AI in client services, a media platform case study with Colleen McDonough, then Director of Client Services."
 draft: false
 author: James Caples, Client Success Manager
 schema: true

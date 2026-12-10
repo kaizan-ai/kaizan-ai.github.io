@@ -104,6 +104,8 @@ If there was one thing she returned to most, it was the client health scoring fr
 >
 > \- Group Account Director, Agency Client M
 
+![Quote card from Ada Cavalmoretti, Group Account Director, Gravity Global: “I'm quite obsessed with the scoring. How are we doing? Has anything changed? What can I do to make it better?”](gravity-global-spotting-client-drift-quote-scoring.png)
+
 That last question is the whole point. A score only earns its place if it prompts an action. CARE scores each relationship on four dimensions, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, so a change points to where to act: a risk to address or a growth opportunity to raise. Being able to look at a dashboard and understand at a glance how a client is doing gives you clearer visibility, so you can spot what might matter sooner and catch risk earlier rather than after the drift sets in.
 
 ## Like having a knowledgeable colleague

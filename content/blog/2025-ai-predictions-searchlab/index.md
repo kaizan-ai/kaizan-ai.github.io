@@ -9,7 +9,7 @@ category: POV
 topic: ai-for-client-service
 excerpt: We asked clients what they foresee for AI in 2025 and how it will help them deliver exceptional service. Here is one client's view.
 cover: img-1.png
-cover_alt: "Quote card from a Chief Operating Officer, Agency Client H: “AI leads to better results, which leads to happier clients!”"
+cover_alt: "Hero card: 2025 AI predictions for agencies: Search Lab on client service, with Greg Gifford, COO, Search Lab."
 draft: false
 tags: [productivity, 2025-predictions, ai, clients, client-services]
 date_modified: 2026-12-10

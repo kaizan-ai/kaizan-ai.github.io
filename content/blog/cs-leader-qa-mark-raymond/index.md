@@ -38,6 +38,8 @@ We automate everything we can, minimising time from our teams on repetitive task
 >
 > Co-founder, Agency Client R
 
+![Quote card from Mark Raymond, Co-founder, Anything Is Possible: “Kaizan provides a view of the real-time sentiment and service levels across our clients.”](cs-leader-qa-mark-raymond-quote-sentiment.png)
+
 For more on where this is heading, see how agencies use [AI automation for client services](/blog/ai-for-client-service/ai-automation-for-client-services/).
 
 **What does the future of client service look like? What changes do you expect?**  

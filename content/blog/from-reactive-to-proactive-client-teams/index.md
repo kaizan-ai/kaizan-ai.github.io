@@ -45,6 +45,8 @@ One of the most underappreciated signals in client management isn’t a complain
 >
 > \- Client Services Director, Agency Client L
 
+![Quote card from Fiona Skilton, Client Services Director, Collective Content: “If a client goes quiet, it can often indicate that there's a problem…”](from-reactive-to-proactive-client-teams-quote-quiet.png)
+
 In a world where everything is digital and emails are flying constantly, it’s easy to mistake a lack of friction for satisfaction. Silence is worth checking, not reading as a green light. And what clients say matters as much as how often they say it: in Kaizan’s analysis of 302 client accounts across 22 organisations (February to November 2026), delivery complaints rose 3 or more weeks before the client confirmed a cut in 93% of accounts, compared with accounts heading for growth. [Reading the conversation, not just its volume](/blog/client-health/client-attrition-prediction-on-conversation-data/), is how teams [catch it early](/blog/playbooks-and-templates/re-engage-inactive-clients/) and stay proactive rather than scrambling to recover lost ground.
 
 ## The Case for Getting Off the Screen

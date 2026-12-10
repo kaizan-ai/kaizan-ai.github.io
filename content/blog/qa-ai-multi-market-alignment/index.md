@@ -8,7 +8,7 @@ category: POV
 topic: qa
 excerpt: How AI helps client service teams spread across markets stay aligned on clients and stakeholders with different requirements.
 cover: img-1.png
-cover_alt: "Title card beside the title Using AI to increase alignment in multi-market Client Service teams"
+cover_alt: "Title card: AI for multi-market client service teams: Q&A on alignment, with the quote “I never felt so much in control of our clients as I do now.” from the Head of International Client Development, Agency Client I."
 draft: false
 meta_description: "How AI helps client service teams across markets stay aligned on clients and stakeholders with different requirements: a Q&A."
 date_modified: 2026-12-10

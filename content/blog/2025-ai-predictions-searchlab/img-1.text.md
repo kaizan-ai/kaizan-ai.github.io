@@ -1,3 +1,5 @@
-**“AI leads to better results, which leads to happier clients!”**
+Case study · Search Lab
 
-Chief Operating Officer, Agency Client H
+**2025 AI predictions for agencies: Search Lab on client service**
+
+With Greg Gifford, COO, Search Lab

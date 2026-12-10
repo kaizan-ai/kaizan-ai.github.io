@@ -9,6 +9,7 @@ topic: agency-profitability
 excerpt: A Vice President Operations at Tradedoubler shares how AI is helping standardise client operations, reduce admin, and improve visibility across global teams.
 meta_description: "Tradedoubler's Vice President Operations on how AI standardises client operations, cuts admin and gives one view across 3,500+ advertisers in multiple markets."
 cover: img-1.png
+cover_alt: "Title card: Tradedoubler targets 20% greater operational efficiency. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit."
 draft: false
 date_modified: 2026-12-10
 update_note: FAQ added

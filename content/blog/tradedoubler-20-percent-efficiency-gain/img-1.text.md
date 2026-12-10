@@ -1,3 +1,5 @@
-**How Tradedoubler Targets 20% Greater Operational Efficiency Across 3,500+ Advertisers**
+Case study · Tradedoubler
 
-Vice President Operations, Agency Client J
+**Tradedoubler targets 20% greater operational efficiency**
+
+Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit

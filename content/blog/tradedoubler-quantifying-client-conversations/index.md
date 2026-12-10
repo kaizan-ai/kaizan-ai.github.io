@@ -150,6 +150,8 @@ Insights can be structured at multiple levels, with performance metrics viewed a
 
 - team or user level
 
+![From one client to the whole team: three levels of insight. 1 Client: what each conversation says about one account. 2 Country: patterns across every client in a market. 3 Team: the whole picture for leadership.](tradedoubler-quantifying-client-conversations-three-levels.png)
+
 ## Building for an Agentic Future
 
 What began as a client-facing tool has evolved into a broader data foundation for AI.
@@ -197,6 +199,8 @@ That creates stronger strategies built from client evidence. The commercial side
 > “Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit.”
 >
 > \- Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit
+
+![Quote card from Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit: “Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit.”](tradedoubler-quantifying-client-conversations-quote-uplift.png)
 
 > “The scope for the future is very exciting… we can now use this data to power the next generation of AI and automation.”
 >

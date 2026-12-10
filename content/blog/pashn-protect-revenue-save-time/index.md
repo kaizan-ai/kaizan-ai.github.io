@@ -45,6 +45,8 @@ The Founder’s view on client relationships cuts straight to the thing most age
 >
 > \- Founder, Agency Client P
 
+![Quote card from Adam Hopkinson, Founder and Managing Director, PASHN: “There is an underlying sentiment that is often missed in client relationships. And if you can figure that out early, then you can address problems before they happen.”](pashn-protect-revenue-save-time-quote-sentiment.png)
+
 Meaningful connections aren’t built on check-ins and status updates. They’re built on actually understanding how a client feels about the work, the relationship, and the direction things are heading. Most agencies [find out too late](/blog/client-health/client-attrition-prediction-on-conversation-data/). The ones that don’t have a structural advantage.
 
 Kaizan’s own data points the same way. In an analysis of 302 client accounts across 22 organisations (February to November 2026), Kaizan’s read of positive client sentiment rose in the weeks before a renewal or upsell. The lead time was short, about two weeks, and the finding shows what came before a renewal, not what caused it, but it is the kind of underlying signal the Founder is describing.
