@@ -16,14 +16,14 @@ meta_author: James Caples
 youtube: 6UZFTGUMESI
 video_title: "Client Service Tech Stack: Call to Health Score to Follow-Up"
 video_duration: PT41S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Sources, quotes and schema corrected"
 ---
 Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship. This guide is the hub for the rest of our [client software guides](https://kaizan.ai/blog/client-software/), including [software for consultancies](https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/) and [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/).
 
 **Client success tools** are the software that captures, scores, acts on and reports what's actually happening inside a client relationship: the calls, the emails, the quiet stakeholder, the risk nobody wrote down. This guide sorts the market into four jobs, compares 25 tools against each one, and gives you a way to choose that starts with your problem, not a vendor's feature list.
 
-**This is for you if** you are a head of client service, or run account management or operations at an agency, consultancy or professional services firm with somewhere between 150 to 10,000+ employees, and you're trying to work out what belongs in your stack, what's duplicating what, and what you're missing.
+**This is for you if** you are a head of client service, or run account management or operations at an agency, consultancy or professional services firm with somewhere between 150 and 10,000+ employees, and you're trying to work out what belongs in your stack, what's duplicating what, and what you're missing.
 
 **Key takeaways**
 
@@ -78,23 +78,23 @@ A spreadsheet is free, familiar, and fine for a handful of clients. It breaks fo
 
 **The monthly RAG spreadsheet is backward-looking.** Someone sits down once a month, recalls the last four weeks from memory, and colours a cell. By the time it's amber, the client has usually already raised the issue, or decided not to.
 
-**The relationship lives across conversations and systems, not just CRM fields.** A CRM logs the deal (see [what CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)). It does not hold the relevant client data from calls, emails, support threads, and billing history, like the budget freeze mentioned three weeks ago or the decision-maker who hasn't replied to anything in a month. A Head of Client Service at a mid-sized digital agency put it plainly in a persona interview, and it is the gap [Kaizan's conversation capture](https://kaizan.ai/product/) is built to close: half of the updates and notes from client calls never get logged anywhere at all.
+**The relationship lives across conversations and systems, not just CRM fields.** A CRM logs the deal (see [what CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)). It does not hold the relevant client data from calls, emails, support threads, and billing history, like the budget freeze mentioned three weeks ago or the decision-maker who hasn't replied to anything in a month. A Head of Client Service at a mid-sized digital agency estimated in an interview with us that about half of the updates and notes from client calls never get logged anywhere at all, and it is the gap [Kaizan's conversation capture](/product/) is built to close.
 
 **When an account director leaves, the context leaves with them.** Nobody else was on every call. The replacement starts from zero, and the client notices.
 
 **Nobody can answer "is this account at risk?" with evidence.** Not a feeling. Not a hunch from the last QBR. Evidence: who went quiet, what they said, when it changed.
 
-This isn't a hypothetical. In Kaizan's Client Service Benchmark 2026 of 11M+ client conversations across real client service teams, the accounts that later lost weren't silent. In a small sample of 26 struggling accounts, about 38% (10 of 26) had the same risk theme recur across more than one period. The signal was almost always there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: top-performing accounts actually surface *more* risk mentions than bottom-performing ones, about 2.2 times as many. A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix.
+This isn't a hypothetical. In Kaizan's [Client Service Benchmark 2026](/white-paper/) of 11M+ client conversations across real client service teams, the accounts that were later lost weren't silent. In a small sample of 26 struggling accounts, about 38% (10 of 26) had the same risk theme recur across more than one period. Kaizan's newer analysis of 302 client accounts across 22 organisations (February to November 2026) points the same way: Kaizan's client signals showed delivery complaints rising 3 or more weeks before the client confirmed a cut, in 93% of accounts (compared with accounts heading for growth, not with every account). The signal was usually there. The team just didn't have a system built to catch it or turn it into actionable insights. The same research found something that runs against instinct: top-performing accounts actually surface *more* risk mentions than bottom-performing ones, about 2.2 times as many. A quiet risk register on an active account is a warning sign, not a green light, because the strongest relationships are the ones where problems get said out loud early enough to fix.
 
 ## The Features That Actually Matter
 
 Not every feature on a vendor's homepage earns its place. Here's what to check for, lane by lane.
 
-- **Automatic capture, not manual entry.** If logging a call depends on someone remembering to do it, it won't happen consistently. The [research behind Kaizan's Head of Client Service page](https://kaizan.ai/for/client-service-director/) is blunt on this: teams that rely on manual logging lose roughly half their updates.
+- **Automatic capture, not manual entry.** If logging a call depends on someone remembering to do it, it won't happen consistently. One Head of Client Service we interviewed estimated that around half of call updates never get logged when logging is manual (see [Kaizan for Heads of Client Service](/for/client-service-director/)).
 - **A health score with a defined method**, not a single number nobody can explain. Ask what it's built from and whether you can see the inputs.
 - **Alerting that reaches people where they already work** (Slack, Teams, email) rather than a dashboard nobody opens.
 - **A portfolio view for leadership**: which accounts need attention this week, not a report compiled after the fact.
-- **Integrations with your actual stack**: Salesforce or HubSpot for the CRM layer, Slack or Teams for chat, Zoom, Google Meet or Microsoft Teams for calls, Google Drive, Notion or SharePoint for documents, your project tool (Asana, Jira, monday, ClickUp) for work tracking, and billing systems where revenue and retainer renewal data sits.
+- **Integrations with your actual stack**: Salesforce or HubSpot for the CRM layer, Slack or Teams for chat, Zoom, Google Meet or Microsoft Teams for calls, Google Drive, Notion or SharePoint for documents, your project tool (Asana, Jira, monday, ClickUp) for work tracking, and billing systems where revenue and retainer renewal data sits. Check the vendor's [integrations list](/integrations/) against your own stack before you shortlist.
 - **Permissions that match your org chart.** Who can see what, by account and by team, matters more once you're past about 50 clients.
 - **AI features worth paying for**: drafted follow-ups you'd actually send with light editing, and AI-powered risk or scope-expansion signals flagged from real conversations. The gimmick version is a chatbot that answers generic questions with no client context behind it.
 
@@ -132,7 +132,7 @@ This lane is what most buyers mean by CSM software. CSM software built for softw
 | **Vitally** | Mid-market software teams | Starts around $600/month for small teams, scales up | Software-first design; conversation capture for agencies is not the core use case |
 | **ClientSuccess** | Straightforward CS management for smaller teams | Quote-based; pricing may vary by seats and by **client account** | Lighter feature set than Gainsight-tier platforms |
 | **Custify** | SMB to mid-market CS teams | Quote-based | Smaller ecosystem of integrations than the category leaders |
-| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Unlimited users. [Get a quote](https://kaizan.ai/pricing/) | Needs conversation data to score health, so it suits firms where many people touch one account |
+| **Kaizan** | Agencies, consultancies and professional services firms running many client relationships across dispersed teams | Priced per client, quote-based, unlimited users. [Get a quote](/pricing/) | Needs conversation data to score health, so it suits firms where many people touch one account |
 
 ### Act And Automate: Turning A Score Into A Task
 
@@ -154,7 +154,7 @@ This lane is what most buyers mean by CSM software. CSM software built for softw
 | **Looker Studio** | Teams wanting free, flexible dashboards | Free | You have to build and maintain every report yourself; no native client data capture |
 | **Rocketlane** | Client onboarding project tracking | Per-seat, quote-based at scale | Strong for client onboarding engagement specifically; less suited to the ongoing relationship after day 30 |
 
-**Why Kaizan sits in the score-and-health lane and not in reporting or automation alone:** it captures calls, email and chat automatically, scores every relationship against [CARE](https://kaizan.ai/product/#health-model), and then drafts the follow-up, updates the CRM and flags the risk, which spans capture, scoring and action rather than one lane. That's a deliberate design choice, not a claim that one tool should replace all four lanes for every firm. A 10-person team running five clients off HubSpot and a shared inbox doesn't need this. A 60-person agency running 80 relationships across three offices usually does.
+**Why Kaizan sits in the score-and-health lane and not in reporting or automation alone:** it captures calls, email and chat automatically, scores every relationship against [CARE](https://kaizan.ai/product/#health-model), Kaizan's predictive model for client relationships, and then drafts the follow-up, updates the CRM and flags the risk, which spans capture, scoring and action rather than one lane. That's a deliberate design choice, not a claim that one tool should replace all four lanes for every firm. A 10-person team running five clients off HubSpot and a shared inbox doesn't need this. A 60-person agency running 80 relationships across three offices usually does.
 
 ## How We Assessed These Tools
 
@@ -172,6 +172,8 @@ Pricing and feature claims above were checked against each vendor's own publishe
 4. **Drafted follow-ups and CRM updates.** This is where the controls matter: a draft that a person reviews and sends is different from an email that goes out unreviewed.
 5. **QBR and account brief prep.** Compiling the deck or the brief from real conversation history, reviewed before the meeting, not generated live in it.
 
+![Three client success automations: call to internal recap, risk phrase to a human decision, and drafted follow-up to review and CRM update.](client-service-tech-stack-automation-flows.png)
+
 What should stay human, at every stage: the decision to escalate a relationship, the judgement call in a difficult conversation, and anything going to a client that hasn't been read by a person first. Automation should clear the admin around those moments and help teams anticipate client needs sooner, not replace the moments themselves.
 
 ## Client Success CRM, Spreadsheet Or Platform: What To Use At 10, 50 And 200 Clients
@@ -184,7 +186,9 @@ There's no universal answer here, but there are real thresholds where the tool t
 
 **At around 200 clients:** a manual process breaks. A portfolio view becomes non-negotiable, because no individual leader can hold 200 relationships in their head, and the firm needs automatic capture, scoring and alerting just to know where to look each week. This is also typically where multi-team segmentation and tiered account permissions start to matter, because a 200-client portfolio usually spans several teams or offices.
 
-Kaizan is built for firms with somewhere between 150 to 10,000+ employees, where client-facing teams are large enough and client counts high enough that a manual process genuinely can't keep up. Smaller firms can work with it too, in the right circumstances, typically when they're running a high volume of touchpoints across a dispersed team even at a smaller headcount, but the feature set is built with that 150-plus range in mind.
+![Decision flowchart: around 10 clients use a spreadsheet, around 50 a CRM with health fields, around 200 a client success platform.](client-service-tech-stack-crm-decision.png)
+
+Kaizan is built for firms with somewhere between 150 and 10,000+ employees, where client-facing teams are large enough and client counts high enough that a manual process genuinely can't keep up. Smaller firms can work with it too, in the right circumstances, typically when they're running a high volume of touchpoints across a dispersed team even at a smaller headcount, but the feature set is built with that 150-plus range in mind.
 
 ## How To Choose A Client Success Tool In Seven Steps
 
@@ -193,7 +197,7 @@ Kaizan is built for firms with somewhere between 150 to 10,000+ employees, where
 3. **Count clients, not seats, when you price it out.** A per-seat tool at $40/seat/month looks cheap until you realise 12 people touch every account. Seats are unique people, so a per-seat bill follows headcount: a 30-person agency has at most 30 seats, which is $600/month for a $20/seat tool and $1,200/month for a $40/seat tool, however many accounts it covers. Per-client pricing works differently: cost follows your client count, not your headcount, and Kaizan includes unlimited users. Run your own numbers.
 4. **Weigh manual entry against automatic capture honestly.** A tool that depends on someone remembering to log a call will see logging slip within a quarter: some of it simply won't happen.
 5. **Trial on a small number of real accounts for two weeks**, not a sandbox with demo data. Five accounts is enough to see whether the capture is accurate, whether **data quality** is good enough to trust the output, and whether the team actually opens the thing.
-6. **Know what each person in the buying committee needs to see.** A Head of Client Service wants evidence they can take upward and proof it replaces the spreadsheet rather than adding to it. A Head of Ops or COO wants to know the team will actually use it without extra admin, what it costs against the current stack, and whether it works for **client success managers** handling day-to-day portfolios.
+6. **Know what each person in the buying committee needs to see.** A Head of Client Service wants evidence they can take upward and proof it replaces the spreadsheet rather than adding to it. A Head of Ops or COO wants to know the team will actually use it without extra admin, what it costs against the current stack, and whether it works for **account managers** handling day-to-day portfolios.
 7. **Score the shortlist against your own criteria**, not a vendor comparison page.
 
 ## What Client Success Tools Cost
@@ -232,13 +236,13 @@ If a gap shows up in week one, resist buying client success onboarding software 
 
 ## An Example: What Changed When An Agency Added A Client Intelligence Layer
 
-The Chief Operating Officer at Agency Client A described the problem most agencies don't know they have until it's solved: "We didn't realise that there was a problem of the throughput of connecting everything together and having a searchable place to go for each client that improves client relationships. We didn't realise we needed it, but once we had it, we were like, oh my God, we were missing the boat."
+The Chief Operating Officer at Agency Client A described the problem most agencies don't know they have until it's solved: "We didn't realise that there was a problem of the throughput of connecting everything together and having a searchable place to go for each client. We didn't realise we needed it, but once we had it, we were like, oh my God, we were missing the boat."
 
 ![From client call to health score to follow-up, with no admin in between](video.mp4)
 
 The effect wasn't just time saved. It showed up in how the agency talks about its own budget: "It is the one tool that whenever we have efficiency discussions or cost cutting discussions or budget discussions, it is never even on the table to discuss [Kaizan], because it is absolutely vital to everything that we do, and we cannot live without it." The same agency uses the layer directly against attrition risk: "We're trying to be proactive in predicting which clients might be a churn risk, and Kaizan is a huge part of helping to identify that."
 
-At another client agency, the shift showed up in a specific recurring task. A Group Account Director described the change plainly: it reduces the manual tasks that take a long time but aren't valuable, freeing the team to put that time back into higher-value client interactions. A colleague's attrition reporting, separately, went from something that used to take hours to something that now takes minutes.
+At Agency Client B, the shift showed up in a specific recurring task. Their MD and Chief Client Officer described it plainly: "Kaizan is fast becoming the key input to my churn report. Something that used to take me hours now takes me minutes."
 
 A fair counter-example, if you're building the case for change internally: this only works when the whole account team adopts it together. A partial rollout, where only one or two people on a client use the system while the rest still work from memory and a shared inbox, produces a patchy health score that's less trustworthy than the spreadsheet it replaced, because half the conversations never get captured. The fix isn't the tool; it's rolling out to a whole pod or client team at once rather than one person at a time.
 
@@ -263,5 +267,7 @@ For more, see our guide to [client onboarding software](https://kaizan.ai/blog/c
 **How long does it take to roll out?** For automatic-capture platforms, integrations typically connect within a day and recent history backfills within the first two weeks, so a health score monitoring client satisfaction and client health across the portfolio is live almost immediately. Full team uptake, where account managers rely on drafted follow-ups and the system genuinely replaces old habits, more commonly takes 30 to 45 days.
 
 **Will this replace our RAG spreadsheet?** It should, for the accounts it covers, but trust has to be earned first. Run the platform in parallel with the spreadsheet for the first two to three weeks, confirm the health scores match what the team already knows is true, then retire the spreadsheet account by account rather than all at once.
+
+For the client-facing layer, see [client collaboration software and client portals](/blog/client-software/client-collaboration-software-for-agencies/).
 
 Head of client service? See which of your clients are at risk, and how Kaizan fits into the score-and-health lane of your own stack. [Book a demo](mailto:hello@kaizan.ai).

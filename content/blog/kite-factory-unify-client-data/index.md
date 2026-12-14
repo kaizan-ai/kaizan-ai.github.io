@@ -11,8 +11,8 @@ excerpt: A Managing Partner, Operations, at The Kite Factory shares how AI helps
 cover_alt: "Title card beside the title 'How The Kite Factory Uses AI to Unify Client Data'"
 cover: img-1.png
 draft: false
-date_modified: 2026-12-03
-update_note: "Job title corrected"
+date_modified: 2026-12-10
+update_note: "FAQ and links added"
 tags: [client-success, advertising, artificial-intelligence, client-relationship, operations-management]
 ---
 
@@ -75,7 +75,7 @@ Instead of relying on multiple systems or internal check-ins, teams can now acce
 
 This shift removes the need to chase updates or rely on fragmented information.
 
-Teams can now access insights instantly, in a consistent and unbiased format.
+Teams can now access insights instantly, in a consistent and unbiased format. In software terms, Kaizan sits alongside the CRM and project tools rather than replacing them: it is the client intelligence layer in the [agency software stack](/blog/client-software/agency-software-stack-2026/), reading from the tools the team already uses.
 
 For a wider look at why this matters, see our guide to [what a CRM misses about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/), and why [CRM data decays without a clear process](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/) when updating a field competes with a client conversation.
 
@@ -86,6 +86,8 @@ One of the biggest gains has been the level and frequency of information availab
 > “The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.”
 >
 > \- Managing Partner, Operations, Agency Client K
+
+![Quote card: “The level of information and the frequency of information is on a scale that we’ve never been able to achieve before.” Gabriella Krite, Managing Partner of Operations, The Kite Factory](kite-factory-unify-client-data-visibility-quote.png)
 
 With all client conversations captured and analysed, teams can:
 
@@ -147,8 +149,24 @@ For operations leaders, this creates a more scalable and reliable way to manage 
 >
 > \- Managing Partner, Operations, Agency Client K
 
+## Frequently Asked Questions
+
+### How Did The Kite Factory Unify Its Client Data?
+
+By implementing Kaizan, which captures client calls, emails and meetings in one place. Teams now get a single view of every client instead of piecing context together from spreadsheets, status meetings and individual memory, and everyone works from the same record of what was said and agreed.
+
+### What Problem Was The Kite Factory Solving?
+
+As the agency grew, client context was spread across teams, tools and individuals. Spreadsheets, meetings and internal updates helped, but they depended on people remembering to follow the process, which left gaps in consistency and visibility across client relationships.
+
+### What Changed For The Operations Team?
+
+The team now has an overview of every client without status meetings, a shared record of what has been agreed with each client, faster follow-ups after meetings, and the option to share a single moment with stakeholders who were not on the call instead of a whole transcript.
+
 ## Related reading
 
 - [How The Kite Factory uses AI to level up client relationships](https://kaizan.ai/blog/client-health/kite-factory-ai-client-relationships/)
 - [CRM hygiene for account teams: what to keep clean and why it decays](https://kaizan.ai/blog/client-software/crm-hygiene-for-account-teams/)
 - [CRM for service businesses: what CRMs miss about client relationships](https://kaizan.ai/blog/client-software/crm-for-service-businesses/)
+- [Client management software for agencies](/blog/client-software/client-management-software-for-agencies/)
+- [The client service tech stack: tools by job to be done](/blog/client-software/client-service-tech-stack/)

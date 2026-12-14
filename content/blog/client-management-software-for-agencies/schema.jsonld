@@ -29,7 +29,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "ItemList",
@@ -303,7 +304,7 @@
           "name": "How much does client management software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Prices run from free to more than $100,000 a year. Per-seat tools cost $9 to $175 per user per month. Flat-rate portals cost $19 to $99 per month. Per-client tools such as Kaizan are priced by number of clients, with unlimited users. Kaizan's price is on quote. Competitor prices are indicative, not hard figures. Onboarding and add-ons cost extra.",
+            "text": "Prices run from free to more than $100,000 a year. Per-seat tools cost $9 to $175 per user per month. Flat-rate portals cost $19 to $99 per month. Kaizan includes unlimited users; get a quote for your own client count. Competitor prices are indicative, not hard figures. Onboarding and add-ons cost extra.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -367,7 +368,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Count clients, not seats",
-          "text": "Per-seat tools charge for headcount. Per-client tools charge for your portfolio. Run both models on your own numbers. Take an agency with 50 clients and 30 people who need access. At list price, Salesforce Enterprise costs $63,000 a year (30 users at $175 a month). Zoho CRM Professional costs $8,280 (30 users at $23 a month). Kaizan is priced by number of clients. Price on quote. It stays the same if 10 more people need access, and it rises only as you add clients. Competitor prices here are indicative list prices from third-party trackers, not hard figures. The next section shows the full comparison at 25, 50 and 100 clients."
+          "text": "Per-seat tools charge for headcount. Per-client tools charge for your portfolio. Run both models on your own numbers. Take an agency with 50 clients and 30 people who need access. At list price, Salesforce Enterprise costs $63,000 a year (30 users at $175 a month). Zoho CRM Professional costs $8,280 (30 users at $23 a month). Kaizan includes unlimited users, so it does not change if 10 more people need access. Competitor prices here are indicative list prices from third-party trackers, not hard figures. The next section shows the full comparison at 25, 50 and 100 clients."
         },
         {
           "@type": "HowToStep",
@@ -385,7 +386,7 @@
           "@type": "HowToStep",
           "position": 6,
           "name": "Give each buyer what they need to see",
-          "text": "Head of client service: proof that it replaces the RAG spreadsheet, and the evidence behind every flag. COO: the adoption plan, the admin hours removed, the fit with your stack and who maintains it. CFO: price per client, revenue at risk each year, and the payback period."
+          "text": "Head of client service: proof that it replaces the RAG spreadsheet, and the evidence behind every flag. COO: the adoption plan, the admin hours removed, the fit with your stack and who maintains it. CFO: the cost of the tool, revenue at risk each year, and the payback period."
         },
         {
           "@type": "HowToStep",
@@ -507,7 +508,7 @@
         "client management workflow",
         "RAG spreadsheet"
       ],
-      "wordCount": 7231,
+      "wordCount": 7988,
       "inLanguage": "@@LANG@@",
       "isAccessibleForFree": true,
       "audience": {
@@ -648,20 +649,24 @@
       ],
       "relatedLink": [
         "@@ROOT@@/for/client-service-director/",
-        "@@ROOT@@/blog/stakeholder-mapping-101-why-is-it-critical-in-managing-client/",
+        "@@ROOT@@/blog/playbooks-and-templates/stakeholder-mapping-101/",
         "@@ROOT@@/faq/",
-        "@@ROOT@@/blog/client-experience-touchpoints-what-are-they-and-how-can-you-optimise/",
-        "@@ROOT@@/blog/from-reactive-to-proactive-how-great-client-teams-stay-ahead/",
-        "@@ROOT@@/blog/the-client-relationship-is-bigger-than-your-inbox/",
+        "@@ROOT@@/blog/client-health/client-experience-touchpoints/",
+        "@@ROOT@@/blog/client-health/from-reactive-to-proactive-client-teams/",
+        "@@ROOT@@/blog/client-software/client-relationship-bigger-than-your-inbox/",
         "@@ROOT@@/product/",
-        "@@ROOT@@/blog/measuring-client-health-client-service-using-ai/",
+        "@@ROOT@@/blog/client-health/measuring-client-health-with-ai/",
         "@@ROOT@@/product/#health-model",
-        "@@ROOT@@/blog/how-tradedoubler-is-driving-20-greater-operational-efficiency-across/",
-        "@@ROOT@@/blog/your-data-is-yours-thats-our-policy/",
+        "@@ROOT@@/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/",
+        "@@ROOT@@/blog/client-software/your-data-is-yours/",
         "@@ROOT@@/security/",
-        "@@ROOT@@/blog/mcp-vs-api-in-plain-english/",
+        "@@ROOT@@/blog/client-software/mcp-vs-api-in-plain-english/",
         "@@ROOT@@/integrations/",
-        "@@ROOT@@/pricing/"
+        "@@ROOT@@/pricing/",
+        "@@ROOT@@/blog/client-software/crm-for-service-businesses/",
+        "@@ROOT@@/blog/client-software/client-retention-software-for-agencies/",
+        "@@ROOT@@/blog/client-software/build-your-own-client-intelligence-engine/",
+        "@@ROOT@@/blog/client-software/client-service-tech-stack/"
       ],
       "mentions": [
         {

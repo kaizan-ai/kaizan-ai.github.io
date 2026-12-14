@@ -1,0 +1,20 @@
+{
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "@@PAGE@@#howto",
+      "name": "How to run a client escalation call",
+      "totalTime": "PT30M",
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": { "@id": "@@PAGE@@" },
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Open and acknowledge", "text": "State plainly that you understand why they called this meeting. Don't open with context or justification." },
+        { "@type": "HowToStep", "position": 2, "name": "Let the client speak first, fully", "text": "Resist the urge to respond to the first thing they say. Ask what else before you ask here's what we think." },
+        { "@type": "HowToStep", "position": 3, "name": "Reflect it back", "text": "Summarise what you heard in their language, not yours." },
+        { "@type": "HowToStep", "position": 4, "name": "Present the plan", "text": "Specific actions, specific owners, specific dates." },
+        { "@type": "HowToStep", "position": 5, "name": "Agree what happens next", "text": "Set the next check-in before you leave the call." },
+        { "@type": "HowToStep", "position": 6, "name": "Close", "text": "Thank them for raising it directly rather than letting it go unsaid." }
+      ]
+    }
+  ]
+}

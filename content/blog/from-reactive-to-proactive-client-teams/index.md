@@ -9,12 +9,11 @@ topic: client-health
 excerpt: With full inboxes and always-on expectations, here is how great client teams stay meaningfully connected and ahead of problems.
 cover: img-1.png
 draft: false
-date_modified: 2026-12-03
-update_note: Quotes anonymised and wording updated
+date_modified: 2026-12-10
+update_note: Sources added and wording updated
 tags: [agency, client-relationship, client-services, content-marketing, ai]
-meta_description: "A Client Services Director at a content marketing agency on why a quiet client is a warning sign and why in-person meetings still matter."
+meta_description: "A Client Services Director at a content marketing agency on why a quiet client is a warning sign, why in-person meetings matter and how to stay proactive."
 cover_alt: "Title card beside the title From Reactive to Proactive: How Great Client Teams Stay Ahead."
-date_modified: 2026-12-02
 ---
 
 Managing client relationships has never been more demanding. With inboxes overflowing, calendars packed, and the expectation to always be “on,” staying meaningfully connected with clients takes more than good intentions. It takes the right habits, the right mindset, and increasingly, the right tools.
@@ -46,7 +45,9 @@ One of the most underappreciated signals in client management isn’t a complain
 >
 > \- Client Services Director, Agency Client L
 
-In a world where everything is digital and emails are flying constantly, it’s easy to mistake a lack of friction for satisfaction. But [disengagement often precedes client attrition](https://kaizan.ai/blog/client-health/client-attrition-prediction-on-conversation-data/), and the teams that [catch it early](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/) are the ones that stay proactive rather than scrambling to recover lost ground.
+![Quote card from Fiona Skilton, Client Services Director, Collective Content: “If a client goes quiet, it can often indicate that there's a problem…”](from-reactive-to-proactive-client-teams-quote-quiet.png)
+
+In a world where everything is digital and emails are flying constantly, it’s easy to mistake a lack of friction for satisfaction. Silence is worth checking, not reading as a green light. And what clients say matters as much as how often they say it: in Kaizan’s analysis of 302 client accounts across 22 organisations (February to November 2026), delivery complaints rose 3 or more weeks before the client confirmed a cut in 93% of accounts, compared with accounts heading for growth. [Reading the conversation, not just its volume](/blog/client-health/client-attrition-prediction-on-conversation-data/), is how teams [catch it early](/blog/playbooks-and-templates/re-engage-inactive-clients/) and stay proactive rather than scrambling to recover lost ground.
 
 ## The Case for Getting Off the Screen
 
@@ -88,11 +89,11 @@ When asked what separates good client teams from great ones, the answer is unamb
 >
 > \- Client Services Director, Agency Client L
 
-Proactivity isn’t just a nice-to-have. In competitive markets where clients have plenty of options, being the agency that shows up with ideas rather than waiting to be briefed is one of the most powerful differentiators there is.
+Proactivity isn’t just a nice-to-have. In the [RSW/US 2024 Agency New Business Report](https://www.rswus.com/survey/rsw-us-2024-ad-agency-new-business-report/), 45% of marketers cited an agency’s lack of proactivity as their top reason for putting the account up for review. In competitive markets where clients have plenty of options, being the agency that shows up with ideas rather than waiting to be briefed is one of the most powerful differentiators there is.
 
 ## **Measuring What Matters**
 
-Great client teams don’t just operate on instinct. They track, measure, and course-correct. With the whole team now on Kaizan, CSAT scoring has become a central part of how the team monitors relationship health across the portfolio.
+Great client teams don’t just operate on instinct. They track, measure, and course-correct. With the whole team now on Kaizan, CSAT scoring has become a central part of how the team [monitors relationship health](/blog/client-health/measuring-client-health-with-ai/) across the portfolio.
 
 > “I can see if the CSAT score is dropping. Obviously we want it to be high and we want it to continue to increase and that’s been a really useful part of using Kaizan for us.”
 >

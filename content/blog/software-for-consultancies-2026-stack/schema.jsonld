@@ -218,7 +218,7 @@
           "name": "What software does a consultancy need?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Software for consultancy firms covers five core jobs as its key features: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.",
+            "text": "Software for consultancy firms covers five jobs: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -263,7 +263,7 @@
           "name": "What is the return on this?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Measure return in revenue protected and expansion won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about £2.5 million in annual benefit before software cost. Treat it as a model, not a forecast. Run the method with your own numbers.",
+            "text": "Measure return in revenue protected and retainer growth won, not hours saved. In a modelled 200-person consultancy with 60 clients, the ROI method models about £2.5 million in annual benefit before software cost. Treat it as a model, not a forecast. Run the method with your own numbers.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -272,7 +272,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Adoption follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and trial on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work. Run the numbers, and book a demo when you want to see your own clients scored.",
+            "text": "Uptake follows effort. Tools that need manual entry get skipped. Pick tools that capture client emails and calls automatically, set permissions before launch, and trial on five accounts for 14 days. Measure weekly active users against seats. Under 50% utilisation after 60 days means the wrong fit or a rollout that needs work.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -346,7 +346,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "Software for Consultancies 2026: 12 Tools by Job to Be Done",
-      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients.",
+      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients and a worked ROI model.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"
@@ -433,7 +433,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -444,7 +446,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients.",
+      "description": "Software for consultancy firms in 2026: 12 tools across five jobs (win, plan, deliver, bill, keep), with cost at 25, 50 and 100 clients and a worked ROI model.",
       "abstract": "Software for consultancy firms covers five jobs: winning work, planning and staffing, delivering projects, billing time, and keeping clients. Most consultancies cover the first four well and run the fifth on a spreadsheet and memory. A complete stack has one tool per job, and the fifth tool protects the revenue the other four create.",
       "image": [
         "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-five-job-stack-map.png"
@@ -519,8 +521,8 @@
         },
         {
           "@type": "CreativeWork",
-          "url": "https://agiled.app/statistics/client-retention-statistics",
-          "name": "Agiled's compilation"
+          "url": "https://firstpagesage.com/seo-blog/customer-retention-rates-by-industry/",
+          "name": "First Page Sage, Customer Retention Rates by Industry"
         },
         {
           "@type": "CreativeWork",
@@ -606,8 +608,8 @@
       "@id": "@@PAGE@@#img-1",
       "url": "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-five-job-stack-map.png",
       "contentUrl": "https://kaizan.ai/assets/img/blog/software-for-consultancies-2026-stack/software-for-consultancies-five-job-stack-map.png",
-      "caption": "@@TITLE@@",
-      "description": "@@TITLE@@",
+      "caption": "Five cards showing the five jobs of a consultancy software stack: win work, plan, deliver, bill and keep, with example tools for each job.",
+      "description": "Five cards showing the five jobs of a consultancy software stack: win work, plan, deliver, bill and keep, with example tools for each job.",
       "inLanguage": "@@LANG@@"
     },
     {

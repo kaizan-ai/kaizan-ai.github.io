@@ -47,7 +47,12 @@
         "@id": "@@PAGE@@#webpage"
       },
       "datePublished": "2026-05-18",
-      "articleSection": "Client software"
+      "articleSection": "Client software",
+      "hasPart": [
+        {
+          "@id": "@@PAGE@@#faq"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -83,7 +88,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -107,7 +112,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples",
+      "jobTitle": "Client Success Manager"
     },
     {
       "@type": "VideoObject",
@@ -119,7 +126,8 @@
       "embedUrl": "https://www.youtube.com/embed/z0F95dq25o4",
       "isPartOf": {
         "@id": "@@PAGE@@#webpage"
-      }
+      },
+      "contentUrl": "https://www.youtube.com/watch?v=z0F95dq25o4"
     }
   ]
 }

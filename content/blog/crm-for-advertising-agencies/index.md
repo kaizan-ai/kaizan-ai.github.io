@@ -9,8 +9,8 @@ cover: crm-for-advertising-agencies-entity-diagram.png
 cover_alt: "Hierarchy diagram of a client, its brands and their campaigns, with stakeholders and renewals shown cutting across the hierarchy."
 draft: false
 tags: [crm, advertising agencies, salesforce, hubspot, renewals, stakeholder mapping]
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Worked example restored, FAQ tightened"
 ---
 A standard CRM assumes one deal closes one account. An advertising agency account rarely works that way, which is why CRM advertising set-ups need more structure: one client can own several brands, each brand runs its own campaigns, and each campaign carries its own stakeholders and renewal date.
 
@@ -60,8 +60,8 @@ In practice, one client record unfolds like this:
         - **Campaign:** In-store sampling programme
     - **Brand:** Acme Beverages
         - **Campaign:** Always-on social
-    - **Renewal:** master contract, owner the Acme account director, due January 2027
-    - **Renewal:** Acme Beverages statement of work, owner the Acme Beverages brand lead, due September 2027
+    - **Renewal:** master contract, owned by the Acme account director, due January 2027
+    - **Renewal:** Acme Beverages statement of work, owned by the Acme Beverages brand lead, due September 2027
 
 Kaizan's Client Service Benchmark 2026, built from an anonymised dataset of real account activity, found the strongest-performing accounts actively engage an average of 242 client stakeholders, against 142 on the weakest accounts, while holding the same ratio of roughly nine client contacts for every person on the agency team ([Kaizan Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/)). Collapse 242 people into one flat Contacts list under a single Account record and nobody can tell which brand or campaign any of them belongs to. That's usually the point where stakeholder mapping in the CRM platform stops being trusted and starts living in someone's personal notes instead, which means lost client data and weaker client engagement.
 
@@ -122,8 +122,8 @@ The detail behind each row follows.
 - Contract it attaches to: Client-level or Brand-level
 - Renewal date and required notice period
 - Named owner, never "the account team"
-- Stage or probability within the sales pipeline
-- Key risks logged against it, including blockers in the sales process
+- Stage or probability within the renewal pipeline
+- Key risks logged against it, including blockers in the renewal conversation
 
 ## The Fields Most Associated With A Renewal In The Client Journey
 
@@ -157,7 +157,7 @@ In CRM advertising work as elsewhere, a CRM is a system of record: client relati
 
 Those signals show whether the five objects above are about to change, and while a CRM may offer client analytics, a renewal probability field only moves because a person updated it, usually after the fact.
 
-This is the layer a CRM alone doesn't reach, and it's also where the data behind this guide's field lists should come from if an agency wants it populated automatically rather than typed in by an account director on a Friday afternoon. Client success software capture client conversations and turn them into a relationship health signal. Kaizan's [CARE](https://kaizan.ai/product/#health-model), the predictive model for client relationships, sits on top of the CRM rather than replacing it, while automation tools can support cleaner data capture and follow-up: the client, brand, campaign, stakeholder and renewal structure stays the system of record, while the signal layer surfaces which stakeholder has gone quiet, which brand's renewal risk is climbing, and who on the account team needs to make a call this week.
+This is the layer a CRM alone doesn't reach, and it's also where the data behind this guide's field lists should come from if an agency wants it populated automatically rather than typed in by an account director on a Friday afternoon. Client success software captures client conversations and turns them into a relationship health signal. [CARE](/product/#health-model), Kaizan's predictive model for client relationships, sits on top of the CRM rather than replacing it, while automation tools can support cleaner data capture and follow-up: the client, brand, campaign, stakeholder and renewal structure stays the system of record, while the signal layer surfaces which stakeholder has gone quiet, which brand's renewal risk is climbing, and who on the account team needs to make a call this week.
 
 An agency doesn't need to rip out Salesforce or HubSpot to get this. It needs the CRM holding the right five objects, and something reading the conversations that happen around them to support business growth.
 
@@ -171,18 +171,10 @@ For more, see our guide to [client relationship management process](https://kaiz
 An advertising agency should track client data at five levels beyond deals: client, brand, campaign, stakeholder and renewal. Each level has its own owner and fields, so a client with several brands can be reported on by brand, with each renewal tracked against the contract it actually belongs to.
 
 **Can Salesforce or HubSpot handle a client, brand and campaign hierarchy out of the box?**
-Yes, but usually not perfectly out of the box.
-
-Salesforce is highly flexible and can model complex parent-child relationships, multiple brands, regional entities, and shared stakeholders. That makes it a strong fit if your agency structure is layered or unusual.
-
-HubSpot can also work, but its default company-contact-deal model is often too flat for agency environments with holding groups, multiple brands, and overlapping decision-makers. Even in HubSpot CRM, out-of-the-box objects are often insufficient, so agencies usually need custom associations or custom objects.
-
-The right platform should also support the sales process and give clear sales pipeline visibility without forcing unrelated brands into a single record. The best choice depends on your business objectives and the marketing features you actually need.
-
-In both systems, the issue usually is not whether the platform can technically store the structure. It is whether your team can use that structure consistently without creating messy data, duplicate accounts, or unclear ownership.
+Yes, with configuration. Salesforce can model parent-child relationships, multiple brands and shared stakeholders through custom objects. HubSpot's default company, contact and deal model is usually too flat for agencies, so it needs custom objects (Enterprise tier) or associations. In both, the harder question is whether the team will keep the structure consistent, with one clear owner per record.
 
 **Can a CRM predict which advertising clients will leave?**
-A CRM can help flag risk, but only to the extent that it captures what is actually happening in the relationship. A CRM system alone cannot fully predict renewals unless it captures client behaviour and communication context, not just static fields. A better crm strategy combines structured records with signals from ongoing client communications. That helps teams act earlier on account risk.
+A CRM can flag renewal risk, but only as far as it captures what is happening in the relationship. Static fields alone cannot predict which clients will leave, because they move only when someone updates them. Pairing structured records with signals from ongoing client conversations lets teams act on account risk earlier.
 
 **Should a renewal be tracked at the client level or the brand level?**
-For agency renewals, put the opportunity on the record that matches the contract being renewed. If the master agreement is with the client, keep the renewal at the client level; if the active contract sits with the brand, place the renewal there. This choice affects pipeline management, ownership, and follow-up for current and potential clients only when the agency is expanding the scope of the account.
+Track the renewal at the level of the contract being renewed. If the master agreement is with the client, keep the renewal at client level; if the active contract sits with the brand, place it there. That choice decides who owns the follow-up, which notice period applies and when the renewal gets seen.

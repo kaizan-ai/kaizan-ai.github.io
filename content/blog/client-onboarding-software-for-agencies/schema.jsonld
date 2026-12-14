@@ -119,7 +119,7 @@
           "name": "How much does client onboarding software cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pricing models differ. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your team size. Dock is a flat tier ($350/month for 5 users, plus $50 per extra seat, up to $1,000/month for Premium). Arrows ($500/month) scales with onboardings, not headcount. Model your own numbers in the cost table above.",
+            "text": "Pricing models differ. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your team size. Dock is a flat tier ($350/month for 5 users, plus $50 per extra seat, up to $1,000/month for Premium). Arrows (now quote-based; last listed at $500/month) scales with onboardings, not headcount. Model your own numbers in the cost table above.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -198,7 +198,7 @@
           "@type": "HowToStep",
           "position": 7,
           "name": "Score the shortlist against your actual answers to steps 1 to 4",
-          "text": ", and against time to value, not just a generic feature checklist. The tool with the most features is rarely the one that gets used."
+          "text": "Score against your answers to steps 1 to 4 and against time to first win, not just a generic feature checklist. The tool with the most features is rarely the one that gets used."
         }
       ]
     },
@@ -295,7 +295,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",

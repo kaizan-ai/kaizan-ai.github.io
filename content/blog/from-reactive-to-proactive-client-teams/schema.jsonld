@@ -9,7 +9,7 @@
       "url": "@@PAGE@@",
       "headline": "@@TITLE@@",
       "name": "@@TITLE@@",
-      "description": "A Client Services Director at a content marketing agency on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive.",
+      "description": "A Client Services Director at a content marketing agency on why a quiet client is a warning sign, why in-person meetings matter and how to stay proactive.",
       "image": [
         "https://kaizan.ai/assets/img/blog/from-reactive-to-proactive-client-teams/img-1.png"
       ],
@@ -62,7 +62,7 @@
       "@id": "@@PAGE@@#webpage",
       "url": "@@PAGE@@",
       "name": "@@TITLE@@",
-      "description": "A Client Services Director at a content marketing agency on why a quiet client is a warning sign, why in-person meetings still matter, and how client teams stay proactive.",
+      "description": "A Client Services Director at a content marketing agency on why a quiet client is a warning sign, why in-person meetings matter and how to stay proactive.",
       "inLanguage": "@@LANG@@",
       "isPartOf": {
         "@id": "https://kaizan.ai/#website"

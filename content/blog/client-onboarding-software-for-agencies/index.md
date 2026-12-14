@@ -12,8 +12,8 @@ meta_title: "Client Onboarding Software: Do Agencies Need It? (2026)"
 meta_description: "Most agencies don't need client onboarding software until they run about 10 concurrent onboardings. Rocketlane, GUIDEcx, Dock and Arrows compared."
 keywords: [client onboarding software, client onboarding process, client onboarding tools, client onboarding for agencies, Rocketlane, GUIDEcx, Dock, Arrows, onboarding vs client intelligence]
 meta_author: James Caples
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Pricing re-checked, quotes and wording updated"
 ---
 Most don't. The real trigger is running more than roughly 10 concurrent onboardings with more than one internal team involved, not firm size or ambition. Below that line, a well-built template inside the project management tool you already pay for will usually outperform a new subscription.
 
@@ -24,8 +24,8 @@ Client onboarding software is a category of tool that moves a new client from si
 - Most agencies under 10 concurrent onboardings don't need dedicated client onboarding software. A template in the PM tool you already own usually does the job.
 - Once onboarding crosses multiple internal teams and the client's own stakeholders at volume, the spreadsheet starts losing information, and that's the real buying signal.
 - Client onboarding software and client intelligence software are not the same category. One gets a client live. The other watches the relationship after it's live. Most firms eventually need both, never one instead of the other.
-- Pricing models vary more than features do: per-seat (Rocketlane, GUIDEcx), flat with included seats (Dock), and usage-based on a specific CRM (Arrows). The model matters more than the sticker price once you know your headcount and client count.
-- We compare Rocketlane, GUIDEcx, Dock and Arrows below, with pricing checked directly against each vendor's live pricing page in November 2026.
+- Pricing models vary more than features do: per-seat (Rocketlane, GUIDEcx), flat with included seats (Dock), and quote-based, scaled to onboarding volume on a specific CRM (Arrows). The model matters more than the sticker price once you know your headcount and client count.
+- We compare Rocketlane, GUIDEcx, Dock and Arrows below, with pricing checked against each vendor's live pricing page in November 2026 and re-checked in December 2026.
 
 ## The 60-Second Decision Test: Do You Need Client Onboarding Software?
 
@@ -49,7 +49,7 @@ For context: agencies in the 10 to 200-person range are the ones who most often 
 
 ## What Client Onboarding Software Is, And What It Isn't
 
-Client onboarding software (sometimes called client onboarding software, a client onboarding platform, or a client onboarding solution when buyers search for it; these are the same category, not different tools) is built around a single job: get a new client from a signed contract to a live, working engagement, with both sides able to see what's left to do. The shared shape across every product in this category is a client-facing portal, a task or milestone list, document and form collection, and a timeline with owners and dates. In practice, it gives teams a structured process with onboarding workflows so handoffs, approvals, and next steps stay visible.
+Client onboarding software (sometimes called a client onboarding platform, client onboarding tools, or a client onboarding solution when buyers search for it; these are the same category, not different tools) is built around a single job: get a new client from a signed contract to a live, working engagement, with both sides able to see what's left to do. The shared shape across every product in this category is a client-facing portal, a task or milestone list, document and form collection, and a timeline with owners and dates. In practice, it gives teams a structured process with onboarding workflows so handoffs, approvals, and next steps stay visible.
 
 It is **not**:
 
@@ -59,10 +59,10 @@ It is **not**:
 
 ### Why Agencies Outgrow The Spreadsheet And Their CRM
 
-The default onboarding tool at almost every agency is a monthly RAG spreadsheet, kept by whoever remembered to update it. It's the same workaround we hear about client health generally: one Head of Client Service at a UK digital agency, speaking anonymously, told us her team's tracker is "literally in Google Sheets" and "quite manual," updated by hand each month. It works until the agency scales past a handful of concurrent onboardings, and then it fails in four predictable ways, especially as a weak setup for task tracking:
+The default onboarding tool at almost every agency is a monthly RAG spreadsheet, kept by whoever remembered to update it. It's the same workaround we hear about client health generally: one Head of Client Service (Agency Client A) told us her team's tracker is "literally in Google Sheets" and "quite manual," updated by hand each month. It works until the agency scales past a handful of concurrent onboardings, and then it fails in four predictable ways, especially as a weak setup for task tracking:
 
 1. **The relationship lives in inboxes and calls, not fields.** A spreadsheet only knows what someone typed into it. The actual state of an onboarding, who's waiting on what, what the client said on last Tuesday's call, lives in email threads and Slack messages the tracker never sees.
-2. **Context leaves when an account director leaves, or is just on leave.** A Head of Operations at one professional services firm described the same pattern on their project management tooling: her team was "not doing planning," they were "doing project management," chasing the tracker instead of running the onboarding, and new hires had to rebuild context from scratch because nothing was centrally held.
+2. **Context leaves when an account director leaves, or is just on leave.** A tracker only holds what someone typed into it, not the conversations around it. As a Senior Leader at a large global agency (Agency Client B) put it: "I can't know the 20 different conversations that are happening on one client before I go and meet with that client. That's the thing that's impossible to stay on top of." New hires rebuild context from scratch because nothing is centrally held.
 3. **Nobody can evidence which onboardings are at risk until a client raises it.** By the time a new client emails to ask where their deliverable is, the spreadsheet has already failed its one job: giving someone internal the chance to catch it first.
 4. **It's backward-looking by design.** A spreadsheet tells you what happened last time someone updated it; it cannot track client progress in real time. It was never built to flag that a step is three days overdue right now.
 
@@ -78,7 +78,7 @@ Most product pages in this category list the same twenty features. Here's what e
 
 **Templates and workflow automation.** A reusable onboarding plan per client type (enterprise vs. mid-market, retainer vs. project) that auto-generates tasks and due dates on kickoff, with automated workflows triggering the next steps. This is what actually saves time; without it, you're just moving your spreadsheet into a nicer interface.
 
-**Task and document collection.** Task management and document sharing matter here: forms, file requests, e-signatures, chased automatically rather than by a human sending the third reminder email.
+**Task and document collection.** Task management and document sharing matter here: forms, file requests, e-signatures, chased automatically rather than by a human sending the third reminder email. Our [client onboarding questionnaire](/blog/playbooks-and-templates/client-onboarding-questionnaire/) covers what to collect.
 
 **Time tracking and capacity reporting.** Matters far more to a Head of Ops than to the client. If you're billing onboarding hours or trying to prove the admin load on account directors, this is the data source for capacity reporting and resource management.
 
@@ -107,13 +107,13 @@ We looked at four tools agencies and professional services firms actually shortl
 
 |  | Rocketlane | GUIDEcx | Dock | Arrows |
 | --- | --- | --- | --- | --- |
-| Pricing model | Per seat, minimum 5 seats | Per seat (licences), minimum 4 | Flat per tier, seats included | Flat per tier, scales with plan volume |
-| Entry price | $49 per user/month, Standard | Not published; estimates run $100-143 per licence/month | $350/month flat, Standard | $500/month flat, Growth |
+| Pricing model | Per seat, minimum 5 seats | Per seat (licences), minimum 4 | Flat per tier, seats included | Quote-based, scoped to plan volume |
+| Entry price | $49 per user/month, Standard | Not published; estimates run $100-143 per licence/month | $350/month flat, Standard | Not published; last listed at $500/month, Growth |
 | Free tier | No, 14-day trial | No | Yes, 10 workspaces | No |
 | Best for | Onboarding plus ongoing PS delivery: budgets, time, resourcing | High-volume, templated onboarding with strict client accountability | Branded client portals, bundled with sales rooms | Teams running sales and client success inside HubSpot |
 | One real limitation | Cost scales with your headcount, not your client count | Pricing opacity; real floor likely near $6,000-8,580 a year | Jumps straight to $350/month with no mid-tier | Only works if HubSpot is your CRM |
 
-Pricing checked directly against each vendor's own pricing page in November 2026, except GUIDEcx, which does not publish pricing. Those figures are third-party estimates; confirm with GUIDEcx sales directly.
+Pricing checked directly against each vendor's own pricing page in November 2026 and re-checked in December 2026. GUIDEcx and Arrows do not publish pricing: the GUIDEcx figures are third-party estimates, and the Arrows figure is its last published list price, still shown on third-party review sites. Confirm both with the vendor's sales team.
 
 ### Rocketlane
 
@@ -151,13 +151,13 @@ Arrows is the specialist option: a client onboarding solution for teams that wor
 
 Standout features: onboarding plans that live directly on a HubSpot deal, ticket or custom object, where teams can schedule and manage tasks directly from the HubSpot-based onboarding plan, with more than 35 data points synced back into HubSpot properties and reporting, plus dynamic due dates and automated phase-locking based on HubSpot field values.
 
-Pricing: the Growth plan starts at $500/month, billed annually, covering up to 100 new onboarding plans a month. Enterprise is custom. Pricing scales with onboarding-plan volume, not internal seats, and there's no free tier.
+Pricing: Arrows no longer publishes a price list. Its pricing page (checked December 2026) says each deal is scoped in a planning session around the work and active deals it will cover. Its last published list price, still shown on third-party review sites, was a Growth plan at $500/month, billed annually, covering up to 100 new onboarding plans a month. Pricing scales with onboarding-plan volume, not internal seats, and there's no free tier.
 
 Verdict for agencies: the easy choice if HubSpot is already your system of record and you want onboarding data to show up in the same reports your leadership already looks at, while staying synced with existing systems. The wrong choice the moment your CRM isn't HubSpot; it doesn't try to be a general-purpose tool and shouldn't be bought as one.
 
 ## How We Assessed These Tools
 
-We compared each tool on five things: whether it actually functions as a client portal, how onboarding plans connect to the CRM or PM tool an agency already runs, the real floor of the pricing once seat minimums are applied, what's missing at the entry tier, and what each vendor's own clients say about it in independent reviews, while also comparing the core key features each vendor includes at entry level. Pricing for Rocketlane, Dock and Arrows was read directly from each vendor's live pricing page in November 2026. GUIDEcx does not publish pricing, so those figures are third-party estimates, flagged as such throughout. We did not take a trial of every tool; this is a desk comparison built from vendor documentation, published pricing and independent review sites, not a hands-on product test.
+We compared each tool on five things: whether it actually functions as a client portal, how onboarding plans connect to the CRM or PM tool an agency already runs, the real floor of the pricing once seat minimums are applied, what's missing at the entry tier, and what each vendor's own clients say about it in independent reviews, while also comparing the core key features each vendor includes at entry level. Pricing for Rocketlane and Dock was read directly from each vendor's live pricing page in November 2026 and re-checked in December 2026. GUIDEcx does not publish pricing, so those figures are third-party estimates. Arrows has since taken its price list down, so its figure is the last published list price. Both are flagged as such throughout. We did not take a trial of every tool; this is a desk comparison built from vendor documentation, published pricing and independent review sites, not a hands-on product test.
 
 ## How To Choose Client Onboarding Software In Seven Steps
 
@@ -167,13 +167,13 @@ We compared each tool on five things: whether it actually functions as a client 
 4. **Weigh manual entry against automatic capture, and the adoption risk that comes with each.** A tool that requires account directors to manually update every status will be abandoned within a quarter, the same way the spreadsheet was. Ask every vendor to show you both how the tool tracks progress automatically and how it reduces repetitive tasks, versus what a human still has to type.
 5. **Run a 14-day trial on five real accounts.** Not a demo with sample data. Five live onboardings, with the account directors who'll actually use it, before you sign an annual contract.
 6. **Show the shortlist to everyone who has to live with it.** The Head of Client Service needs to see it won't just replace the spreadsheet with more admin. The Head of Ops needs to see the team will actually open it. The person who signs the invoice needs the three-number pitch: cost, time saved, risk reduced.
-7. **Score the shortlist against your actual answers to steps 1 to 4**, and against time to first win, not just a generic feature checklist. The tool with the most features is rarely the one that gets used.
+7. **Score the shortlist against your actual answers to steps 1 to 4**, and against time to first win (see [onboarding metrics that predict first-year retention](/blog/client-health/onboarding-metrics-first-year-retention/)), not just a generic feature checklist. The tool with the most features is rarely the one that gets used.
 
 ## What It Costs, By Onboarding Team Size
 
 Because three of these four tools price by internal seats rather than by client, the honest cost comparison depends on how onboarding teams are staffed and how many client interactions require access, not by your client count. The table below models a team of 5, 10 and 20 people who need access, using each vendor's published entry-tier pricing. GUIDEcx uses the third-party-estimated range since no published figure exists; Dock is shown at the cheapest plan that fits each team size (Standard at $350 for 5 users, plus $50 per extra seat).
 
-| Internal team size | Rocketlane Standard ($49/seat) | GUIDEcx Starter (est. $100-143/seat) | Dock (flat tier plus extra seats) | Arrows Growth (flat, volume-based) |
+| Internal team size | Rocketlane Standard ($49/seat) | GUIDEcx Starter (est. $100-143/seat) | Dock (flat tier plus extra seats) | Arrows Growth (last published list price) |
 | --- | --- | --- | --- | --- |
 | 5 people | $245/month | $500-715/month | $350/month (Standard, 5 users included) | $500/month |
 | 10 people | $490/month | $1,000-1,430/month | $600/month (Standard $350 plus 5 extra seats at $50) | $500/month, same tier |
@@ -181,7 +181,7 @@ Because three of these four tools price by internal seats rather than by client,
 
 ![Monthly cost of four onboarding tools for teams of 5, 10 and 20 people.](client-onboarding-software-cost-by-team-size.png)
 
-The pattern is consistent: per-seat tools (Rocketlane, GUIDEcx) scale linearly with headcount, which rewards a lean onboarding team and punishes a large one. Dock sits in between: a flat tier covers the first few seats, then cost rises by $50 for each extra seat. Volume-based tools (Arrows) are indifferent to headcount entirely and instead track how many onboardings you run, which suits a small team handling a lot of clients, though flat or volume pricing can suit client success teams differently from seat-based models.
+The pattern is consistent: per-seat tools (Rocketlane, GUIDEcx) scale linearly with headcount, which rewards a lean onboarding team and punishes a large one. Dock sits in between: a flat tier covers the first few seats, then cost rises by $50 for each extra seat. Volume-based tools (Arrows, on its last published pricing) are indifferent to headcount entirely and instead track how many onboardings you run, which suits a small team handling a lot of clients, though flat or volume pricing can suit client success teams differently from seat-based models.
 
 ## Which Option Fits Which Size Of Firm
 
@@ -189,7 +189,7 @@ The pattern is consistent: per-seat tools (Rocketlane, GUIDEcx) scale linearly w
 
 **A 50-person agency.** This is the size where the decision test starts returning real yeses, and where a more formal onboarding platform starts to make sense. If your CRM is HubSpot, Arrows is the lowest-friction option because there's no second tool to open. If it isn't, Rocketlane's Standard tier at a lean 5 to 8-person onboarding team is the most predictable cost, and the time-tracking and resourcing features earn their keep as you scale delivery, not just onboarding.
 
-**A 200-person agency or professional services firm.** You likely need the structure GUIDEcx is built for, or Rocketlane's Premium tier with budgeting and margin reporting layered in, because onboarding volume and client complexity both go up at once; saas companies often make this decision earlier because volume and standardisation needs rise faster. This is also the size at which the question in the next section, what happens after onboarding ends, starts to matter more than which onboarding tool you picked.
+**A 200-person agency or professional services firm.** You likely need the structure GUIDEcx is built for, or Rocketlane's Premium tier with budgeting and margin reporting layered in, because onboarding volume and client complexity both go up at once; SaaS companies often make this decision earlier because volume and standardisation needs rise faster. This is also the size at which the question in the next section, what happens after onboarding ends, starts to matter more than which onboarding tool you picked.
 
 ## Onboarding Software Vs. Client Intelligence: What Happens After Day 30
 
@@ -199,9 +199,9 @@ Every tool compared above is built to answer one question well: is this client l
 
 That's not a criticism. It's a boundary. Onboarding software is time-boxed by design, the portal, the tasks and the templates exist to get a client from signed to live, and then its job is done. It is not the same as client success software. What happens next, whether a decision-maker has gone quiet, whether sentiment is sliding before anyone raises it, whether there's a genuine upsell opportunity the account team hasn't acted on, sits in a different category entirely: client intelligence software, sometimes called client success software for professional services and client service teams.
 
-This is the gap a lot of agencies fall into. They buy onboarding software, the new client goes live cleanly, and then eighteen months later nobody can answer "what's actually going on with this client?" without three calls and a dig through old emails, because the tool that managed the first 30 days was never meant to watch the next 1,000. We see this pattern directly in our own client conversations: a Head of Operations at one agency told our team that automating project management was the top priority on her agenda because her account managers were "not doing planning," they were "doing project management," chasing admin instead of running relationships, well past the point any onboarding tool would still be involved.
+This is the gap a lot of agencies fall into. They buy onboarding software, the new client goes live cleanly, and then eighteen months later nobody can answer "what's actually going on with this client?" without three calls and a dig through old emails, because the tool that managed the first 30 days was never meant to watch the next 1,000. We see this pattern directly in our own client conversations. As an MD and Chief Client Officer (Agency Client C) told our team: "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship driven conversations." That admin load sits well past the point any onboarding tool would still be involved.
 
-Kaizan sits on the other side of that boundary. It's client success software (or client success software, depending on which term your team uses) for marketing, advertising and professional services firms with 150 to 10,000+ employees, built to protect and grow revenue from the clients you already have, not to run the first 30 days. It turns every client call, email and message into a single, permissioned, always-current memory per client, scores each relationship against CARE (measuring Client satisfaction, Activity with stakeholders, Relationship strength and Expansion opportunities), and surfaces the next action before a retainer renewal conversation goes wrong, not after, while also helping teams monitor client satisfaction once onboarding is complete.
+Kaizan sits on the other side of that boundary. It's client success software (or customer success software, depending on which term your team uses) for marketing, advertising and professional services firms with 150 to 10,000+ employees, built to protect and grow revenue from the clients you already have, not to run the first 30 days. It turns every client call, email and message into a single, permissioned, always-current memory per client, scores each relationship with CARE, Kaizan's predictive model for client relationships (Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities), and surfaces the next action before a retainer renewal conversation goes wrong, not after, while also helping teams monitor client satisfaction once onboarding is complete.
 
 The two categories are complements, not alternatives. If you're also running delivery inside Asana, Jira, Notion, ClickUp, Monday or Wrike once onboarding ends, Kaizan reads project status, tasks and milestones from those same tools and folds them, alongside wider relationship context, into each client's ongoing health signal, so the handoff from "onboarded" to "being actively managed" doesn't lose the context the onboarding tool built. If you don't need onboarding software at all per the decision test above, that's fine too: Kaizan's own onboarding is built to need none of the structure this article is about. New clients connect their calendar and inbox by OAuth and are live the same day, with CARE scores and findings back within 14 days on a [free trial](https://kaizan.ai/14-day-free-trial/), because the product it's replacing is the RAG spreadsheet, not a project plan.
 
@@ -209,7 +209,7 @@ For more, see [measuring client health](https://kaizan.ai/blog/client-health/mea
 
 ## Automating Client Onboarding With The Tools You Already Have
 
-If the decision test sent you here, you don't need a line item for onboarding software. You need a lightweight client onboarding solution for agencies below the threshold, built inside the tool your delivery team already opens every day.
+If the decision test sent you here, you don't need a line item for onboarding software. You need a lightweight client onboarding solution for agencies below the threshold, built inside the tool your delivery team already opens every day. For the full step-by-step workflow, see [how to automate client onboarding](/blog/playbooks-and-templates/how-to-automate-client-onboarding/).
 
 A working build takes three parts, all inside tools most agencies already pay for:
 
@@ -231,7 +231,7 @@ This is also where the decision test's threshold earns its keep: the moment you 
 
 **What happens after onboarding ends?** Onboarding software's job finishes once the client is live. What happens afterward, relationship health, retainer renewal risk, upsell opportunities, sits in a different category: client intelligence or client success software. See "Onboarding software vs. client intelligence" above for how the two fit together.
 
-**How much does client onboarding software cost?** Pricing models differ. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your team size. Dock is a flat tier ($350/month for 5 users, plus $50 per extra seat, up to $1,000/month for Premium). Arrows ($500/month) scales with onboardings, not headcount. Model your own numbers in the cost table above.
+**How much does client onboarding software cost?** Pricing models differ. Per-seat tools like Rocketlane ($49 to $69/user/month) and GUIDEcx (estimated $100-143/licence/month) scale with your team size. Dock is a flat tier ($350/month for 5 users, plus $50 per extra seat, up to $1,000/month for Premium). Arrows (now quote-based; last listed at $500/month) scales with onboardings, not headcount. Model your own numbers in the cost table above.
 
 **Can we automate onboarding with the tools we already have?** Yes, for most agencies under the volume threshold in the decision test, especially when the onboarding flow is a structured process. A cloned template board with a client-visible view and a CRM trigger, built once inside Notion, ClickUp or Asana, covers the core job a paid tool would otherwise do.
 
@@ -241,11 +241,11 @@ This is also where the decision test's threshold earns its keep: the moment you 
 
 ## Where To Go From Here
 
-If the decision test above put you in the "you need a tool" bucket, use the comparison, the cost table and the seven-step process to run your own shortlist and trial. If it put you in the "build it yourself" bucket, start with the three-part structure in the tools-you-already-have section and revisit this page once your onboarding volume grows past the threshold.
+If the decision test above put you in the "you need a tool" bucket, use the comparison, the cost table and the seven-step process to run your own shortlist and trial. If it put you in the "build it yourself" bucket, start with the three-part structure in the tools-you-already-have section, run it against our [30-60-90 day client onboarding process](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/), and revisit this page once your onboarding volume grows past the threshold.
 
 Either way, once your new clients are live, the harder and longer-running question starts: do you know what's actually happening across every client relationship, before the client has to tell you? That's the problem client intelligence software like Kaizan is built to solve, not during onboarding, but for the years of the relationship that follow it.
 
 [Book a demo with Kaizan](mailto:hello@kaizan.ai) to see how client intelligence picks up where onboarding software leaves off.
 
-Related guides: [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/), [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/), [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/) for what happens after day 30. See the [Kaizan product](https://kaizan.ai/product/) and [pricing](https://kaizan.ai/pricing/).
+Related guides: [client management software for agencies](https://kaizan.ai/blog/client-software/client-management-software-for-agencies/), [account management software](https://kaizan.ai/blog/client-software/account-management-software-for-agencies/), [the agency tools stack](https://kaizan.ai/blog/client-software/agency-software-stack-2026/) and [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/) for what happens after day 30, and [client collaboration software and client portals](/blog/client-software/client-collaboration-software-for-agencies/) for the client-facing layer. See the [Kaizan product](https://kaizan.ai/product/) and [pricing](https://kaizan.ai/pricing/).
 

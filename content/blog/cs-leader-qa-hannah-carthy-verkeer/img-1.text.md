@@ -1,3 +1,3 @@
-**How a Digital Marketing Agency Uses AI to Deliver More Consistent Client Experiences**
+Client success leader Q&A
 
-Managing Partner, Agency Client Q
+**Hannah Carthy, MD at Verkeer, on client service**

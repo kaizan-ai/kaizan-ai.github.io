@@ -16,8 +16,8 @@ meta_author: James Caples
 youtube: c363IXxYVw4
 video_title: "CRM for Service Businesses: Health Scores in Salesforce/HubSpot"
 video_duration: PT34S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Quote attribution, Project Proof stat and schema updated"
 ---
 A CRM for service businesses stores contacts, deals, and activity logs. It was built to run a sales pipeline, not to hold a client relationship. The emails, calls, and meetings where a relationship actually lives mostly never reach a CRM field, which is how a team can keep a clean CRM and still get blindsided by a client who leaves.
 
@@ -65,7 +65,7 @@ And an agency's head of international client teams described the problem from th
 
 > "You can get very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
-> \- Head of International Client Development, Agency Client I
+> \- Head of International Client Team, Agency Client I
 
 Both quotes describe the same structural issue. A CRM, like a manual status report, depends on a human choosing to surface a signal. The signal usually exists. It is usually sitting in an inbox or a call recording. It almost never makes the trip into a CRM field, because nothing requires it to.
 
@@ -150,9 +150,11 @@ If any of these sound familiar, the CRM is doing its job as a system of record a
 
 Kaizan's own benchmark data backs up how common the first two points are. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced warning signs repeatedly across multiple periods. Struggling accounts are rarely silent about it. The signal exists. It was never going to show up in a CRM field on its own.
 
+A newer Kaizan analysis of 302 client accounts across 22 organisations (February to November 2026) points the same way. Kaizan's client signals showed delivery complaints rising 3 or more weeks before the client confirmed a cut, in 93% of accounts, compared with accounts heading for growth. That is an association, not proof of cause, but it is three weeks of warning that lived in calls and emails, not in a CRM field.
+
 ## What This Costs: The Head Of Ops View
 
-For a Head of Ops or COO, client relation management gaps and the CRM-gap problem is not an abstract visibility issue. It shows up as cost to serve, as time, and as revenue that was recoverable and was not recovered because nobody saw it coming, all of which holds back broader business growth.
+For a Head of Ops or COO, client relation management gaps and the CRM-gap problem are not an abstract visibility issue. They show up as cost to serve, as time, and as revenue that was recoverable and was not recovered because nobody saw it coming, all of which holds back broader business growth.
 
 Kaizan gives leadership dashboards that make client trends across the portfolio easier to spot. The gains come from three places:
 
