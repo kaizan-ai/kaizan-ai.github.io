@@ -6390,7 +6390,7 @@ def render_security() -> str:
     {''.join(sections_html)}
 
     <section class="kz-text-center" style="padding:80px 56px;">
-      <a class="kz-btn kz-btn-black" style="padding:18px 28px;font-size:16px;" href="https://security.kaizan.ai/">Visit our Trust Centre →</a>
+      <a class="kz-btn kz-btn-black" style="padding:18px 28px;font-size:16px;" href="https://trust.kaizan.ai/">Visit our Trust Centre →</a>
     </section>
 
     {footer_html(1)}
