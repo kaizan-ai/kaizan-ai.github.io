@@ -7862,6 +7862,35 @@ def render_redirect(target: str) -> str:
     )
 
 
+def _prune_stale_redirect_stubs(redirects: dict):
+    """Delete redirect stub pages whose URL is no longer in tools/redirects.json, and the
+    folders they leave empty. Without this, removing a redirect from the map left its stub
+    (and folder) in the repo for ever. /us/ is skipped: build_us_locale() rebuilds it."""
+    import os
+    wanted = {ROOT / old.strip('/') / 'index.html' for old in redirects}
+    skip = {'.git', 'assets', 'content', 'tools', 'us', '.github', '.claude'}
+    removed = 0
+    for dirpath, dirnames, filenames in os.walk(ROOT, topdown=True):
+        if Path(dirpath) == ROOT:
+            dirnames[:] = [d for d in dirnames if d not in skip]
+        if 'index.html' not in filenames:
+            continue
+        f = Path(dirpath) / 'index.html'
+        if f == ROOT / 'index.html' or f in wanted:
+            continue
+        head = f.read_text(encoding='utf-8', errors='ignore')[:600]
+        if '<title>Redirecting…</title>' not in head or 'http-equiv="refresh"' not in head:
+            continue
+        f.unlink()
+        removed += 1
+        d = f.parent
+        while d != ROOT and not any(d.iterdir()):
+            d.rmdir()
+            d = d.parent
+    if removed:
+        print(f'  ({removed} stale redirect stub(s) removed)')
+
+
 def write_redirects():
     """Generate redirect stub pages for legacy (pre-migration) URLs so they no
     longer 404. Map lives in tools/redirects.json ({old_path: new_url})."""
@@ -7869,6 +7898,7 @@ def write_redirects():
     if not map_file.exists():
         return
     redirects = json.loads(map_file.read_text(encoding='utf-8'))
+    _prune_stale_redirect_stubs(redirects)
     written = skipped = 0
     for old, new in redirects.items():
         dest = ROOT / old.strip('/') / 'index.html'
@@ -10572,6 +10602,10 @@ def main():
         if us:
             nav = nav.replace('href="/"', 'href="/us/"').replace('href="/for/', 'href="/us/for/').replace('href="/demo/', 'href="/us/demo/')
         h = _ref_nav_re.sub(lambda _m: nav, h, count=1)
+        # Nav "Book a demo" opens the Book-a-call popup, as on every other page (there is no
+        # /demo/ page; build_us_locale() does the same rewrite for the pages it processes).
+        h = re.sub(r'href="(?:/us)?/demo/"', 'href="mailto:hello@kaizan.ai" data-book-call', h)
+        h = book_call_inject(h, 'us' if us else 'uk')
         return h.replace('<style', _ref_site_head + '<style', 1)
     ref_usd = _ref_with_nav(ref_usd, True)
     ref_gbp = _ref_with_nav(ref_gbp, False)
