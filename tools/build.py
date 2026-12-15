@@ -7541,7 +7541,7 @@ def render_hall_of_fame_winner(w: dict) -> str:
         {''.join(qa_html)}
       </section>'''
     else:
-        # Not answered yet: one Kaizan bubble asking, and a "typing… Coming soon" reply.
+        # Not answered yet: one Kaizan bubble asking, and a "Coming soon…" typing reply.
         interview_html = f'''<section class="hof-interview">
         <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
         <div class="hof-qa">
@@ -7550,7 +7550,7 @@ def render_hall_of_fame_winner(w: dict) -> str:
             <h2 class="hof-q">How did you end up in client service, and what keeps you in it?</h2>
           </div>
           <div class="hof-a-row" data-hof-reveal>
-            <div class="hof-a hof-a--typing"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>Coming soon</div>
+            <div class="hof-a hof-a--typing">Coming soon<span class="dots" aria-hidden="true"><span></span><span></span><span></span></span></div>
             <span class="hof-av" aria-hidden="true">{w_av}</span>
           </div>
         </div>
