@@ -6766,6 +6766,9 @@ def render_faq() -> str:
 # `qa`; an answer is a string (paragraphs split on blank lines) or a list
 # (rendered as numbered cards). `photo` is a file in assets/img/people/
 # (None shows initials).
+# Winners who haven't answered yet go in with quote=None and qa=[]: their
+# card shows just a link to their numbers (quotes get the space), and their
+# profile leads with the stats and says the answers are on the way.
 HALL_OF_FAME = [
     dict(
         slug='gaetan-staples',
@@ -6779,14 +6782,11 @@ HALL_OF_FAME = [
         citation='Puts their clients first and makes them feel looked after: '
                  'they devote their time to their clients.',
         calls=70,
-        # (label, value, unit/sub-label, market standing) from the award card.
+        # Top 3 stats from the award card: (label, value, unit/sub-label, market standing).
         stats=[
             ('Post-call follow-up speed', '1h', '', 'Top 5%'),
             ('High-sentiment moments', '61', '', 'Top 5%'),
             ('Strategy and planning calls', '23', '', 'Top 10%'),
-            ('Median reply speed', '7', 'min', 'Top 20%'),
-            ('Stakeholder reach', '60', 'client contacts', 'Top 25%'),
-            ('Response consistency', '0.84', '', 'Top 25%'),
         ],
         quote='I hate not knowing whether someone has seen my requests, '
               'so I imagine my clients feel the same.',
@@ -6843,9 +6843,6 @@ HALL_OF_FAME = [
             ('Proactivity', '54.8%', 'of threads and meetings started by her', 'Top 5%'),
             ('Post-call follow-up speed', '29', 'min', 'Top 5%'),
             ('High-sentiment moments', '69', '', 'Top 5%'),
-            ('Decision-maker attendance', '37.9%', 'of external call attendees', 'Top 10%'),
-            ('Client-facing time', '76.1%', '', 'Top 15%'),
-            ('Median reply speed', '3', 'min', 'Top 15%'),
         ],
         quote='Being a true partner means replying with the speed and dedication of an '
               'internal teammate.',
@@ -6945,9 +6942,6 @@ HALL_OF_FAME = [
             ('Expansion and growth focus', '28.7%', 'of call time', 'Top 5%'),
             ('High-sentiment moments', '43', '', 'Top 10%'),
             ('Proactivity', '24.3%', 'of threads and meetings started by her', 'Top 15%'),
-            ('Decision-maker attendance', '27.8%', 'of external call attendees', 'Top 20%'),
-            ('Client-facing time', '68.6%', '', 'Top 25%'),
-            ('Balanced conversations', '25.0%', 'of calls', 'Top 25%'),
         ],
         quote='Clients should never be able to tell when I’m busy.',
         qa=[
@@ -7005,6 +6999,26 @@ HALL_OF_FAME = [
         ],
     ),
     dict(
+        slug='tian-richards',
+        name='Tian Richards',
+        role='Associate Director',
+        company='Transmission',
+        logo='transmission-colour.png',
+        photo='tian-richards.jpg',
+        award='Trusted Partner',
+        month='September 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=85,
+        stats=[
+            ('High-sentiment moments', '63', '', 'Top 5%'),
+            ('Client-facing time', '88.0%', '', 'Top 5%'),
+            ('Stakeholder breadth', '18', 'contacts per account', 'Top 5%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
         slug='leo-berggren',
         name='Leo Berggren',
         role='Client Development Manager',
@@ -7021,9 +7035,6 @@ HALL_OF_FAME = [
             ('Expansion and growth focus', '24%', 'of call time', 'Top 5%'),
             ('Balanced conversations', '60%', 'of calls', 'Top 5%'),
             ('Proactivity', '28%', 'of threads and meetings started by him', 'Top 10%'),
-            ('Contribution on balanced calls', '83%', 'of balanced calls', 'Top 15%'),
-            ('New stakeholder contacts', '5', '', 'Top 25%'),
-            ('Stakeholder reach', '42', 'client contacts', 'Top 30%'),
         ],
         quote='Sometimes the best thing to do is nothing and just listen.',
         qa=[
@@ -7071,7 +7082,203 @@ HALL_OF_FAME = [
              "I have ongoing."),
         ],
     ),
+    dict(
+        slug='lauren-harris',
+        name='Lauren Harris',
+        role='Client Growth Director',
+        company='Marketing Architects',
+        logo='marketing-architects.png',
+        photo='lauren-harris.jpg',
+        award='Client Champion',
+        month='October 2026',
+        citation='Puts their clients first and makes them feel looked after: '
+                 'they devote their time to their clients.',
+        calls=45,
+        stats=[
+            ('Post-call follow-up speed', '1h 6m', '', 'Top 5%'),
+            ('Reply consistency', '0.21', 'across accounts (lower is better)', 'Top 5%'),
+            ('Strategy and planning calls', '24', '', 'Top 10%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='megan-jagger',
+        name='Megan Jagger',
+        role='Account Manager',
+        company='Anything is Possible',
+        logo='anything-is-possible.png',
+        logo_scale=1.25,
+        photo='megan-jagger.jpg',
+        award='Account Excellence',
+        month='October 2026',
+        citation='Builds warm, lasting client relationships by proactively reaching out and '
+                 'building multithreaded accounts.',
+        calls=51,
+        stats=[
+            ('Proactivity', '37%', 'of threads and meetings started by her', 'Top 5%'),
+            ('New stakeholder contacts', '12', '', 'Top 5%'),
+            ('Client-facing time', '72%', '', 'Top 15%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='katie-patterson',
+        name='Katie Patterson',
+        role='Business Director',
+        company='Transmission',
+        logo='transmission-colour.png',
+        photo='katie-patterson.jpg',
+        award='Trusted Partner',
+        month='October 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=36,
+        stats=[
+            ('High-sentiment moments', '61', '', 'Top 5%'),
+            ('Depth of strategy calls', '53%', 'of the conversation on strategy calls', 'Top 5%'),
+            ('Strategy and planning calls', '18', '', 'Top 15%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='kirsten-albright',
+        name='Kirsten Albright',
+        role='Senior Account Director',
+        company='Marketing Architects',
+        logo='marketing-architects.png',
+        photo='kirsten-albright.jpg',
+        award='Client Champion',
+        month='November 2026',
+        citation='Puts their clients first and makes them feel looked after: '
+                 'they devote their time to their clients.',
+        calls=24,
+        stats=[
+            ('Post-call follow-up speed', '1h 24m', 'median, on 17 of 24 calls', 'Top 10%'),
+            ('Response consistency', '4', 'accounts, all with the same fast replies', 'Top 11%'),
+            ('Median reply speed', '8', 'min', 'Top 15%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='rayshena-vijendran',
+        name='Rayshena Vijendran',
+        role='Senior Associate, Client Services',
+        company='Other',
+        logo='other.png',
+        photo='rayshena-vijendran.jpg',
+        award='Account Excellence',
+        month='November 2026',
+        citation='Builds warm, lasting client relationships by proactively reaching out and '
+                 'building multithreaded accounts.',
+        calls=22,
+        stats=[
+            ('Stakeholder breadth', '19', 'contacts per account', 'Top 5%'),
+            ('Proactivity', '33%', 'of threads and meetings started by her', 'Top 6%'),
+            ('Decision-maker attendance', '13 of 22', 'client calls with a decision maker', 'Top 12%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='richard-maisey',
+        name='Richard Maisey',
+        role='Chief Client Officer',
+        company='PASHN',
+        logo='pashn-media-agency-colour.svg',
+        photo='richard-maisey.jpg',
+        award='Trusted Partner',
+        month='November 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=49,
+        stats=[
+            ('High-sentiment moments', '52', 'positive moments across 20 calls', 'Top 10%'),
+            ('Strategy and planning calls', '14', '29% of his calls', 'Top 14%'),
+            ('Depth of strategy calls', '50%', 'of the conversation on strategy calls', 'Top 16%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='angela-genoble',
+        name='Angela Genoble',
+        role='Senior Account Director',
+        company='Acceleration Partners',
+        logo='acceleration-partners-colour.png',
+        logo_scale=1.4,
+        photo='angela-genoble.jpg',
+        award='Growth Leader',
+        month='November 2026',
+        citation='Steers calls toward new opportunities by constantly leading with expansion and '
+                 'building advocacy in the relationship.',
+        calls=45,
+        stats=[
+            ('New stakeholder contacts', '17', 'new client contacts engaged', 'Top 3%'),
+            ('Expansion and growth focus', '26%', 'of call time', 'Top 3%'),
+            ('Balanced conversations', '21 of 41', 'calls with an even two-way split', 'Top 3%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
 ]
+
+# What each award stat measures and why it matters, shown under the stat on a
+# winner's profile. Every stat label used in HALL_OF_FAME needs an entry here.
+HOF_STAT_WHY = {
+    'Post-call follow-up speed':
+        "How long it takes to send a follow-up after a client call. A quick follow-up shows "
+        "the client they were listened to and keeps the actions moving while the call is fresh.",
+    'Median reply speed':
+        "The typical time it takes to reply to a client email. Fast replies tell clients "
+        "they're a priority and stop small questions turning into frustrations.",
+    'Reply consistency':
+        "How evenly reply speed holds up from one client account to the next. Every client "
+        "gets the same quick service, not just the biggest or the loudest.",
+    'Response consistency':
+        "How evenly reply speed holds up from one client account to the next. Every client "
+        "gets the same quick service, not just the biggest or the loudest.",
+    'High-sentiment moments':
+        "Points on calls where Kaizan picked up the client being really positive. They show "
+        "a relationship that's working, from the client's side.",
+    'Strategy and planning calls':
+        "Calls spent on strategy and planning rather than status updates. These are the "
+        "conversations where clients start to see someone as an adviser, not just a supplier.",
+    'Depth of strategy calls':
+        "How much of a strategy call is actually spent on strategy. A higher share means real "
+        "thinking time with the client, not an update with a bit of planning at the end.",
+    'Stakeholder breadth':
+        "The average number of client contacts they talk to on each account. When lots of "
+        "people know you, the relationship doesn't hang on one person.",
+    'Stakeholder reach':
+        "How many client contacts they were in touch with in total. More contacts means a "
+        "wider view of what's really going on with their clients.",
+    'New stakeholder contacts':
+        "New people at the client they started talking to this month. Every new contact is "
+        "someone else who knows the agency, which helps when it's time to grow the account.",
+    'Proactivity':
+        "The share of email threads and meetings they started, rather than the client. "
+        "Getting in touch first means clients hear ideas and updates before they have to ask.",
+    'Decision-maker attendance':
+        "How often the client's decision makers join their calls. Time with the people who "
+        "sign off budgets keeps the work visible where it counts.",
+    'Client-facing time':
+        "The share of their communication time spent with clients rather than internally. "
+        "It's time put straight into the relationship.",
+    'Expansion and growth focus':
+        "The share of call time spent on growing the account, like new services or a bigger "
+        "scope. It's where new revenue usually starts.",
+    'Balanced conversations':
+        "Calls where the agency side does between 40% and 60% of the talking. A two-way call "
+        "means the client is being heard, not just presented to.",
+    'Contribution on balanced calls':
+        "On those two-way calls, how often they spoke a meaningful part. It shows they're "
+        "properly involved in the conversation, not just sitting in.",
+}
+
 
 # Kaizan Awards categories: colour + icon per award, from the monthly winners
 # email. Every winner's `award` must be one of these keys; the colour (with its
@@ -7138,13 +7345,13 @@ def _hof_logo_img(w: dict, depth: int) -> str:
 
 
 def _hof_byline_html(w: dict, depth: int, cls: str) -> str:
-    """Role, then the company logo (or its name when there's no logo)."""
+    """Role, then the company logo below it (or the company name when there's no logo)."""
     if not w.get('logo'):
         by = _hof_byline(w)
         return f'<p class="{cls}">{E(by)}</p>' if by else ''
-    logo = _hof_logo_img(w, depth)
-    role = f'<span>{E(w["role"])}</span><span class="sep" aria-hidden="true">·</span>' if w['role'] else ''
-    return f'<p class="{cls} hof-by-logo">{role}{logo}</p>'
+    # Role on its own line, logo underneath, so a long title doesn't crowd the logo.
+    role = f'<span class="role">{E(w["role"])}</span>' if w['role'] else ''
+    return f'<p class="{cls} hof-by-logo">{role}{_hof_logo_img(w, depth)}</p>'
 
 
 def _hof_photo(w: dict, depth: int, cls: str) -> str:
@@ -7219,7 +7426,8 @@ def _hof_about_html() -> str:
 def render_hall_of_fame() -> str:
     wm = 'assets/img/awards/kaizan-awards-wordmark-white.png'   # white: needs the black hero band
     trophy = 'assets/img/awards/kaizan-trophy.png'
-    cards = '\n'.join(f'''
+    def card(w):
+        return f'''
         <a class="hof-card" href="{w["slug"]}/" style="{_hof_cat_style(w)}">
           <div class="hof-card-top">{_hof_award_html(w, 1)}</div>
           <div class="hof-card-body">
@@ -7231,10 +7439,25 @@ def render_hall_of_fame() -> str:
               </div>
             </div>
             {f'<div class="hof-card-logo">{_hof_logo_img(w, 1)}</div>' if w.get('logo') else ''}
-            <blockquote class="hof-card-quote">&ldquo;{E(w["quote"])}&rdquo;</blockquote>
-            <span class="hof-card-more">Read {E(w["name"].split()[0])}&rsquo;s story &rarr;</span>
+            {f'<blockquote class="hof-card-quote">&ldquo;{E(w["quote"])}&rdquo;</blockquote>' if w['quote'] else ''}
+            <span class="hof-card-more">{"Read" if w["qa"] else "See"} {E(w["name"].split()[0])}&rsquo;s {"story" if w["qa"] else "numbers"} &rarr;</span>
           </div>
-        </a>''' for w in HALL_OF_FAME)
+        </a>'''
+    from datetime import datetime
+    # One section per month, newest first; within a month, awards in AWARD_CATEGORIES order.
+    months = []
+    for w in HALL_OF_FAME:
+        if w['month'] not in months:
+            months.append(w['month'])
+    months.sort(key=lambda m: datetime.strptime(m, '%B %Y'), reverse=True)
+    order = list(AWARD_CATEGORIES)
+    sections = ''.join(f'''
+        <div class="hof-month">
+          <h2 class="hof-month-title">{E(m)} <span>winners</span></h2>
+          <div class="hof-grid">{''.join(card(w) for w in sorted(
+              (w for w in HALL_OF_FAME if w['month'] == m), key=lambda w: order.index(w['award'])))}
+          </div>
+        </div>''' for m in months)
     body = f'''
     {nav_html(1)}
     <main class="hof">
@@ -7252,9 +7475,7 @@ def render_hall_of_fame() -> str:
         </div>
         <img class="hof-hero-wordmark" src="{relpath(1)}{wm}{asset_v(wm)}" alt="The Kaizan Awards" width="500" height="235">
       </section>
-      <section class="hof-band">
-        <div class="hof-grid">{cards}
-        </div>
+      <section class="hof-band">{sections}
       </section>
       {_hof_about_html()}
     </main>
@@ -7304,11 +7525,36 @@ def render_hall_of_fame_winner(w: dict) -> str:
           </div>
         </div>''')
     stats_html = ''.join(
-        f'<div class="hof-stat"><div class="lbl">{E(lbl)}</div>'
+        f'<div class="hof-stat{" is-wide" if len(val) > 6 else ""}"><div class="lbl">{E(lbl)}</div>'
         f'<div class="val">{E(val)}{_hof_unit(unit)}</div>'
-        f'<div class="rank">{E(rank)} of the market</div></div>'
+        f'<div class="rank">{E(rank)} of the market</div>'
+        f'<p class="why">{E(HOF_STAT_WHY[lbl])}</p></div>'
         for lbl, val, unit, rank in w['stats'])
-    byline = _hof_byline(w)
+    pull_html = f'''<section class="hof-pull">
+        <blockquote>&ldquo;{E(w["quote"])}&rdquo;</blockquote>
+        <cite>{E(first)}</cite>
+      </section>''' if w['quote'] else ''
+    if qa_html:
+        interview_html = f'''<section class="hof-interview">
+        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
+        <p class="hof-interview-sub">We asked {E(first)} how they look after their clients.</p>
+        {''.join(qa_html)}
+      </section>'''
+    else:
+        # Not answered yet: one Kaizan bubble asking, and a "typing… Coming soon" reply.
+        interview_html = f'''<section class="hof-interview">
+        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
+        <div class="hof-qa">
+          <div class="hof-q-row" data-hof-reveal>
+            <span class="hof-av hof-av--k" aria-hidden="true">{k_av}</span>
+            <h2 class="hof-q">How did you end up in client service, and what keeps you in it?</h2>
+          </div>
+          <div class="hof-a-row" data-hof-reveal>
+            <div class="hof-a hof-a--typing"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>Coming soon</div>
+            <span class="hof-av" aria-hidden="true">{w_av}</span>
+          </div>
+        </div>
+      </section>'''
     body = f'''
     {nav_html(2)}
     <main class="hof" style="{_hof_cat_style(w)}">
@@ -7323,20 +7569,13 @@ def render_hall_of_fame_winner(w: dict) -> str:
         </div>
         {_hof_photo(w, 2, "hof-profile-photo")}
       </section>
-      <section class="hof-pull">
-        <blockquote>&ldquo;{E(w["quote"])}&rdquo;</blockquote>
-        <cite>{E(first)}</cite>
-      </section>
+      {pull_html}
       <section class="hof-stats">
         <h2 class="hof-stats-title">The numbers behind the award</h2>
         <p class="hof-stats-sub">{E(w["month"])}, across {w["calls"]} client calls, measured by Kaizan.</p>
         <div class="hof-stats-grid">{stats_html}</div>
       </section>
-      <section class="hof-interview">
-        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
-        <p class="hof-interview-sub">We asked {E(first)} how they look after their clients.</p>
-        {''.join(qa_html)}
-      </section>
+      {interview_html}
       <section class="hof-more">
         <a class="kz-btn kz-btn-black" href="../">Meet the Hall of Fame</a>
       </section>
