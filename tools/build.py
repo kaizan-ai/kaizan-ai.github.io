@@ -1066,7 +1066,7 @@ def ld_webpage(name: str, description: str, kind: str = 'WebPage', **extra) -> d
     node = {'@type': kind, '@id': LD_PAGE + '#webpage', 'url': LD_PAGE, 'name': name,
             'description': description, 'inLanguage': LD_LANG,
             'isPartOf': {'@id': 'https://kaizan.ai/#website'},
-            'publisher': {'@id': LD_ORG_ID}, 'dateModified': LD_MODIFIED}
+            'publisher': {'@id': LD_ORG_ID}, 'dateModified': None}
     node.update(extra)
     if node.get('dateModified') is None:   # pages with no known publish date
         node.pop('dateModified', None)
@@ -1214,8 +1214,7 @@ def ld_blogposting(post: dict) -> dict:
     node = {'@type': 'BlogPosting', '@id': LD_PAGE + '#article', 'url': LD_PAGE,
             'mainEntityOfPage': {'@type': 'WebPage', '@id': LD_PAGE},
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
-            'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
-            'dateModified': post.get('date_modified') or post['iso_date'],
+            'inLanguage': LD_LANG,
             'author': {'@id': LD_AUTHOR_ID},
             'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
@@ -1250,11 +1249,10 @@ def blog_schema_nodes(post: dict) -> list:
             continue   # the blog has one author, James Caples
         if n.get('@type') == 'BlogPosting':
             n['author'] = {'@id': LD_AUTHOR_ID}
-            n['datePublished'] = post['iso_date']
             if not n.get('image') and post.get('cover_asset'):
                 n['image'] = [f"https://kaizan.ai/assets/img/{post['cover_asset']}"]
-        if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
-            n['dateModified'] = post['date_modified']
+        for k in ('datePublished', 'dateModified'):   # no dates in schema
+            n.pop(k, None)
         nodes.append(n)
     if not any(n.get('@id') == LD_AUTHOR_ID for n in nodes):
         nodes.append(ld_author_person())
@@ -4066,7 +4064,7 @@ def render_persona(slug: str) -> str:
              f'<script defer src="../../assets/js/persona.js{asset_v("assets/js/persona.js")}"></script>')
     if p.get('schema'):
         extra += ld_script([
-            ld_webpage(title, desc, dateModified=None if p.get('ld_undated') else LD_MODIFIED),
+            ld_webpage(title, desc, dateModified=None),
             {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'mainEntity': ld_faq_entities(p['faqs'])},
         ])
     return page_head(title, 2, desc, extra_head=extra) + body + page_foot()
@@ -4316,10 +4314,6 @@ def og_tags(post: dict) -> str:
     if img:
         t.append(f'<meta property="og:image" content="{E(img)}">')
         t.append(f'<meta name="twitter:image" content="{E(img)}">')
-    if post.get('iso_date'):
-        t.append(f'<meta property="article:published_time" content="{E(post["iso_date"])}">')
-    if post.get('date_modified'):
-        t.append(f'<meta property="article:modified_time" content="{E(post["date_modified"])}">')
     t += ['<meta property="og:site_name" content="Kaizan">',
           '<meta property="og:locale" content="en_GB">',
           '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">',
@@ -4551,15 +4545,11 @@ def render_blog_post(post: dict) -> str:
         if f'/{cover_name}' not in post.get('body', ''):
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
-    # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
-    by = (post.get('author') or '').strip()
-    parts = [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
-    if post.get('date_modified') and post['date_modified'] != post['iso_date']:
-        note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
-        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
+    # No visible publish/update dates, and none in meta or schema.
+    parts = []
     if post.get('youtube'):
         parts.append('<a class="kz-post-watch-link" href="#watch">Watch the video</a>')
-    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
+    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>' if parts else ''
     body = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-essay kz-post" style="padding-top:48px;">
