@@ -11,20 +11,9 @@
 .kz-about-hero .kz-mark { background: transparent; padding: 0; display: inline; }
 .kz-eyebrow { color: rgba(23,21,17,.72); }
 
-/* Letter grid starts at the page gutter (not centred) so the byline column's
-   left edge lines up with the headline; the photo fills that column. */
-@media (min-width: 1025px) {
-  .kz-essay { justify-content: start; grid-template-columns: clamp(220px, 24vw, 336px) minmax(0, 780px); }
-}
-/* Founder byline: framed photo with a hard yellow shadow, filling the
-   byline column (site.css sets it to 150px). */
-.kz-about-byline .photo {
-  width: 100%; height: auto; aspect-ratio: 1 / 1;
-  border: 3px solid #0A0A0A; border-radius: 16px;
-  box-shadow: 8px 8px 0 var(--kz-yellow);
-}
-.kz-about-byline .name { font-weight: 800; letter-spacing: -0.01em; margin-top: 8px; }
-.kz-about-byline .meta { font-weight: 500; }
+/* Single column: the letter has no byline sidebar, so override site.css's
+   sidebar grid. Starts at the page gutter, lined up with the headline. */
+.kz-essay { grid-template-columns: minmax(0, 780px); justify-content: start; }
 
 /* Letter body. */
 .kz-essay-pull { font-size: 24px; font-weight: 600; line-height: 1.4; letter-spacing: -0.015em; }
@@ -114,8 +103,6 @@ details.kz-essay-tech[open]::details-content { block-size: auto; }
   box-shadow: 0 1px 2px rgba(40,30,15,.04), 0 18px 36px -28px rgba(40,30,15,.3);
 }
 @media (max-width: 560px) { .kz-investors-logos { grid-template-columns: 1fr; } }
-/* One-column layout (site.css switches at 1024px): keep the photo modest. */
-@media (max-width: 1024px) { .kz-about-byline .photo { max-width: 220px; } }
 @media (max-width: 600px) {
   .kz-essay-tech summary.row { gap: 12px; padding: 18px 16px; }
   details.kz-essay-tech[open] summary.row { padding: 16px 14px 4px; }
