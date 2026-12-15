@@ -1036,7 +1036,14 @@ def ld_website() -> dict:
             'publisher': {'@id': LD_ORG_ID}}
 
 
-def ld_software(description: str, offers: list | None = None) -> dict:
+# Homepage only. The G2 rating is shown on the page (see .kz-g2-rating) and must stay in step with it.
+LD_HOME_OFFER = {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD',
+                 'description': 'Available on quote request'}
+LD_G2_RATING = {'@type': 'AggregateRating', 'ratingValue': '4.9', 'reviewCount': '4', 'bestRating': '5',
+                'url': 'https://www.g2.com/products/kaizan/reviews'}
+
+
+def ld_software(description: str, offers: list | dict | None = None, rating: dict | None = None) -> dict:
     node = {'@type': 'SoftwareApplication', '@id': 'https://kaizan.ai/#software',
             'name': 'Kaizan', 'applicationCategory': 'BusinessApplication',
             'operatingSystem': 'Web', 'description': description,
@@ -1049,6 +1056,8 @@ def ld_software(description: str, offers: list | None = None) -> dict:
                                                'description': '150 to 10,000+ employees'}}}
     if offers:
         node['offers'] = offers
+    if rating:
+        node['aggregateRating'] = rating
     return node
 
 
@@ -1223,9 +1232,17 @@ def blog_schema_nodes(post: dict) -> list:
     dropped (ld_script adds the full versions), and datePublished/dateModified/headline kept in
     step with the post's frontmatter."""
     nodes = []
+    # Comparison posts list tools (competitors and Kaizan). Google requires offers and
+    # aggregateRating/review on SoftwareApplication, and we hold no verifiable data for those, so
+    # drop those nodes and let the post's ItemList name the tools without product claims.
+    dropped = {n.get('@id') for n in post['schema_nodes'] if n.get('@type') == 'SoftwareApplication'}
     for n in post['schema_nodes']:
-        if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website'):
+        if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website') or n.get('@type') == 'SoftwareApplication':
             continue
+        if n.get('@type') == 'ItemList':
+            for li in n.get('itemListElement', []):
+                if isinstance(li.get('item'), dict) and li['item'].get('@id') in dropped:
+                    del li['item']
         n = json.loads(json.dumps(n).replace('@@TITLE@@', post['title'].replace('\\', '\\\\').replace('"', '\\"')))
         if n.get('@type') == 'Person' and n.get('@id') in ('https://kaizan.ai/#pravin-paratey',
                                                             'https://kaizan.ai/#lia-grant', 'https://kaizan.ai/#glen-calvert'):
@@ -8156,7 +8173,7 @@ def _inject_default_schema(html: str, path: str) -> str:
     nodes = [ld_webpage(name, desc, _LD_KINDS.get(path, 'WebPage'),
                         dateModified=tm.group(1) if tm else None)]
     if path in ('/', '/client-success-software/'):
-        nodes.append(ld_software(desc))
+        nodes.append(ld_software(desc, offers=LD_HOME_OFFER, rating=LD_G2_RATING))
     return html.replace('</head>', ld_script(nodes) + '\n</head>', 1)
 
 
@@ -9553,6 +9570,9 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         <button class="kz-carousel-arrow is-next" type="button" data-carousel-next aria-label="Next quote">&rsaquo;</button>
       </div>
       <div class="kz-carousel-dots" data-carousel-dots>{carousel_dots}</div>
+      <p class="kz-g2-rating" style="text-align:center;margin:28px 0 0;font-size:15px;">
+        <a href="https://www.g2.com/products/kaizan/reviews" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Rated 4.9 out of 5 on G2 (4 reviews)</a>
+      </p>
     </section>
 
     <!-- LET'S TALK -->
