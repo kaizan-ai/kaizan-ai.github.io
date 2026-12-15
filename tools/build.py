@@ -4884,6 +4884,11 @@ def render_about() -> str:
 
     <!-- ESSAY -->
     <article class="kz-essay">
+      <aside class="kz-about-byline">
+        <img class="photo" src="../assets/img/people/glen-calvert.png" alt="Glen Calvert" loading="lazy">
+        <div class="name">Glen Calvert</div>
+        <div class="meta">Co-founder &amp; CEO, Kaizan</div>
+      </aside>
       <div class="kz-essay-body">
 
         <p class="kz-essay-pull">
