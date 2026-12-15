@@ -6119,9 +6119,8 @@ def render_pricing() -> str:
     )
     body = nav_html(1, active='Get a Quote') + pricing_section() + footer_html(1)
     price_desc = PRICING_DESC
-    # No prices or offers in the schema: every engagement is quoted.
-    price_ld = ld_script([ld_webpage('Pricing', price_desc),
-                          ld_software(price_desc)],
+    # No SoftwareApplication here: every engagement is quoted, so there is no offer to mark up.
+    price_ld = ld_script([ld_webpage('Pricing', price_desc)],
                          ident='pricing')
     return page_head('Get a Quote for Client Success Software', 1, price_desc,
                      extra_head='<meta name="robots" content="noindex">\n        '
@@ -8316,7 +8315,7 @@ def write_llms_txt():
 # id), for schema that carries locale-specific facts such as USD prices.
 US_LD_BUILDERS: dict = {}
 US_LD_BUILDERS['pricing'] = lambda: ld_script(
-    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC)],
+    [ld_webpage('Pricing', PRICING_DESC)],
     ident='pricing')
 _LD_RE = re.compile(r'<script type="application/ld\+json"(?: data-kz-ld="(\w+)")?>(.*?)</script>', re.S)
 
