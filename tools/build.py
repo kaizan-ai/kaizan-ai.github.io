@@ -3330,7 +3330,7 @@ def render_trial_landing() -> str:
         <div class="kzt-card kzt-sh-yellow kzt-dark"><h3 class="kzt-h3-l">Client loss is rarely a surprise to the client. It is a surprise to the service provider.</h3><p>45% of marketers said lack of proactivity was the number one reason they reviewed agencies. Proactivity is a visibility problem.</p><p class="kzt-small">Source: RSW/US 2024 New Year Outlook, via the Kaizan Client Health Playbook.</p></div>
         <div class="kzt-trail"><h3>And growth leaves a trail too</h3><ul>{trail_html}</ul></div>
       </div>
-      <p class="kzt-source">Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. A cut is a client-confirmed partial or full termination. Findings describe what happens before an outcome, not what causes it.</p>
+      <p class="kzt-source">Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. A cut is a client-confirmed partial or full termination. Findings describe what happens before an outcome, not what causes it. <a href="/resources/contact-spread-before-cuts/">See the research</a></p>
     </div></section>
 
     <section class="kzt-sec kzt-sec--white" id="how"><div class="kzt-wrap">
