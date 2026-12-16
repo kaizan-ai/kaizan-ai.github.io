@@ -7267,8 +7267,51 @@ HALL_OF_FAME = [
             ('Expansion and growth focus', '26%', 'of call time', 'Top 3%'),
             ('Balanced conversations', '21 of 41', 'calls with an even two-way split', 'Top 3%'),
         ],
-        quote=None,   # no Q&A answers yet
-        qa=[],
+        quote="Know your client's business goals better than your own deliverables. "
+              "Then bring them ideas before they ask.",
+        qa=[
+            ('How did you end up in client service, and what keeps you in it?',
+             "I've been in the industry since college when I started as an intern. What keeps "
+             "me in it is that the work is never abstract. I get to help real people hit goals "
+             "they care about, and the relationships outlast any single campaign."),
+            ("What's the client moment you're proudest of?",
+             "Working with a client on something they're passionate about, and watching it come "
+             "to fruition. The best part is when they're excited enough about the work to share "
+             "it with their leadership team."),
+            ('How do you bring growth into the conversation without it feeling like a sales pitch?',
+             "I start from the client's goals. When I'm clear on what they're trying to hit this "
+             "year, “what else could we do?” is a natural question."),
+            ("What's the clearest signal that a client is ready to do more with you?",
+             "I start the “what else?” conversation myself, out of genuine curiosity. I ask what "
+             "goals sit beyond the current program, and the clearest signal is how they respond: "
+             "they open up about bigger plans or pull more people from their team onto calls. I "
+             "encourage it by getting them talking about what else they're working on, getting "
+             "curious, asking questions and offering a perspective on how we can help."),
+            ('How do you spot launches, markets or problems mentioned mid-delivery, and turn them into something?',
+             "I listen for the offhand comment, like a new product, a new region or a pain point, "
+             "and I write it down in the moment. Then I follow up after the call with a short "
+             "idea tied to what they said, so it feels like attention and not a pitch."),
+            ('How do you build relationships beyond your main contact, and why does it matter for growth?',
+             "I ask for introductions whenever someone else's work touches the program, and I "
+             "invite them to the calls where their input matters. Growth decisions rarely sit "
+             "with one person, and a broader relationship protects you when your main contact "
+             "changes roles."),
+            ('How do you make sure clients do as much of the talking as you do?',
+             "I give them space to speak. I don't come in with a scripted agenda of what I want "
+             "to cover. I let the conversation flow, and the best opportunities usually come out "
+             "of that."),
+            ('When is pushing for growth the wrong move?',
+             "When the foundation is shaky. If performance is off, trust is low or the client is "
+             "in a tough stretch, fix that first. Growth asks land best after you've delivered."),
+            ('How do you use Kaizan day to day, and has it helped you spot a growth opportunity?',
+             "I use it to see where my time with clients goes, and to check that growth is "
+             "getting airtime on calls and not only reporting. I also use it to look back at "
+             "asks and deliverables, so what I'm pulling together lines up with what we talked "
+             "about on calls."),
+            ('Best advice for someone new to account management?',
+             "Know your client's business goals better than your own deliverables. Then bring "
+             "them ideas before they ask."),
+        ],
     ),
 ]
 
