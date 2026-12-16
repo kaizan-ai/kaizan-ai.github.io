@@ -12,8 +12,8 @@
   "d": "2026-12-15"
  },
  "/blog/": {
-  "h": "4870f1d3ab2d",
-  "d": "2026-12-14"
+  "h": "48535d7b0174",
+  "d": "2026-12-16"
  },
  "/blog/agency-profitability/": {
   "h": "ec7cd6f45753",
@@ -32,8 +32,8 @@
   "d": "2026-12-15"
  },
  "/blog/ai-for-client-service/": {
-  "h": "cfd4b87a6e1b",
-  "d": "2026-12-14"
+  "h": "45fa1705882b",
+  "d": "2026-12-16"
  },
  "/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
   "h": "c1c447d37e69",
@@ -54,6 +54,10 @@
  "/blog/ai-for-client-service/azerion-ai-in-client-services/": {
   "h": "decf1fcb52ef",
   "d": "2026-12-15"
+ },
+ "/blog/ai-for-client-service/client-service-trends-2027/": {
+  "h": "e37e5974aa6c",
+  "d": "2026-12-16"
  },
  "/blog/ai-for-client-service/future-of-client-service/": {
   "h": "d7b7bceba6fb",
@@ -444,8 +448,8 @@
   "d": "2026-12-15"
  },
  "/us/blog/": {
-  "h": "831dde78871a",
-  "d": "2026-12-14"
+  "h": "025690023377",
+  "d": "2026-12-16"
  },
  "/us/blog/agency-profitability/": {
   "h": "a4d5b5fcdafe",
@@ -464,8 +468,8 @@
   "d": "2026-12-15"
  },
  "/us/blog/ai-for-client-service/": {
-  "h": "ef36a7f5a330",
-  "d": "2026-12-14"
+  "h": "7faac42cf8ad",
+  "d": "2026-12-16"
  },
  "/us/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
   "h": "7d735f815392",
@@ -486,6 +490,10 @@
  "/us/blog/ai-for-client-service/azerion-ai-in-client-services/": {
   "h": "898a1bc41345",
   "d": "2026-12-15"
+ },
+ "/us/blog/ai-for-client-service/client-service-trends-2027/": {
+  "h": "8c6c65447fcf",
+  "d": "2026-12-16"
  },
  "/us/blog/ai-for-client-service/future-of-client-service/": {
   "h": "f9b2dc41fde8",
