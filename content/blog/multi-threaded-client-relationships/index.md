@@ -3,14 +3,13 @@ title: "Multi-Threaded Client Relationships: What The Data Shows"
 meta_title: "Multi-Threaded Client Relationships: What The Data Shows"
 meta_description: "We analysed 302 client accounts. Those heading for a cut had agency contact spread wider. What multi-threaded client relationships miss, and the fix."
 date: 2026-12-16
-author: Kaizan Research
+author: James Caples, Client Success Manager
 category: BENCHMARK
 topic: client-health
 excerpt: In 302 client accounts, the ones heading for a cut had agency contact spread across more people, not fewer. What multi-threading misses, and the fix.
 cover: cover.png
 cover_alt: "Kaizan research card: the busiest agency person carried 48% of client contact before a cut and 59% before growth."
 draft: true
-schema: true
 tags: [multi-threaded client relationships, single-threaded relationship, multi-threading account management, key person dependency, client relationship risk, agency client retention]
 ---
 Multi-threaded client relationships, where several people on each side of an account know and talk to each other, are standard advice for protecting agency revenue. Our data adds a twist. In Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), accounts heading for a cut had their agency contact spread across more people: the busiest person carried 48% of contact, against 59% in accounts heading for growth.
