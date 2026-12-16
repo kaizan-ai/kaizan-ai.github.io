@@ -40,7 +40,7 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
         <link rel="mask-icon" href="../../../assets/img/safari-pinned-tab.svg" color="#FFB900">
         <style>:root{--kz-ink:#000000;--kz-ink-2:#1a1a1a;--kz-yellow:#FFB900;--kz-yellow-deep:#FFD133;--kz-yellow-soft:#FFF3C4;--kz-paper:#FFFBF0;--kz-cream:#FFFBF0;--kz-sand:#FFF3C4;--kz-line:rgba(0,0,0,0.10);--kz-line-strong:rgba(0,0,0,0.2);--kz-mute:#4a4a4a;--kz-mute-2:#777777;--kz-sans:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-display:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-mono:'Helvetica Neue',Helvetica,Arial,sans-serif;--kz-gutter:max(76px,calc(50vw - 680px));--kz-max-w:1440px}.kz-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;border:none;transition:all .2s ease;text-decoration:none;letter-spacing:-0.005em;font-family:var(--kz-sans)}.kz-btn-yellow{background:var(--kz-yellow);color:var(--kz-ink);box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px -8px rgba(255,185,0,.45)}.kz-btn-yellow:hover{background:var(--kz-yellow-deep);box-shadow:0 2px 4px rgba(0,0,0,.06),0 12px 32px -10px rgba(255,185,0,.55);transform:translateY(-1px)}.kz-btn-black{background:var(--kz-ink);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 8px 24px -10px rgba(0,0,0,.5)}.kz-btn-black:hover{background:#1a1a1a;box-shadow:0 2px 4px rgba(0,0,0,.12),0 12px 32px -10px rgba(0,0,0,.55);transform:translateY(-1px)}.kz-btn-ghost{background:transparent;color:var(--kz-ink);border:1px solid rgba(0,0,0,.18)}.kz-btn-ghost:hover{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.35)}.kz-btn-ghost-light{background:transparent;color:var(--kz-paper);border:1px solid var(--kz-paper)}.kz-btn-ghost-light:hover{background:rgba(255,251,240,.08)}.kz-shadow-lift{box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 28px -16px rgba(40,30,15,.18)}.kz-shadow-card{box-shadow:0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.22)}.kz-shadow-soft{box-shadow:0 24px 60px -32px rgba(40,30,15,.30)}.kz-shadow-inner{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(40,30,15,.04),0 16px 40px -22px rgba(40,30,15,.18)}.kz-wash-gold{background:radial-gradient(ellipse at top right,rgba(255,185,0,.10),transparent 60%)}.kz-wash-gold-pale{background:radial-gradient(ellipse at center,rgba(255,243,196,.55),transparent 65%)}.kz-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--kz-line);font-size:12px;font-weight:500}.kz-dot{width:6px;height:6px;border-radius:50%;background:var(--kz-yellow);display:inline-block}.kz-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--kz-mute);font-family:var(--kz-mono)}
 </style>
-        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=c65141ee">
+        <link rel="stylesheet" href="../../../assets/dist/css/site.css?v=9e099119">
         <script defer src="../../../assets/dist/js/site.js?v=e62304f8"></script>
         <link rel="canonical" href="https://kaizan.ai/blog/client-software/client-service-tech-stack/">
         <meta property="og:type" content="article">
@@ -141,6 +141,7 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 <p><strong>Lighter strip: report and feedback.</strong> Report and survey. Qualtrics, AgencyAnalytics, Looker Studio.</p>
 
 <p>Kaizan captures, scores and acts, alongside the CRM.</p></div></details>
+        
         <figure class="kz-post-yt" id="watch"><div class="kz-post-yt-frame"><iframe src="https://www.youtube-nocookie.com/embed/6UZFTGUMESI" title="Client Service Tech Stack: Call to Health Score to Follow-Up" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Client Service Tech Stack: Call to Health Score to Follow-Up</figcaption></figure>
         <p class="kz-lede-p">Most agencies and professional services firms don't have a tools problem. They have a tools-that-don't-talk-to-each-other problem. A CRM holds the contact. A project tool holds the task. A spreadsheet holds the RAG status, updated once a month by whoever remembers. None of them holds the relationship. This guide is the hub for the rest of our <a href="https://kaizan.ai/blog/client-software/">client software guides</a>, including <a href="https://kaizan.ai/blog/client-software/software-for-consultancies-2026-stack/">software for consultancies</a> and <a href="https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/">client retention software for agencies</a>.</p>
 
@@ -392,31 +393,31 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/gong.svg" alt="Gong"></span></td>
+  <td><strong>Gong</strong></td>
   <td>Revenue teams wanting call analytics at scale</td>
   <td>Quote-based, typically enterprise-priced</td>
   <td>Built for sales cycles, not ongoing account relationships; expensive for pure client service use</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/fireflies.svg" alt="Fireflies"></span></td>
+  <td><strong>Fireflies</strong></td>
   <td>Lightweight call capture and transcription</td>
   <td>Free tier; paid from roughly $10 to $19 per seat/month</td>
   <td>Captures the meeting it joins and stops there; no account-level memory across calls</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/otter.svg" alt="Otter"></span></td>
+  <td><strong>Otter</strong></td>
   <td>Teams already inside Google or Microsoft Workspace</td>
   <td>Free tier; paid from roughly $8.33 per seat/month</td>
   <td>Same ceiling as Fireflies: transcription, not relationship intelligence</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/fathom.svg" alt="Fathom"></span></td>
+  <td><strong>Fathom</strong></td>
   <td>Solo users wanting a free, simple recorder</td>
   <td>Free tier is generous; paid add-ons for teams</td>
   <td>No native CRM or health-scoring layer; needs pairing with something else</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/microsoft-copilot.svg" alt="Microsoft Copilot logo">Microsoft Copilot</span></td>
+  <td><strong>Microsoft Copilot</strong></td>
   <td>Firms standardised on Microsoft 365</td>
   <td>Included in eligible M365 plans or add-on licensing</td>
   <td>General-purpose assistant, not built for client-specific memory or account health</td>
@@ -435,13 +436,13 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/hubspot.svg" alt="HubSpot logo">HubSpot</span></td>
+  <td><strong>HubSpot</strong></td>
   <td>Firms wanting CRM, marketing and service in one suite</td>
   <td>Free CRM tier; paid tiers scale per seat</td>
   <td>Client health and relationship scoring aren't native; needs an add-on or integration</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/salesforce.svg" alt="Salesforce logo">Salesforce</span></td>
+  <td><strong>Salesforce</strong></td>
   <td>Enterprises with complex sales and service processes</td>
   <td>Per-seat, quote-based at scale</td>
   <td>Capable but heavy to configure; account health is a bolt-on, not core</td>
@@ -462,43 +463,43 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/gainsight.svg" alt="Gainsight"></span></td>
+  <td><strong>Gainsight</strong></td>
   <td>Large software client success orgs</td>
   <td>Quote-based; typically five figures a year and up</td>
   <td>Built for product-usage data; often treated as the <strong>best client success software</strong> for enterprise needs, but weaker on conversation-driven signals that dominate services relationships</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/churnzero.png" alt="ChurnZero"></span></td>
+  <td><strong>ChurnZero</strong></td>
   <td>Mid-market software wanting attrition prediction</td>
   <td>Quote-based</td>
   <td>Same software-usage bias as Gainsight; less suited to agencies where the signal is in calls and email, not product logs</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/totango.svg" alt="Totango"></span></td>
+  <td><strong>Totango</strong></td>
   <td>Enterprise CS teams tracking adoption journeys</td>
   <td>Quote-based</td>
   <td>Steep setup; strongest where there's a product to instrument, less so for pure services firms</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/planhat.svg" alt="Planhat"></span></td>
+  <td><strong>Planhat</strong></td>
   <td>CS teams wanting a flexible data model</td>
   <td>Quote-based</td>
   <td>Flexibility means more configuration work before it's useful</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/vitally.svg" alt="Vitally"></span></td>
+  <td><strong>Vitally</strong></td>
   <td>Mid-market software teams</td>
   <td>Starts around $600/month for small teams, scales up</td>
   <td>Software-first design; conversation capture for agencies is not the core use case</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/clientsuccess.svg" alt="ClientSuccess"></span></td>
+  <td><strong>ClientSuccess</strong></td>
   <td>Straightforward CS management for smaller teams</td>
   <td>Quote-based; pricing may vary by seats and by <strong>client account</strong></td>
   <td>Lighter feature set than Gainsight-tier platforms</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/custify.png" alt="Custify logo">Custify</span></td>
+  <td><strong>Custify</strong></td>
   <td>SMB to mid-market CS teams</td>
   <td>Quote-based</td>
   <td>Smaller ecosystem of integrations than the category leaders</td>
@@ -523,31 +524,31 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/zapier.svg" alt="Zapier logo">Zapier</span></td>
+  <td><strong>Zapier</strong></td>
   <td>Connecting tools that don't natively talk</td>
   <td>Free tier; paid from roughly $20/month</td>
   <td>General-purpose automation, not built for client service specifically; you design every workflow yourself</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/make.svg" alt="Make logo">Make</span></td>
+  <td><strong>Make</strong></td>
   <td>Teams wanting more complex automation logic than Zapier</td>
   <td>Free tier; paid from roughly $9/month</td>
   <td>Steeper learning curve than Zapier for non-technical users</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/monday.svg" alt="monday.com logo">monday.com</span></td>
+  <td><a href="http://monday.com/"><strong>monday.com</strong></a></td>
   <td>Visual work and project tracking with CRM add-ons</td>
   <td>Per-seat, from roughly $9/seat/month</td>
   <td>Project management core, with client health as an add-on, not a native strength</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/clickup.svg" alt="ClickUp logo">ClickUp</span></td>
+  <td><strong>ClickUp</strong></td>
   <td>All-in-one task and project management</td>
   <td>Free tier; paid from roughly $7/seat/month</td>
   <td>Same pattern as monday: strong on tasks, thin on relationship health</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/asana.svg" alt="Asana logo">Asana</span></td>
+  <td><strong>Asana</strong></td>
   <td>Teams prioritising clean project tracking</td>
   <td>Free tier; paid from roughly $10.99/seat/month</td>
   <td>No client health or sentiment layer at all; purely a work tool</td>
@@ -566,31 +567,31 @@ d.readyState==='complete'?later():w.addEventListener('load',later);
 </thead>
 <tbody>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/qualtrics.svg" alt="Qualtrics logo">Qualtrics</span></td>
+  <td><strong>Qualtrics</strong></td>
   <td>Enterprises running formal CSAT and NPS programmes</td>
   <td>Quote-based</td>
   <td>Survey-based, so it measures sentiment a few times a year, not continuously</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/survicate.png" alt="Survicate logo">Survicate</span></td>
+  <td><strong>Survicate</strong></td>
   <td>Lightweight, fast survey deployment</td>
   <td>Free tier; paid from roughly $75/month</td>
   <td>Same structural limit as any survey tool: periodic, not continuous</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/agencyanalytics.svg" alt="AgencyAnalytics"></span></td>
+  <td><strong>AgencyAnalytics</strong></td>
   <td>Agencies reporting on marketing performance to clients</td>
   <td>From roughly $100/month</td>
   <td>Built for marketing metrics dashboards, not relationship health</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-icon" src="../../../assets/img/logos/looker.svg" alt="Looker Studio logo">Looker Studio</span></td>
+  <td><strong>Looker Studio</strong></td>
   <td>Teams wanting free, flexible dashboards</td>
   <td>Free</td>
   <td>You have to build and maintain every report yourself; no native client data capture</td>
 </tr>
 <tr>
-  <td><span class="kz-tl"><img class="kz-tl-wm" src="../../../assets/img/logos/rocketlane.svg" alt="Rocketlane"></span></td>
+  <td><strong>Rocketlane</strong></td>
   <td>Client onboarding project tracking</td>
   <td>Per-seat, quote-based at scale</td>
   <td>Strong for client onboarding engagement specifically; less suited to the ongoing relationship after day 30</td>
