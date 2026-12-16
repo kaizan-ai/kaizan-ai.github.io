@@ -1176,6 +1176,16 @@ def video_ld(post: dict) -> dict | None:
     return node
 
 
+def recording_btn(post: dict) -> str:
+    """A clear button under the cover linking to the post's recording (frontmatter: recording)."""
+    url = post.get('recording')
+    if not url:
+        return ''
+    return (f'<p class="kz-post-recording"><a class="kz-hero-pill kz-watch-btn" href="{E(url)}" '
+            f'target="_blank" rel="noopener"><span class="kz-watch-btn-ic" aria-hidden="true"></span>'
+            f'Watch the webinar recording</a></p>')
+
+
 def youtube_embed(post: dict) -> str:
     """Lazy-loaded YouTube embed (privacy-enhanced domain) placed at the top of the post body."""
     vid = post.get('youtube')
@@ -4557,6 +4567,7 @@ def render_blog_post(post: dict) -> str:
         <h1 class="kz-post-title">{E(post['title'])}</h1>
         {byline}
         {hero}
+        {recording_btn(post)}
         {youtube_embed(post)}
         {post_body_with_anchors(post.get('body', '<p>(empty)</p>'))}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
