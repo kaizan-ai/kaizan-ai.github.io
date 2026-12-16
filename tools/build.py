@@ -7120,8 +7120,54 @@ HALL_OF_FAME = [
             ('New stakeholder contacts', '12', '', 'Top 5%'),
             ('Client-facing time', '72%', '', 'Top 15%'),
         ],
-        quote=None,   # no Q&A answers yet
-        qa=[],
+        quote="It just feels good to be ahead, right? No one likes being chased.",
+        qa=[
+            ('How did you end up in client service, and what keeps you in it?',
+             "I sort of fell into it whilst looking for a job post graduating, which was in "
+             "2020, obviously a difficult time to start work. I wasn't really aware of what "
+             "the job was but knew I was an organized, people orientated person."),
+            ("What's the client moment you're proudest of?",
+             "It's a small goal for many people but when one of my smaller university clients "
+             "hit their 100 students. We worked hard together for over 5 years watching the "
+             "small numbers tick up whilst the university grew and developed in its infancy. "
+             "With universities I'm often talking in the thousands but this university it was "
+             "so huge to get 100 students and I felt super invested and had been on a real "
+             "journey with them."),
+            ('What does a really well-run account look like to you?',
+             "Everyone has their tasks they're accountable for, there's visibility for everyone "
+             "in the team client and agency side for what's being worked on by who and everyone "
+             "has a level of pride in their work to reach the shared goal."),
+            ('Why does reaching out first matter, rather than waiting for the client to come to you?',
+             "It just feels good to be ahead, right? No one likes being chased and it's also "
+             "nice for clients to know you're invested and even thinking ahead of them at times!"),
+            ("How do you build relationships beyond your main contact without stepping on anyone's toes?",
+             "Find common ground, at the end of the day we're all people doing our jobs and "
+             "whilst it's important to build relationships with key senior contacts I see just "
+             "as much value having relationships with all people across the team and show you "
+             "appreciate their work, maybe I'm just a typical non-hierarchical Gen Z."),
+            ("What's the best way to get introduced to new people at a client?",
+             'In a more social, laid back setting is always nice, like a coffee or lunch.'),
+            ('How do you protect your time with clients when everything else is competing for it?',
+             "Timesheeting and blocking is always a good way to do it but also just accepting "
+             "sometimes some clients will be far more busy and take your time but making sure "
+             "you give that time to your other clients when you have capacity."),
+            ('How do you build a relationship with a senior decision-maker you rarely see?',
+             "Trying to keep consistent touch points and small regular check ins so you don't "
+             "become a stranger."),
+            ("What's one habit that keeps your accounts healthy month after month?",
+             'Status sheets and task tracking, just makes it so much easier for everyone on the '
+             'team to have oversight and not have to chase each other.'),
+            ('What are your 3 pieces of advice for someone starting out in account management?',
+             ["You can't fix everything all at once.",
+              'Be yourself.',
+              "Trust your knowledge, that's why people have an agency to help them!"]),
+            ("What's one piece of client service advice you disagree with, and why?",
+             "“Your rest time is not sacred.” Take that lunch break, finish on time. You never "
+             "get that time back."),
+            ('How has AI changed the way you manage your accounts?',
+             'AI notes make my follow up way more accurate and allow me to be more engaged in '
+             'the call and not making notes or having to rewrite notes after a meeting.'),
+        ],
     ),
     dict(
         slug='katie-patterson',
