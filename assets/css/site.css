@@ -2078,6 +2078,17 @@ button { font-family: inherit; }
 }
 .kz-post-body .kz-quote-card figcaption strong { display: block; font-size: 16px; }
 .kz-post-body .kz-quote-card figcaption span span { display: block; color: var(--kz-mute); font-weight: 500; line-height: 1.4; }
+.kz-post-body .kz-quote-card .kz-qc-logo {
+  height: 26px; width: auto; max-width: 140px; object-fit: contain; margin: 0 0 0 auto; flex-shrink: 0;
+  border: 0; border-radius: 0; box-shadow: none;
+}
+@media (max-width: 560px) {
+  .kz-post-body .kz-quote-card figcaption:has(.kz-qc-logo) {
+    display: grid; grid-template-columns: 56px 1fr; column-gap: 14px; row-gap: 10px;
+  }
+  .kz-post-body .kz-quote-card figcaption:has(.kz-qc-logo) .kz-qc-photo { grid-row: span 2; align-self: center; }
+  .kz-post-body .kz-quote-card .kz-qc-logo { margin: 0; height: 20px; justify-self: start; }
+}
 /* Graphics standing on their own in the post break out of the 760px text column
    (up to 1100px) so their text reads at a comfortable size on desktop. */
 @media (min-width: 900px) {
@@ -4059,6 +4070,8 @@ body.kz-bc-open { overflow: hidden; }
 
 /* YouTube embed at the top of a blog post (lazy-loaded iframe, 16:9) */
 .kz-post-yt { margin: 0 0 32px; }
+.kz-post-body .kz-post-recording { margin: 4px 0 8px; display: flex; justify-content: center; }
+.kz-post-body .kz-post-recording a { text-decoration: none; background-image: none; }
 .kz-post-yt-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #111; }
 .kz-post-yt-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .kz-post-yt figcaption { font-size: 14px; margin-top: 8px; opacity: .75; }

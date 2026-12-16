@@ -8,7 +8,8 @@ category: FIELD NOTES
 topic: ai-for-client-service
 excerpt: Leaders from Goodstuff, Transmission and Gravity Global on what changes in client service in 2027, from clients asking how you use AI to AI agents that start internally with a person at the gate.
 cover: cover.png
-cover_alt: "Kaizan webinar card: client service in 2027, with three shifts agency leaders expect from AI."
+recording: https://youtu.be/oohSK-CN_A4
+cover_alt: "Kaizan webinar recording: client service in 2027, what agency leaders expect from AI, with Jay McLelland-Player, Ricky Abbott, Ryan Murdoch and host Glen Calvert."
 draft: false
 tags: [client service trends 2027, AI in client services, AI for account management, AI Agents in account management, agency client service, T-shaped account manager]
 ---
@@ -28,7 +29,7 @@ At the start of 2026, clients wanted to see what AI could do. By the end of the 
 
 > "I think 2027... is the year where clients move from asking, 'Are you using AI to improve delivery speed, time, quality, whatever it is?' to 'How?'"
 >
-> *Jay McLelland-Player, Associate Director, Gravity Global*
+> — Jay McLelland-Player, Associate Director, Gravity Global
 
 The follow-up question is the one to prepare for. Clients want to know where the value sits for them, how they get a share of it and what that share looks like. If your agency has spent 2026 putting licences in people's hands, 2027 asks you to show the method behind it and the return.
 
@@ -40,7 +41,7 @@ One of the sharpest moments came from Ricky. A year ago, a client asked when his
 
 > "Going into next year, it's going to be how we deliver that value without creating more work for our clients."
 >
-> *Ricky Abbott, President, Transmission*
+> — Ricky Abbott, President, Transmission
 
 The same goes for content. AI has made everyone a content creator, and clients are drowning in seven-page documents they don't have time to read. Ricky's view was blunt: expectations are higher now, and long, generic content creates fatigue. The agencies that win in 2027 will get insight into a client's hands in the easiest form to take in, whether that's a two-line update, a short call or a clear next step. We cover the writing side of this in [how to use AI without sounding like AI](https://kaizan.ai/blog/ai-for-client-service/how-to-use-ai-without-sounding-like-ai/).
 
@@ -54,7 +55,7 @@ Asked what great client service looks like 12 months from now, the panel agreed 
 
 > "The role of AI in client service is to actually get back to client servicing."
 >
-> *Ryan Murdoch, Chief Operating Officer, Goodstuff*
+> — Ryan Murdoch, Chief Operating Officer, Goodstuff
 
 Let AI handle the work the client never sees, and put account teams in front of clients more often.
 
@@ -75,7 +76,7 @@ Glen asked the panel which account management work they'd hand to autonomous AI 
 
 > "It will surprise no agency folk that the timesheet completer agent is the most popular agent in the business."
 >
-> *Jay McLelland-Player, Associate Director, Gravity Global*
+> — Jay McLelland-Player, Associate Director, Gravity Global
 
 For anything a client sees, Gravity Global builds a skill into its AI system with a human wrapper: a person decides go or no go. Ryan described client AI maturity as still in a support role, with a person checking and validating the output. Ricky put the trust problem plainly: with large media budgets running through the agency, being even a cent off loses the client's faith. His team will automate back-office work first and keep people at every checkpoint.
 
