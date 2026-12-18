@@ -3340,7 +3340,7 @@ def render_trial_landing() -> str:
         <div class="kzt-card kzt-sh-yellow kzt-dark"><h3 class="kzt-h3-l">Client loss is rarely a surprise to the client. It is a surprise to the service provider.</h3><p>45% of marketers said lack of proactivity was the number one reason they reviewed agencies. Proactivity is a visibility problem.</p><p class="kzt-small">Source: RSW/US 2024 New Year Outlook, via the Kaizan Client Health Playbook.</p></div>
         <div class="kzt-trail"><h3>And growth leaves a trail too</h3><ul>{trail_html}</ul></div>
       </div>
-      <p class="kzt-source">Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. A cut is a client-confirmed partial or full termination. Findings describe what happens before an outcome, not what causes it.</p>
+      <p class="kzt-source">Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026. A cut is a client-confirmed partial or full termination. Findings describe what happens before an outcome, not what causes it. <a href="/resources/contact-spread-before-cuts/">See the research</a></p>
     </div></section>
 
     <section class="kzt-sec kzt-sec--white" id="how"><div class="kzt-wrap">
@@ -4600,6 +4600,8 @@ RESOURCES_HUB = [
      'Client Service Benchmark 2026', 'The Best vs The Rest: what separates the client service teams that keep and grow clients.'),
     ('The Client Health Playbook', 'resources/client-health-playbook/', '#FFD86B', '#FFB900', 'CH',
      'Playbook', 'See client risk before it is too late: the habits of the best client teams, the CARE framework and a plan you can start today.'),
+    ('The accounts that cut weren\u2019t single-threaded', 'resources/contact-spread-before-cuts/', '#FFB900', '#FFD86B', 'DP',
+     'Data paper', 'What 302 agency client accounts did before they cut back or grew: nine findings, the caveats and a 30-day plan.'),
     ('Blog', 'blog/', '#FFD86B', '#FFE9A8', 'Bl',
      'Blog', 'Field notes, playbooks and product updates for client service and account teams.'),
     ('Videos', 'videos/', '#FFD86B', '#FFE9A8', 'Vi',
@@ -8042,6 +8044,230 @@ def render_client_health_playbook_confirmation() -> str:
                      extra_head='<meta name="robots" content="noindex">') + body + page_foot()
 
 
+# ---------------------------------------------------------------------------
+# Kaizan research: "The accounts that cut weren't single-threaded" (Project Proof run 1, Dec 2026).
+# Gated data paper (/resources/contact-spread-before-cuts/), its thank-you page and the free
+# self-assessment (/resources/contact-benchmark/). The form reuses the playbook's Mailchimp list
+# and assets/js/playbook.js (data-pdf / data-confirm); build_us_locale() swaps in the US form id.
+CS_PDF = '/assets/research/kaizan-data-paper-contact-spread.pdf'
+CS_SOURCE = 'Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026.'
+
+
+def render_contact_spread() -> str:
+    """/resources/contact-spread-before-cuts/ (depth 2): gated data paper landing page."""
+    roles = ['Head of Client Services / CS', 'Account Director / Manager', 'Agency Leader',
+             'Founder / CEO', 'C-level (COO, CFO, CRO)', 'Head of AI / CTO', 'Other']
+    options = '\n'.join(f'<option>{E(r)}</option>' for r in roles)
+    css = f'<link rel="stylesheet" href="{relpath(2)}assets/css/playbook.css{asset_v("assets/css/playbook.css")}">'
+    js = f'<script defer src="{relpath(2)}assets/js/playbook.js{asset_v("assets/js/playbook.js")}"></script>'
+    mc_q = f"?u={PB_MC['u']}&id={PB_MC['id']}&f_id={PB_MC['f_id']}"
+    mc_post = 'https://kaizan.us6.list-manage.com/subscribe/post' + mc_q.replace('&', '&amp;')
+    mc_json = 'https://kaizan.us6.list-manage.com/subscribe/post-json' + mc_q.replace('&', '&amp;')
+    utm_inputs = ''.join(f'<input type="hidden" name="{n}" data-utm="{k}" value="">' for n, k in PB_UTM)
+
+    def point(colour, text):
+        return f'<li><i style="background:{colour}"></i><span>{text}</span></li>'
+
+    def number(colour, big, text, note):
+        return (f'<div class="pb-num" style="background:{colour}"><b>{big}</b>'
+                f'<div><strong>{text}</strong><span>{note}</span></div></div>')
+
+    findings = [
+        ('#FFB900', 'Before a cut, contact was spread wider, not narrower', 'The busiest agency person carried 48% of contact before a cut and 59% before growth. Cut accounts were larger, multi-service accounts.'),
+        ('#06D6A0', 'The warning was in what clients said', '42% of what clients said was risk before a cut, against 29% before growth.'),
+        ('#4CC9F0', 'Delivery complaints built up weeks ahead', 'Rising 3 or more weeks before the cut in 93% of cut accounts, compared with accounts heading for growth.'),
+        ('#FF6B6B', 'Growing accounts were busy, not steady', 'Fuller diaries, new client people and bursts of contact in the month before a renewal or upsell.'),
+        ('#B388FF', 'What we didn&rsquo;t find evidence for', 'Single-threaded stakeholders, slower client replies, decision-makers going quiet and fading rapport.'),
+    ]
+    findings_html = '\n'.join(
+        f'<div class="pb-habit"><b style="background:{c}">{i}</b><div><strong>{t}</strong><span>{d}</span></div></div>'
+        for i, (c, t, d) in enumerate(findings, 1))
+    stats = [('302', 'client accounts analysed'), ('22', 'agencies and firms'), ('9', 'findings, with caveats'),
+             ('8', 'weeks before each outcome')]
+    stats_html = '\n'.join(f'<div><b>{n}</b><span>{l}</span></div>' for n, l in stats)
+    chart = '''<svg viewBox="0 0 720 340" role="img" aria-label="Bar chart: share of client contact carried by the busiest agency person. 48% before a cut, 59% before growth.">
+            <line x1="0" y1="290" x2="720" y2="290" stroke="#6E665A"/>
+            <rect x="110" y="130" width="200" height="160" fill="#FF6B6B" stroke="#000" stroke-width="3"/>
+            <rect x="410" y="94" width="200" height="196" fill="#FFB900" stroke="#000" stroke-width="3"/>
+            <text x="210" y="116" text-anchor="middle" font-size="40" font-weight="800" fill="#FFFBF0">48%</text>
+            <text x="510" y="80" text-anchor="middle" font-size="40" font-weight="800" fill="#FFFBF0">59%</text>
+            <text x="210" y="320" text-anchor="middle" font-size="15" font-weight="600" fill="#FFFBF0">Before a cut (22 accounts)</text>
+            <text x="510" y="320" text-anchor="middle" font-size="15" font-weight="600" fill="#FFFBF0">Before growth (48 accounts)</text>
+          </svg>'''
+
+    body = f'''
+    {nav_html(2, active='Resources')}
+    <div class="pb">
+    <section class="pb-hero">
+      <div class="pb-in">
+        <div class="pb-hero__copy">
+          <div class="pb-eyebrow">Kaizan research &middot; December 2026</div>
+          <h1>The accounts that cut weren&rsquo;t <span>single-threaded.</span></h1>
+          <div class="pb-rule"></div>
+          <p class="pb-hero__sub">What 302 agency client accounts did in the eight weeks before they cut back or grew, and what it means for how you staff, watch and report on your book.</p>
+          <ul class="pb-points">
+            {point('#FFB900', 'How much client contact the busiest agency person carried before a cut (48%) and before growth (59%)')}
+            {point('#06D6A0', 'What clients said before a cut: 42% risk, against 29% before growth')}
+            {point('#4CC9F0', 'What growing accounts looked like, and which warning signs did not hold')}
+            {point('#FF6B6B', 'A 30-day plan for your largest accounts')}
+          </ul>
+        </div>
+
+        <div class="pb-form" id="form">
+          <form id="pb-form-el" novalidate method="post" target="_blank" action="{mc_post}" data-mc-json="{mc_json}"
+                data-confirm="/resources/contact-spread-before-cuts/thank-you/" data-pdf="{CS_PDF}">
+            <div class="pb-eyebrow">The data paper</div>
+            <h2>Get the full paper</h2>
+            <p class="pb-form__sub">Enter your details and the PDF opens in a new tab.</p>
+            <div class="pb-field"><label for="pb-email">Work email <span aria-hidden="true">*</span></label>
+              <input id="pb-email" type="email" name="EMAIL" autocomplete="email" placeholder="you@company.com" required>
+              <div class="pb-err" role="alert"></div></div>
+            <div class="pb-field"><label for="pb-role">Job title <span aria-hidden="true">*</span></label>
+              <select id="pb-role" name="JOBT" required>
+                <option value="" disabled selected>Select your role</option>
+                {options}
+              </select>
+              <div class="pb-err" role="alert"></div></div>
+            {utm_inputs}
+            <div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_{PB_MC['u']}_{PB_MC['id']}" tabindex="-1" value=""></div>
+            <button type="submit" class="pb-btn">Get the paper</button>
+            <div class="pb-fail" role="alert">Something went wrong. Please try again.</div>
+            <p class="pb-consent">By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our <a href="https://kaizan.ai/privacy-policy/">Privacy Policy</a> for information on how to unsubscribe and our privacy practices.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-stats"><div class="pb-in">
+      {stats_html}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">01 &middot; The headline numbers</div>
+      <h2>Count voices less. <span class="pb-hl">Hear them more.</span></h2>
+      <p class="pb-lede">A big team on an account is not a safe account. When contact is spread across five people, each one hears a smaller slice of what the client is saying.</p>
+      <div class="pb-nums">
+        {number('#FFB900', '48%', 'of client contact carried by the busiest agency person before a cut, against 59% before growth.', '22 cut and 48 growth accounts. Partly an account-size effect.')}
+        {number('#06D6A0', '42%', 'of what clients said was risk in the 8 weeks before a cut, against 29% before growth.', '28 cut and 81 growth accounts')}
+        {number('#4CC9F0', '93%', 'of cut accounts saw delivery complaints rising 3 or more weeks before the cut.', 'Compared with accounts heading for growth')}
+      </div>
+    </div></section>
+
+    <section class="pb-sec pb-dark"><div class="pb-in pb-window">
+      <div class="pb-window__copy">
+        <div class="pb-eyebrow">02 &middot; The lead finding</div>
+        <h2>Before a cut, contact was spread wider.</h2>
+        <p>20 of the 22 accounts heading for a cut sat below the growth median. The accounts that cut were larger, multi-service accounts, so part of the gap is size.</p>
+        <p>It is not a case for a smaller team. It is a case for hearing everything the client says, across everyone on the account.</p>
+      </div>
+      {chart}
+    </div></section>
+
+    <section class="pb-sec"><div class="pb-in">
+      <div class="pb-eyebrow">03 &middot; What&rsquo;s inside</div>
+      <h2>Nine findings, the method and <span class="pb-hl">the caveats</span></h2>
+      <p class="pb-lede">Every finding passed checks for size, coverage and the influence of any single organisation. Associations, not causes.</p>
+      <div class="pb-habits">
+        {findings_html}
+      </div>
+    </div></section>
+
+    <section class="pb-cta"><div class="pb-in">
+      <div class="pb-cta__text">
+        <h2>Check <span>one account.</span></h2>
+        <p>See how spread the client contact is on your biggest account, against what 302 accounts showed. Free, and nothing you enter leaves the page.</p>
+      </div>
+      <a class="pb-btn" href="/resources/contact-benchmark/">Check your account</a>
+    </div></section>
+
+    <div class="pb-sources"><div class="pb-in">
+      Source: {CS_SOURCE} Data cut to 15 November 2026. &ldquo;Cut&rdquo; is a client-confirmed partial or full termination; &ldquo;growth&rdquo; is a client-confirmed renewal, new work or expansion.
+    </div></div>
+    </div>
+    {footer_html(2)}
+    {js}
+    '''
+    return page_head('The accounts that cut weren&rsquo;t single-threaded', 2,
+                     'Data from 302 agency client accounts: before a cut, contact was spread across more people. '
+                     'What clients said mattered more. Get the data paper.',
+                     extra_head=css) + body + page_foot()
+
+
+def render_contact_spread_thanks() -> str:
+    """/resources/contact-spread-before-cuts/thank-you/ (depth 3): after a successful signup."""
+    body = f'''
+    {nav_html(3)}
+    <section class="kz-section-tight" style="min-height:60vh;display:flex;align-items:center;justify-content:center;padding:80px 0;">
+      <div style="max-width:560px;width:100%;text-align:center;">
+        <div class="kz-trial-badge" style="justify-content:center;"><span class="dot"></span>Your paper is ready</div>
+        <h1 class="kz-h1" style="margin-top:18px;font-size:34px;">Thanks. The data paper opened in a new tab.</h1>
+        <p class="kz-lede" style="margin-top:16px;">
+          If it didn&rsquo;t open, download it below. Next, check how spread the client contact is on
+          one of your own accounts.
+        </p>
+        <div style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <a class="kz-btn kz-btn-yellow" href="{CS_PDF}" target="_blank" rel="noopener">Download the paper</a>
+          <a class="kz-btn kz-btn-ghost" href="/resources/contact-benchmark/">Check your account</a>
+          <a class="kz-btn kz-btn-ghost" href="mailto:hello@kaizan.ai" data-book-call>Book a demo</a>
+        </div>
+      </div>
+    </section>
+    {footer_html(3)}
+    '''
+    return page_head('Your data paper is ready', 3, 'The Kaizan data paper is ready to download.',
+                     extra_head='<meta name="robots" content="noindex">') + body + page_foot()
+
+
+def render_contact_benchmark() -> str:
+    """/resources/contact-benchmark/ (depth 2): a self-assessment against the research medians.
+    Runs in the browser only (assets/js/contact-benchmark.js); nothing is stored or sent."""
+    css = f'<link rel="stylesheet" href="{relpath(2)}assets/css/contact-benchmark.css{asset_v("assets/css/contact-benchmark.css")}">'
+    js = f'<script defer src="{relpath(2)}assets/js/contact-benchmark.js{asset_v("assets/js/contact-benchmark.js")}"></script>'
+    body = f'''
+    {nav_html(2, active='Resources')}
+    <main class="kzb">
+      <div class="kzb-card">
+        <div class="kzb-eb">Kaizan research &middot; Self-assessment</div>
+        <h1>How spread is the contact on <span>your account?</span></h1>
+        <p class="kzb-lede">Pick one client account. Enter roughly how many client emails and meetings each person on your team had with the client in the last 8 weeks. See how much the busiest person carries, against what 302 accounts showed.</p>
+        <div class="kzb-grid">
+          <div class="kzb-panel">
+            <label class="kzb-label">Client contacts per agency person, last 8 weeks</label>
+            <div id="kzb-people"></div>
+            <div class="kzb-row kzb-actions"><button class="kzb-btn kzb-btn-alt" id="kzb-add" type="button">Add a person</button><button class="kzb-btn kzb-btn-alt" id="kzb-ex" type="button">Load an example</button></div>
+          </div>
+          <div class="kzb-panel kzb-coral">
+            <div class="kzb-eb">Busiest person&rsquo;s share</div>
+            <div class="kzb-big" id="kzb-share">0%</div>
+            <div class="kzb-scale" aria-hidden="true">
+              <div class="kzb-mk" style="left:48%"><b>48% before a cut</b></div>
+              <div class="kzb-mk kzb-mk-up" style="left:59%"><b>59% before growth</b></div>
+              <div class="kzb-you" id="kzb-you" style="left:0%"></div>
+            </div>
+            <p id="kzb-read" class="kzb-read" aria-live="polite">Add the contacts for each person to see your result.</p>
+          </div>
+        </div>
+        <div class="kzb-panel kzb-green kzb-check">
+          <div class="kzb-eb">The signals that mattered more</div>
+          <p>In the same research, what clients said separated cuts from growth more clearly than who they spoke to. Tick what is true of this account in the last 8 weeks.</p>
+          <label class="kzb-chk"><input type="checkbox" id="kzb-c1"> Risk, worry or dissatisfaction came up in a large share of what the client said</label>
+          <label class="kzb-chk"><input type="checkbox" id="kzb-c2"> Delivery complaints came up more than once, from more than one person</label>
+          <label class="kzb-chk"><input type="checkbox" id="kzb-c3"> Nobody on the team has seen everything the client raised with everyone else</label>
+          <div class="kzb-out" id="kzb-adv" aria-live="polite">Nothing ticked. Keep reading what clients say every week, not just who is in contact.</div>
+        </div>
+        <p class="kzb-src">Source: {CS_SOURCE} Medians over the 8 weeks before a client-confirmed cut (22 accounts) or growth (48 accounts). Cut accounts were larger, multi-service accounts, so the gap is partly an account-size effect. This is a comparison with the research, not a risk score or a prediction. Nothing you enter leaves this page.</p>
+        <div class="kzb-foot"><a class="kzb-btn" href="/resources/contact-spread-before-cuts/">Get the full data paper</a></div>
+      </div>
+    </main>
+    {footer_html(2)}
+    {js}
+    '''
+    return page_head('Client contact self-assessment', 2,
+                     'Check how spread the client contact is on one of your accounts, against what 302 agency '
+                     'client accounts showed before a cut and before growth.',
+                     extra_head=css) + body + page_foot()
+
+
 def render_white_paper_confirmation() -> str:
     """/white-paper-confirmation/ - where the CARE white paper lead form
     (assets/js/white-paper.js, on /resources/white-paper/) sends the visitor after a
@@ -8971,6 +9197,7 @@ def build_us_locale():
         us = book_call_inject(us, 'us')
         us = us.replace('/assets/playbook/client-health-playbook-uk.pdf', '/assets/playbook/client-health-playbook-us.pdf')
         us = us.replace('data-confirm="/client-health-playbook-confirmation/"', 'data-confirm="/us/client-health-playbook-confirmation/"')
+        us = us.replace('data-confirm="/resources/contact-spread-before-cuts/thank-you/"', 'data-confirm="/us/resources/contact-spread-before-cuts/thank-you/"')
         if 'id="pb-form-el"' in us:  # playbook form: US Mailchimp signup form and tag
             us = us.replace(f"f_id={PB_MC['f_id']}", f"f_id={PB_MC_US['f_id']}")
             us = us.replace(f'name="tags" value="{PB_MC["tags"]}"', f'name="tags" value="{PB_MC_US["tags"]}"')
@@ -10838,6 +11065,9 @@ def main():
     _remove_page(ROOT / 'research')
     write(ROOT / 'resources' / 'index.html', render_resources())
     write(ROOT / 'resources' / 'client-health-playbook' / 'index.html', render_client_health_playbook())
+    write(ROOT / 'resources' / 'contact-spread-before-cuts' / 'index.html', render_contact_spread())
+    write(ROOT / 'resources' / 'contact-spread-before-cuts' / 'thank-you' / 'index.html', render_contact_spread_thanks())
+    write(ROOT / 'resources' / 'contact-benchmark' / 'index.html', render_contact_benchmark())
     write(ROOT / 'knowledge-hub' / 'index.html', render_knowledge_hub())
     write(ROOT / 'hall-of-fame' / 'index.html', render_hall_of_fame())
     for w in HALL_OF_FAME:

@@ -12,7 +12,7 @@ draft: false
 meta_title: "Stakeholder Mapping for Client Relationships"
 meta_description: "What stakeholder mapping is, why it matters for client relationships, and an eight-step guide to mapping, managing and monitoring stakeholders."
 schema: true
-date_modified: 2026-12-02
+date_modified: 2026-12-15
 howto: "How to create a stakeholder map"
 ---
 
@@ -173,6 +173,18 @@ You can also create a feedback loop, or a voice of the customer program, to coll
 Review the stakeholder map regularly. For a client success team, clients can and should move from one part of the grid to another as you get them invested in your company’s services and relationships evolve.
 
 Creating a feedback loop can help you ensure that your stakeholder management strategy is effective and that your project or client management is on track.
+
+## What the Data Says About Multi-Threading
+
+A stakeholder map shows who you should be talking to. It doesn't tell you whether anyone is hearing what those people say.
+
+> **In Kaizan research on 302 agency client accounts, the accounts heading for a cut had their contact spread across more agency people, not fewer.** The busiest person carried 48% of client contact before a cut, against 59% before growth. Cut accounts tended to be larger, multi-service accounts, so part of this gap is account size.
+
+So adding names to the map is not the same as reducing risk. In the same research, what clients said separated cuts from growth more clearly: 42% of what clients said was risk in the eight weeks before a cut, against 29% before growth. When contact is spread across five people, each one hears a smaller share of it.
+
+Use the map to decide who to talk to, then make sure everything those stakeholders say lands in one place. You can [check how spread the contact is on one of your accounts](https://kaizan.ai/resources/contact-benchmark/) or [read the full data paper](https://kaizan.ai/resources/contact-spread-before-cuts/).
+
+*Source: Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026.*
 
 ## Making the Most of Mapping
 

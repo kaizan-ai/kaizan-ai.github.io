@@ -1,0 +1,37 @@
+/* /resources/contact-benchmark/: self-assessment against the contact-spread research (Dec 2026). */
+.kzb{background:#FFB900;padding:40px 16px 72px;font-family:Inter,system-ui,sans-serif;color:#1C1917}
+.kzb *{box-sizing:border-box;min-width:0}
+.kzb-card{max-width:1000px;margin:0 auto;background:#FFFBF0;border:3px solid #1C1917;border-radius:24px;box-shadow:10px 10px 0 #1C1917;padding:28px}
+.kzb-eb{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B6560}
+.kzb h1{font-size:clamp(30px,5vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin:10px 0 12px}
+.kzb h1 span{background:#FFB900;border-radius:.12em;padding:0 .1em}
+.kzb p{margin:0 0 12px}
+.kzb-lede{max-width:62ch;color:#57534E}
+.kzb-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:20px}
+@media(max-width:760px){.kzb-grid{grid-template-columns:minmax(0,1fr)}}
+.kzb-panel{background:#fff;border:2px solid #1C1917;border-radius:16px;padding:20px;box-shadow:6px 6px 0 #FFB900}
+.kzb-coral{box-shadow:6px 6px 0 #FF6B6B}
+.kzb-green{box-shadow:6px 6px 0 #06D6A0}
+.kzb-check{margin-top:24px}
+.kzb-check p{margin-top:8px;font-size:15px}
+.kzb-label{font-weight:700;font-size:15px;display:block;margin:10px 0 6px}
+.kzb-row{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.kzb-row input{flex:1;font:16px Inter,sans-serif;padding:10px 12px;border:2px solid #1C1917;border-radius:10px;min-height:44px}
+.kzb-row span{flex:0 0 76px;font-weight:600;font-size:14px}
+.kzb-actions{margin-top:10px;flex-wrap:wrap}
+.kzb-btn{display:inline-flex;align-items:center;font:700 15px Inter,sans-serif;min-height:44px;padding:10px 16px;border-radius:10px;border:2px solid #1C1917;background:#1C1917;color:#FFB900;cursor:pointer;text-decoration:none}
+.kzb-btn-alt{background:#fff;color:#1C1917}
+.kzb-btn:focus-visible,.kzb input:focus-visible{outline:3px solid #4CC9F0;outline-offset:2px}
+.kzb-big{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.kzb-scale{position:relative;height:56px;margin:34px 0 34px;border:2px solid #1C1917;border-radius:10px;background:#fff}
+.kzb-mk{position:absolute;top:-6px;bottom:-6px;width:3px;background:#1C1917}
+.kzb-mk b{position:absolute;top:58px;left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap}
+.kzb-mk-up b{top:-24px}
+.kzb-you{position:absolute;top:8px;width:36px;height:36px;margin-left:-18px;border-radius:50%;background:#FFB900;border:3px solid #1C1917;transition:left .3s}
+@media (prefers-reduced-motion:reduce){.kzb-you{transition:none}}
+.kzb-read{font-size:15px}
+.kzb-chk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:15px}
+.kzb-chk input{width:22px;height:22px;margin-top:2px;accent-color:#1C1917;flex:0 0 auto}
+.kzb-out{background:#FFF3C4;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:15px}
+.kzb-src{font-size:12px;color:#6B6560;margin-top:34px}
+.kzb-foot{margin-top:18px}
