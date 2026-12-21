@@ -12,8 +12,8 @@
   "d": "2026-12-15"
  },
  "/blog/": {
-  "h": "48535d7b0174",
-  "d": "2026-12-16"
+  "h": "fb836f7d4d10",
+  "d": "2026-12-21"
  },
  "/blog/agency-profitability/": {
   "h": "ec7cd6f45753",
@@ -32,12 +32,16 @@
   "d": "2026-12-16"
  },
  "/blog/ai-for-client-service/": {
-  "h": "45fa1705882b",
-  "d": "2026-12-16"
+  "h": "533489cc405a",
+  "d": "2026-12-21"
  },
  "/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
   "h": "9853ac78db94",
   "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/2027-predictions-future-of-client-management-and-service/": {
+  "h": "dee1d51a5216",
+  "d": "2026-12-21"
  },
  "/blog/ai-for-client-service/agency-leaders-act-on-ai-now/": {
   "h": "b77884265c25",
@@ -448,8 +452,8 @@
   "d": "2026-12-15"
  },
  "/us/blog/": {
-  "h": "025690023377",
-  "d": "2026-12-16"
+  "h": "cec69a7d4f2c",
+  "d": "2026-12-21"
  },
  "/us/blog/agency-profitability/": {
   "h": "a4d5b5fcdafe",
@@ -468,12 +472,16 @@
   "d": "2026-12-16"
  },
  "/us/blog/ai-for-client-service/": {
-  "h": "7faac42cf8ad",
-  "d": "2026-12-16"
+  "h": "8c83cb56aa4d",
+  "d": "2026-12-21"
  },
  "/us/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
   "h": "5f3d3061e014",
   "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/2027-predictions-future-of-client-management-and-service/": {
+  "h": "a926ef48ca4f",
+  "d": "2026-12-21"
  },
  "/us/blog/ai-for-client-service/agency-leaders-act-on-ai-now/": {
   "h": "41f11ba9647b",
