@@ -4541,6 +4541,58 @@ def post_body_with_anchors(body: str) -> str:
     return out
 
 
+def banded_sections(body: str, dark=(), yellow=()) -> str:
+    """`bands: true` in a post's frontmatter: wrap every H2 section in a band, so alternate
+    sections sit on a full-width pale band and a long post reads in chapters. H2s already
+    inside a callout or FAQ panel stay as they are. `dark: [heading start, ...]` puts the
+    sections whose headings start that way on a black band instead, and `yellow: [...]` on
+    full Kaizan yellow."""
+    parts = re.split(r'(?=<h2[ >])', body)
+    out = [parts[0]]
+    for prev, part in zip(parts, parts[1:]):
+        if re.search(r'<section[^>]*>\s*$', prev):
+            out.append(part)
+            continue
+        m = re.search(r'<section[^>]*>\s*$', part)
+        sec, tail = (part[:m.start()], part[m.start():]) if m else (part, '')
+        head = re.sub(r'<[^>]+>', '', sec.split('</h2>', 1)[0]).strip().lower()
+        cls = (' kz-band-dark' if any(head.startswith(str(d).lower()) for d in dark) else
+               ' kz-band-yellow' if any(head.startswith(str(d).lower()) for d in yellow) else '')
+        out.append(f'<section class="kz-post-band{cls}">{sec.strip()}</section>\n{tail}')
+    html = ''.join(out)
+    # "Prediction 01 (Late 2027 Horizon): Title" headings: the label becomes a yellow speech
+    # bubble on its own line, and a rail runs from each bubble down to the next (blog-post.js fills it).
+    pred = re.compile(r'(<h2[^>]*>)\s*(Prediction\s+\d+)\s*(?:\(([^)]*)\))?\s*:\s*(.*?)</h2>', re.S | re.I)
+    bands = re.split(r'(?=<section class="kz-post-band[ "])', html)
+    hits = [i for i, b in enumerate(bands) if pred.search(b.split('</h2>', 1)[0] + '</h2>')]
+    if len(hits) >= 2:
+        for i in range(hits[0], hits[-1] + 1):
+            b = bands[i]
+            if i in hits:
+                b = pred.sub(lambda m: (f'{m.group(1)}<span class="kz-pred-tag">{m.group(2)}'
+                                        + (f'<small>{m.group(3)}</small>' if m.group(3) else '')
+                                        + f'</span>{m.group(4).strip()}</h2>'), b, count=1)
+            # Every band from the first prediction to the last carries the rail: it starts at the
+            # first bubble, passes behind the ones between and ends at the last.
+            end = ' kz-pred-first' if i == hits[0] else ' kz-pred-last' if i == hits[-1] else ''
+            b = re.sub(r'<section class="kz-post-band([^"]*)">', lambda m: f'<section class="kz-post-band{m.group(1)} kz-pred-run{end}" data-rail>', b, count=1)
+            bands[i] = b
+        html = ''.join(bands)
+    # A table whose last column starts "Together" (what the other columns add up to):
+    # that column is highlighted in Kaizan yellow.
+    def together(m):
+        t = m.group(0)
+        ths = re.findall(r'<th\b[^>]*>(.*?)</th>', t, re.S)
+        if not ths or not re.match(r'\s*together\b', ths[-1], re.I):
+            return t
+        n = len(ths)
+        t = re.sub(r'<th\b([^>]*)>(?=%s)' % re.escape(ths[-1]), r'<th class="kz-th-kaizan"\1>', t, count=1)
+        return re.sub(r'(<tr>(?:\s*<td[^>]*>.*?</td>){%d}\s*)<td>' % (n - 1), r'\1<td class="kz-td-kaizan">', t, flags=re.S)
+    html = re.sub(r'<div class="kz-table[^"]*"><table>.*?</table></div>', together, html, flags=re.S)
+    # Bold-led lists (e.g. a set of pillars) become cards that slide in one by one on scroll.
+    return re.sub(r'<ul>(?=\s*<li class="kz-lead-li">)', '<ul class="kz-reveal" data-reveal>', html)
+
+
 def render_blog_post(post: dict) -> str:
     """Render a single blog post page at /blog/<topic>/<slug>/index.html (depth 3)."""
     if post.get('layout') == 'feature':
@@ -4560,16 +4612,28 @@ def render_blog_post(post: dict) -> str:
     if post.get('youtube'):
         parts.append('<a class="kz-post-watch-link" href="#watch">Watch the video</a>')
     byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>' if parts else ''
+    # `signoff: Name | Title` (+ `signoff_photo: glen.jpg` in the post folder) -> the author signs
+    # off the end of the post, inside its last section.
+    who = [x.strip() for x in post.get('signoff', '').split('|') if x.strip()]
+    signoff = ''
+    if who:
+        photo = ''
+        if post.get('signoff_photo'):
+            rel = f"assets/img/blog/{post['slug']}/{post['signoff_photo']}"
+            photo = f'<img class="kz-signoff-photo" src="{relpath(3)}{rel}{asset_v(rel)}" alt="{E(who[0])}" width="64" height="64">'
+        signoff = (f'<div class="kz-signoff">{photo}<div class="kz-signoff-txt"><strong>{E(who[0])}</strong>'
+                   + ''.join(f'<span>{E(x)}</span>' for x in who[1:]) + '</div></div>')
+    main = post_body_with_anchors(post.get('body', '<p>(empty)</p>')) + signoff
     body = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
-        <h1 class="kz-post-title">{E(post['title'])}</h1>
+        <h1 class="kz-post-title{' kz-post-title-fit' if post.get('title_fit') else ''}">{E(post['title'])}</h1>
         {byline}
         {hero}
         {recording_btn(post)}
         {youtube_embed(post)}
-        {post_body_with_anchors(post.get('body', '<p>(empty)</p>'))}
+        {banded_sections(main, post.get('dark', []), post.get('yellow', [])) if post.get('bands') else main}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
       </div>
     </article>
@@ -4584,7 +4648,7 @@ def render_blog_post(post: dict) -> str:
         extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
         extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post), ld_author_person()]))
-    if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
+    if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', '') or post.get('bands'):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
     # Keep the whole <title> within 60 characters: drop the " · Kaizan" suffix when it would overflow.

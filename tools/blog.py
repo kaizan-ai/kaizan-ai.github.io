@@ -742,6 +742,11 @@ def load_posts(include_drafts: bool = False) -> list:
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
             cover_alt=str(meta.get('cover_alt', '')),
+            bands=bool(meta.get('bands', False)),
+            # `title_fit: true`: a slightly smaller title, so a long one fits on two lines.
+            title_fit=bool(meta.get('title_fit', False)),
+            dark=meta.get('dark', []) or [],
+            yellow=meta.get('yellow', []) or [],
             signoff=str(meta.get('signoff', '')),
             signoff_photo=str(meta.get('signoff_photo', '')),
             words=len(re.findall(r'\w+', body_md)),
