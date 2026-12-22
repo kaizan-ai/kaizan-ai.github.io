@@ -216,6 +216,8 @@ That last pattern is common enough to be worth naming on its own. Teams that rel
 
 For how to capture that history by default, see our guide to [building your own client intelligence engine](/blog/client-software/build-your-own-client-intelligence-engine/).
 
+The first 90 days also set what the client expects from you. See our six-step guide on [how to manage client expectations](/blog/playbooks-and-templates/manage-client-expectations/).
+
 ## Frequently asked questions
 
 **What is a client onboarding workflow?**

@@ -115,6 +115,8 @@ If you're currently running one review format for every account regardless of si
 
 The comparison above draws on two sources: the practical difference between QBR, EBR and MBR formats as they're actually run across agency and professional-services accounts, cross-checked against how the terms are used in SaaS customer success writing, and Kaizan's own benchmark data from 11M+ client conversations across agency accounts, used here for the cadence and risk-signal findings. Client examples are anonymised under the name Agency Client, each a distinct account, with job titles kept as given.
 
+For worked formats to borrow, see our [ten QBR examples from agencies and consultancies](/blog/playbooks-and-templates/qbr-examples/). For the senior review that sits above the QBR, use the [executive business review template](/blog/playbooks-and-templates/executive-business-review/).
+
 ## Frequently asked questions
 
 **How do I choose between a QBR and a monthly or weekly client review?**

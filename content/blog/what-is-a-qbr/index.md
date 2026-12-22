@@ -221,6 +221,8 @@ If you searched for the QBR meaning in business, or asked what is QBR in busines
 - **Growth opportunity.** A signal that the conditions are right to grow an account, whitespace, a stated new initiative, a budget cycle opening up, that only belongs on the agenda once the relationship's underlying health supports the conversation.
 - **Single-threading.** When only one person on either side carries the whole relationship. A continuity risk if that person leaves (Kaizan's analysis of 302 accounts did not find it to be a warning sign of a budget cut on its own), and one of the easiest things for a QBR's stakeholder check to catch.
 
+For worked formats to borrow, see our [ten QBR examples from agencies and consultancies](/blog/playbooks-and-templates/qbr-examples/). For the senior review that sits above the QBR, use the [executive business review template](/blog/playbooks-and-templates/executive-business-review/).
+
 ## Frequently asked questions
 
 **What is a QBR?**

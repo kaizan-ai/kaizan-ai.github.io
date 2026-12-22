@@ -181,4 +181,4 @@ Review the wording once a year. Retire or rewrite any question that's scored con
 
 ---
 
-For when and how often to send it across your whole book, see our guide to [running a client feedback programme](/blog/playbooks-and-templates/client-feedback-programme/). See which of your accounts CARE would flag today. [Book a demo](mailto:hello@kaizan.ai).
+For when and how often to send it across your whole book, see our guide to [running a client feedback programme](/blog/playbooks-and-templates/client-feedback-programme/). To turn the answers into an ongoing system, see our guide to building a [voice of the client programme](/blog/playbooks-and-templates/voice-of-the-client-programme/). See which of your accounts CARE would flag today. [Book a demo](mailto:hello@kaizan.ai).
