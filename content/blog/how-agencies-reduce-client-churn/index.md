@@ -2,21 +2,19 @@
 title: "How Agencies Reduce Client Churn: 15 Tactics Ranked by Effort and Impact"
 meta_title: "How Agencies Reduce Client Churn: 15 Ranked Tactics"
 meta_description: "15 ways agencies reduce client churn, ranked by effort and impact, with owners, a 90-day prevention playbook, a save-call script and a worked example."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: client-health
 excerpt: 15 ways agencies reduce client churn, ranked by effort and impact, with owners, a 90-day prevention playbook, a save-call script and a worked example.
-draft: true
+draft: false
 tags: [client churn, client retention, churn management, save call, client attrition, account management]
 keywords: [how agencies reduce client churn, client churn tactics, churn management, 90-day churn prevention]
 ---
 Agencies reduce client churn by catching the signals that show up weeks before a client leaves, not by waiting for the renewal conversation. The fifteen tactics in this guide are ranked by effort against impact, from a five-minute change to a QBR agenda through to a 90-day churn-prevention programme. Each one names an owner, a time estimate and a script to copy. Start with the quick wins, then build toward the full playbook.
 
 This guide is written mainly for Heads of Client Service and account leads who own client relationships day to day, with a dedicated section for CEOs and CFOs on what churn costs the P&L.
-
-<!-- ASSET NEEDED: how-agencies-reduce-client-churn-hero.png: hero image, an account team in a calm strategy huddle around a laptop or whiteboard, professional services setting, not a stock-cliche stressed client call. Placement: top of page, below H1. Then add `cover:` frontmatter. (Notion page 42, Asset briefs > Images 1) -->
 
 ## When This Works, And When It Doesn't
 
@@ -37,8 +35,6 @@ The problem isn't a lack of signal. It's that the signal is scattered across fif
 These are grouped into three tiers. Quick wins take a week or less and need no new tooling. Mid-effort moves take a month and touch more than one team. Strategic investments take a quarter and change how the account team works day to day.
 
 Treat this as a starting list, not gospel. The actual effort-to-impact ranking depends on account structure, tooling and how embedded the bad habits already are. For a sharper version, score each tactic against the last twelve months of client losses before committing resource to it.
-
-<!-- ASSET NEEDED: reduce-client-churn-effort-impact-matrix.png: two-axis (effort horizontal, impact vertical) quadrant graphic plotting all 15 tactics, colour-coded by tier (quick win / mid-effort / strategic). Needs scoring by 3+ practitioners to place tactics accurately. Placement: top of "The 15 Tactics" section. (Notion page 42, Asset briefs > Images 2) -->
 
 ### Quick Wins: Low Effort, High Impact
 
@@ -77,8 +73,6 @@ Treat this as a starting list, not gospel. The actual effort-to-impact ranking d
 **15. Tie account-manager coaching to the two coachable markers.** Owner: Head of Client Service. Time: ongoing, folded into existing 1:1s. Ask whether the call named a specific client objective and whether it brought outside context, the two behaviours that separate top accounts from bottom ones in kind.
 
 ## The 90-Day Churn-Prevention Playbook
-
-<!-- ASSET NEEDED: reduce-client-churn-90-day-timeline.png: horizontal timeline/calendar strip showing the six stages (Days 1-7 through 76-90) as a visual companion to the table. Placement: top of this section. (Notion page 42, Asset briefs > Images 3) -->
 
 | Days | Stage | What To Do |
 | --- | --- | --- |
@@ -128,8 +122,6 @@ Practitioners describe the listening part the same way:
 > \- Head of International Client Team, Agency Client C
 
 ## How To Tell Whether It's Working
-
-<!-- ASSET NEEDED: reduce-client-churn-care-dimensions.png: simple four-quadrant or four-icon graphic for Client Satisfaction, Activity with Stakeholders, Relationship Strength, Expansion Opportunities. Placement: this section. (Notion page 42, Asset briefs > Images 4) -->
 
 [CARE, Kaizan's predictive model for client relationships](/blog/client-health/measuring-client-health-with-ai/), reads relationship health from calls and emails across four dimensions: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. It's a forward-looking view of where a relationship is heading, not a retrospective score. Set a baseline the day an account is flagged, re-score at day 90, and review every at-risk account on a standing monthly cadence.
 

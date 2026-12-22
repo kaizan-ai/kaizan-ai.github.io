@@ -2,13 +2,13 @@
 title: "How to Run a Client Feedback Programme: When, How Often, Who Asks"
 meta_title: "How to Run a Client Feedback Programme"
 meta_description: "How to run a client feedback programme by account tier: how often to survey, who should ask, scripts to copy and how to close the loop in 10 working days."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: How to run a client feedback programme by account tier: how often to survey, who should ask, scripts to copy and how to close the loop in 10 working days.
-draft: true
+draft: false
 howto: "How to run a client feedback programme"
 tags: [client feedback programme, client experience survey, client satisfaction survey, NPS, CSAT, account management]
 keywords: [client feedback programme, client experience survey, how often to survey clients, client satisfaction survey cadence]
@@ -23,8 +23,6 @@ keywords: [client feedback programme, client experience survey, how often to sur
 - Close the loop within 10 working days, every time.
 
 Most client experience survey programmes fail on cadence, not design. Teams write a good question set, run client satisfaction surveys once a year, and still get surprised by a lost account three months later. This guide gives you the cadence, the ownership, the scripts, and the 10-day follow-through that make a client satisfaction survey actually predict what happens next, by account tier, with a worked example and the exact wording to copy.
-
-<!-- ASSET NEEDED: client-feedback-programme-hero.png: cover / og:image for the feedback programme guide (from Lia; asset brief not read by this agent, check "Asset Briefs" on Notion page 40); then add `cover:` frontmatter -->
 
 ## When This Applies and When It Does Not
 

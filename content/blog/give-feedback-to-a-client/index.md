@@ -2,13 +2,13 @@
 title: "Giving Feedback to a Client Without Damaging the Relationship"
 meta_title: "Giving Feedback to a Client: Scripts and Steps"
 meta_description: "Give feedback to a client without damaging the relationship: five steps, scripts for late approvals, missing briefs and scope creep, and a worked example."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: Give feedback to a client without damaging the relationship: five steps, scripts for late approvals, missing briefs and scope creep, and a worked example.
-draft: true
+draft: false
 howto: "How to give feedback to a client"
 tags: [giving feedback to a client, client feedback conversation, scope creep, account management, client relationships, client service]
 keywords: [give feedback to a client, client feedback conversation, agency client feedback scripts]
@@ -25,8 +25,6 @@ To give feedback to a client without damaging the relationship, name the pattern
 Sooner or later, every account team has to give feedback to a client instead of the other way round. Approvals slip. Briefs arrive half-written. A scope that was tight in the kickoff deck grows unchecked by the fourth revision round. Someone has to raise it, and raising it badly costs more than the thing you're raising.
 
 This guide walks through a five-step process for that conversation in full, the exact wording to use for the three situations that come up most, a worked example start to finish, and the signals that tell you the fix held. It's written for account directors and heads of client service who own the relationship day to day and have to make the hard call without putting the account at risk. If you're still tracking relationship health in a monthly spreadsheet, the same approach below works whether or not you have software watching for the pattern alongside you.
-
-<!-- ASSET NEEDED: give-feedback-to-a-client-hero.png: cover / og:image for the giving-feedback guide (from Lia; asset brief not read by this agent, check "Asset briefs" on Notion page 41); then add `cover:` frontmatter -->
 
 ## When This Applies And When It Does Not
 

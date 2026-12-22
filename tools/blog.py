@@ -402,11 +402,24 @@ def _faq_items(section: str) -> str:
 
 
 PEOPLE_DIR = ROOT / 'assets' / 'img' / 'people' / 'quotes'
+LOGO_DIR = ROOT / 'assets' / 'img' / 'clients'
+
+
+def _quote_logo(company: str) -> str:
+    """The company's logo from assets/img/clients/<company-slug>[-colour].svg|png, if there is one."""
+    slug = slugify(company)
+    for name in (f'{slug}-colour.svg', f'{slug}-colour.png', f'{slug}.svg', f'{slug}.png'):
+        f = LOGO_DIR / name
+        if slug and f.is_file():
+            return (f'<img class="kz-qc-logo" src="../../../assets/img/clients/{f.name}{_img_v(f)}" '
+                    f'alt="{company}" loading="lazy">')
+    return ''
 
 
 def _quotes(html: str) -> str:
     """Quotes signed "— Name, Title, Company": the attribution becomes a caption, and a
-    named person with a headshot in assets/img/people/quotes/<name-slug>.jpg gets a quote card."""
+    named person with a headshot in assets/img/people/quotes/<name-slug>.jpg gets a quote card
+    (with the company's logo when assets/img/clients has one)."""
     def quote(m):
         q = m.group(0)
         sig = re.search(r'\s*<p>\s*(?:—|&#8212;|&mdash;|-)\s*(.*?)</p>\s*</blockquote>$', q, re.S)
@@ -422,7 +435,8 @@ def _quotes(html: str) -> str:
             dims = f' width="{size[0]}" height="{size[1]}"' if size else ''
             return (f'<figure class="kz-quote-card"><blockquote>{body}</blockquote>'
                     f'<figcaption><img class="kz-qc-photo" src="{src}"{dims} alt="{name.strip()}" loading="lazy">'
-                    f'<span><strong>{name.strip()}</strong><span>{role.strip()}</span></span></figcaption></figure>')
+                    f'<span><strong>{name.strip()}</strong><span>{role.strip()}</span></span>'
+                    f'{_quote_logo(role.rpartition(",")[2].strip())}</figcaption></figure>')
         return f'<blockquote>{body}<p class="kz-quote-by">{who}</p></blockquote>'
     return re.sub(r'<blockquote>.*?</blockquote>', quote, html, flags=re.S)
 
@@ -707,6 +721,7 @@ def load_posts(include_drafts: bool = False) -> list:
             keywords=meta.get('keywords', []) if isinstance(meta.get('keywords', []), list) else [meta.get('keywords')],
             meta_author=str(meta.get('meta_author', '')),
             youtube=str(meta.get('youtube', '')),
+            recording=str(meta.get('recording', '')),   # e.g. a webinar on YouTube: a button under the cover
             video_title=str(meta.get('video_title', '')),
             video_duration=str(meta.get('video_duration', '')),
             video_description=str(meta.get('video_description', '')),
@@ -729,6 +744,11 @@ def load_posts(include_drafts: bool = False) -> list:
             closing=str(meta.get('closing', '')),
             dek=str(meta.get('dek', '')),
             cover_alt=str(meta.get('cover_alt', '')),
+            bands=bool(meta.get('bands', False)),
+            # `title_fit: true`: a slightly smaller title, so a long one fits on two lines.
+            title_fit=bool(meta.get('title_fit', False)),
+            dark=meta.get('dark', []) or [],
+            yellow=meta.get('yellow', []) or [],
             signoff=str(meta.get('signoff', '')),
             signoff_photo=str(meta.get('signoff_photo', '')),
             words=len(re.findall(r'\w+', body_md)),

@@ -17,7 +17,6 @@ update_note: "Vitally pricing and quote attributions corrected"
 Kaizan includes unlimited users. The table below gives you the verdict in one look; the rest of this page shows our method and the evidence behind it.
 
 ![Verdict summary: which client success tools suit agencies and professional services firms, and where each struggles.](best-client-success-software-for-agencies-verdict.png)
-<!-- ASSET NEEDED: best-client-success-software-for-agencies-verdict.png: re-export with Vitally pricing model "Custom, quote-based (no public list price)" (text twin already updated) -->
 
 *Research note on this page: we could not find, and will not claim, independent lab testing of every tool below. Nobody publishes that, including us. What follows is desk research against each vendor's own public pricing and product pages, published review themes on G2 and Capterra, and a transparent scoring rubric we built and applied to Kaizan the same way we applied it to everyone else, dated below. Anywhere we quote a client, we say whether they are named with permission or kept anonymous.*
 
@@ -80,7 +79,6 @@ ClientSuccess leans into simplicity: a straightforward health dashboard and QBR 
 ## Side by side, on the criteria that actually decide it
 
 ![Side-by-side comparison of Kaizan, Gainsight, Totango (now Odie), Planhat, ChurnZero, Vitally and ClientSuccess on the criteria that decide agency fit.](best-client-success-software-side-by-side.png)
-<!-- ASSET NEEDED: best-client-success-software-side-by-side.png: re-export with Vitally price model "Custom quote" (text twin already updated) -->
 
 | Criterion | Kaizan | Gainsight | Totango (now Odie) | Planhat | ChurnZero | Vitally | ClientSuccess |
 | --- | --- | --- | --- | --- | --- | --- | --- |

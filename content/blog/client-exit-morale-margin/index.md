@@ -1,14 +1,14 @@
 ---
 title: "What Exits Do To Morale And Margin: Three Illustrative Agency Patterns"
 meta_title: "What Exits Do to Morale and Margin: 3 Patterns | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: agency-profitability
 excerpt: Three illustrative agency patterns showing what firing a client does to margin and team morale, including one exit the agency regretted, and what to copy.
 meta_description: "Three illustrative agency patterns showing what firing a client does to margin and team morale, including one exit the agency regretted, and what to copy."
-draft: true
+draft: false
 brand: false
 keywords: [client exit, firing a client margin, agency client loss morale]
 tags: [client exit, firing a client, margin, morale, agency profitability, illustrative patterns]

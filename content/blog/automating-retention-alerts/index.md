@@ -2,20 +2,18 @@
 title: "Automating Retention: Which Alerts to Set and Who Acts"
 meta_title: "Automating Client Retention: Alerts and Owners"
 meta_description: "Which client retention alerts to set, who owns each one, the response windows and the wording to use, with a worked example. A step-by-step guide for agencies."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: client-health
 excerpt: Which client retention alerts to set, who owns each one, the response windows and the wording to use, with a worked example. A step-by-step guide for agencies.
-draft: true
+draft: false
 howto: "How to set up automated client retention alerts"
 tags: [automated client retention, retention automation, client retention alerts, client health, account management, churn]
 keywords: [automated customer retention, retention automation, client retention alerts]
 ---
 Automated client retention works when three signals get a named owner and a deadline: contact with the account has dropped below its usual rhythm, the spread of client stakeholders you reach has narrowed, or sentiment has shifted. An alert with no owner and no deadline is noise, not automated client retention. This guide gives the alerts, the owners, the response windows, and the wording to use for each.
-
-<!-- ASSET NEEDED: automating-retention-alerts-hero.png: cover / og:image for the retention alerts guide (from Lia; asset brief not read by this agent, check "Asset Briefs" on Notion page 44); then add `cover:` frontmatter -->
 
 ## When This Applies and When It Does Not
 

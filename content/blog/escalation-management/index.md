@@ -1,14 +1,14 @@
 ---
 title: "Escalation Management for Client Service Teams: Levels, Owners, Timelines"
 meta_title: "Escalation Management for Client Service Teams | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: Escalation management for client service teams: three severity levels, named owners, response times, call scripts and a root-cause tracker you can download.
 meta_description: "Escalation management for client service teams: three severity levels, named owners, response times, call scripts and a root-cause tracker you can download."
-draft: true
+draft: false
 brand: false
 keywords: [escalation management, client escalation process, escalation levels, escalation tracker]
 tags: [escalation management, client escalation process, escalation levels, escalation tracker, client service, risk]
@@ -131,8 +131,6 @@ The severity level tells you who shows up. This is what happens once they do.
 4. **Present the plan (10 minutes).** Specific actions, specific owners, specific dates. Not "we'll look into it", but "X will do Y by Thursday, and I will personally confirm it with you."
 5. **Agree what happens next (5 minutes).** Set the next check-in before you leave the call. Don't leave it to be scheduled later; that gap is where trust leaks out fastest.
 6. **Close (2 minutes).** Thank them for raising it directly rather than letting it go unsaid. That's a genuine ask, not a formality: the benchmark data above shows most struggling accounts raised a warning sign earlier, and a team that makes it easy to raise concerns directly gets ahead of more of them.
-
-<!-- ASSET NEEDED: escalation-call-video (D1): escalation call video; add a VideoObject node to schema.jsonld only once the video exists. See Notion Asset Briefs: https://app.notion.com/p/4307bdc87c0c81d6ad94c54b598a0f68 -->
 
 **Ground rules**
 

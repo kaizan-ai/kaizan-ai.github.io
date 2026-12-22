@@ -1037,7 +1037,14 @@ def ld_website() -> dict:
             'publisher': {'@id': LD_ORG_ID}}
 
 
-def ld_software(description: str, offers: list | None = None) -> dict:
+# Homepage only. The G2 rating is shown on the page (see .kz-g2-rating) and must stay in step with it.
+LD_HOME_OFFER = {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD',
+                 'description': 'Available on quote request'}
+LD_G2_RATING = {'@type': 'AggregateRating', 'ratingValue': '4.9', 'reviewCount': '4', 'bestRating': '5',
+                'url': 'https://www.g2.com/products/kaizan/reviews'}
+
+
+def ld_software(description: str, offers: list | dict | None = None, rating: dict | None = None) -> dict:
     node = {'@type': 'SoftwareApplication', '@id': 'https://kaizan.ai/#software',
             'name': 'Kaizan', 'applicationCategory': 'BusinessApplication',
             'operatingSystem': 'Web', 'description': description,
@@ -1050,6 +1057,8 @@ def ld_software(description: str, offers: list | None = None) -> dict:
                                                'description': '150 to 10,000+ employees'}}}
     if offers:
         node['offers'] = offers
+    if rating:
+        node['aggregateRating'] = rating
     return node
 
 
@@ -1057,7 +1066,7 @@ def ld_webpage(name: str, description: str, kind: str = 'WebPage', **extra) -> d
     node = {'@type': kind, '@id': LD_PAGE + '#webpage', 'url': LD_PAGE, 'name': name,
             'description': description, 'inLanguage': LD_LANG,
             'isPartOf': {'@id': 'https://kaizan.ai/#website'},
-            'publisher': {'@id': LD_ORG_ID}, 'dateModified': LD_MODIFIED}
+            'publisher': {'@id': LD_ORG_ID}, 'dateModified': None}
     node.update(extra)
     if node.get('dateModified') is None:   # pages with no known publish date
         node.pop('dateModified', None)
@@ -1175,6 +1184,16 @@ def video_ld(post: dict) -> dict | None:
     return node
 
 
+def recording_btn(post: dict) -> str:
+    """A clear button under the cover linking to the post's recording (frontmatter: recording)."""
+    url = post.get('recording')
+    if not url:
+        return ''
+    return (f'<p class="kz-post-recording"><a class="kz-hero-pill kz-watch-btn" href="{E(url)}" '
+            f'target="_blank" rel="noopener"><span class="kz-watch-btn-ic" aria-hidden="true"></span>'
+            f'Watch the webinar recording</a></p>')
+
+
 def youtube_embed(post: dict) -> str:
     """Lazy-loaded YouTube embed (privacy-enhanced domain) placed at the top of the post body."""
     vid = post.get('youtube')
@@ -1213,8 +1232,7 @@ def ld_blogposting(post: dict) -> dict:
     node = {'@type': 'BlogPosting', '@id': LD_PAGE + '#article', 'url': LD_PAGE,
             'mainEntityOfPage': {'@type': 'WebPage', '@id': LD_PAGE},
             'headline': post['title'], 'description': post.get('meta_description') or post.get('excerpt', ''),
-            'inLanguage': LD_LANG, 'datePublished': post['iso_date'],
-            'dateModified': post.get('date_modified') or post['iso_date'],
+            'inLanguage': LD_LANG,
             'author': {'@id': LD_AUTHOR_ID},
             'publisher': {'@id': LD_ORG_ID}, 'isPartOf': {'@id': LD_ROOT + '/blog/'}}
     if post.get('cover_asset'):
@@ -1232,9 +1250,17 @@ def blog_schema_nodes(post: dict) -> list:
     dropped (ld_script adds the full versions), and datePublished/dateModified/headline kept in
     step with the post's frontmatter."""
     nodes = []
+    # Comparison posts list tools (competitors and Kaizan). Google requires offers and
+    # aggregateRating/review on SoftwareApplication, and we hold no verifiable data for those, so
+    # drop those nodes and let the post's ItemList name the tools without product claims.
+    dropped = {n.get('@id') for n in post['schema_nodes'] if n.get('@type') == 'SoftwareApplication'}
     for n in post['schema_nodes']:
-        if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website'):
+        if n.get('@id') in (LD_ORG_ID, 'https://kaizan.ai/#website') or n.get('@type') == 'SoftwareApplication':
             continue
+        if n.get('@type') == 'ItemList':
+            for li in n.get('itemListElement', []):
+                if isinstance(li.get('item'), dict) and li['item'].get('@id') in dropped:
+                    del li['item']
         n = json.loads(json.dumps(n).replace('@@TITLE@@', post['title'].replace('\\', '\\\\').replace('"', '\\"')))
         if n.get('@type') == 'Person' and n.get('@id') in ('https://kaizan.ai/#pravin-paratey',
                                                             'https://kaizan.ai/#lia-grant', 'https://kaizan.ai/#glen-calvert'):
@@ -1244,11 +1270,10 @@ def blog_schema_nodes(post: dict) -> list:
             n.setdefault('jobTitle', 'Client Success Manager')
         if n.get('@type') == 'BlogPosting':
             n['author'] = {'@id': LD_AUTHOR_ID}
-            n['datePublished'] = post['iso_date']
             if not n.get('image') and post.get('cover_asset'):
                 n['image'] = [f"https://kaizan.ai/assets/img/{post['cover_asset']}"]
-        if n.get('@type') in ('BlogPosting', 'WebPage') and post.get('date_modified'):
-            n['dateModified'] = post['date_modified']
+        for k in ('datePublished', 'dateModified'):   # no dates in schema
+            n.pop(k, None)
         nodes.append(n)
     if not any(n.get('@id') == LD_AUTHOR_ID for n in nodes):
         nodes.append(ld_author_person())
@@ -4095,7 +4120,7 @@ def render_persona(slug: str) -> str:
              f'<script defer src="../../assets/js/persona.js{asset_v("assets/js/persona.js")}"></script>')
     if p.get('schema'):
         extra += ld_script([
-            ld_webpage(title, desc, dateModified=None if p.get('ld_undated') else LD_MODIFIED),
+            ld_webpage(title, desc, dateModified=None),
             {'@type': 'FAQPage', '@id': LD_PAGE + '#faq', 'mainEntity': ld_faq_entities(p['faqs'])},
         ])
     return page_head(title, 2, desc, extra_head=extra) + body + page_foot()
@@ -4345,10 +4370,6 @@ def og_tags(post: dict) -> str:
     if img:
         t.append(f'<meta property="og:image" content="{E(img)}">')
         t.append(f'<meta name="twitter:image" content="{E(img)}">')
-    if post.get('iso_date'):
-        t.append(f'<meta property="article:published_time" content="{E(post["iso_date"])}">')
-    if post.get('date_modified'):
-        t.append(f'<meta property="article:modified_time" content="{E(post["date_modified"])}">')
     t += ['<meta property="og:site_name" content="Kaizan">',
           '<meta property="og:locale" content="en_GB">',
           '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">',
@@ -4566,6 +4587,58 @@ def post_body_with_anchors(body: str) -> str:
     return out
 
 
+def banded_sections(body: str, dark=(), yellow=()) -> str:
+    """`bands: true` in a post's frontmatter: wrap every H2 section in a band, so alternate
+    sections sit on a full-width pale band and a long post reads in chapters. H2s already
+    inside a callout or FAQ panel stay as they are. `dark: [heading start, ...]` puts the
+    sections whose headings start that way on a black band instead, and `yellow: [...]` on
+    full Kaizan yellow."""
+    parts = re.split(r'(?=<h2[ >])', body)
+    out = [parts[0]]
+    for prev, part in zip(parts, parts[1:]):
+        if re.search(r'<section[^>]*>\s*$', prev):
+            out.append(part)
+            continue
+        m = re.search(r'<section[^>]*>\s*$', part)
+        sec, tail = (part[:m.start()], part[m.start():]) if m else (part, '')
+        head = re.sub(r'<[^>]+>', '', sec.split('</h2>', 1)[0]).strip().lower()
+        cls = (' kz-band-dark' if any(head.startswith(str(d).lower()) for d in dark) else
+               ' kz-band-yellow' if any(head.startswith(str(d).lower()) for d in yellow) else '')
+        out.append(f'<section class="kz-post-band{cls}">{sec.strip()}</section>\n{tail}')
+    html = ''.join(out)
+    # "Prediction 01 (Late 2027 Horizon): Title" headings: the label becomes a yellow speech
+    # bubble on its own line, and a rail runs from each bubble down to the next (blog-post.js fills it).
+    pred = re.compile(r'(<h2[^>]*>)\s*(Prediction\s+\d+)\s*(?:\(([^)]*)\))?\s*:\s*(.*?)</h2>', re.S | re.I)
+    bands = re.split(r'(?=<section class="kz-post-band[ "])', html)
+    hits = [i for i, b in enumerate(bands) if pred.search(b.split('</h2>', 1)[0] + '</h2>')]
+    if len(hits) >= 2:
+        for i in range(hits[0], hits[-1] + 1):
+            b = bands[i]
+            if i in hits:
+                b = pred.sub(lambda m: (f'{m.group(1)}<span class="kz-pred-tag">{m.group(2)}'
+                                        + (f'<small>{m.group(3)}</small>' if m.group(3) else '')
+                                        + f'</span>{m.group(4).strip()}</h2>'), b, count=1)
+            # Every band from the first prediction to the last carries the rail: it starts at the
+            # first bubble, passes behind the ones between and ends at the last.
+            end = ' kz-pred-first' if i == hits[0] else ' kz-pred-last' if i == hits[-1] else ''
+            b = re.sub(r'<section class="kz-post-band([^"]*)">', lambda m: f'<section class="kz-post-band{m.group(1)} kz-pred-run{end}" data-rail>', b, count=1)
+            bands[i] = b
+        html = ''.join(bands)
+    # A table whose last column starts "Together" (what the other columns add up to):
+    # that column is highlighted in Kaizan yellow.
+    def together(m):
+        t = m.group(0)
+        ths = re.findall(r'<th\b[^>]*>(.*?)</th>', t, re.S)
+        if not ths or not re.match(r'\s*together\b', ths[-1], re.I):
+            return t
+        n = len(ths)
+        t = re.sub(r'<th\b([^>]*)>(?=%s)' % re.escape(ths[-1]), r'<th class="kz-th-kaizan"\1>', t, count=1)
+        return re.sub(r'(<tr>(?:\s*<td[^>]*>.*?</td>){%d}\s*)<td>' % (n - 1), r'\1<td class="kz-td-kaizan">', t, flags=re.S)
+    html = re.sub(r'<div class="kz-table[^"]*"><table>.*?</table></div>', together, html, flags=re.S)
+    # Bold-led lists (e.g. a set of pillars) become cards that slide in one by one on scroll.
+    return re.sub(r'<ul>(?=\s*<li class="kz-lead-li">)', '<ul class="kz-reveal" data-reveal>', html)
+
+
 def render_blog_post(post: dict) -> str:
     """Render a single blog post page at /blog/<topic>/<slug>/index.html (depth 3)."""
     if post.get('layout') == 'feature':
@@ -4580,25 +4653,33 @@ def render_blog_post(post: dict) -> str:
         if f'/{cover_name}' not in post.get('body', ''):
             hero += blog.image_text_html(post['slug'], cover_name)
     label = blog.TOPICS.get(post['topic'], ('',))[0]
-    # Visible byline and dates; same data as the BlogPosting schema (author, datePublished, dateModified).
-    by = (post.get('author') or '').strip()
-    # No visible author line: the author lives in the BlogPosting/Person schema and meta tags only.
-    parts = [f'Published <time datetime="{post["iso_date"]}">{E(post["date"])}</time>']
-    if post.get('date_modified') and post['date_modified'] != post['iso_date']:
-        note = f' ({E(post["update_note"])})' if post.get('update_note') else ''
-        parts.append(f'Updated <time datetime="{E(post["date_modified"])}">{E(blog.format_date(post["date_modified"]))}</time>{note}')
+    # No visible publish/update dates, and none in meta or schema.
+    parts = []
     if post.get('youtube'):
         parts.append('<a class="kz-post-watch-link" href="#watch">Watch the video</a>')
-    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>'
+    byline = f'<p class="kz-post-byline">{" · ".join(parts)}</p>' if parts else ''
+    # `signoff: Name | Title` (+ `signoff_photo: glen.jpg` in the post folder) -> the author signs
+    # off the end of the post, inside its last section.
+    who = [x.strip() for x in post.get('signoff', '').split('|') if x.strip()]
+    signoff = ''
+    if who:
+        photo = ''
+        if post.get('signoff_photo'):
+            rel = f"assets/img/blog/{post['slug']}/{post['signoff_photo']}"
+            photo = f'<img class="kz-signoff-photo" src="{relpath(3)}{rel}{asset_v(rel)}" alt="{E(who[0])}" width="64" height="64">'
+        signoff = (f'<div class="kz-signoff">{photo}<div class="kz-signoff-txt"><strong>{E(who[0])}</strong>'
+                   + ''.join(f'<span>{E(x)}</span>' for x in who[1:]) + '</div></div>')
+    main = post_body_with_anchors(post.get('body', '<p>(empty)</p>')) + signoff
     body = f'''
     {nav_html(3, active='Blog')}
     <article class="kz-essay kz-post" style="padding-top:48px;">
       <div class="kz-essay-body kz-post-body">
-        <h1 class="kz-post-title">{E(post['title'])}</h1>
+        <h1 class="kz-post-title{' kz-post-title-fit' if post.get('title_fit') else ''}">{E(post['title'])}</h1>
         {byline}
         {hero}
+        {recording_btn(post)}
         {youtube_embed(post)}
-        {post_body_with_anchors(post.get('body', '<p>(empty)</p>'))}
+        {banded_sections(main, post.get('dark', []), post.get('yellow', [])) if post.get('bands') else main}
         <div class="kz-post-back"><a href="../">← More in {E(label)}</a> · <a href="../../">All posts</a></div>
       </div>
     </article>
@@ -4613,7 +4694,7 @@ def render_blog_post(post: dict) -> str:
         extra += '\n        ' + ld_script(blog_extra_ld(post, blog_schema_nodes(post)))
     elif post.get('schema'):
         extra += '\n        ' + ld_script(blog_extra_ld(post, [ld_blogposting(post), ld_author_person()]))
-    if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', ''):
+    if 'data-flow' in post.get('body', '') or 'kz-film' in post.get('body', '') or post.get('bands'):
         extra += (f'\n        <script defer src="{relpath(3)}assets/js/blog-post.js'
                   f'{asset_v("assets/js/blog-post.js")}"></script>')
     # Keep the whole <title> within 60 characters: drop the " · Kaizan" suffix when it would overflow.
@@ -4924,6 +5005,11 @@ def render_about() -> str:
 
     <!-- ESSAY -->
     <article class="kz-essay">
+      <aside class="kz-about-byline">
+        <img class="photo" src="../assets/img/people/glen-calvert.png" alt="Glen Calvert" loading="lazy">
+        <div class="name">Glen Calvert</div>
+        <div class="meta">Co-founder &amp; CEO, Kaizan</div>
+      </aside>
       <div class="kz-essay-body">
 
         <p class="kz-essay-pull">
@@ -6221,9 +6307,8 @@ def render_pricing() -> str:
     )
     body = nav_html(1, active='Get a Quote') + pricing_section() + footer_html(1)
     price_desc = PRICING_DESC
-    # No prices or offers in the schema: every engagement is quoted.
-    price_ld = ld_script([ld_webpage('Pricing', price_desc),
-                          ld_software(price_desc)],
+    # No SoftwareApplication here: every engagement is quoted, so there is no offer to mark up.
+    price_ld = ld_script([ld_webpage('Pricing', price_desc)],
                          ident='pricing')
     return page_head('Get a Quote for Client Success Software', 1, price_desc,
                      extra_head='<meta name="robots" content="noindex">\n        '
@@ -6437,7 +6522,7 @@ def render_security() -> str:
     {''.join(sections_html)}
 
     <section class="kz-text-center" style="padding:80px 56px;">
-      <a class="kz-btn kz-btn-black" style="padding:18px 28px;font-size:16px;" href="https://security.kaizan.ai/">Visit our Trust Centre →</a>
+      <a class="kz-btn kz-btn-black" style="padding:18px 28px;font-size:16px;" href="https://trust.kaizan.ai/">Visit our Trust Centre →</a>
     </section>
 
     {footer_html(1)}
@@ -6802,6 +6887,9 @@ def render_faq() -> str:
 # `qa`; an answer is a string (paragraphs split on blank lines) or a list
 # (rendered as numbered cards). `photo` is a file in assets/img/people/
 # (None shows initials).
+# Winners who haven't answered yet go in with quote=None and qa=[]: their
+# card shows just a link to their numbers (quotes get the space), and their
+# profile leads with the stats and says the answers are on the way.
 HALL_OF_FAME = [
     dict(
         slug='gaetan-staples',
@@ -6815,14 +6903,11 @@ HALL_OF_FAME = [
         citation='Puts their clients first and makes them feel looked after: '
                  'they devote their time to their clients.',
         calls=70,
-        # (label, value, unit/sub-label, market standing) from the award card.
+        # Top 3 stats from the award card: (label, value, unit/sub-label, market standing).
         stats=[
             ('Post-call follow-up speed', '1h', '', 'Top 5%'),
             ('High-sentiment moments', '61', '', 'Top 5%'),
             ('Strategy and planning calls', '23', '', 'Top 10%'),
-            ('Median reply speed', '7', 'min', 'Top 20%'),
-            ('Stakeholder reach', '60', 'client contacts', 'Top 25%'),
-            ('Response consistency', '0.84', '', 'Top 25%'),
         ],
         quote='I hate not knowing whether someone has seen my requests, '
               'so I imagine my clients feel the same.',
@@ -6879,9 +6964,6 @@ HALL_OF_FAME = [
             ('Proactivity', '54.8%', 'of threads and meetings started by her', 'Top 5%'),
             ('Post-call follow-up speed', '29', 'min', 'Top 5%'),
             ('High-sentiment moments', '69', '', 'Top 5%'),
-            ('Decision-maker attendance', '37.9%', 'of external call attendees', 'Top 10%'),
-            ('Client-facing time', '76.1%', '', 'Top 15%'),
-            ('Median reply speed', '3', 'min', 'Top 15%'),
         ],
         quote='Being a true partner means replying with the speed and dedication of an '
               'internal teammate.',
@@ -6981,9 +7063,6 @@ HALL_OF_FAME = [
             ('Expansion and growth focus', '28.7%', 'of call time', 'Top 5%'),
             ('High-sentiment moments', '43', '', 'Top 10%'),
             ('Proactivity', '24.3%', 'of threads and meetings started by her', 'Top 15%'),
-            ('Decision-maker attendance', '27.8%', 'of external call attendees', 'Top 20%'),
-            ('Client-facing time', '68.6%', '', 'Top 25%'),
-            ('Balanced conversations', '25.0%', 'of calls', 'Top 25%'),
         ],
         quote='Clients should never be able to tell when I’m busy.',
         qa=[
@@ -7041,6 +7120,26 @@ HALL_OF_FAME = [
         ],
     ),
     dict(
+        slug='tian-richards',
+        name='Tian Richards',
+        role='Associate Director',
+        company='Transmission',
+        logo='transmission-colour.png',
+        photo='tian-richards.jpg',
+        award='Trusted Partner',
+        month='September 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=85,
+        stats=[
+            ('High-sentiment moments', '63', '', 'Top 5%'),
+            ('Client-facing time', '88.0%', '', 'Top 5%'),
+            ('Stakeholder breadth', '18', 'contacts per account', 'Top 5%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
         slug='leo-berggren',
         name='Leo Berggren',
         role='Client Development Manager',
@@ -7057,9 +7156,6 @@ HALL_OF_FAME = [
             ('Expansion and growth focus', '24%', 'of call time', 'Top 5%'),
             ('Balanced conversations', '60%', 'of calls', 'Top 5%'),
             ('Proactivity', '28%', 'of threads and meetings started by him', 'Top 10%'),
-            ('Contribution on balanced calls', '83%', 'of balanced calls', 'Top 15%'),
-            ('New stakeholder contacts', '5', '', 'Top 25%'),
-            ('Stakeholder reach', '42', 'client contacts', 'Top 30%'),
         ],
         quote='Sometimes the best thing to do is nothing and just listen.',
         qa=[
@@ -7107,7 +7203,292 @@ HALL_OF_FAME = [
              "I have ongoing."),
         ],
     ),
+    dict(
+        slug='lauren-harris',
+        name='Lauren Harris',
+        role='Client Growth Director',
+        company='Marketing Architects',
+        logo='marketing-architects.png',
+        photo='lauren-harris.jpg',
+        award='Client Champion',
+        month='October 2026',
+        citation='Puts their clients first and makes them feel looked after: '
+                 'they devote their time to their clients.',
+        calls=45,
+        stats=[
+            ('Post-call follow-up speed', '1h 6m', '', 'Top 5%'),
+            ('Reply consistency', '0.21', 'across accounts (lower is better)', 'Top 5%'),
+            ('Strategy and planning calls', '24', '', 'Top 10%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='megan-jagger',
+        name='Megan Jagger',
+        role='Account Manager',
+        company='Anything is Possible',
+        logo='anything-is-possible.png',
+        logo_scale=1.25,
+        photo='megan-jagger.jpg',
+        award='Account Excellence',
+        month='October 2026',
+        citation='Builds warm, lasting client relationships by proactively reaching out and '
+                 'building multithreaded accounts.',
+        calls=51,
+        stats=[
+            ('Proactivity', '37%', 'of threads and meetings started by her', 'Top 5%'),
+            ('New stakeholder contacts', '12', '', 'Top 5%'),
+            ('Client-facing time', '72%', '', 'Top 15%'),
+        ],
+        quote="It just feels good to be ahead, right? No one likes being chased.",
+        qa=[
+            ('How did you end up in client service, and what keeps you in it?',
+             "I sort of fell into it whilst looking for a job post graduating, which was in "
+             "2020, obviously a difficult time to start work. I wasn't really aware of what "
+             "the job was but knew I was an organized, people orientated person."),
+            ("What's the client moment you're proudest of?",
+             "It's a small goal for many people but when one of my smaller university clients "
+             "hit their 100 students. We worked hard together for over 5 years watching the "
+             "small numbers tick up whilst the university grew and developed in its infancy. "
+             "With universities I'm often talking in the thousands but this university it was "
+             "so huge to get 100 students and I felt super invested and had been on a real "
+             "journey with them."),
+            ('What does a really well-run account look like to you?',
+             "Everyone has their tasks they're accountable for, there's visibility for everyone "
+             "in the team client and agency side for what's being worked on by who and everyone "
+             "has a level of pride in their work to reach the shared goal."),
+            ('Why does reaching out first matter, rather than waiting for the client to come to you?',
+             "It just feels good to be ahead, right? No one likes being chased and it's also "
+             "nice for clients to know you're invested and even thinking ahead of them at times!"),
+            ("How do you build relationships beyond your main contact without stepping on anyone's toes?",
+             "Find common ground, at the end of the day we're all people doing our jobs and "
+             "whilst it's important to build relationships with key senior contacts I see just "
+             "as much value having relationships with all people across the team and show you "
+             "appreciate their work, maybe I'm just a typical non-hierarchical Gen Z."),
+            ("What's the best way to get introduced to new people at a client?",
+             'In a more social, laid back setting is always nice, like a coffee or lunch.'),
+            ('How do you protect your time with clients when everything else is competing for it?',
+             "Timesheeting and blocking is always a good way to do it but also just accepting "
+             "sometimes some clients will be far more busy and take your time but making sure "
+             "you give that time to your other clients when you have capacity."),
+            ('How do you build a relationship with a senior decision-maker you rarely see?',
+             "Trying to keep consistent touch points and small regular check ins so you don't "
+             "become a stranger."),
+            ("What's one habit that keeps your accounts healthy month after month?",
+             'Status sheets and task tracking, just makes it so much easier for everyone on the '
+             'team to have oversight and not have to chase each other.'),
+            ('What are your 3 pieces of advice for someone starting out in account management?',
+             ["You can't fix everything all at once.",
+              'Be yourself.',
+              "Trust your knowledge, that's why people have an agency to help them!"]),
+            ("What's one piece of client service advice you disagree with, and why?",
+             "“Your rest time is not sacred.” Take that lunch break, finish on time. You never "
+             "get that time back."),
+            ('How has AI changed the way you manage your accounts?',
+             'AI notes make my follow up way more accurate and allow me to be more engaged in '
+             'the call and not making notes or having to rewrite notes after a meeting.'),
+        ],
+    ),
+    dict(
+        slug='katie-patterson',
+        name='Katie Patterson',
+        role='Business Director',
+        company='Transmission',
+        logo='transmission-colour.png',
+        photo='katie-patterson.jpg',
+        award='Trusted Partner',
+        month='October 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=36,
+        stats=[
+            ('High-sentiment moments', '61', '', 'Top 5%'),
+            ('Depth of strategy calls', '53%', 'of the conversation on strategy calls', 'Top 5%'),
+            ('Strategy and planning calls', '18', '', 'Top 15%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='kirsten-albright',
+        name='Kirsten Albright',
+        role='Senior Account Director',
+        company='Marketing Architects',
+        logo='marketing-architects.png',
+        photo='kirsten-albright.jpg',
+        award='Client Champion',
+        month='November 2026',
+        citation='Puts their clients first and makes them feel looked after: '
+                 'they devote their time to their clients.',
+        calls=24,
+        stats=[
+            ('Post-call follow-up speed', '1h 24m', 'median, on 17 of 24 calls', 'Top 10%'),
+            ('Response consistency', '4', 'accounts, all with the same fast replies', 'Top 11%'),
+            ('Median reply speed', '8', 'min', 'Top 15%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='rayshena-vijendran',
+        name='Rayshena Vijendran',
+        role='Senior Associate, Client Services',
+        company='Other',
+        logo='other.png',
+        photo='rayshena-vijendran.jpg',
+        award='Account Excellence',
+        month='November 2026',
+        citation='Builds warm, lasting client relationships by proactively reaching out and '
+                 'building multithreaded accounts.',
+        calls=22,
+        stats=[
+            ('Stakeholder breadth', '19', 'contacts per account', 'Top 5%'),
+            ('Proactivity', '33%', 'of threads and meetings started by her', 'Top 6%'),
+            ('Decision-maker attendance', '13 of 22', 'client calls with a decision maker', 'Top 12%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='richard-maisey',
+        name='Richard Maisey',
+        role='Chief Client Officer',
+        company='PASHN',
+        logo='pashn-media-agency-colour.svg',
+        photo='richard-maisey.jpg',
+        award='Trusted Partner',
+        month='November 2026',
+        citation='Clients turn to them for strategic guidance. They collaborate and consult by '
+                 'leading deep, strategic conversations.',
+        calls=49,
+        stats=[
+            ('High-sentiment moments', '52', 'positive moments across 20 calls', 'Top 10%'),
+            ('Strategy and planning calls', '14', '29% of his calls', 'Top 14%'),
+            ('Depth of strategy calls', '50%', 'of the conversation on strategy calls', 'Top 16%'),
+        ],
+        quote=None,   # no Q&A answers yet
+        qa=[],
+    ),
+    dict(
+        slug='angela-genoble',
+        name='Angela Genoble',
+        role='Senior Account Director',
+        company='Acceleration Partners',
+        logo='acceleration-partners-colour.png',
+        logo_scale=1.4,
+        photo='angela-genoble.jpg',
+        award='Growth Leader',
+        month='November 2026',
+        citation='Steers calls toward new opportunities by constantly leading with expansion and '
+                 'building advocacy in the relationship.',
+        calls=45,
+        stats=[
+            ('New stakeholder contacts', '17', 'new client contacts engaged', 'Top 3%'),
+            ('Expansion and growth focus', '26%', 'of call time', 'Top 3%'),
+            ('Balanced conversations', '21 of 41', 'calls with an even two-way split', 'Top 3%'),
+        ],
+        quote="Know your client's business goals better than your own deliverables. "
+              "Then bring them ideas before they ask.",
+        qa=[
+            ('How did you end up in client service, and what keeps you in it?',
+             "I've been in the industry since college when I started as an intern. What keeps "
+             "me in it is that the work is never abstract. I get to help real people hit goals "
+             "they care about, and the relationships outlast any single campaign."),
+            ("What's the client moment you're proudest of?",
+             "Working with a client on something they're passionate about, and watching it come "
+             "to fruition. The best part is when they're excited enough about the work to share "
+             "it with their leadership team."),
+            ('How do you bring growth into the conversation without it feeling like a sales pitch?',
+             "I start from the client's goals. When I'm clear on what they're trying to hit this "
+             "year, “what else could we do?” is a natural question."),
+            ("What's the clearest signal that a client is ready to do more with you?",
+             "I start the “what else?” conversation myself, out of genuine curiosity. I ask what "
+             "goals sit beyond the current program, and the clearest signal is how they respond: "
+             "they open up about bigger plans or pull more people from their team onto calls. I "
+             "encourage it by getting them talking about what else they're working on, getting "
+             "curious, asking questions and offering a perspective on how we can help."),
+            ('How do you spot launches, markets or problems mentioned mid-delivery, and turn them into something?',
+             "I listen for the offhand comment, like a new product, a new region or a pain point, "
+             "and I write it down in the moment. Then I follow up after the call with a short "
+             "idea tied to what they said, so it feels like attention and not a pitch."),
+            ('How do you build relationships beyond your main contact, and why does it matter for growth?',
+             "I ask for introductions whenever someone else's work touches the program, and I "
+             "invite them to the calls where their input matters. Growth decisions rarely sit "
+             "with one person, and a broader relationship protects you when your main contact "
+             "changes roles."),
+            ('How do you make sure clients do as much of the talking as you do?',
+             "I give them space to speak. I don't come in with a scripted agenda of what I want "
+             "to cover. I let the conversation flow, and the best opportunities usually come out "
+             "of that."),
+            ('When is pushing for growth the wrong move?',
+             "When the foundation is shaky. If performance is off, trust is low or the client is "
+             "in a tough stretch, fix that first. Growth asks land best after you've delivered."),
+            ('How do you use Kaizan day to day, and has it helped you spot a growth opportunity?',
+             "I use it to see where my time with clients goes, and to check that growth is "
+             "getting airtime on calls and not only reporting. I also use it to look back at "
+             "asks and deliverables, so what I'm pulling together lines up with what we talked "
+             "about on calls."),
+            ('Best advice for someone new to account management?',
+             "Know your client's business goals better than your own deliverables. Then bring "
+             "them ideas before they ask."),
+        ],
+    ),
 ]
+
+# What each award stat measures and why it matters, shown under the stat on a
+# winner's profile. Every stat label used in HALL_OF_FAME needs an entry here.
+HOF_STAT_WHY = {
+    'Post-call follow-up speed':
+        "How long it takes to send a follow-up after a client call. A quick follow-up shows "
+        "the client they were listened to and keeps the actions moving while the call is fresh.",
+    'Median reply speed':
+        "The typical time it takes to reply to a client email. Fast replies tell clients "
+        "they're a priority and stop small questions turning into frustrations.",
+    'Reply consistency':
+        "How evenly reply speed holds up from one client account to the next. Every client "
+        "gets the same quick service, not just the biggest or the loudest.",
+    'Response consistency':
+        "How evenly reply speed holds up from one client account to the next. Every client "
+        "gets the same quick service, not just the biggest or the loudest.",
+    'High-sentiment moments':
+        "Points on calls where Kaizan picked up the client being really positive. They show "
+        "a relationship that's working, from the client's side.",
+    'Strategy and planning calls':
+        "Calls spent on strategy and planning rather than status updates. These are the "
+        "conversations where clients start to see someone as an adviser, not just a supplier.",
+    'Depth of strategy calls':
+        "How much of a strategy call is actually spent on strategy. A higher share means real "
+        "thinking time with the client, not an update with a bit of planning at the end.",
+    'Stakeholder breadth':
+        "The average number of client contacts they talk to on each account. When lots of "
+        "people know you, the relationship doesn't hang on one person.",
+    'Stakeholder reach':
+        "How many client contacts they were in touch with in total. More contacts means a "
+        "wider view of what's really going on with their clients.",
+    'New stakeholder contacts':
+        "New people at the client they started talking to this month. Every new contact is "
+        "someone else who knows the agency, which helps when it's time to grow the account.",
+    'Proactivity':
+        "The share of email threads and meetings they started, rather than the client. "
+        "Getting in touch first means clients hear ideas and updates before they have to ask.",
+    'Decision-maker attendance':
+        "How often the client's decision makers join their calls. Time with the people who "
+        "sign off budgets keeps the work visible where it counts.",
+    'Client-facing time':
+        "The share of their communication time spent with clients rather than internally. "
+        "It's time put straight into the relationship.",
+    'Expansion and growth focus':
+        "The share of call time spent on growing the account, like new services or a bigger "
+        "scope. It's where new revenue usually starts.",
+    'Balanced conversations':
+        "Calls where the agency side does between 40% and 60% of the talking. A two-way call "
+        "means the client is being heard, not just presented to.",
+    'Contribution on balanced calls':
+        "On those two-way calls, how often they spoke a meaningful part. It shows they're "
+        "properly involved in the conversation, not just sitting in.",
+}
+
 
 # Kaizan Awards categories: colour + icon per award, from the monthly winners
 # email. Every winner's `award` must be one of these keys; the colour (with its
@@ -7174,13 +7555,13 @@ def _hof_logo_img(w: dict, depth: int) -> str:
 
 
 def _hof_byline_html(w: dict, depth: int, cls: str) -> str:
-    """Role, then the company logo (or its name when there's no logo)."""
+    """Role, then the company logo below it (or the company name when there's no logo)."""
     if not w.get('logo'):
         by = _hof_byline(w)
         return f'<p class="{cls}">{E(by)}</p>' if by else ''
-    logo = _hof_logo_img(w, depth)
-    role = f'<span>{E(w["role"])}</span><span class="sep" aria-hidden="true">·</span>' if w['role'] else ''
-    return f'<p class="{cls} hof-by-logo">{role}{logo}</p>'
+    # Role on its own line, logo underneath, so a long title doesn't crowd the logo.
+    role = f'<span class="role">{E(w["role"])}</span>' if w['role'] else ''
+    return f'<p class="{cls} hof-by-logo">{role}{_hof_logo_img(w, depth)}</p>'
 
 
 def _hof_photo(w: dict, depth: int, cls: str) -> str:
@@ -7255,7 +7636,8 @@ def _hof_about_html() -> str:
 def render_hall_of_fame() -> str:
     wm = 'assets/img/awards/kaizan-awards-wordmark-white.png'   # white: needs the black hero band
     trophy = 'assets/img/awards/kaizan-trophy.png'
-    cards = '\n'.join(f'''
+    def card(w):
+        return f'''
         <a class="hof-card" href="{w["slug"]}/" style="{_hof_cat_style(w)}">
           <div class="hof-card-top">{_hof_award_html(w, 1)}</div>
           <div class="hof-card-body">
@@ -7267,10 +7649,25 @@ def render_hall_of_fame() -> str:
               </div>
             </div>
             {f'<div class="hof-card-logo">{_hof_logo_img(w, 1)}</div>' if w.get('logo') else ''}
-            <blockquote class="hof-card-quote">&ldquo;{E(w["quote"])}&rdquo;</blockquote>
-            <span class="hof-card-more">Read {E(w["name"].split()[0])}&rsquo;s story &rarr;</span>
+            {f'<blockquote class="hof-card-quote">&ldquo;{E(w["quote"])}&rdquo;</blockquote>' if w['quote'] else ''}
+            <span class="hof-card-more">{"Read" if w["qa"] else "See"} {E(w["name"].split()[0])}&rsquo;s {"story" if w["qa"] else "numbers"} &rarr;</span>
           </div>
-        </a>''' for w in HALL_OF_FAME)
+        </a>'''
+    from datetime import datetime
+    # One section per month, newest first; within a month, awards in AWARD_CATEGORIES order.
+    months = []
+    for w in HALL_OF_FAME:
+        if w['month'] not in months:
+            months.append(w['month'])
+    months.sort(key=lambda m: datetime.strptime(m, '%B %Y'), reverse=True)
+    order = list(AWARD_CATEGORIES)
+    sections = ''.join(f'''
+        <div class="hof-month">
+          <h2 class="hof-month-title">{E(m)} <span>winners</span></h2>
+          <div class="hof-grid">{''.join(card(w) for w in sorted(
+              (w for w in HALL_OF_FAME if w['month'] == m), key=lambda w: order.index(w['award'])))}
+          </div>
+        </div>''' for m in months)
     body = f'''
     {nav_html(1)}
     <main class="hof">
@@ -7288,9 +7685,7 @@ def render_hall_of_fame() -> str:
         </div>
         <img class="hof-hero-wordmark" src="{relpath(1)}{wm}{asset_v(wm)}" alt="The Kaizan Awards" width="500" height="235">
       </section>
-      <section class="hof-band">
-        <div class="hof-grid">{cards}
-        </div>
+      <section class="hof-band">{sections}
       </section>
       {_hof_about_html()}
     </main>
@@ -7340,11 +7735,36 @@ def render_hall_of_fame_winner(w: dict) -> str:
           </div>
         </div>''')
     stats_html = ''.join(
-        f'<div class="hof-stat"><div class="lbl">{E(lbl)}</div>'
+        f'<div class="hof-stat{" is-wide" if len(val) > 6 else ""}"><div class="lbl">{E(lbl)}</div>'
         f'<div class="val">{E(val)}{_hof_unit(unit)}</div>'
-        f'<div class="rank">{E(rank)} of the market</div></div>'
+        f'<div class="rank">{E(rank)} of the market</div>'
+        f'<p class="why">{E(HOF_STAT_WHY[lbl])}</p></div>'
         for lbl, val, unit, rank in w['stats'])
-    byline = _hof_byline(w)
+    pull_html = f'''<section class="hof-pull">
+        <blockquote>&ldquo;{E(w["quote"])}&rdquo;</blockquote>
+        <cite>{E(first)}</cite>
+      </section>''' if w['quote'] else ''
+    if qa_html:
+        interview_html = f'''<section class="hof-interview">
+        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
+        <p class="hof-interview-sub">We asked {E(first)} how they look after their clients.</p>
+        {''.join(qa_html)}
+      </section>'''
+    else:
+        # Not answered yet: one Kaizan bubble asking, and a "Coming soon…" typing reply.
+        interview_html = f'''<section class="hof-interview">
+        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
+        <div class="hof-qa">
+          <div class="hof-q-row" data-hof-reveal>
+            <span class="hof-av hof-av--k" aria-hidden="true">{k_av}</span>
+            <h2 class="hof-q">How did you end up in client service, and what keeps you in it?</h2>
+          </div>
+          <div class="hof-a-row" data-hof-reveal>
+            <div class="hof-a hof-a--typing">Coming soon<span class="dots" aria-hidden="true"><span></span><span></span><span></span></span></div>
+            <span class="hof-av" aria-hidden="true">{w_av}</span>
+          </div>
+        </div>
+      </section>'''
     body = f'''
     {nav_html(2)}
     <main class="hof" style="{_hof_cat_style(w)}">
@@ -7359,20 +7779,13 @@ def render_hall_of_fame_winner(w: dict) -> str:
         </div>
         {_hof_photo(w, 2, "hof-profile-photo")}
       </section>
-      <section class="hof-pull">
-        <blockquote>&ldquo;{E(w["quote"])}&rdquo;</blockquote>
-        <cite>{E(first)}</cite>
-      </section>
+      {pull_html}
       <section class="hof-stats">
         <h2 class="hof-stats-title">The numbers behind the award</h2>
         <p class="hof-stats-sub">{E(w["month"])}, across {w["calls"]} client calls, measured by Kaizan.</p>
         <div class="hof-stats-grid">{stats_html}</div>
       </section>
-      <section class="hof-interview">
-        <h2 class="hof-interview-title">In {E(first)}&rsquo;s words</h2>
-        <p class="hof-interview-sub">We asked {E(first)} how they look after their clients.</p>
-        {''.join(qa_html)}
-      </section>
+      {interview_html}
       <section class="hof-more">
         <a class="kz-btn kz-btn-black" href="../">Meet the Hall of Fame</a>
       </section>
@@ -7909,6 +8322,35 @@ def render_redirect(target: str) -> str:
     )
 
 
+def _prune_stale_redirect_stubs(redirects: dict):
+    """Delete redirect stub pages whose URL is no longer in tools/redirects.json, and the
+    folders they leave empty. Without this, removing a redirect from the map left its stub
+    (and folder) in the repo for ever. /us/ is skipped: build_us_locale() rebuilds it."""
+    import os
+    wanted = {ROOT / old.strip('/') / 'index.html' for old in redirects}
+    skip = {'.git', 'assets', 'content', 'tools', 'us', '.github', '.claude'}
+    removed = 0
+    for dirpath, dirnames, filenames in os.walk(ROOT, topdown=True):
+        if Path(dirpath) == ROOT:
+            dirnames[:] = [d for d in dirnames if d not in skip]
+        if 'index.html' not in filenames:
+            continue
+        f = Path(dirpath) / 'index.html'
+        if f == ROOT / 'index.html' or f in wanted:
+            continue
+        head = f.read_text(encoding='utf-8', errors='ignore')[:600]
+        if '<title>Redirecting…</title>' not in head or 'http-equiv="refresh"' not in head:
+            continue
+        f.unlink()
+        removed += 1
+        d = f.parent
+        while d != ROOT and not any(d.iterdir()):
+            d.rmdir()
+            d = d.parent
+    if removed:
+        print(f'  ({removed} stale redirect stub(s) removed)')
+
+
 def write_redirects():
     """Generate redirect stub pages for legacy (pre-migration) URLs so they no
     longer 404. Map lives in tools/redirects.json ({old_path: new_url})."""
@@ -7916,6 +8358,7 @@ def write_redirects():
     if not map_file.exists():
         return
     redirects = json.loads(map_file.read_text(encoding='utf-8'))
+    _prune_stale_redirect_stubs(redirects)
     written = skipped = 0
     for old, new in redirects.items():
         dest = ROOT / old.strip('/') / 'index.html'
@@ -8275,7 +8718,7 @@ def _inject_default_schema(html: str, path: str) -> str:
     nodes = [ld_webpage(name, desc, _LD_KINDS.get(path, 'WebPage'),
                         dateModified=tm.group(1) if tm else None)]
     if path in ('/', '/client-success-software/'):
-        nodes.append(ld_software(desc))
+        nodes.append(ld_software(desc, offers=LD_HOME_OFFER, rating=LD_G2_RATING))
     return html.replace('</head>', ld_script(nodes) + '\n</head>', 1)
 
 
@@ -8418,7 +8861,7 @@ def write_llms_txt():
 # id), for schema that carries locale-specific facts such as USD prices.
 US_LD_BUILDERS: dict = {}
 US_LD_BUILDERS['pricing'] = lambda: ld_script(
-    [ld_webpage('Pricing', PRICING_DESC), ld_software(PRICING_DESC)],
+    [ld_webpage('Pricing', PRICING_DESC)],
     ident='pricing')
 _LD_RE = re.compile(r'<script type="application/ld\+json"(?: data-kz-ld="(\w+)")?>(.*?)</script>', re.S)
 
@@ -9745,6 +10188,9 @@ def render_customer_success_software(keep_nav: bool = False) -> str:
         <button class="kz-carousel-arrow is-next" type="button" data-carousel-next aria-label="Next quote">&rsaquo;</button>
       </div>
       <div class="kz-carousel-dots" data-carousel-dots>{carousel_dots}</div>
+      <p class="kz-g2-rating" style="text-align:center;margin:28px 0 0;font-size:15px;">
+        <a href="https://www.g2.com/products/kaizan/reviews" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Rated 4.9 out of 5 on G2 (4 reviews)</a>
+      </p>
     </section>
 
     <!-- LET'S TALK -->
@@ -10622,6 +11068,10 @@ def main():
         if us:
             nav = nav.replace('href="/"', 'href="/us/"').replace('href="/for/', 'href="/us/for/').replace('href="/demo/', 'href="/us/demo/')
         h = _ref_nav_re.sub(lambda _m: nav, h, count=1)
+        # Nav "Book a demo" opens the Book-a-call popup, as on every other page (there is no
+        # /demo/ page; build_us_locale() does the same rewrite for the pages it processes).
+        h = re.sub(r'href="(?:/us)?/demo/"', 'href="mailto:hello@kaizan.ai" data-book-call', h)
+        h = book_call_inject(h, 'us' if us else 'uk')
         return h.replace('<style', _ref_site_head + '<style', 1)
     ref_usd = _ref_with_nav(ref_usd, True)
     ref_gbp = _ref_with_nav(ref_gbp, False)

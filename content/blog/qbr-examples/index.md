@@ -1,14 +1,14 @@
 ---
 title: "Ten QBR Examples From Agencies And Consultancies"
 meta_title: "10 QBR Examples for Agencies and Consultancies | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: Ten annotated QBR examples for agencies and consultancies, with the slide-level mistake that signals an account is drifting.
 meta_description: "Ten annotated QBR examples for agencies and consultancies, with the slide-level mistake that signals an account is drifting, plus a free QBR deck template."
-draft: true
+draft: false
 brand: false
 keywords: [QBR examples, quarterly business review example, QBR deck, QBR report]
 tags: [qbr, qbr examples, quarterly business review, qbr deck, client reviews, account management, client service]

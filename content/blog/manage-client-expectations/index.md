@@ -1,14 +1,14 @@
 ---
 title: "How to Manage Client Expectations in an Agency: A Six-Step Guide"
 meta_title: "How to Manage Client Expectations in an Agency | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: How to manage client expectations in an agency in six steps: a kickoff agreement, expectation map, early risk flags, scripts to copy and a worked example.
 meta_description: "How to manage client expectations in an agency in six steps: a kickoff agreement, expectation map, early risk flags, scripts to copy and a worked example."
-draft: true
+draft: false
 brand: false
 howto: "How to manage client expectations in an agency"
 keywords: [manage client expectations, client expectations agency, expectations agreement]

@@ -1,14 +1,14 @@
 ---
 title: "1 on 1 Meeting Template For Account Managers"
 meta_title: "1 on 1 Meeting Template for Account Managers | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A free 1 on 1 meeting template for account managers: portfolio review, accounts at risk and development, with a filled example and a question bank.
 meta_description: "A free 1 on 1 meeting template for account managers: portfolio review, accounts at risk and development, with a filled example and a question bank."
-draft: true
+draft: false
 brand: false
 howto: "How to run a 1 on 1 meeting for an account manager"
 howto_section: "Section By Section: What Each Field Is For"
@@ -38,13 +38,9 @@ The pack is one document with three parts, so you can see the shape of a filled 
 
 The filled example is a composite, built from patterns that show up across client service teams, not one real client's data, so you can see exactly how the fields get used without us publishing anyone's actual numbers.
 
-<!-- ASSET NEEDED: one-on-one-template-preview.png: preview image of the 1:1 template (Notion file name template-preview.png); see the Asset Briefs page for blog 32: https://app.notion.com/p/4307bdc87c0c81688b8dc0d691d2a609 -->
-
 ## Download The 1 On 1 Meeting Template
 
 The full template, the filled example, and the question bank sit in one Google Sheet. Enter your details below and it opens in a new tab.
-
-<!-- GATED FORM (decision pending, see Metadata and Schema "Checks at build"): the Notion page shows a gated lead-capture form here. Fields: Work email *, Job title * (Head of Client Services / CS; Account Director / Manager; Agency Leader; Founder / CEO; C-level (COO, CFO, CRO); Head of AI / CTO; Other); button "Get the template". Consent text: "By submitting your details to Kaizan you are showing interest in our product and so we may contact you from time to time about our product and services. You may unsubscribe from these communications at any time. Please review our Privacy Policy for information on how to unsubscribe and our privacy practices." The form is not implemented in this Markdown. Keep EITHER the form OR the open Google Sheet link at the end of the post. -->
 
 ## Why Account Manager 1:1s Need A Different Template
 
@@ -98,8 +94,6 @@ A third thing worth checking every meeting: stakeholder coverage. The benchmark 
 
 Don't treat a quiet risk section as good news, either. The same research found accounts in the top-performing cohort surface 2.21x more risk signals than the weakest accounts, not fewer, and that roughly 69% of struggling accounts surfaced their own warning signs in conversation at least once. Struggling accounts aren't usually silent. They're telling someone, just not always in the room where a manager is listening for it. That's what the "accounts at risk" section of the agenda exists to surface before it becomes a renewal problem.
 
-<!-- ASSET NEEDED: one-on-one-shared-client-view.png: shared client view image (Notion file name shared-client-view.png); see Asset Briefs: https://app.notion.com/p/4307bdc87c0c81688b8dc0d691d2a609 -->
-
 ## The 1:1 Question Bank For Account Directors
 
 A blank agenda tells an account director what to cover. It doesn't always give them a sharper way to ask it than "how's it going." The question bank, included as its own tab in the download, groups prompts by the same three sections as the agenda.
@@ -131,8 +125,6 @@ Priya owns six accounts: two Core-tier (Alder Grove Partners and Meridian Tax Ad
 Meridian Tax Advisory is the one flagged at risk. Its ops lead mentioned, in passing on an unrelated call, that they're "reviewing all our vendor contracts this quarter." It's a first mention, not a pattern yet, so the agreed action is proportionate: a 15-minute value recap call booked before contract conversations start, not an immediate escalation. The development section notes that Priya has gone from naming the client's stated goal on roughly half her calls to most of them this month, a specific, coachable improvement a general "great job this quarter" would have missed entirely, and sets one focus for next period: bringing more outside market context into conversations before clients ask for it.
 
 The meeting closes with three named actions, each with an owner and a real date, reviewed at the top of the next 1:1 rather than quietly dropped.
-
-<!-- ASSET NEEDED: one-on-one-filled-example.png: filled example image (Notion file name filled-example.png); see Asset Briefs: https://app.notion.com/p/4307bdc87c0c81688b8dc0d691d2a609 -->
 
 ## Variants By Firm Type And Account Tier
 
@@ -176,8 +168,6 @@ And Stephen Kerin at Scale Digital summed up what that time gets reinvested in:
 > "The main thing is it allows us to do more money-making work."
 >
 > \- Stephen Kerin, Scale Digital
-
-<!-- ASSET NEEDED: one-on-one-client-health-model.png: CARE client health model image (Notion file name client-health-model.png); see Asset Briefs: https://app.notion.com/p/4307bdc87c0c81688b8dc0d691d2a609 -->
 
 The value isn't in the meeting itself. It's in the 1:1 running on current evidence instead of a manager's memory of what an account manager said three weeks ago. You can see how [CARE and Kaizan's Client Memory](/product/) do this automatically on your own accounts, or start from the manual version above and keep it current by hand until you're ready to automate it.
 

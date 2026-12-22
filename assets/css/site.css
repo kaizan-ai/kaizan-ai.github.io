@@ -2025,6 +2025,107 @@ button { font-family: inherit; }
 .kz-post-body h2 { font-size: 30px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin-top: 44px; }
 .kz-post-body h3 { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; margin-top: 20px; }
 .kz-post-body h2 + *, .kz-post-body h3 + * { margin-top: -8px; }
+/* `bands: true` posts: each H2 section is a band, and every second one sits on full-width
+   pale yellow, so a long post reads in chapters. */
+.kz-post-band { display: flex; flex-direction: column; gap: 24px; padding: 8px 0 48px; }
+.kz-post-band + .kz-post-band { margin-top: -24px; }
+.kz-post-band > h2 { margin-top: 40px; }
+.kz-post-band:nth-of-type(even) {
+  background: var(--kz-yellow-soft); box-shadow: 0 0 0 100vmax var(--kz-yellow-soft); clip-path: inset(0 -100vmax);
+}
+.kz-post-band:nth-of-type(even) .kz-table,
+.kz-post-band:nth-of-type(even) blockquote,
+.kz-post-band:nth-of-type(even) .kz-callout { background: #fff; }
+/* The author's sign-off at the end of a post (`signoff:` in the frontmatter). */
+.kz-post-body .kz-signoff { display: flex; align-items: center; gap: 16px; margin-top: 12px; }
+.kz-post-body .kz-signoff-txt { display: flex; flex-direction: column; gap: 2px; }
+.kz-post-body .kz-signoff-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--kz-yellow); margin: 0; flex: none; }
+.kz-post-body .kz-signoff strong { font-size: 19px; }
+.kz-post-body .kz-signoff span { color: var(--kz-mute); font-size: 16px; }
+.kz-post-band.kz-band-dark .kz-signoff span { color: #b9b0a3; }
+/* `dark:` sections: a full-width black band. */
+.kz-post-band.kz-band-dark, .kz-post-band.kz-band-dark:nth-of-type(even) {
+  background: var(--kz-ink); box-shadow: 0 0 0 100vmax var(--kz-ink); clip-path: inset(0 -100vmax); color: var(--kz-paper);
+}
+/* `yellow:` sections: full Kaizan yellow, for a short, bold section such as a summary table. */
+.kz-post-band.kz-band-yellow, .kz-post-band.kz-band-yellow:nth-of-type(even) {
+  background: var(--kz-yellow); box-shadow: 0 0 0 100vmax var(--kz-yellow); clip-path: inset(0 -100vmax);
+}
+.kz-post-band.kz-band-yellow h2::before { background: var(--kz-ink); }
+.kz-post-band.kz-band-yellow .kz-table { box-shadow: 5px 5px 0 var(--kz-ink); }
+.kz-post-band.kz-band-dark h2, .kz-post-band.kz-band-dark h3, .kz-post-band.kz-band-dark p,
+.kz-post-band.kz-band-dark li, .kz-post-band.kz-band-dark strong { color: var(--kz-paper); }
+.kz-post-band.kz-band-dark a { color: var(--kz-yellow); }
+.kz-post-band.kz-band-dark.kz-pred-run::before { background: rgba(255,255,255,.2); }
+/* A "Together" column (the sum of the others): pale Kaizan yellow under a yellow header. */
+.kz-post-body .kz-table td.kz-td-kaizan, .kz-post-band:nth-of-type(even) .kz-table td.kz-td-kaizan {
+  background: var(--kz-yellow-soft); font-weight: 700; color: var(--kz-ink);
+}
+.kz-post-body .kz-table tr:has(> .kz-td-kaizan) > td:first-child { font-weight: 400; }
+/* A summary table in a banded post: numbers in gold circles, bold names. */
+.kz-post-band .kz-table td:first-child:has(> strong) { min-width: 0; width: 64px; text-align: center; }
+.kz-post-band .kz-table td:first-child > strong {
+  display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px;
+  border-radius: 50%; background: var(--kz-yellow); color: var(--kz-ink); font-size: 14px; font-weight: 800;
+}
+.kz-post-band .kz-table td:nth-child(2):has(> strong) { font-size: 13px; font-weight: 700; color: var(--kz-mute); text-transform: uppercase; letter-spacing: .04em; }
+.kz-post-band .kz-table td:nth-child(2) > strong {
+  display: block; font-size: 17px; font-weight: 800; color: var(--kz-ink); text-transform: none; letter-spacing: -0.01em; line-height: 1.3;
+}
+.kz-post-band .kz-table td { vertical-align: middle; }
+/* A bold-led list in a banded post: numbered white cards that slide in on scroll (blog-post.js). */
+.kz-post-body .kz-reveal { list-style: none; padding: 0; counter-reset: kz-reveal; gap: 14px; }
+.kz-post-body .kz-reveal > li.kz-lead-li {
+  counter-increment: kz-reveal; position: relative; margin: 0; padding: 22px 26px 24px 92px;
+  background: #fff; border-radius: 14px; border-left: 4px solid var(--kz-yellow);
+  box-shadow: 0 6px 20px rgba(28,20,0,.07);
+}
+.kz-post-body .kz-reveal > li.kz-lead-li::before {
+  content: counter(kz-reveal, decimal-leading-zero); position: absolute; left: 24px; top: 20px;
+  width: 48px; height: 48px; border-radius: 50%; background: var(--kz-yellow); color: var(--kz-ink);
+  display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800;
+}
+.kz-post-body .kz-reveal > li.kz-lead-li > .kz-lead-t { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 8px; line-height: 1.3; }
+.kz-post-body .kz-reveal > li.kz-lead-li > .kz-lead-b { border-left: 0; padding: 0; color: var(--kz-mute); font-size: 17px; }
+.js-kz-reveal .kz-post-body .kz-reveal > li { opacity: 0; transform: translateX(-28px); transition: opacity .55s ease, transform .55s ease; }
+.js-kz-reveal .kz-post-body .kz-reveal > li.is-in { opacity: 1; transform: none; }
+/* "Prediction 01" headings: the label sits on its own line in the same dark pill as the
+   step timelines (.kz-flow-label), and on wide screens a rail with a dot at each label
+   runs from one prediction to the next, filling gold as the reader moves down. */
+.kz-post-body .kz-pred-tag {
+  position: relative; display: table; margin: 0 0 18px;
+  background: var(--kz-yellow); color: var(--kz-ink);
+  font-size: 17px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+  padding: 10px 20px; border-radius: 999px; line-height: 1.2;
+}
+.kz-post-body .kz-pred-tag small { font-size: 1em; font-weight: 700; margin-left: 10px; padding-left: 10px; border-left: 1.5px solid rgba(0,0,0,.35); }
+.kz-post-band:has(.kz-pred-tag) > h2::before { display: none; }
+@media (max-width: 560px) {
+  .kz-post-body .kz-pred-tag { font-size: 14px; padding: 8px 14px; }
+  .kz-post-body .kz-pred-tag small { margin-left: 7px; padding-left: 7px; }
+}
+.kz-post-band.kz-pred-run { position: relative; --kz-rail-fill: 1; }
+@media (min-width: 1000px) {
+  .kz-post-body .kz-pred-tag::before {
+    content: ''; position: absolute; left: -53px; top: 50%; margin-top: -11px; width: 22px; height: 22px; border-radius: 50%;
+    background: var(--kz-yellow); border: 3px solid var(--kz-ink); box-sizing: border-box; z-index: 1;
+    transition: transform .4s cubic-bezier(.2,.8,.2,1.4), background .3s;
+  }
+  .js-kz-rail .kz-post-body .kz-pred-tag::before { transform: scale(.4); background: #fff; }
+  .js-kz-rail .kz-post-body .kz-pred-tag.is-in::before { transform: scale(1); background: var(--kz-yellow); }
+  .kz-post-band.kz-pred-run::before, .kz-post-band.kz-pred-run::after {
+    content: ''; position: absolute; left: -44px; top: 0; bottom: 0; width: 4px; border-radius: 2px;
+  }
+  .kz-post-band.kz-pred-first::before, .kz-post-band.kz-pred-first::after { top: 68px; }
+  .kz-post-band.kz-pred-last::before, .kz-post-band.kz-pred-last::after { bottom: auto; height: 68px; }
+  .kz-post-band.kz-pred-run::before { background: rgba(0,0,0,.10); }
+  .kz-post-band.kz-pred-run::after { background: var(--kz-yellow); transform-origin: top; transform: scaleY(var(--kz-rail-fill)); }
+}
+@media (max-width: 560px) {
+  .kz-post-body .kz-reveal > li.kz-lead-li { padding: 18px 18px 20px 72px; }
+  .kz-post-body .kz-reveal > li.kz-lead-li::before { left: 16px; top: 18px; width: 40px; height: 40px; font-size: 16px; }
+  .kz-post-body .kz-reveal > li.kz-lead-li > .kz-lead-t { font-size: 19px; }
+}
 .kz-post-body ul, .kz-post-body ol {
   font-size: 18px; line-height: 1.75; color: var(--kz-ink);
   padding-left: 1.2em; margin: 0; display: flex; flex-direction: column; gap: 12px;
@@ -2078,6 +2179,17 @@ button { font-family: inherit; }
 }
 .kz-post-body .kz-quote-card figcaption strong { display: block; font-size: 16px; }
 .kz-post-body .kz-quote-card figcaption span span { display: block; color: var(--kz-mute); font-weight: 500; line-height: 1.4; }
+.kz-post-body .kz-quote-card .kz-qc-logo {
+  height: 26px; width: auto; max-width: 140px; object-fit: contain; margin: 0 0 0 auto; flex-shrink: 0;
+  border: 0; border-radius: 0; box-shadow: none;
+}
+@media (max-width: 560px) {
+  .kz-post-body .kz-quote-card figcaption:has(.kz-qc-logo) {
+    display: grid; grid-template-columns: 56px 1fr; column-gap: 14px; row-gap: 10px;
+  }
+  .kz-post-body .kz-quote-card figcaption:has(.kz-qc-logo) .kz-qc-photo { grid-row: span 2; align-self: center; }
+  .kz-post-body .kz-quote-card .kz-qc-logo { margin: 0; height: 20px; justify-self: start; }
+}
 /* Graphics standing on their own in the post break out of the 760px text column
    (up to 1100px) so their text reads at a comfortable size on desktop. */
 @media (min-width: 900px) {
@@ -2112,6 +2224,7 @@ button { font-family: inherit; }
      graphic sits right under it; otherwise it lines up with the text. */
   .kz-post-body .kz-post-title:has(+ .kz-post-hero, + p > img:only-child) { width: min(1100px, calc(100vw - 2 * var(--kz-gutter))); max-width: none;
     position: relative; left: 50%; transform: translateX(-50%); }
+  h1.kz-post-title.kz-post-title-fit { font-size: clamp(36px, 3.5vw, 50px) !important; }
   /* Never taller than the screen: a tall graphic shrinks to fit and stays centred. */
   .kz-post-body > p:has(> img:only-child) > img, .kz-post-body .kz-post-hero {
     max-height: calc(100vh - 110px); object-fit: contain;
@@ -4059,6 +4172,8 @@ body.kz-bc-open { overflow: hidden; }
 
 /* YouTube embed at the top of a blog post (lazy-loaded iframe, 16:9) */
 .kz-post-yt { margin: 0 0 32px; }
+.kz-post-body .kz-post-recording { margin: 4px 0 8px; display: flex; justify-content: center; }
+.kz-post-body .kz-post-recording a { text-decoration: none; background-image: none; }
 .kz-post-yt-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #111; }
 .kz-post-yt-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .kz-post-yt figcaption { font-size: 14px; margin-top: 8px; opacity: .75; }

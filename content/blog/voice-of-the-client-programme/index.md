@@ -2,21 +2,19 @@
 title: "Voice of the Client Programme: A Step-by-Step Guide for Agencies"
 meta_title: "Voice of the Client Programme: A Guide for Agencies"
 meta_description: "Build a voice of the client programme without a research team: a one-page charter, five steps, a four-question survey, a tagging taxonomy and a 90-day example."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: Build a voice of the client programme without a research team: a one-page charter, five steps, a four-question survey, a tagging taxonomy and a 90-day example.
-draft: true
+draft: false
 tags: [voice of the client, client feedback, client feedback analysis, client survey, agencies, account management]
 keywords: [voice of the client programme, voice of the client framework, voice of the client survey, client feedback analysis]
 ---
 A voice of the client programme is the repeatable process that collects what clients say across surveys, calls and emails, tags it by theme, and turns it into owned actions with a deadline. For agencies, that means running it without a research team: one charter, five steps, and one table that tracks what you heard against what you changed.
 
 **In this guide:** the five-step voice of the client framework built for a 40-client agency, not an enterprise CX team. A charter template, a tagging taxonomy and a voice of the client table you can start using this week. What to automate, what to keep human, and a worked 90-day example.
-
-<!-- ASSET NEEDED: voice-of-the-client-programme-hero.png: cover / og:image for the voice of the client guide (from Lia; asset brief not read by this agent, check "Asset Briefs" on Notion page 45); then add `cover:` frontmatter -->
 
 ## What Is a Voice of the Client Programme for an Agency
 

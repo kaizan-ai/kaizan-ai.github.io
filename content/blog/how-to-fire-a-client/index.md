@@ -1,14 +1,14 @@
 ---
 title: "How to Fire a Client: When to Do It and How, Step by Step"
 meta_title: "How to Fire a Client: Scorecard, Scripts, Steps | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: agency-profitability
 excerpt: How to fire a client the right way: a profitability scorecard, a reprice-or-exit matrix, seven steps, call and email scripts, and a handover checklist.
 meta_description: "How to fire a client the right way: a profitability scorecard, a reprice-or-exit matrix, seven steps, call and email scripts, and a handover checklist."
-draft: true
+draft: false
 brand: false
 howto: "How to fire a client"
 keywords: [how to fire a client, firing a client, client profitability scorecard, reprice or exit]

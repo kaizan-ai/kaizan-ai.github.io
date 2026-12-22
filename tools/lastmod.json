@@ -1,51 +1,295 @@
 {
  "/": {
-  "h": "0ef62915fbf4",
-  "d": "2026-12-09"
+  "h": "216784c60450",
+  "d": "2026-12-15"
+ },
+ "/14-day-free-trial/": {
+  "h": "c773440a7416",
+  "d": "2026-12-15"
+ },
+ "/about/": {
+  "h": "4a31a1ece0ba",
+  "d": "2026-12-15"
  },
  "/blog/": {
-  "h": "30738a819d18",
-  "d": "2026-12-09"
+  "h": "fb836f7d4d10",
+  "d": "2026-12-21"
  },
  "/blog/agency-profitability/": {
   "h": "ec7cd6f45753",
   "d": "2026-12-09"
  },
+ "/blog/agency-profitability/lean-mean-client-obsessed-agencies/": {
+  "h": "da71fa3c9e6e",
+  "d": "2026-12-16"
+ },
+ "/blog/agency-profitability/pashn-protect-revenue-save-time/": {
+  "h": "93e2ed7ec35a",
+  "d": "2026-12-16"
+ },
+ "/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/": {
+  "h": "bce09232d453",
+  "d": "2026-12-16"
+ },
  "/blog/ai-for-client-service/": {
-  "h": "0f12155f0dc7",
-  "d": "2026-12-09"
+  "h": "533489cc405a",
+  "d": "2026-12-21"
+ },
+ "/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
+  "h": "9853ac78db94",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/2027-predictions-future-of-client-management-and-service/": {
+  "h": "dee1d51a5216",
+  "d": "2026-12-21"
+ },
+ "/blog/ai-for-client-service/agency-leaders-act-on-ai-now/": {
+  "h": "b77884265c25",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/ai-automation-for-client-services/": {
+  "h": "5ec1af2f2bc1",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/ai-for-reseller-partnerships/": {
+  "h": "8eb3dfc4f3b4",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/azerion-ai-in-client-services/": {
+  "h": "85cff8e6a89c",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/client-service-trends-2027/": {
+  "h": "24b49bd234af",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/future-of-client-service/": {
+  "h": "d7b7bceba6fb",
+  "d": "2026-12-15"
+ },
+ "/blog/ai-for-client-service/how-to-use-ai-without-sounding-like-ai/": {
+  "h": "66e3f8a0cc80",
+  "d": "2026-12-16"
+ },
+ "/blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/": {
+  "h": "6e94afd12119",
+  "d": "2026-12-16"
  },
  "/blog/client-health/": {
   "h": "89db161b11de",
   "d": "2026-12-09"
  },
+ "/blog/client-health/client-attrition-prediction-on-conversation-data/": {
+  "h": "caf10611320e",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/client-experience-touchpoints/": {
+  "h": "803723955b9a",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/from-reactive-to-proactive-client-teams/": {
+  "h": "49d6e6b3d717",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/gravity-global-spotting-client-drift/": {
+  "h": "61b9cc6f5856",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/kite-factory-ai-client-relationships/": {
+  "h": "61bd04a6c964",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/measuring-client-health-with-ai/": {
+  "h": "7a96ece3c3f1",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/np-digital-ai-client-retention/": {
+  "h": "fb123110f4ff",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/np-digital-early-warning-alerts/": {
+  "h": "57afae762072",
+  "d": "2026-12-16"
+ },
+ "/blog/client-health/onboarding-metrics-first-year-retention/": {
+  "h": "9f1dfa23e6f6",
+  "d": "2026-12-16"
+ },
  "/blog/client-software/": {
   "h": "53abdffb1645",
   "d": "2026-12-09"
  },
+ "/blog/client-software/account-management-software-for-agencies/": {
+  "h": "c997a1ae16b2",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/agency-software-stack-2026/": {
+  "h": "fe1e2e98caf4",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/agencyanalytics-alternatives/": {
+  "h": "034c077c5581",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/attrition-management-software-vendor-questions/": {
+  "h": "a59fca932cf3",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/best-client-success-software-for-agencies/": {
+  "h": "fe20b456b1dc",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/build-your-own-client-intelligence-engine/": {
+  "h": "39a960658ffe",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-collaboration-software-for-agencies/": {
+  "h": "345f97f15b54",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-management-software-for-agencies/": {
+  "h": "e92f11b51b1d",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-onboarding-software-for-agencies/": {
+  "h": "910f4fa1e43d",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-relationship-bigger-than-your-inbox/": {
+  "h": "4816a1520501",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-relationship-is-an-operating-system/": {
+  "h": "46e16a48db59",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-retention-software-for-agencies/": {
+  "h": "506040c514db",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/client-service-tech-stack/": {
+  "h": "735810ed3d90",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/crm-for-advertising-agencies/": {
+  "h": "7e287ba8dd00",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/crm-for-service-businesses/": {
+  "h": "5afbe9e4f6ea",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/crm-hygiene-for-account-teams/": {
+  "h": "ea666378c86e",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/gainsight-alternatives-for-agencies/": {
+  "h": "ba5ba9fd6d5a",
+  "d": "2026-12-16"
+ },
  "/blog/client-software/kite-factory-unify-client-data/": {
-  "h": "b445afd03e54",
-  "d": "2026-12-02"
+  "h": "fbf2d66f8898",
+  "d": "2026-12-16"
  },
  "/blog/client-software/mcp-vs-api-in-plain-english/": {
-  "h": "0bdada04b8c2",
-  "d": "2026-12-02"
+  "h": "1ab601bb7c7f",
+  "d": "2026-12-16"
+ },
+ "/blog/client-software/software-for-consultancies-2026-stack/": {
+  "h": "b2262f2481ca",
+  "d": "2026-12-16"
  },
  "/blog/client-software/your-data-is-yours/": {
-  "h": "f439a50232cf",
-  "d": "2026-12-02"
+  "h": "7f857a9666bd",
+  "d": "2026-12-16"
  },
  "/blog/playbooks-and-templates/": {
   "h": "056cb9546e75",
   "d": "2026-12-09"
  },
+ "/blog/playbooks-and-templates/b2b-client-journey-map/": {
+  "h": "ff38e51af4c9",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-onboarding-process-30-60-90/": {
+  "h": "97a103d678c0",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-onboarding-questionnaire/": {
+  "h": "464b4c930772",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/": {
+  "h": "a1ce2ef3704e",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-relationship-management-process/": {
+  "h": "3151197866ce",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-roadmap-template/": {
+  "h": "b0f84859a863",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-segmentation/": {
+  "h": "3ed130a20147",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/": {
+  "h": "69d9a8225fdc",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/create-a-client-advisory-board/": {
+  "h": "078dac643fdd",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/how-to-automate-client-onboarding/": {
+  "h": "454f54d784eb",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/key-principles-in-strategic-client-management/": {
+  "h": "6c5313770b6a",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/qbr-agenda-and-format/": {
+  "h": "1149be554858",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/": {
+  "h": "e966944fcefa",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/quarterly-business-review-template/": {
+  "h": "1509f503ae6b",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/re-engage-inactive-clients/": {
+  "h": "6056532326bd",
+  "d": "2026-12-16"
+ },
+ "/blog/playbooks-and-templates/stakeholder-mapping-101/": {
+  "h": "73dd7720f1c9",
+  "d": "2026-12-16"
+ },
  "/blog/playbooks-and-templates/what-is-a-qbr/": {
-  "h": "f4c3063829e0",
-  "d": "2026-12-03"
+  "h": "d1272739cbc3",
+  "d": "2026-12-16"
  },
  "/blog/qa/": {
   "h": "1e266237b330",
   "d": "2026-12-09"
+ },
+ "/blog/qa/cs-leader-qa-hannah-carthy-verkeer/": {
+  "h": "1d62657e18e7",
+  "d": "2026-12-16"
+ },
+ "/blog/qa/cs-leader-qa-mark-raymond/": {
+  "h": "f4c3357eb042",
+  "d": "2026-12-16"
+ },
+ "/blog/qa/qa-ai-multi-market-alignment/": {
+  "h": "0fb222387a1a",
+  "d": "2026-12-16"
  },
  "/case-studies/": {
   "h": "7fa4fec8a7cc",
@@ -75,37 +319,97 @@
   "h": "211935fffcdb",
   "d": "2026-12-09"
  },
+ "/faq/": {
+  "h": "9d562329ffbb",
+  "d": "2026-12-15"
+ },
  "/for/account-manager/": {
   "h": "f26dcda8215f",
   "d": "2026-12-09"
  },
+ "/for/client-service-director/": {
+  "h": "9cd809f5d828",
+  "d": "2026-12-15"
+ },
  "/for/head-of-ai/": {
   "h": "0e310ac2c5fe",
   "d": "2026-12-09"
+ },
+ "/for/leadership/": {
+  "h": "70f625046a37",
+  "d": "2026-12-15"
+ },
+ "/for/new-business/": {
+  "h": "3cbe94e3fff3",
+  "d": "2026-12-15"
+ },
+ "/for/performance/": {
+  "h": "74bbcf689197",
+  "d": "2026-12-15"
+ },
+ "/for/project-manager/": {
+  "h": "036cae7a37fa",
+  "d": "2026-12-15"
  },
  "/for/strategy-creative-marketing/": {
   "h": "df7518fcc40a",
   "d": "2026-12-09"
  },
  "/hall-of-fame/": {
-  "h": "492255d7c28a",
-  "d": "2026-12-09"
+  "h": "f6cb9f97c2f3",
+  "d": "2026-12-16"
+ },
+ "/hall-of-fame/angela-genoble/": {
+  "h": "5b20a7e15fca",
+  "d": "2026-12-16"
  },
  "/hall-of-fame/dayna-nichols/": {
-  "h": "6f29a6fd6b3e",
-  "d": "2026-12-09"
+  "h": "8d8dcc4ebba9",
+  "d": "2026-12-15"
  },
  "/hall-of-fame/gaetan-staples/": {
-  "h": "7d85ec48396c",
-  "d": "2026-12-09"
+  "h": "4a63d22559b3",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/katie-patterson/": {
+  "h": "147fb35c47ef",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/kirsten-albright/": {
+  "h": "75c6b852d9a0",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/lauren-harris/": {
+  "h": "a67cb6ea7a41",
+  "d": "2026-12-15"
  },
  "/hall-of-fame/leo-berggren/": {
-  "h": "ed5685b1e34c",
-  "d": "2026-12-09"
+  "h": "ac0a5c5c073e",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/megan-jagger/": {
+  "h": "37aa6734fe43",
+  "d": "2026-12-16"
+ },
+ "/hall-of-fame/rayshena-vijendran/": {
+  "h": "96a3c13162bd",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/richard-maisey/": {
+  "h": "ba7f0d447ba2",
+  "d": "2026-12-15"
  },
  "/hall-of-fame/stephanie-pereira/": {
-  "h": "158d038b8d50",
-  "d": "2026-12-09"
+  "h": "aec0c275eb54",
+  "d": "2026-12-15"
+ },
+ "/hall-of-fame/tian-richards/": {
+  "h": "a6e7a30b296d",
+  "d": "2026-12-15"
+ },
+ "/integrations/": {
+  "h": "057876e302b1",
+  "d": "2026-12-15"
  },
  "/knowledge-hub/": {
   "h": "4f59f143f6d8",
@@ -116,8 +420,8 @@
   "d": "2026-12-09"
  },
  "/referral-partners/": {
-  "h": "a92d5a945925",
-  "d": "2026-12-04"
+  "h": "8ab34c233677",
+  "d": "2026-12-14"
  },
  "/resources/": {
   "h": "bb070bef6e33",
@@ -132,56 +436,300 @@
   "d": "2026-12-04"
  },
  "/security/": {
-  "h": "bf59e41d2e89",
-  "d": "2026-12-09"
+  "h": "3ad25da9c134",
+  "d": "2026-12-14"
  },
  "/us/": {
-  "h": "4cc318cdce40",
-  "d": "2026-12-09"
+  "h": "cb041643f314",
+  "d": "2026-12-15"
+ },
+ "/us/14-day-free-trial/": {
+  "h": "8feab35e8351",
+  "d": "2026-12-15"
+ },
+ "/us/about/": {
+  "h": "59c32ee3c465",
+  "d": "2026-12-15"
  },
  "/us/blog/": {
-  "h": "574974ab3658",
-  "d": "2026-12-09"
+  "h": "cec69a7d4f2c",
+  "d": "2026-12-21"
  },
  "/us/blog/agency-profitability/": {
   "h": "a4d5b5fcdafe",
   "d": "2026-12-09"
  },
+ "/us/blog/agency-profitability/lean-mean-client-obsessed-agencies/": {
+  "h": "11644b3582c0",
+  "d": "2026-12-16"
+ },
+ "/us/blog/agency-profitability/pashn-protect-revenue-save-time/": {
+  "h": "bf6672366d43",
+  "d": "2026-12-16"
+ },
+ "/us/blog/agency-profitability/tradedoubler-20-percent-efficiency-gain/": {
+  "h": "355737203831",
+  "d": "2026-12-16"
+ },
  "/us/blog/ai-for-client-service/": {
-  "h": "95b7c5c0c4fa",
-  "d": "2026-12-09"
+  "h": "8c83cb56aa4d",
+  "d": "2026-12-21"
+ },
+ "/us/blog/ai-for-client-service/2025-ai-predictions-searchlab/": {
+  "h": "5f3d3061e014",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/2027-predictions-future-of-client-management-and-service/": {
+  "h": "a926ef48ca4f",
+  "d": "2026-12-21"
+ },
+ "/us/blog/ai-for-client-service/agency-leaders-act-on-ai-now/": {
+  "h": "41f11ba9647b",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/ai-automation-for-client-services/": {
+  "h": "16b6aff45e4e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/ai-for-reseller-partnerships/": {
+  "h": "8a5d2ad2db06",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/azerion-ai-in-client-services/": {
+  "h": "d3a4aee907a9",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/client-service-trends-2027/": {
+  "h": "7ceccc6ffd94",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/future-of-client-service/": {
+  "h": "f9b2dc41fde8",
+  "d": "2026-12-15"
+ },
+ "/us/blog/ai-for-client-service/how-to-use-ai-without-sounding-like-ai/": {
+  "h": "14fb65526133",
+  "d": "2026-12-16"
+ },
+ "/us/blog/ai-for-client-service/tradedoubler-quantifying-client-conversations/": {
+  "h": "6cd8af6d93b2",
+  "d": "2026-12-16"
  },
  "/us/blog/client-health/": {
   "h": "5f3f9ac14513",
   "d": "2026-12-09"
  },
+ "/us/blog/client-health/client-attrition-prediction-on-conversation-data/": {
+  "h": "8d9ff4cfb696",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/client-experience-touchpoints/": {
+  "h": "f2a80d4b9c0c",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/from-reactive-to-proactive-client-teams/": {
+  "h": "051cc2257701",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/gravity-global-spotting-client-drift/": {
+  "h": "6fb3c638523e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/kite-factory-ai-client-relationships/": {
+  "h": "7c2ba1752f08",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/measuring-client-health-with-ai/": {
+  "h": "5a305880c9a1",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/np-digital-ai-client-retention/": {
+  "h": "724f7ce72d38",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/np-digital-early-warning-alerts/": {
+  "h": "31aebb1e20ca",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-health/onboarding-metrics-first-year-retention/": {
+  "h": "2a893d877f39",
+  "d": "2026-12-16"
+ },
  "/us/blog/client-software/": {
   "h": "52d5ea94cbca",
   "d": "2026-12-09"
  },
+ "/us/blog/client-software/account-management-software-for-agencies/": {
+  "h": "392b636ccc8c",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/agency-software-stack-2026/": {
+  "h": "74938f5b29c6",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/agencyanalytics-alternatives/": {
+  "h": "02e8c32c3ff5",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/attrition-management-software-vendor-questions/": {
+  "h": "dc3f6fd05590",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/best-client-success-software-for-agencies/": {
+  "h": "04fa39f6f2b9",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/build-your-own-client-intelligence-engine/": {
+  "h": "9edd96b24268",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-collaboration-software-for-agencies/": {
+  "h": "0f4125302108",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-management-software-for-agencies/": {
+  "h": "7eaf88c90293",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-onboarding-software-for-agencies/": {
+  "h": "89ae2567250c",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-relationship-bigger-than-your-inbox/": {
+  "h": "6d40459afc98",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-relationship-is-an-operating-system/": {
+  "h": "ace161d28f7e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-retention-software-for-agencies/": {
+  "h": "11912f34dd67",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/client-service-tech-stack/": {
+  "h": "7ea49d4eed78",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/crm-for-advertising-agencies/": {
+  "h": "2c7850e9b418",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/crm-for-service-businesses/": {
+  "h": "7994f2071271",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/crm-hygiene-for-account-teams/": {
+  "h": "a3da3457ab5e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/gainsight-alternatives-for-agencies/": {
+  "h": "98891ba4d41d",
+  "d": "2026-12-16"
+ },
  "/us/blog/client-software/kite-factory-unify-client-data/": {
-  "h": "07853268bdf3",
-  "d": "2026-12-02"
+  "h": "85eb2f66cfae",
+  "d": "2026-12-16"
  },
  "/us/blog/client-software/mcp-vs-api-in-plain-english/": {
-  "h": "c14dd15e0ec3",
-  "d": "2026-12-02"
+  "h": "fe84021ec85e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/client-software/software-for-consultancies-2026-stack/": {
+  "h": "2e17b9fb8229",
+  "d": "2026-12-16"
  },
  "/us/blog/client-software/your-data-is-yours/": {
-  "h": "dfcad7a14ae9",
-  "d": "2026-12-02"
+  "h": "e6c3cd2d9119",
+  "d": "2026-12-16"
  },
  "/us/blog/playbooks-and-templates/": {
   "h": "46efaa98daaa",
   "d": "2026-12-09"
  },
+ "/us/blog/playbooks-and-templates/b2b-client-journey-map/": {
+  "h": "5348f840b994",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-onboarding-process-30-60-90/": {
+  "h": "78384992fbf4",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-onboarding-questionnaire/": {
+  "h": "72fae934131d",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/": {
+  "h": "826a49a40eb8",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-relationship-management-process/": {
+  "h": "aba4d8338c6f",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-roadmap-template/": {
+  "h": "6de2d5c7975c",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-segmentation/": {
+  "h": "be60b678fc1b",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/": {
+  "h": "c5197566db5a",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/create-a-client-advisory-board/": {
+  "h": "c1b3f10898cd",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/how-to-automate-client-onboarding/": {
+  "h": "01f958042c2e",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/key-principles-in-strategic-client-management/": {
+  "h": "26a1cbc36293",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/qbr-agenda-and-format/": {
+  "h": "dc355912b35f",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/qbr-vs-ebr-vs-mbr/": {
+  "h": "dcaddf275dbf",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/quarterly-business-review-template/": {
+  "h": "14a6f898262a",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/re-engage-inactive-clients/": {
+  "h": "219057de5dc6",
+  "d": "2026-12-16"
+ },
+ "/us/blog/playbooks-and-templates/stakeholder-mapping-101/": {
+  "h": "c2aab235e0f7",
+  "d": "2026-12-16"
+ },
  "/us/blog/playbooks-and-templates/what-is-a-qbr/": {
-  "h": "8e3be7357f3d",
-  "d": "2026-12-03"
+  "h": "e695204f85cf",
+  "d": "2026-12-16"
  },
  "/us/blog/qa/": {
   "h": "a04aa6d5c831",
   "d": "2026-12-09"
+ },
+ "/us/blog/qa/cs-leader-qa-hannah-carthy-verkeer/": {
+  "h": "bcd27e8eaef7",
+  "d": "2026-12-16"
+ },
+ "/us/blog/qa/cs-leader-qa-mark-raymond/": {
+  "h": "9b28cb37a8f4",
+  "d": "2026-12-16"
+ },
+ "/us/blog/qa/qa-ai-multi-market-alignment/": {
+  "h": "d76b462da76e",
+  "d": "2026-12-16"
  },
  "/us/case-studies/": {
   "h": "9a52b72dca23",
@@ -211,37 +759,97 @@
   "h": "a8a35e160418",
   "d": "2026-12-09"
  },
+ "/us/faq/": {
+  "h": "f45122cc6b3c",
+  "d": "2026-12-15"
+ },
  "/us/for/account-manager/": {
   "h": "98e3af679dee",
   "d": "2026-12-09"
  },
+ "/us/for/client-service-director/": {
+  "h": "fc3bb8496b8c",
+  "d": "2026-12-15"
+ },
  "/us/for/head-of-ai/": {
   "h": "f6c8a3be9f40",
   "d": "2026-12-09"
+ },
+ "/us/for/leadership/": {
+  "h": "2dc8da83bec1",
+  "d": "2026-12-15"
+ },
+ "/us/for/new-business/": {
+  "h": "c900b4e586e3",
+  "d": "2026-12-15"
+ },
+ "/us/for/performance/": {
+  "h": "fdc72f7d2708",
+  "d": "2026-12-15"
+ },
+ "/us/for/project-manager/": {
+  "h": "2085c28b7788",
+  "d": "2026-12-15"
  },
  "/us/for/strategy-creative-marketing/": {
   "h": "f01cc062c2b6",
   "d": "2026-12-09"
  },
  "/us/hall-of-fame/": {
-  "h": "1dc22a5130b3",
-  "d": "2026-12-09"
+  "h": "8de3fa4793c2",
+  "d": "2026-12-16"
+ },
+ "/us/hall-of-fame/angela-genoble/": {
+  "h": "8de333ed5a80",
+  "d": "2026-12-16"
  },
  "/us/hall-of-fame/dayna-nichols/": {
-  "h": "005dce21b451",
-  "d": "2026-12-09"
+  "h": "029f8d77f774",
+  "d": "2026-12-15"
  },
  "/us/hall-of-fame/gaetan-staples/": {
-  "h": "c8b146713a17",
-  "d": "2026-12-09"
+  "h": "c98f03cfd0f3",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/katie-patterson/": {
+  "h": "1f0b70181b84",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/kirsten-albright/": {
+  "h": "5f44be357624",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/lauren-harris/": {
+  "h": "59305aedcd79",
+  "d": "2026-12-15"
  },
  "/us/hall-of-fame/leo-berggren/": {
-  "h": "ceca1b7c7140",
-  "d": "2026-12-09"
+  "h": "c339e38bc1fa",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/megan-jagger/": {
+  "h": "4e7226fab949",
+  "d": "2026-12-16"
+ },
+ "/us/hall-of-fame/rayshena-vijendran/": {
+  "h": "00922cf0c0c5",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/richard-maisey/": {
+  "h": "12b301449cec",
+  "d": "2026-12-15"
  },
  "/us/hall-of-fame/stephanie-pereira/": {
-  "h": "23f263585579",
-  "d": "2026-12-09"
+  "h": "3a21148f8e49",
+  "d": "2026-12-15"
+ },
+ "/us/hall-of-fame/tian-richards/": {
+  "h": "64dc74e613ba",
+  "d": "2026-12-15"
+ },
+ "/us/integrations/": {
+  "h": "1859109f833f",
+  "d": "2026-12-15"
  },
  "/us/knowledge-hub/": {
   "h": "305625a8a0d4",
@@ -252,8 +860,8 @@
   "d": "2026-12-09"
  },
  "/us/referral-partners/": {
-  "h": "7fa5f1664403",
-  "d": "2026-12-04"
+  "h": "8efb51ca7d67",
+  "d": "2026-12-14"
  },
  "/us/resources/": {
   "h": "636b7fb07ae8",
@@ -268,8 +876,8 @@
   "d": "2026-12-04"
  },
  "/us/security/": {
-  "h": "645e1e41cf16",
-  "d": "2026-12-09"
+  "h": "9319f82c05b7",
+  "d": "2026-12-14"
  },
  "/us/videos/": {
   "h": "01efb8203677",

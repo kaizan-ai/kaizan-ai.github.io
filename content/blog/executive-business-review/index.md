@@ -1,14 +1,14 @@
 ---
 title: "Executive Business Review: Template, CEO Brief and Sponsor Map"
 meta_title: "Executive Business Review: Template, CEO Brief | Kaizan"
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: How to run an executive business review: a one-page EBR template, a CEO preparation brief, a monthly business review template and an executive sponsor map.
 meta_description: "How to run an executive business review: a one-page EBR template, a CEO preparation brief, a monthly business review template and an executive sponsor map."
-draft: true
+draft: false
 brand: false
 keywords: [executive business review, EBR template, CEO brief, executive sponsor map]
 tags: [executive business review, ebr template, ceo brief, executive sponsor map, monthly business review, client reviews]

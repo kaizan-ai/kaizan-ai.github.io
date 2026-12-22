@@ -2,21 +2,19 @@
 title: "Client Feedback Survey Template: 30 Questions For Agencies"
 meta_title: "Client Feedback Survey Template: 30 Questions"
 meta_description: "A free client feedback survey template for agencies: 30 questions across six themes, a filled example, firm-type variants and an action plan."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A free client feedback survey template for agencies: 30 questions across six themes, a filled example, firm-type variants and an action plan.
-draft: true
+draft: false
 tags: [client feedback survey, survey template, client satisfaction, client survey questions, agencies, client service]
 keywords: [client feedback survey template, client survey questions, client satisfaction survey for agencies]
 ---
 Agencies improve client satisfaction by measuring it on a fixed cadence, not once a year, and pairing the scores with what clients actually say on calls. The fastest way to start is a structured client feedback survey covering partnership, delivery, responsiveness, and strategic value, scored by theme and followed by a dated action plan within five working days.
 
 That's what this page gives you: the full 30-question client feedback survey, a filled example for six representative questions, variants for different firm types and account tiers, and the action plan template that turns scores into work your team actually does. Nothing is gated. The download link sits right after this overview, because a template that hides behind a form before you've seen it isn't worth filling in.
-
-<!-- ASSET NEEDED: client-feedback-survey-template-hero.png: cover / og:image for the survey template post (from Lia; asset brief not read by this agent, check "Asset Briefs and Leftovers" on Notion page 39); then add `cover:` frontmatter -->
 
 ## What's In The Template
 

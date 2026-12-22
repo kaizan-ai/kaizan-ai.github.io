@@ -2,20 +2,18 @@
 title: "How to Handle Client Complaints: A Five-Step Response With Scripts"
 meta_title: "How to Handle Client Complaints: 5 Steps"
 meta_description: "A five-step response to client complaints, with copyable scripts, a difficult-client table and a way to tag complaint themes across your accounts."
-date: 2026-12-10
+date: 2026-12-22
 author: James Caples, Client Success Manager
 meta_author: James Caples
 category: POV
 topic: playbooks-and-templates
 excerpt: A five-step response to client complaints, with copyable scripts, a difficult-client table and a way to tag complaint themes across your accounts.
-draft: true
+draft: false
 howto: "How to handle a client complaint"
 tags: [client complaints, difficult clients, complaint response, account management, client retention, client service]
 keywords: [how to handle client complaints, client complaint response, dealing with difficult clients]
 ---
 Handling a client complaint well means acknowledging it within hours, diagnosing the real issue before promising a fix, agreeing a timeline the client can see, delivering against it, and closing the loop by logging what happened. A complaint is often also an early warning on renewal, so the pattern matters as much as the fix.
-
-<!-- ASSET NEEDED: handle-client-complaints-hero.png: cover / og:image for the complaints guide (from Lia; asset brief not read by this agent, check the Asset Briefs page on Notion page 38); then add `cover:` frontmatter -->
 
 **Key takeaways**
 
