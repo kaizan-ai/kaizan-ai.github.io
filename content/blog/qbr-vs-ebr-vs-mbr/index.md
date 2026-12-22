@@ -90,6 +90,8 @@ That's the same logic in reverse for growth: don't wait for the scheduled EBR if
 
 Most accounts don't, and that's the point (what's a QBR for, if not to earn its slot?): the aim is quality, not simply to check a box. The stack above isn't three meetings bolted onto every client. It's one review cadence, tiered by account, where the MBR stays internal for most of the book and the EBR only appears where the relationship has genuinely earned it. If you're running a monthly RAG spreadsheet today, this doesn't ask you to add a QBR, an EBR and an MBR on top of it. It replaces the spreadsheet's job, guessing at account health from memory, with a continuous picture, and then lets you decide which of the three reviews each account actually needs from that picture, based on how the account engages after the deal rather than from habit.
 
+![A table comparing QBR, EBR and MBR by cadence, duration, audience, focus, prep time, best tier and verdict.](qbr-ebr-mbr-verdict-table.png)
+
 The reason this works across a whole book rather than one account at a time is visibility that doesn't depend on being on every call. A Head of International Client Team we work with, Agency Client I, described what that changes:
 
 > "I have a pretty good view now of what is happening on our clients everywhere, and can spot things when things are not working as expected or when things are going really well, in a much earlier way."
