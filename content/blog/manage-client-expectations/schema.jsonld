@@ -1,0 +1,20 @@
+{
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "@@PAGE@@#howto",
+      "name": "How to manage client expectations in an agency",
+      "totalTime": "PT2H",
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": { "@id": "@@PAGE@@" },
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Write the expectations agreement at kickoff", "text": "Put the goals, metrics, reporting cadence and who signs off on scope changes on one page, in writing, before the first piece of work starts." },
+        { "@type": "HowToStep", "position": 2, "name": "Build the expectation map", "text": "Track what this client raises most often, rank it, and revisit it every quarter." },
+        { "@type": "HowToStep", "position": 3, "name": "Flag risk before the client does", "text": "Tell the client early when a deliverable, budget or result is at risk, with the action and the new date." },
+        { "@type": "HowToStep", "position": 4, "name": "Script the three hardest conversations", "text": "Write the wording for scope creep, a missed deadline and a result that didn't land once, then adapt it per client." },
+        { "@type": "HowToStep", "position": 5, "name": "Reset expectations mid-retainer", "text": "Revisit the agreement at every QBR and whenever scope, budget or priorities shift." },
+        { "@type": "HowToStep", "position": 6, "name": "Review what repeats, and automate it", "text": "Once a month, review which expectation gaps repeat across the portfolio and build a standard process for them." }
+      ]
+    }
+  ]
+}

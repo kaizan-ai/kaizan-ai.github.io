@@ -1,0 +1,17 @@
+{
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "@@PAGE@@#video",
+      "name": "The future of client service, in just over two minutes",
+      "description": "A short film on agentic client management: AI agents that know the next best action for every client and act on it.",
+      "thumbnailUrl": "https://kaizan.ai/assets/img/blog/future-of-client-service/cover.jpg",
+      "contentUrl": "https://kaizan.ai/assets/img/blog/future-of-client-service/film.mp4",
+      "uploadDate": "2026-11-16",
+      "inLanguage": "@@LANG@@",
+      "publisher": {
+        "@id": "https://kaizan.ai/#organization"
+      }
+    }
+  ]
+}

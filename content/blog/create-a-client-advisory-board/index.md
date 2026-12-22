@@ -12,7 +12,8 @@ draft: false
 author: James Caples
 meta_title: "How to Create a Client Advisory Board (CAB)"
 meta_description: "What a client advisory board is, the benefits of running one and how to set one up: define terms, write a charter, recruit members and run meetings."
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Agenda, links and FAQ added
 howto: "How to create a client advisory board"
 howto_section: "How to Create a Client Advisory Board (CAB)"
 ---
@@ -22,44 +23,28 @@ A client advisory board (CAB) is a group of clients that a company consults to p
 In this article, we’ll discuss:
 
 - The benefits of a CAB.
-
-- Improved Relationships
-
-- Greater Loyalty
-
-- Increased Client Satisfaction
-
-- Enhanced Client Feedback
-
-- Greater Market Insight
-
-- Improved Decision Making
-
-- Enhanced Competitiveness
-
-- Increased Profitability
-
+  - Improved Relationships
+  - Greater Loyalty
+  - Increased Client Satisfaction
+  - Enhanced Client Feedback
+  - Greater Market Insight
+  - Improved Decision Making
+  - Enhanced Competitiveness
+  - Increased Profitability
 - How to create a CAB.
-
-- Define terms.
-
-- Develop a charter.
-
-- Recruit board members.
-
+  - Define terms.
+  - Develop a charter.
+  - Recruit board members.
 - Best practices for a CAB.
-
-- Scheduling meetings.
-
-- Taking minutes.
-
-- Following up.
-
-- Annual reviews.
+  - Scheduling meetings.
+  - A sample meeting agenda.
+  - Taking minutes.
+  - Following up.
+  - Annual reviews.
 
 ## What Is a Client Advisory Board?
 
-A client advisory board (CAB) is a group of clients that a company consults for feedback and advice on its services and strategy. Boards usually bring together senior executives from a variety of companies and industries, and may also include strategic clients or VIP clients. It gives the company a structured, ongoing forum to hear honest client views.
+A client advisory board (CAB) is a group of clients that a company consults for feedback and advice on its services and strategy. Boards usually bring together senior executives from a variety of companies and industries, and may also include [strategic clients](/blog/playbooks-and-templates/key-principles-in-strategic-client-management/) or VIP clients. It gives the company a structured, ongoing forum to hear honest client views.
 
 ## Benefits of a Client Advisory Board (CAB)
 
@@ -133,7 +118,7 @@ The charter can also include other practical details, such as how often the boar
 
 With the terms of the board and its practical details defined, it’s time to recruit board members.
 
-These should be people from client companies who experience the impact of your business, its services, and who have a broad enough perspective to represent the views of people across their organisation. Depending upon what you’re hoping to get from your board, that will probably mean senior executives, or possibly managers closer to the frontline. A [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) can help you choose who to invite. They should be drawn from a variety of companies that represent your target market.
+These should be people from client companies who experience the impact of your business, its services, and who have a broad enough perspective to represent the views of people across their organisation. Depending upon what you’re hoping to get from your board, that will probably mean senior executives, or possibly managers closer to the frontline. For an agency, that often means the client-side marketing director or CMO rather than your day-to-day contact. A [stakeholder map](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/) can help you choose who to invite. They should be drawn from a variety of companies that represent your target market. Your [client segmentation](/blog/playbooks-and-templates/client-segmentation/) is a good starting point for making sure each tier of client is represented.
 
 Recruiting for a group like this requires a considered approach. You’re asking for a commitment of time from busy people with a lot on their plates. Make it clear that there’s no expectation here, if they don’t have the time then they won’t lose out on any of the benefits of working with you. At the same time, point out what they could gain from getting involved. They’ll have an extra opportunity to provide feedback, shape your services to suit their needs, and play a part in determining the direction your company takes. If your services are important to them, that’s a great opportunity.
 
@@ -154,6 +139,21 @@ Try to schedule these meetings as far in advance as possible. The board members 
 Meetings might be scheduled in person, though given the available technology and the likely geographical spread of your clients, online meetings will often be more practical. If you’re working online, then make sure that the technology has been tested in advance and that everyone is familiar with the software you’re using.
 
 Also send out agendas in advance. All board members know what to expect and can consider their responses on specific topics, as well as gather relevant data from their companies and feedback from the teams who work with your team day-to-day.
+
+### A Sample Client Advisory Board Meeting Agenda
+
+A 90-minute online session is a practical default for a board of six to twelve members. Adjust the timings to fit your charter.
+
+| Time | Item | Purpose |
+| --- | --- | --- |
+| 0–10 min | Welcome and introductions | Reconnect members and restate the board's purpose |
+| 10–20 min | What we did with your last feedback | Show the actions taken since the previous meeting |
+| 20–50 min | Main discussion topic | One strategic question, such as a new service, a market shift or a planned change |
+| 50–75 min | Open floor | Members raise their own priorities, frustrations and ideas |
+| 75–85 min | Agree actions | Confirm an owner and a deadline for each action item |
+| 85–90 min | Close and next date | Confirm the next meeting and when minutes will be shared |
+
+Opening with what you did about the last round of feedback matters most. It shows members that their time changed something, which is what keeps senior clients willing to give it.
 
 ### Taking Minutes
 
@@ -207,10 +207,14 @@ Define the board's terms and purpose, develop a charter covering roles, responsi
 
 Choose people from client companies who experience the impact of your services and have a broad enough perspective to represent their organisation. That usually means senior executives, or possibly managers closer to the frontline. They should come from a variety of companies that represent your target market.
 
+### What Should Be on a Client Advisory Board Agenda?
+
+A typical 90-minute agenda covers a welcome, a review of what you did with the last round of feedback, one main discussion topic, an open floor for members' own priorities, agreed actions with owners, and the date of the next meeting.
+
 ### How Do You Run a Client Advisory Board Well?
 
 Schedule meetings well in advance, send agendas beforehand, take and share minutes and follow up on every action item. Review the board's performance annually to check it still delivers value. A [client workshop](/blog/playbooks-and-templates/client-workshops-in-key-account-relationships/) is another structured way to gather client input.
 
-Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
 **Related reading:** [the client relationship management process](https://kaizan.ai/blog/playbooks-and-templates/client-relationship-management-process/), [a quarterly business review template](https://kaizan.ai/blog/playbooks-and-templates/quarterly-business-review-template/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

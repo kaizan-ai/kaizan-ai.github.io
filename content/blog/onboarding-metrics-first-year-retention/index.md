@@ -11,8 +11,8 @@ cover: client-onboarding-metrics-top-vs-bottom-cohort.png
 draft: false
 tags: [onboarding metrics, client retention, benchmark, client health, account management, client attrition]
 cover_alt: "Comparison table of onboarding metrics for top-cohort and bottom-cohort client accounts."
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Data wording, links and CARE copy updated"
 ---
 Client onboarding metrics are the handful of early cadence and coverage numbers, contact frequency with decision-makers, account-level call volume, how often risk gets surfaced, how often CSAT gets measured, that separate accounts heading toward growth from accounts heading toward client loss. In Kaizan's own data, the gap between the two groups opens in the first months of a relationship and rarely closes on its own.
 
@@ -26,11 +26,11 @@ Client onboarding metrics are the handful of early cadence and coverage numbers,
 
 ## Method
 
-The figures below come from [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 11M+ anonymised client conversations, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
+The figures below come from [Kaizan's Client Service Benchmark 2026](https://kaizan.ai/resources/white-paper/), drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised, analysed across a 12-month period. The accounts in the sample are agency and professional-services clients using Kaizan.
 
 **Cohort definition.** "Top cohort" and "bottom cohort" are the accounts with the highest and lowest CSAT and revenue growth in the sample, not a fixed day-90 cut of new clients. We don't yet have a published breakout that isolates behaviour in the first 90 days specifically from behaviour later in a mature relationship, so what follows should be read as: these are the client onboarding metrics that separate growing, satisfied relationships from shrinking, dissatisfied ones, and the pattern is visible, and actionable, from the first weeks of a new account onward.
 
-**What this is not.** This is a correlational comparison, not a controlled study. It tells you what top and bottom-performing accounts look like side by side, not that doing X in week one causes Y a year later. We also don't have a segmented cut of this data by firm size, service line or account tier, only the two-cohort comparison above. If you're building a tiering model and need that cut, it's the single most useful addition we could make to this page.
+**What this is not.** This is a correlational comparison, not a controlled study. It tells you what top and bottom-performing accounts look like side by side, not that doing X in week one causes Y a year later. We also don't have a segmented cut of this data by firm size, service line or account tier, only the two-cohort comparison above. If you're building a [tiering model](/blog/playbooks-and-templates/client-onboarding-strategy-by-tier/) and need that cut, it's the single most useful addition we could make to this page.
 
 ## The Client Onboarding Metrics Benchmark in Full
 
@@ -82,15 +82,15 @@ A score of 7 or more across the five rows puts an account in top-cohort territor
 
 Not a different strategy. More of the same one, run more often, by more people, on more of the stakeholders already on the map.
 
-- **Frequency over breadth.** Top accounts don't know more decision-makers. They talk to the same decision-makers more often. If your [stakeholder map](/blog/playbooks-and-templates/client-onboarding-questionnaire/) already names the right people, the fix isn't a bigger map, it's a contact-frequency target against the names already on it.
+- **Frequency over breadth.** Top accounts don't know more decision-makers. They talk to the same decision-makers more often. If your [stakeholder map](/blog/playbooks-and-templates/stakeholder-mapping-101/) already names the right people, the fix isn't a bigger map, it's a contact-frequency target against the names already on it.
 - **Consistency over cleverness.** The account-manager-level finding holds portfolio size, email-to-call ratio and talk-time share equal across cohorts, and the gap is still 1.84x on calls and 1.47x on emails. Top performers aren't finding a smarter angle into the account. They're showing up more.
 - **Logged risk, not absent risk.** A rising risk count looks alarming out of context. In this data it's the opposite signal: accounts that talk about risk openly are the accounts getting ahead of it. The one to worry about is the account where nobody's logged a concern in months.
 - **Measurement cadence, not measurement optimism.** CSAT itself isn't the lever. How often you check it is. An account you haven't surveyed since kickoff isn't necessarily fine, it's unmeasured, and those are different problems with different fixes.
-- **Scale the relationship, not the headcount.** The client-to-team ratio holding flat at 9.12 across cohorts, while stakeholder count and client-initiated threads both climb, says coverage grows with the relationship rather than needing a structural change. A Head of International Client Development at one agency client put the operator version of this plainly when asked how the firm spots at-risk accounts early:
+- **Scale the relationship, not the headcount.** The client-to-team ratio holding flat at 9.12 across cohorts, while stakeholder count and client-initiated threads both climb, says coverage grows with the relationship rather than needing a structural change. A Head of International Client Team at one agency client put the operator version of this plainly when asked how the firm spots at-risk accounts early:
 
 > "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you... You can see a bit more objective what is working, what is not working."
 >
-> \- Head of International Client Development, Agency Client I
+> \- Head of International Client Team, Agency Client I
 
 ## What to do if you're below the benchmark for onboarding success
 
@@ -98,7 +98,7 @@ Prioritised in the order the data suggests they'll move the needle fastest. If y
 
 1. **Set a contact-frequency target per decision-maker, not a coverage target.** You likely already have the right names. Put a number next to each one (every two weeks for the budget holder, monthly for the rest) and track it against actual contact, not against whether they're in the stakeholder map at all.
 2. **Raise call cadence before you raise headcount.** The AM-level finding above holds portfolio size constant and still finds a 1.84x gap. Before adding people to a struggling account, check whether the people already on it are simply under-calling and under-emailing it relative to its size.
-3. **Treat a quiet risk log as a red flag, not a green light.** If nobody's logged a concern on an account in the last month, don't read that as health. Ask the account team directly what's gone unsaid.
+3. **Treat a quiet risk log as a red flag, not a green light.** If nobody's logged a concern on an account in the last month, don't read that as health. Ask the account team directly what's gone unsaid, and check the [early signals of client attrition](/blog/client-health/client-attrition-prediction-on-conversation-data/) in the conversation record.
 4. **Measure sentiment on a schedule, not when something feels off.** Moving from roughly once a quarter to something closer to weekly or fortnightly is the single biggest lever in this dataset (41 vs 14 CSAT measurements a year), and it costs nothing but discipline.
 5. **Widen stakeholder engagement in proportion to the relationship, not the org chart.** As an account grows, let the number of people you're in contact with grow with it, rather than staying anchored to the one or two contacts from kickoff.
 
@@ -108,9 +108,9 @@ A COO at one agency client, describing why this kind of signal-watching matters 
 >
 > \- COO, Agency Client H
 
-**Citation:** Kaizan, *The Client Service Benchmark 2026* (2026), drawn from 11M+ anonymised client conversations across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
+**Citation:** Kaizan, *The Client Service Benchmark 2026* (2026), drawn from 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised, across a 12-month period. Full report and method: [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
-If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE](https://kaizan.ai/product/), the predictive model for client relationships, scores each relationship on client satisfaction, activity with stakeholders, relationship strength and expansion opportunities, using more than 20 signals taken automatically from call and email data rather than asking an account team to log them by hand.
+If you're building your own client health view rather than benchmarking against ours, Kaizan's [CARE](https://kaizan.ai/product/), the predictive model for client relationships, scores each relationship on four dimensions, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, using more than 20 signals taken automatically from call and email data rather than asking an account team to log them by hand.
 
 ## Frequently asked questions
 
@@ -118,7 +118,7 @@ If you're building your own client health view rather than benchmarking against 
 Based on Kaizan's analysis, accounts that grow average about 5.8 calls per account per month, against 2.3 for accounts at risk, and 15.3 risk phrases surfaced per year against 6.9. CSAT is measured about 41 times per year against 14. These are associated with, not proven to cause, retention.
 
 **How was this measured?**
-Across 11M+ anonymised client conversations over a 12-month period, comparing the accounts with the highest CSAT and revenue growth against those with the lowest. Full method above.
+Across 1M+ calls, 10M+ emails and thousands of chat messages, all anonymised, over a 12-month period, comparing the accounts with the highest CSAT and revenue growth against those with the lowest. Full method above.
 
 **How do I compare my firm?**
 Pull 90 days of call and email records for a sample of accounts, calculate decision-maker contact frequency, risk-surfacing rate and CSAT-measurement rate using the formulas above, and score each against the self-scoring table.
@@ -130,4 +130,4 @@ Frequency, not breadth: the same decision-makers contacted more often, the same 
 Yes. Cite it as Kaizan, *The Client Service Benchmark 2026* (2026), with a link to [kaizan.ai/resources/white-paper](https://kaizan.ai/resources/white-paper/).
 
 **Is onboarding cadence the same as client health?**
-No. Onboarding metrics are early cadence and coverage measures, such as call volume, decision-maker contact and how often CSAT is measured. Client health is the wider view of the relationship. The two are related, but the benchmark describes patterns across accounts, not a verdict on any single client.
+No. Onboarding metrics are early cadence and coverage measures, such as call volume, decision-maker contact and how often CSAT is measured. [Client health](/blog/client-health/measuring-client-health-with-ai/) is the wider view of the relationship. The two are related, but the benchmark describes patterns across accounts, not a verdict on any single client.

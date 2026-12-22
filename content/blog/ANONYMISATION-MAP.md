@@ -12,7 +12,7 @@ A-F. They are unresolved until Maria supplies the person for each legacy attribu
 | --- | --- |
 | G | Managing Director |
 | H | Chief Operating Officer |
-| I | Head of International Client Development |
+| I | Head of International Client Team |
 | J | Vice President Operations |
 | K | Managing Partner, Operations |
 | L | Client Services Director |

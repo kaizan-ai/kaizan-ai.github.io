@@ -12,9 +12,11 @@ draft: false
 howto: "The client relationship management process in seven steps"
 howto_section: "The client relationship management process in seven steps"
 tags: [client relationship management, crm process, client relationships, account management, renewals, playbook]
+keywords: [client relationship management process, client relationship management, account management, stakeholder mapping, client health, retainer renewal]
 brand: false
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Quotes and Kaizan data updated"
+cover_alt: "Diagram of the seven-step client relationship management process: setup (build the record, map stakeholders), a repeating loop (capture conversations, track commitments, review health, escalate risk) and renewal (close the loop)."
 ---
 A client relationship management process is the sequence a client-facing team follows to capture, act on, and review every client interaction, from the first stakeholder meeting through renewal. Most guides to this process describe five steps built for a sales pipeline: generate a lead, convert it, retain it, upsell it, support it. For a service firm running retainer accounts, that process is the wrong shape. It ends at the sale. The seven steps below start there and keep running for the life of the account: build the record, map stakeholders, capture every conversation, close the loop on commitments, review health on a fixed cycle, escalate risk early, and feed the renewal back into the record.
 
@@ -60,7 +62,7 @@ List every stakeholder on the client side (our [stakeholder mapping guide](/blog
 
 > Stakeholder: [name] · Role: [title] · Influence: decision-maker / influencer / user · Target cadence: [e.g., every 2 weeks] · Last meaningful contact: [date]
 
-**Failure mode:** single-threading. One person on your side knows the whole account, one person on the client side is the only real relationship, and when either one leaves, the account is exposed. It is a common pattern before accounts are lost, and it is invisible until someone goes looking for it.
+**Failure mode:** single-threading. One person on your side knows the whole account, one person on the client side is the only real relationship, and when either one leaves, the account is exposed. It is a structural exposure rather than an early-warning signal: in Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), single-threaded stakeholders did not show up as a warning sign before a cut, so the data will not flag it for you. It stays invisible until someone goes looking for it, or until that one contact leaves.
 
 ### Step 3: Capture every meaningful conversation as it happens
 
@@ -86,7 +88,7 @@ Every "I'll get back to you on that" needs an owner and a due date the same day 
 
 > "How do you have a meeting? Before you have a meeting, you send them an agenda. Afterward you send them actions and summaries. We never did that before, more or less, unless it was a very important meeting. Now I hope that we do it on all our meetings, because it is so simple there's no reason not to do it."
 >
-> \- Head of International Client Development, Agency Client I
+> \- Head of International Client Team, Agency Client I
 
 **Script to copy**, sent within hours of the call:
 
@@ -98,11 +100,11 @@ Every "I'll get back to you on that" needs an owner and a due date the same day 
 
 **Owner:** Head of Client Service, with the Account Manager · **Time:** 15 minutes per account, monthly for top-tier accounts, quarterly for the rest
 
-Score every account against the same dimensions every time (see [measuring client health with AI](/blog/client-health/measuring-client-health-with-ai/) for one approach), satisfaction, stakeholder activity, relationship strength, and expansion readiness, and compare the score to last period rather than reading it in isolation. The most common version of this step today is a RAG status spreadsheet, filled in once a month from memory.
+This is the internal review; the client-facing version is the quarterly business review. Score every account against the same dimensions every time (see [measuring client health with AI](/blog/client-health/measuring-client-health-with-ai/) for one approach), satisfaction, stakeholder activity, relationship strength, and expansion readiness, and compare the score to last period rather than reading it in isolation. The most common version of this step today is a RAG status spreadsheet, filled in once a month from memory.
 
-> "[It's] literally in Google Sheets... quite manual."
+> "You're relying on human error and you're relying on them not looking at things with rose colored glasses. Kaizan is impartial and will say, hey, look guys, this guy's not happy."
 >
-> \- Account Lead, Agency Client C
+> \- Chief Operating Officer, Agency Client H
 
 ![Two columns comparing what a CRM or RAG spreadsheet captures with what the conversation layer holds.](crm-fields-vs-conversation-layer.png)
 
@@ -124,7 +126,7 @@ Define what counts as a risk signal in advance, so nobody has to decide in the m
 >
 > \- Chief Operating Officer, Agency Client H
 
-The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. <!-- ADD STAT: source needed --> The gap usually isn't a missing signal. It's a signal nobody was watching for.
+The uncomfortable finding behind this step: struggling accounts are rarely silent. Across a year of anonymised client service data, Kaizan found that roughly 69% of accounts later flagged as at risk had surfaced a warning sign in conversation at least once, and 38% surfaced the same concern repeatedly, across multiple periods, before anyone escalated it. The gap usually isn't a missing signal. It's a signal nobody was watching for. Kaizan's later Project Proof analysis points the same way: Kaizan's client signals showed delivery complaints rising three or more weeks before the client confirmed a budget cut in 93% of the accounts that went on to cut, compared with accounts heading for growth (Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026; a pattern seen before a cut, not proof of cause). Three weeks is enough time to act, if someone is watching.
 
 **Script to copy**, the client-facing message that gets ahead of a problem rather than reacting to it:
 
@@ -136,7 +138,7 @@ The uncomfortable finding behind this step: struggling accounts are rarely silen
 
 **Owner:** Account Director and Head of Ops/COO together · **Time:** 60 to 90 minutes, starting 90 days before renewal
 
-Renewal prep should pull from the record built in steps 1 through 6, the health history, the stakeholder map, and the action log, rather than being rebuilt from memory under time pressure. Once the renewal conversation happens, the outcome and whatever was learned from it gets written back into the client record, so the next cycle starts from evidence instead of zero.
+Renewal prep should pull from the record built in steps 1 through 6, the health history, the stakeholder map, and the action log, rather than being rebuilt from memory under time pressure. Once the renewal conversation happens, the outcome and whatever was learned from it gets written back into the client record, so the next cycle starts from evidence instead of zero. The same evidence should feed the next year's client roadmap, so the goals you agree at renewal are the ones you track in Step 5.
 
 **Script to copy**, the internal renewal debrief, filled in within a week of the outcome:
 
@@ -150,7 +152,7 @@ This is a composite account, built from patterns that show up across many client
 
 A 40-person client-side marketing team signs a 12-month retainer with a mid-size agency.
 
-**Week 1.** The Account Director builds the single crm system record (Step 1) to centralise key client information for the account team and maps six stakeholders, flagging the CMO as the actual decision-maker despite most day-to-day contact running through a marketing manager (Step 2).
+**Week 1.** The Account Director builds the single CRM record (Step 1) to centralise key client information for the account team and maps six stakeholders, flagging the CMO as the actual decision-maker despite most day-to-day contact running through a marketing manager (Step 2).
 
 **Months 1-6.** Every call gets a same-day note (Step 3), and every commitment gets a same-day recap (Step 4), which the client starts to visibly expect and rely on.
 
@@ -160,7 +162,7 @@ A 40-person client-side marketing team signs a 12-month retainer with a mid-size
 
 ## How to tell whether the process is working
 
-Measure these four things for a month before changing anything, so you have a real baseline and can assess crm effectiveness against business objectives:
+Measure these four things for a month before changing anything, so you have a real baseline and can assess CRM effectiveness against business objectives:
 
 - **Time to a logged action.** What share of calls have a tracked action within 24 hours? Anything under 80% means Step 4 is being skipped under pressure, and shows whether teams automate repetitive tasks or still rely on manual follow-up.
 - **Age of the last health review per account.** If any top-tier account hasn't been reviewed in over 35 days, Step 5 has lapsed.
@@ -175,7 +177,7 @@ Keeping the record clean is the first thing to automate; our guide to [CRM hygie
 
 > "About 35 to 40% of an account handler's job now is admin, and there's a problem where that admin is getting in the way of having proper relationship-driven conversations."
 >
-> \- MD and Chief Client Officer, Agency Client A
+> \- MD and Chief Client Officer, Agency Client F
 
 **Automate:** logging calls and emails, drafting the same-day follow-up, writing the health score and risk flags back into the CRM record for smoother data flow across other business tools, pulling together the renewal recap from existing data. None of this requires judgement. It requires consistency and supports consistent communication, which is exactly what a busy team under-delivers on by the fourth week of a quarter. The same logic sits behind marketing automation, even if the priority here is the account-management workflow.
 
@@ -183,7 +185,7 @@ Keeping the record clean is the first thing to automate; our guide to [CRM hygie
 
 > "We have a target of achieving 20% better efficiency across the business, 20% less time spent on administration. Kaizan has significantly helped us achieve that target."
 >
-> \- Head of Business Unit, Agency Client E
+> \- VP Operations, Agency Client E
 
 This is the practical dividing line most teams land on once they've run the process for a few cycles: the capture and the paperwork get automated, offloading repetitive tasks, while the judgement calls stay with the people who own the relationship.
 
@@ -208,7 +210,7 @@ Rollout time depends on your starting point. If you already have defined stages,
 
 In practice, most of the time goes into setup, not software. The setup work is easier if existing client data is cleaned before teams start logging activity. Removing duplicates, fixing inaccurate records, and standardising formats helps you create a reliable system from day one.
 
-For smaller teams, a basic process can be in place within a few weeks. For larger firms, rollout often takes longer because you need alignment across service lines, permissions, reporting, and handoffs. The goal is not just to switch tools, but to crm effectively from the start so teams actually follow the process in daily work.
+For smaller teams, a basic process can be in place within a few weeks. For larger firms, rollout often takes longer because you need alignment across service lines, permissions, reporting, and handoffs. The goal is not just to switch tools, but to run the process effectively from the start so teams actually follow the process in daily work.
 
 The fastest rollouts usually start simple. Define the minimum information each account manager needs, make next steps visible, and review engagement early. You can add more automation and reporting once the team is consistently using the process.
 
@@ -236,8 +238,13 @@ If your business runs on retainers or ongoing accounts, focus there before expan
 
 Once those basics are working well, you can automate parts of reporting, health tracking, and renewal preparation.
 
+**What are the early warning signs that a client relationship is in trouble?**
+In Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), the clearest pattern was delivery complaints: they rose three or more weeks before a confirmed budget cut in 93% of the accounts that went on to cut, compared with accounts heading for growth, and 42% of what clients said in the eight weeks before a cut was risk, against 29% before growth. Slower replies and single-threaded stakeholders did not show up as warning signs on their own. These are patterns seen before a cut, not proof of cause.
+
 **Is this different from the standard sales CRM process?**
 Yes. The standard five-step process (generate, convert, retain, upsell, support) is built for a sales pipeline and ends once a deal closes. This seven-step process starts where that one ends and is built to run for the life of a retainer or ongoing account, with stakeholder mapping, risk escalation, and a renewal loop that a sales-focused process doesn't need.
+
+To see where this process sits in the wider relationship, use our [B2B client journey map](/blog/playbooks-and-templates/b2b-client-journey-map/).
 
 ---
 

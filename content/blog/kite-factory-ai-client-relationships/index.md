@@ -9,12 +9,11 @@ topic: client-health
 excerpt: A Managing Partner for Strategy at The Kite Factory shares how AI helps teams understand clients, spot risks earlier and improve client interactions.
 cover: cover.png
 draft: false
-date_modified: 2026-12-03
-update_note: Quotes anonymised and wording updated
+date_modified: 2026-12-10
+update_note: Quotes, FAQ and links added
 tags: [client-relationship, artificial-intelligence, media-agency, client-services, ai]
 meta_description: "A Managing Partner for Strategy at The Kite Factory on how AI helps a media agency read client tone and sentiment, spot risks earlier and coach teams."
 cover_alt: "Title card beside the title How The Kite Factory Uses AI to Level Up Client Relationships."
-date_modified: 2026-12-02
 ---
 
 **A Managing Partner for Strategy at The Kite Factory shares how AI is helping teams better understand clients, spot risks earlier, and continuously improve client interactions.**
@@ -62,11 +61,17 @@ During meetings, teams are often balancing listening, note-taking, and leading t
 
 ## The solution: capturing sentiment at scale
 
-Kaizan enables The Kite Factory to capture and analyse client sentiment across every interaction. Instead of relying on memory or notes, teams receive [structured insights](https://kaizan.ai/product/) after every conversation.
+Kaizan enables The Kite Factory to capture and analyse [client sentiment](/blog/client-health/measuring-client-health-with-ai/) across every interaction. Instead of relying on memory or notes, teams receive [structured insights](https://kaizan.ai/product/) after every conversation.
 
 > "Here are the key beats from the call… the sentiment… the actions to take next."
 >
 > \- Managing Partner for Strategy, Agency Client T
+
+James Smith, CEO of The Kite Factory, described what that saves at leadership level:
+
+> "When you come back and see the summary afterwards, it'll take me 15 seconds to read through a summary and be like, actually, what's the sentiment of that meeting? What's happened? What are the key takeouts? It means I can save half an hour, an hour of my time."
+>
+> \- James Smith, CEO, The Kite Factory
 
 This creates a more accurate and consistent understanding of client needs.
 
@@ -100,7 +105,7 @@ This allows teams to act with greater confidence and respond proactively.
 
 ## Strengthening client relationships
 
-With a clearer understanding of client sentiment and needs, teams can deliver more tailored and effective client servicing. They can respond more precisely, align better with client expectations, and build stronger relationships over time.
+With a clearer understanding of client sentiment and needs, teams can deliver more tailored and effective client servicing. They can respond more precisely, align better with client expectations, and build stronger relationships over time. For how the agency brought its client data into one place first, see [how The Kite Factory unifies client data](/blog/client-software/kite-factory-unify-client-data/).
 
 ## The impact
 
@@ -111,8 +116,28 @@ Since implementing Kaizan, The Kite Factory has transformed how it understands a
 - continuously improve client interactions
 - build stronger, more aligned relationships
 
+Gabriella Krite, Head of Operations at The Kite Factory, said the change is visible to clients too:
+
+> "Our clients expect us to innovate, and they've been excited about our use of Kaizan."
+>
+> \- Gabriella Krite, Head of Operations, The Kite Factory
+
 > "We always thought we were good at client relationships, but this takes it to the next level. It's a game changer."
 >
 > \- Managing Partner for Strategy, Agency Client T
+
+## Frequently Asked Questions
+
+### How Does The Kite Factory Use Kaizan?
+
+The Kite Factory's strategy teams use Kaizan to capture the sentiment, key points and next actions from every client conversation. They revisit calls to coach colleagues on how they present and listen, and they spot risks and opportunities sooner than notes or memory allowed.
+
+### What Does AI Add To Reading Client Sentiment?
+
+On a call, people balance listening, note-taking and leading the conversation, so subtle cues get missed, and email carries no tone at all. AI reads every conversation the same way and records the sentiment with the moment behind it, so the team can check what was actually said rather than rely on memory.
+
+### Is Kaizan Just An AI Note Taker?
+
+No. Kaizan captures and summarises calls, but the value for agencies is what it does with the notes: tracking sentiment over time, flagging risks and growth signals for each client, and scoring relationship health with CARE, Kaizan's predictive model for client relationships.
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

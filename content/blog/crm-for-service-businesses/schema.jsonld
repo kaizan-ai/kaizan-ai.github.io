@@ -77,7 +77,7 @@
           "name": "Will the team actually use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is the real adoption risk with any system layered onto a CRM, and it is worth testing before committing to anything. A layer that still requires manual entry gets treated exactly like the CRM fields it was meant to fix: ignored under pressure. The honest test is whether the health score updates itself from conversations that already happen, fits current business processes, or whether it just adds another field for someone to fill in. If you want to see what a health score written back to your own CRM record looks like, book a demo.",
+            "text": "That is the real uptake risk with any system layered onto a CRM, and it is worth testing before committing to anything. A layer that still requires manual entry gets treated exactly like the CRM fields it was meant to fix: ignored under pressure. The honest test is whether the health score updates itself from conversations that already happen, fits current business processes, or whether it just adds another field for someone to fill in.",
             "inLanguage": "@@LANG@@"
           }
         }
@@ -151,7 +151,7 @@
       "@type": "Person",
       "@id": "https://kaizan.ai/#james-caples",
       "name": "James Caples",
-      "description": "James Caples works at Kaizan with agency and professional services account teams on how they track, protect and grow client relationships.",
+      "description": "James Caples is a Client Success Manager at Kaizan. He works with agency and professional services account teams on how they track, protect and grow client relationships.",
       "worksFor": {
         "@id": "https://kaizan.ai/#organization"
       },
@@ -175,7 +175,9 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "jobTitle": "Client Success Manager",
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",

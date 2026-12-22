@@ -15,8 +15,8 @@ meta_author: James Caples
 youtube: K7fq48PjFLQ
 video_title: "Agency Software Stack 2026: The Client Success Layer"
 video_duration: PT48S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Quote, sources and links updated"
 ---
 A digital agency needs software across eight jobs: new business and CRM, onboarding, project and delivery management, creative production and review, time and resourcing, finance and invoicing, client reporting, and client intelligence for retention. Most agencies run six to ten tools covering these jobs, not one platform that does everything.
 
@@ -134,7 +134,7 @@ This is the job every other category in this list leaves open. A CRM records dea
 
 **Internal and client communications** (Slack, Microsoft Teams, Zoom, Google Meet, email) sit underneath every stage rather than owning one of them. The practical question isn't which tool to buy, most agencies already have one, it's whether anything captures what gets said and agreed on these channels and actually gets it into the systems that need it; even Slack's workflow builder is really just a lightweight way to send reminders or route simple updates inside the same conversation layer.
 
-**The AI and integration layer** is the newest addition to the stack, and the fastest-moving. Most teams now have AI assistants open all day (ChatGPT, Claude, Microsoft Copilot), separate from whatever tools run delivery. The gap that creates: an assistant with no connection to actual client data can draft a plausible-sounding email, but it can't tell you what was actually discussed on last week's call. Tools built on MCP (Model Context Protocol) close that gap by letting your existing AI assistant query your own client data directly, with sources, rather than replacing the assistant with yet another login, while workflow automation can automate repetitive tasks between systems without extra manual work.
+**The AI and integration layer** is the newest addition to the stack, and the fastest-moving. Most teams now have AI assistants open all day (ChatGPT, Claude, Microsoft Copilot), separate from whatever tools run delivery. The gap that creates: an assistant with no connection to actual client data can draft a plausible-sounding email, but it can't tell you what was actually discussed on last week's call. Tools built on MCP (Model Context Protocol; see [MCP vs API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/)) close that gap by letting your existing AI assistant query your own client data directly, with sources, rather than replacing the assistant with yet another login, while workflow automation can automate repetitive tasks between systems without extra manual work.
 
 ### The Key Features That Matter, Whichever Job You're Buying For
 
@@ -172,7 +172,7 @@ Published vendor pricing for a 10-person team shows the spread clearly. Producti
 
 ### The Build-It-Yourself Option
 
-The all-in-one versus best-of-breed question has a third option that comes up constantly in our own conversations with agency leadership: building the missing piece internally rather than buying either. One managing director we work with, after a frustrating run of off-the-shelf tools that didn't quite fit, put an internal team on building their own stack instead. The honest trade-off, in his own words, is that an internal build tends to produce what the engineering team thinks the business needs, not necessarily what the client-facing team actually needs day to day. It's rarely cheaper once you count the ongoing maintenance a bought tool's vendor absorbs for you, and it almost never gets the cross-firm benchmarking that a vendor serving hundreds of agencies can build in from day one. Build only the piece that's genuinely unique to how your firm works; for internal tools, buying usually beats building unless the workflow is truly unique.
+The all-in-one versus best-of-breed question has a third option that comes up constantly in our own conversations with agency leadership: building the missing piece internally rather than buying either (we cover what that takes in [build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/)). One managing director we work with, after a frustrating run of off-the-shelf tools that didn't quite fit, put an internal team on building their own stack instead. The honest trade-off, in his own words, is that an internal build tends to produce what the engineering team thinks the business needs, not necessarily what the client-facing team actually needs day to day. It's rarely cheaper once you count the ongoing maintenance a bought tool's vendor absorbs for you, and it almost never gets the cross-firm benchmarking that a vendor serving hundreds of agencies can build in from day one. Build only the piece that's genuinely unique to how your firm works; for internal tools, buying usually beats building unless the workflow is truly unique.
 
 ## Software For Creative Agencies: What's Actually Different
 
@@ -275,9 +275,9 @@ Every category above runs the business of doing the work. None of them is built 
 
 Kaizan is a [client success software](https://kaizan.ai/) built specifically for marketing, advertising and professional services firms with 150 to 10,000+ employees (it can work for smaller firms in the right situation, but that's the range it's built for). Rather than running delivery or holding the sales pipeline, it reads from the tools that already do: it connects to [HubSpot, Salesforce, Microsoft Teams, Slack, Gmail, Outlook, Google Drive, SharePoint, Zoom, Google Meet, Jira, Asana, ClickUp, monday.com, Wrike and Notion](https://kaizan.ai/integrations/), turning every call, email and message into a single, permissioned, always-current memory for each client that helps keep clients informed and protects client relationships.
 
-That memory gets scored by CARE, the predictive model for client relationships, across four dimensions: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities. The result is a health score on every account, tracked over time, with early alerts for the warning signs a RAG spreadsheet only catches after the fact: a sentiment dip or a fall in activity with stakeholders.
+That memory gets scored by [CARE, Kaizan's predictive model for client relationships](/product/#health-model), across four dimensions: client satisfaction, activity with stakeholders, relationship strength, and expansion opportunities. The result is a health score on every account, tracked over time, with early alerts for the warning signs a RAG spreadsheet only catches after the fact: a sentiment dip or a fall in activity with stakeholders.
 
-A Managing Partner, Operations, at Agency Client K described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale the team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: Kaizan helps the team focus in on the specific opportunities where there's a real uplift in gross profit to be had.
+A Managing Partner, Operations, at Agency Client K described the difference in scale this way: the level and frequency of information Kaizan surfaces is on a scale the team had never been able to achieve before. Derek Grant, Vice President Operations, NYORDA, and Head of the Tradedoubler Business Unit, put the commercial case plainly: "Kaizan really helps us focus in on those opportunities where we know there'll be an uplift in gross profit."
 
 Kaizan includes unlimited users. That matters directly for the all-in-one-versus-best-of-breed question above: because Kaizan has no per-seat limit, growing your account team doesn't mean managing more seats, and reducing manual work strengthens a successful agency by freeing teams to focus on growth and service. Every engagement starts with a [free 14-day trial](https://kaizan.ai/14-day-free-trial/) on your own data, with CARE scores and findings back within 14 days.
 
@@ -313,7 +313,7 @@ Most of the stack prices per seat, which means cost scales directly with headcou
 
 These are illustrative ranges built from the published per-seat and per-tier prices cited throughout this guide, not a verified agency-wide spending survey; actual cost varies by which modules each agency licences, discounting on annual contracts, and how many seats genuinely need the top tier versus the entry one. Kaizan sits outside this table by design: it includes unlimited users, so headcount is not the variable that matters, which is worth factoring in separately against whichever of the three stack shapes above you're running.
 
-For context on the scale of the wider problem: general SaaS benchmarks, not an agency-specific survey, put the average company's total application count anywhere from around 150 at smaller businesses to over 650 at large enterprises, according to Zylo's 2026 SaaS Management Index. The figures vary enormously between research firms depending on methodology, and we couldn't find an agency-specific equivalent study, so treat any single number here as directional rather than precise. What's consistent across every source we checked is the direction of travel: tool counts climb with headcount, and a meaningful share of licences, roughly half in several of the studies we reviewed, go unused in any given year.
+For context on the scale of the wider problem: general SaaS benchmarks, not an agency-specific survey, put the average company at 305 SaaS applications, according to [Zylo's 2026 SaaS Management Index](https://zylo.com/blog/saas-statistics), with counts rising sharply with company size. The figures vary enormously between research firms depending on methodology, and we couldn't find an agency-specific equivalent study, so treat any single number here as directional rather than precise. What's consistent across every source we checked is the direction of travel: tool counts climb with headcount, and a meaningful share of licences go unused: Zylo found only 54% of licences in use, so close to half sit idle in any given year.
 
 ## Which Stack Fits Which Size Of Agency
 
@@ -332,7 +332,7 @@ Most agencies have never actually audited their own stack; tools get added proje
 - **What would actually break if we cancelled it tomorrow?** If the honest answer is "nothing, we'd just go back to the spreadsheet," that's useful information either way.
 - **Is the cost per user still proportionate to the value per user?** A tool bought for a 10-person team at $15 a seat looks very different at 80 seats if usage never scaled with headcount.
 
-For more, see [MCP vs API](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/) and [build your own](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/).
+To run these four questions against every tool on your bill, use our [agency tech stack audit worksheet](https://docs.google.com/spreadsheets/d/1uZ6LsXludEREtGcz1Fy-hEqJpVk74Dff_9Xgl-JKIfI/edit?usp=drivesdk): one row per tool, with cost, seats or clients billed, monthly active users, overlap with another tool, and a keep, consolidate or cut call that totals by category.
 
 ## FAQs
 

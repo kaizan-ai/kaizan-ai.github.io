@@ -1,7 +1,7 @@
 ---
 title: "Measuring Client Health with AI: Metrics, Scores and Leading Indicators"
 keywords: [client health score, measuring client health, AI client health, client success metrics]
-meta_title: "Measuring Client Health with AI"
+meta_title: "Measuring Client Health with AI: Metrics and Scores"
 author: James Caples, Client Success Manager
 date: 2023-08-01
 category: POV
@@ -11,8 +11,9 @@ cover: img-1.png
 cover_alt: "Black Kaizan title card reading Measuring Client Health & Client Service Using AI, with Client Health and AI in yellow"
 draft: false
 author: James Caples
-meta_description: "How AI helps measure client health and service levels, why client health matters, and which leading indicators and scores to track."
-date_modified: 2026-12-02
+meta_description: "How AI helps measure client health and service levels, why client health matters, and which leading indicators, metrics and scores your team should track."
+date_modified: 2026-12-10
+update_note: CARE section and Kaizan data added
 ---
 
 In this article, we’ll explore measuring client health with AI: how businesses can use AI to measure client service levels and the leading indicators that affect client health. First, let’s understand why this is essential.
@@ -41,7 +42,7 @@ A business may choose to focus on applying one or two of these whilst working wi
 
 For real examples, read how NP Digital uses [early warning alerts](https://kaizan.ai/blog/client-health/np-digital-early-warning-alerts/) and how teams can move [from reactive to proactive](https://kaizan.ai/blog/client-health/from-reactive-to-proactive-client-teams/). See how teams apply this in practice in our [case studies](https://kaizan.ai/case-studies/). Let’s explore AI (Artificial Intelligence) in more detail to understand how it can be leveraged whilst working with clients.
 
-## How can AI be used to measure Client Service Levels and Client Health?
+## What Are AI and Generative AI?
 
 Artificial Intelligence (AI) is a field of computer science that focuses on creating intelligent machines capable of mimicking human-like cognitive processes. The primary goal of AI is to enable machines to perceive, learn, reason, and act in ways that imitate human intelligence. Through algorithms and models, AI systems can process vast amounts of data, recognise patterns, make decisions, and continuously improve their performance over time. AI has significantly impacted the business world across various industries. Its applications have grown rapidly, changing how businesses operate and make decisions.
 
@@ -57,7 +58,7 @@ Generative AI offers a number of techniques that businesses can use to measure c
 
 2. **Sentiment Analysis:** Sentiment analysis is a natural language processing (NLP) technique that analyses client feedback, reviews, and interactions to determine the sentiment (positive, negative, neutral) of clients. This helps to gauge overall client satisfaction and identify areas that need improvement.
 
-3. **Client Attrition Prediction:** AI can predict the likelihood of a client leaving or discontinuing their services based on historical data, engagement patterns, and client behaviour. These data points act as leading indicators of client attrition which enables businesses to create proactive retention strategies to retain clients before they leave.
+3. **Client Attrition Prediction:** AI can predict the likelihood of a client leaving or discontinuing their services based on historical data, engagement patterns, and client behaviour. These data points act as leading indicators of client attrition which enables businesses to create proactive retention strategies to retain clients before they leave. See [how client attrition prediction works on conversation data](/blog/client-health/client-attrition-prediction-on-conversation-data/).
 
 4. **Client Segmentation:** AI can segment clients based on various attributes such as engagement patterns, demographics, preferences, and behaviour. This helps in tailoring services to specific client segments and addressing their unique needs.
 
@@ -87,7 +88,7 @@ Measuring client health metrics is crucial for businesses to assess the overall 
 
 - **Account Manager Response Time:** The average response time between client service team and client.
 
-- **Stakeholder Coverage:** The frequency of contact between client service team and key stakeholders.
+- **Stakeholder Coverage:** The frequency of contact between client service team and key stakeholders. A [stakeholder map](/blog/playbooks-and-templates/stakeholder-mapping-101/) shows who those stakeholders are.
 
 - **Time on Client:** The average time spent on each client per week.
 
@@ -121,6 +122,18 @@ The definition of the MEDDIC acronym is:
 
 6. **Champion:** Finding an internal champion within the client’s organisation who supports your solution and is willing to advocate for your service to other stakeholders.
 
+## How Kaizan Measures Client Health: CARE
+
+Kaizan measures client health with [CARE](/product/#health-model), its predictive model for client relationships. CARE scores every account on four dimensions, read continuously from calls, emails and chat: Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities. It is not a retrospective score. It is a forward-looking view of where a relationship is heading, so the signal surfaces early, when there's still time to act.
+
+What those signals look like in practice, from Kaizan's analysis of 302 client accounts across 22 organisations, February to November 2026:
+
+- In the 8 weeks before a cut, 42% of what clients said was risk, against 29% before growth.
+- Kaizan's client signals showed delivery complaints rising 3 or more weeks before the client confirmed a cut, in 93% of accounts (compared with accounts heading for growth, not with every account).
+- New client people tend to join the conversation in the month before a renewal or upsell, and Kaizan's read of positive client sentiment rises in the weeks before one.
+
+These are patterns that came before an outcome, not proof that one caused the other. In the same analysis, slower client replies and single-threaded stakeholders did not show up as warning signs before a cut, so treat response time and coverage as context and give more weight to what clients actually say.
+
 ## Final Thoughts
 
 When a metric shows a client going quiet, our guide to [re-engaging inactive clients](https://kaizan.ai/blog/playbooks-and-templates/re-engage-inactive-clients/) shows what to do next.
@@ -149,10 +162,14 @@ Start with client engagement, sentiment, decision maker sentiment and coverage, 
 
 A RAG status is a traffic light system that shows the overall health of each client as red, amber or green. It is determined by factors such as client engagement, sentiment, engagement with decision makers and stakeholder coverage.
 
+### What Is CARE in Kaizan?
+
+CARE is Kaizan's predictive model for client relationships. It scores every account on four dimensions, Client Satisfaction, Activity with Stakeholders, Relationship Strength and Expansion Opportunities, read continuously from calls, emails and chat, so a team sees where a relationship is heading before the renewal or the escalation.
+
 ### What Should I Do When A Metric Shows A Client Going Quiet?
 
 Follow a structured re-engagement approach. Our guide to [re-engaging inactive clients](/blog/playbooks-and-templates/re-engage-inactive-clients/) shows what to do next. See also how teams move [from reactive to proactive](/blog/client-health/from-reactive-to-proactive-client-teams/).
 
-Want to see this on your own client data? Start a free 14-day trial of Kaizan.
+Want to see this on your own client data? [Start a free 14-day trial of Kaizan](/14-day-free-trial/).
 
 **Related reading:** [the best client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

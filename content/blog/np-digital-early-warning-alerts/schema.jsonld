@@ -160,7 +160,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",
@@ -235,7 +236,7 @@
       ],
       "citation": [
         {
-          "@id": "@@ROOT@@/resources/white-paper/#benchmark-2026"
+          "@id": "@@ROOT@@/white-paper#benchmark-2026"
         }
       ],
       "mentions": [

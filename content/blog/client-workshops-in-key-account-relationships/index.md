@@ -6,16 +6,17 @@ category: POV
 topic: playbooks-and-templates
 excerpt: Client workshops can play a significant role in building strategic relationships in the B2B context. When conducted thoughtfully, workshops can help foster trust…
 cover: img-1.png
-cover_alt: "Black Kaizan title card reading The role of Client Workshops in Enterprise Relationships, with Enterprise in yellow"
+cover_alt: "Kaizan title card: Client workshops in key account management."
 draft: false
 author: James Caples, Client Success Manager
 meta_title: "Client Workshops in Key Account Management"
-meta_description: "How client workshops build trust and alignment in key account management: types of workshop, their value, common challenges and tips."
+meta_description: "How client workshops build trust and alignment in key account management: six workshop types, the value they add, common challenges and how to fix them."
 schema: true
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Benchmark data and links added
 ---
 
-Client workshops can play a significant role in building strategic relationships in the B2B context. A client workshop is a structured, interactive session between you and your clients, held in person or online, that aims to achieve agreed objectives on a key topic. When conducted thoughtfully, workshops can help foster trust, collaboration, and alignment of goals between your organisation and your clients. They serve as valuable tools to strengthen relationships and drive business growth. In this guide, we will delve into the strategies and best practices for client workshops, enabling you to create engaging and productive environments that facilitate meaningful interactions and drive mutual success. With the ultimate goal being joint business plans that create greater client retention and growth.
+Client workshops can play a significant role in building strategic relationships in the B2B context. A client workshop is a structured, interactive session between you and your clients, held in person or online, that aims to achieve agreed objectives on a key topic. When conducted thoughtfully, workshops can help foster trust, collaboration, and alignment of goals between your organisation and your clients. They serve as valuable tools to strengthen relationships and drive business growth. In this guide, we will delve into the strategies and best practices for client workshops, enabling you to create engaging and productive environments that facilitate meaningful interactions and drive mutual success. The ultimate goal is a joint business plan that supports client retention and growth. If you run [key account management](/blog/playbooks-and-templates/key-principles-in-strategic-client-management/) for a portfolio of strategic clients, workshops are one of the few formats that put both sides' decision-makers in the same room at once.
 
 ## What is a Client Workshop?
 
@@ -51,7 +52,9 @@ Client workshops come in different forms, each designed to serve a specific purp
 
 5. **Feedback and Improvement Workshop:** These workshops are focused on gathering feedback from clients about their experiences with the company’s services or processes. It helps identify areas for improvement and enhancements, and can surface input from clients or users to improve offerings.
 
-6. **Client Onboarding Workshop:** Client onboarding workshops assist new clients with proper onboarding at the beginning of the relationship. They cover essential information, practical details, procedures, and best practices to ensure a smooth set-up.
+6. **Client Onboarding Workshop:** Client onboarding workshops assist new clients with proper onboarding at the beginning of the relationship. They cover essential information, practical details, procedures, and best practices to ensure a smooth set-up. They usually sit in the first 30 days of a [30-60-90 day onboarding plan](/blog/playbooks-and-templates/client-onboarding-process-30-60-90/).
+
+![Six types of client workshop: training, strategic planning, problem-solving, innovation, feedback and onboarding, each with its purpose.](client-workshops-six-types.png)
 
 ## The value of Client Workshops
 
@@ -61,7 +64,7 @@ When planned carefully and with expert facilitation, client workshops can be hig
 
 2. **Collaborative Problem-Solving:** Workshops can be structured to tackle specific business challenges or opportunities collaboratively. They also create space for stakeholders to talk through issues in their own words before moving toward a solution. When clients and your team work together to find solutions, it not only addresses immediate issues but also demonstrates your commitment to their success.
 
-3. **Strategic Planning:** Workshops can be used to develop strategic business plans and service roadmaps. Collaboratively defining long-term goals and strategies can align your organisations for mutual success, and this early investment makes sense when starting a project.
+3. **Strategic Planning:** Workshops can be used to develop strategic business plans and service roadmaps. Collaboratively defining long-term goals and strategies can align your organisations for mutual success, and this early investment makes sense when starting a project. Goals talk is a habit of strong accounts: in Kaizan's [Client Service Benchmark 2026](/white-paper/), conversations about client goals made up 11.2% of interactions on top-performing accounts against 7.8% on bottom-performing ones, about 1.43 times as much.
 
 4. **Market Insights:** Workshops can facilitate discussions on industry trends, market insights, and emerging opportunities. Businesses can use these insights to guide their strategies and help clients navigate market changes.
 

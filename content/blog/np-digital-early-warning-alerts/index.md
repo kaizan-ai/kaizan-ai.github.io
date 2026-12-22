@@ -10,10 +10,10 @@ draft: false
 tags: [client retention, early warning, client story, agencies, client health]
 meta_title: "NP Digital Case Study: Spotting At-Risk Clients"
 cover_alt: "Quote card from a Managing Director, Agency Client G: “We’ve had numerous occasions where we’ve been able to spot and identify high-risk clients that potentially were going to leave.”"
-meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving managers up to 8 hours a month."
+meta_description: "How NP Digital caught at-risk clients earlier with early-warning alerts across Teams, Outlook, Slack and Google, saving some managers up to 8 hours a month."
 keywords: [client retention software, early-warning alerts, client attrition, NP Digital case study, client health, client retention for agencies, account health monitoring]
-date_modified: 2026-12-03
-update_note: Statistics and sources rechecked
+date_modified: 2026-12-10
+update_note: Kaizan data and FAQ added
 meta_author: James Caples
 ---
 
@@ -32,6 +32,10 @@ NP Digital's client communication was spread across Teams, Google Workspace, Out
 This is not an NP Digital problem. It is what happens to any agency once a client relationship grows past one account lead and one inbox. The risk signals are usually there. They just arrive in scattered client interactions, with client data spread across channels nobody is rolling up.
 
 Kaizan's own benchmark research across its client base backs this up, separate from NP Digital's own results: accounts that are quietly struggling almost always say so first. In a small sample of 26 struggling accounts, 38% (10 of 26) surfaced the same warning sign repeatedly across more than one period before anyone acted on it. Struggling accounts are not silent. They are often already telling someone. The problem is whether anyone is listening across every channel at once, not whether the client is being honest. *(Kaizan, The Client Service Benchmark 2026, Finding 06: a portfolio-wide benchmark, not an NP Digital-specific figure.)* This fragmented view makes client retention harder and can increase client attrition before teams see the full picture.
+
+Kaizan's newer Project Proof analysis points the same way. Across 302 client accounts at 22 organisations (February to November 2026), Kaizan's client signals showed delivery complaints rising three or more weeks before the client confirmed a budget cut, in 93% of the accounts that went on to cut, when compared with accounts heading for growth. In the eight weeks before a cut, 42% of what clients said was risk, against 29% before growth. These are patterns seen before a cut, not proof that one causes the other, and they are portfolio-wide findings, not NP Digital figures. *(Kaizan analysis of 302 client accounts across 22 organisations, February to November 2026.)*
+
+![93% of accounts that went on to cut showed delivery complaints rising 3+ weeks before the cut, compared with accounts heading for growth. Kaizan analysis of 302 client accounts across 22 organisations, Feb to Nov 2026.](np-digital-early-warning-93-percent-stat-card.png)
 
 For NP Digital, that meant real risk sitting in individual inboxes and call notes, invisible at the account level until it became a retention conversation nobody wanted to have.
 
@@ -55,7 +59,7 @@ For leadership, the number that matters sits one step upstream of any individual
 
 To be direct about what this is and is not: NP Digital has not yet published a hard retention percentage, nor a measured lead time between a risk signal appearing and a client raising it formally. What they have published, and what the Managing Director is on record saying, is that the team now catches risk it previously missed, protects time that goes back into strategy, and treats retention as something they manage ahead of the retainer renewal conversation rather than during it. We'd rather tell you that plainly than round an anecdote into a number it cannot yet support. We've asked NP Digital for the harder numbers for a future update.
 
-What's more defensible, and separate from NP Digital's own numbers, is the pattern across Kaizan's client base: accounts with more visible account team activity surface about 2.2 times as many risk signals as struggling accounts with less visibility (15.3 per account per year against 6.9). *(Kaizan, The Client Service Benchmark 2026, Finding 07, with the same caveat: a portfolio-wide benchmark, not NP Digital's own number.)* More visibility does not mean more problems. It means the problems that were always there stop hiding, and helps teams identify trends earlier across accounts.
+What's more defensible, and separate from NP Digital's own numbers, is the pattern across Kaizan's client base: top-performing accounts, where the account team is more visibly active, surface about 2.2 times as many risk signals as bottom-performing accounts (15.3 per account per year against 6.9). *(Kaizan, The Client Service Benchmark 2026, Finding 07, with the same caveat: a portfolio-wide benchmark, not NP Digital's own number.)* More visibility does not mean more problems. It means the problems that were always there stop hiding, and helps teams identify trends earlier across accounts. A quiet risk register on an active account is a warning sign, not a green light.
 
 ## How They Did It
 
@@ -66,7 +70,7 @@ NP Digital's approach, in the order they describe doing it:
 1. **Connected the platforms the client relationship actually lives in.** Teams, Google Workspace, Outlook and Slack, so the setup fit NP Digital's **existing tech stack** and showed how **client retention software integrates** with the tools teams already use, rather than asking account managers to change how they already work.
 2. **Let the AI read what was already there.** No new logging habit, no extra admin step. The signal came from everyday communication the team was having anyway, and would otherwise have stayed buried in notes.
 3. **Gave every account a client memory that spans people.** Instead of one account manager's memory of a client, the whole history became visible to whoever needed it, including when someone new picked up the account.
-4. **Used the early signal as a prompt to act, not just to know.** Spotting a high-risk account only matters if someone changes what they do next. NP Digital's teams used the visibility to re-engage and **identify at risk clients** before the client raised a concern themselves.
+4. **Used the early signal as a prompt to act, not just to know.** Spotting a high-risk account only matters if someone changes what they do next. NP Digital's teams used the visibility to [re-engage](/blog/playbooks-and-templates/re-engage-inactive-clients/) and **identify at risk clients** before the client raised a concern themselves.
 5. **Freed up time to spend on the relationship, not the admin around it.** The hours saved on manual tracking went back into strategy, which is the work that actually keeps a client.
 
 ## What The Team Said
@@ -83,11 +87,11 @@ The pattern shows up the same way outside NP Digital. A COO at another Kaizan cl
 >
 > \- COO, Agency Client H
 
-And a Head of International Client Development at a different agency, on what changed for a team managing accounts across several markets:
+And a Head of International Client Team at a different agency, on what changed for a team managing accounts across several markets:
 
 > I have a pretty good view now of what is happening on our clients everywhere, and can spot things when things are not working as expected, or when things are going really well, in a much earlier way.
 >
-> \- Head of International Client Development, Agency Client I
+> \- Head of International Client Team, Agency Client I
 
 That kind of visibility helps account teams spot risk earlier, before retainer renewal pressure builds.
 
@@ -122,9 +126,11 @@ NP Digital's story shows what changes when an agency can see risk before the cli
 
 **What early-warning signs show up in client conversations?** Across the benchmark, about 38% of struggling accounts (10 of 26, a small sample) show the same warning sign repeatedly across more than one period. Repeated signs are the ones worth escalating, because they suggest a pattern rather than one bad meeting.
 
-**How many risk signals do accounts with more visible team activity surface?** In Kaizan's analysis, accounts with more visible account team activity average 15.3 risk signals per year, against 6.9 for struggling accounts with less visibility, more than twice as many. This is an association, not proof that visibility causes better outcomes.
+**How many risk signals do accounts with more visible team activity surface?** In Kaizan's analysis, top-performing accounts, with more visible account team activity, average 15.3 risk signals per year, against 6.9 for bottom-performing accounts, about 2.2 times as many. This is an association, not proof that visibility causes better outcomes. A quiet risk register on an active account is a warning sign, not a green light.
 
-**Related reading:** the [onboarding metrics benchmark](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/).
+**How much warning do clients give before a budget cut?** In Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), delivery complaints rose three or more weeks before the client confirmed a cut in 93% of the accounts that went on to cut, compared with accounts heading for growth. That is a pattern seen before a cut, not proof of cause, but it means the warning usually arrives with enough time to act.
+
+**Related reading:** the [full NP Digital case study with the video interview](https://kaizan.ai/blog/client-health/np-digital-ai-client-retention/), [how Gravity Global spots client drift](https://kaizan.ai/blog/client-health/gravity-global-spotting-client-drift/), and the [onboarding metrics benchmark](https://kaizan.ai/blog/client-health/onboarding-metrics-first-year-retention/).
 
 *All NP Digital quotes are reused, with attribution, from the published case study* [*How NP Digital Uses AI to Strengthen Client Relationships and Drive Retention*](https://kaizan.ai/blog/client-health/np-digital-ai-client-retention/) *on* [*kaizan.ai*](https://kaizan.ai/)*.*
 

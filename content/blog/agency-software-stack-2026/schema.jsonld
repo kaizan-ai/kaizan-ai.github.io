@@ -432,7 +432,7 @@
           "name": "What does an agency stack cost per head?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools priced per client, not per seat, scale differently.",
+            "text": "It varies widely by stack shape. A lean best-of-breed stack can run roughly $150 to $400 a month for a 20-person agency; a mid-range PSA roughly $200 to $600 a month; a heavier stack with creative tools can run into the thousands. Client-intelligence tools that do not charge per seat scale differently, and Kaizan includes unlimited users.",
             "inLanguage": "@@LANG@@"
           }
         },
@@ -511,7 +511,7 @@
           "@type": "HowToStep",
           "position": 7,
           "name": "Score the shortlist against your own answers to steps 1 to 4",
-          "text": ", not a generic feature checklist. The tool with the longest feature list is rarely the one that gets used six months in."
+          "text": "Score the shortlist against your own answers to steps 1 to 4, not a generic feature checklist. The tool with the longest feature list is rarely the one that gets used six months in."
         }
       ]
     },
@@ -608,7 +608,8 @@
       ],
       "sameAs": [
         "https://www.linkedin.com/in/james-caples/"
-      ]
+      ],
+      "url": "https://kaizan.ai/#james-caples"
     },
     {
       "@type": "BlogPosting",

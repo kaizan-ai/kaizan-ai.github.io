@@ -1,7 +1,7 @@
 ---
 title: "Your Data Is Yours: Kaizan's Data Policy for Client Success Software"
 meta_title: "Your Data Is Yours: Kaizan's Data Policy"
-meta_description: "How Kaizan treats your client data: why your client intelligence stays yours and is never used to train a foundation model."
+meta_description: "How Kaizan treats your client data: UK-only data residency, no model training on your data, and why your client intelligence stays yours, not ours."
 keywords: [client data privacy, AI data policy, client success software security, data ownership]
 date: 2026-07-14
 author: James Caples, Client Success Manager
@@ -10,8 +10,8 @@ topic: client-software
 excerpt: Why your client intelligence stays yours: customised to your firm and never used to train a foundation model.
 cover: cover.png
 draft: false
-date_modified: 2026-12-03
-update_note: "Wording tightened"
+date_modified: 2026-12-10
+update_note: "Links and description updated"
 tags: [data-privacy, artificial-intelligence, client-intelligence, enterprise, trust]
 ---
 
@@ -41,7 +41,7 @@ Kaizan's data residency is UK only. Some third-party providers store their data 
 
 ## What we do
 
-Two things sit at the core of Kaizan, our client success software: CARE, the predictive model for client relationships, and the client memory that decides what you and your agents should do next on each client. The architecture learns from anonymous data sets. Patterns, not identities. For example, if client satisfaction drops across several clients at once, CARE can pick up that this could be a pattern applicable to all clients. That's what lets us ship a client memory that works on day one rather than making every company start from zero. But the intelligence built inside your walls, your conversations, your CARE scores, your corrections, stays inside your walls. We don't train models on your data. Your corrections make your Kaizan smarter, not someone else's product.
+Two things sit at the core of Kaizan, our client success software: [CARE](/product/#health-model), the predictive model for client relationships, and the client memory that decides what you and your agents should do next on each client. The architecture learns from anonymous data sets. Patterns, not identities. For example, if client satisfaction drops across several clients at once, CARE can pick up that this could be a pattern applicable to all clients. That's what lets us ship a client memory that works on day one rather than making every company start from zero. But the intelligence built inside your walls, your conversations, your CARE scores, your corrections, stays inside your walls. We don't train models on your data. Your corrections make your Kaizan smarter, not someone else's product.
 
 > Unify it. Customise it. Trust us not to touch it.
 
@@ -67,6 +67,6 @@ The architecture learns patterns, not identities, from anonymous data sets. For 
 
 ### Can I Access My Data Through An API Or MCP?
 
-Yes. API and MCP access are available on all plans. Read [MCP versus API in plain English](/blog/client-software/mcp-vs-api-in-plain-english/) to understand the difference, or see Kaizan's [client success software](/client-success-software/).
+Yes. API and MCP access are available on all plans. Read [MCP versus API in plain English](/blog/client-software/mcp-vs-api-in-plain-english/) to understand the difference, or see Kaizan's [client success software](/client-success-software/) and [what it offers Heads of AI](/for/head-of-ai/).
 
-**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).
+**Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [how to build your own client intelligence engine](https://kaizan.ai/blog/client-software/build-your-own-client-intelligence-engine/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

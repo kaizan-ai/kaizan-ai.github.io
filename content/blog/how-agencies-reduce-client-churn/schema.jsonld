@@ -1,0 +1,20 @@
+{
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "@id": "@@PAGE@@#howto",
+      "name": "The 90-day churn-prevention playbook",
+      "inLanguage": "@@LANG@@",
+      "mainEntityOfPage": {"@id": "@@PAGE@@"},
+      "totalTime": "P90D",
+      "step": [
+        {"@type": "HowToStep", "position": 1, "name": "Confirm the signal", "text": "Pull every mention of risk, dissatisfaction or disengagement from the last 90 days of calls and emails. Agree whether it's a real risk or a single bad week.", "timeRequired": "P7D"},
+        {"@type": "HowToStep", "position": 2, "name": "Map who's still in the conversation", "text": "Cross-reference the stakeholder map against actual contact in the last six weeks, and note who raised the risk.", "timeRequired": "P7D"},
+        {"@type": "HowToStep", "position": 3, "name": "Run the save call", "text": "The goal is to listen, not to defend past work.", "timeRequired": "P7D"},
+        {"@type": "HowToStep", "position": 4, "name": "Execute a visible fix", "text": "Pick the one thing the save call surfaced that can be fixed fastest, and close it publicly.", "timeRequired": "P24D"},
+        {"@type": "HowToStep", "position": 5, "name": "Re-engage the wider client team", "text": "Bring something useful, such as a point of view on their market, not an invoice query.", "timeRequired": "P30D"},
+        {"@type": "HowToStep", "position": 6, "name": "Re-score and report up", "text": "Confirm whether sentiment, stakeholder coverage and risk mentions have moved against baseline. Report in revenue-protected terms.", "timeRequired": "P15D"}
+      ]
+    }
+  ]
+}

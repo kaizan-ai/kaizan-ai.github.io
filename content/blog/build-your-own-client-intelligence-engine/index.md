@@ -11,7 +11,9 @@ excerpt: Fourteen systems, the order to build them in and the failure mode of ea
 cover: cover.png
 draft: false
 tags: [client intelligence, build vs buy, ai engineering, evaluation, open spec]
-date_modified: 2026-12-02
+date_modified: 2026-12-10
+update_note: Links and Benchmark reference added
+cover_alt: "Cover for Kaizan's open build guide: how to build your own client intelligence engine, 14 systems in 5 phases with every failure mode."
 ---
 
 We exist to empower client service and delivery professionals everywhere. That mission is bigger than our product. So if you have looked at Kaizan and concluded you would rather build it yourself: **good. Go and build it.** Here is the whole thing: fourteen systems, the order to build them in, and the failure mode of each one. No sales gate, no redactions. We would rather you succeeded with your own engine than bought ours for the wrong reasons.
@@ -293,7 +295,7 @@ Every user gets the same output regardless of role, so the account director and 
 #### How to approach it
 
 - **Honestly, you can't.** Your data is your data. A benchmark against your own portfolio is useful, but it is a sample of one firm's way of working. We are not going to pretend otherwise in a document whose whole point is to tell you the truth.
-- **If you want cross-firm intelligence**, you need a partner with a network and a privacy architecture that separates anonymised patterns from identifiable client data. Build the interface for it even if you don't have the data yet, so the seam is in the right place when you do.
+- **If you want cross-firm intelligence**, you need a partner with a network and a privacy architecture that separates anonymised patterns from identifiable client data. Build the interface for it even if you don't have the data yet, so the seam is in the right place when you do. For a sense of what network-level patterns look like, Kaizan's [Client Service Benchmark 2026](/white-paper/) compares top and bottom client accounts across firms.
 
 #### Watch out for
 
@@ -387,7 +389,7 @@ Getting the intelligence out of one application and into the ecosystem you are a
 
 ### 12. Integrations with field-level mapping and decisioning
 
-**What you are building.** Two-way sync with CRM, project and ticketing tools that keeps systems consistent.
+**What you are building.** Two-way sync with CRM, project and ticketing tools that keeps systems consistent. (For what a CRM holds on its own, and what it misses, see [CRM for service businesses](/blog/client-software/crm-for-service-businesses/).)
 
 #### How to approach it
 
@@ -543,6 +545,6 @@ The guide recommends designing the API before the UI and exposing an MCP server 
 
 *Tools named in this guide are a starting list, not a recommendation.*
 
-Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), the [CARE framework](https://kaizan.ai/blog/), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
+Further reading: [MCP versus API in plain English](https://kaizan.ai/blog/client-software/mcp-vs-api-in-plain-english/), [your data is yours](https://kaizan.ai/blog/client-software/your-data-is-yours/), [CARE, Kaizan's predictive model for client relationships](https://kaizan.ai/product/#health-model), [Kaizan's security approach](https://kaizan.ai/security/), [integrations](https://kaizan.ai/integrations/) and [what Kaizan offers heads of AI](https://kaizan.ai/for/head-of-ai/). Comparing buy options? Read our guide to [client success software for agencies](https://kaizan.ai/blog/client-software/best-client-success-software-for-agencies/).
 
 **Related reading:** [measuring client health with AI](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/), [client retention software for agencies](https://kaizan.ai/blog/client-software/client-retention-software-for-agencies/), and Kaizan's [client success software for agencies and professional services firms](https://kaizan.ai/client-success-software/).

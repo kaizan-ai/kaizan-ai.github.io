@@ -5,16 +5,17 @@ author: James Caples, Client Success Manager
 category: POV
 topic: playbooks-and-templates
 excerpt: A QBR is a structured client review of value against goals. Learn what belongs on the agenda, how it differs from an EBR or MBR, and a 30-minute run of show.
-meta_description: "What is a QBR? A structured client review of value against goals. See the agenda, how it differs from an EBR or MBR, and a 30-minute run of show."
+meta_description: "What is a QBR? A structured client review of value against goals: the agenda, how it differs from an EBR or MBR, a worked example and a 30-minute run of show."
 cover: qbr-cycle-diagram.png
 draft: false
 tags: [qbr, quarterly business review, client success, agency, ebr]
+keywords: [qbr, quarterly business review, client success, agency, ebr]
 brand: false
 youtube: fT0dKyEQL8Q
 video_title: "What Is a QBR? A Sample Agency QBR, Start to Finish"
 video_duration: PT49S
-date_modified: 2026-12-08
-update_note: "Internal links and sources added"
+date_modified: 2026-12-10
+update_note: "Cleared quotes and Kaizan data added"
 ---
 So, what is a QBR? A quarterly business review (QBR) is a structured meeting between an agency and a client, held roughly every quarter, that reviews the value delivered against agreed goals, surfaces risks and opportunities, and sets the priorities for the next period. In agencies, QBRs often run monthly rather than quarterly.
 
@@ -40,7 +41,7 @@ A QBR is not an admin task you owe a client. It is one of the few guaranteed mom
 
 The stakes are real. The accounts that survive a rocky patch are usually the ones where a senior person on the client side already trusts a senior person on yours, because a QBR gave them the room to build that trust and improve client satisfaction before problems escalate.
 
-Kaizan's own benchmark data, drawn from 11M+ client conversations across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
+Kaizan's own [benchmark data](https://kaizan.ai/white-paper/), drawn from 11M+ client conversations across agency accounts, backs this up from a different angle. Across the accounts in that dataset, the engagement gap between the best-performing and weakest-performing client relationships was rarely about which decision-makers an account team had identified. Both groups had mapped roughly the same share of stakeholders. The gap was frequency: the strongest accounts got nearly twice as many calls and twice as many emails with the actual decision-maker as the weakest ones. A QBR is one of the only forcing functions that guarantees that contact happens at all, for the accounts where the day-to-day relationship has drifted down to a single junior contact over time.
 
 The same research found something else worth sitting with: accounts that later became genuinely at risk were rarely silent about it beforehand, and regular reviews help surface potential issues earlier. In a small sample of 26 accounts that later struggled, about 38% (10 of 26) had raised the same concern more than once before anyone treated it as a risk. A QBR that only ever hears good news is not evidence the account is healthy. It is usually evidence that nobody built a mechanism to get the quieter signal onto the agenda before the client decided to raise it themselves.
 
@@ -56,11 +57,11 @@ The single biggest difference between a QBR that lands and one that doesn't is w
 
 ### Evidence of value delivered, in terms the client already uses
 
-"Evidence" here means performance and business outcomes, not outputs. A QBR that lists 40 deliverables shipped is an activity report. A QBR that opens with "here's where we said we'd move your lead volume, and here's where it landed" is a value report. A Client Services Director at one agency client described the gap this closes for her team directly:
+"Evidence" here means performance and business outcomes, not outputs. A QBR that lists 40 deliverables shipped is an activity report. A QBR that opens with "here's where we said we'd move your lead volume, and here's where it landed" is a value report. James Smith, CEO of The Kite Factory, described what that outside context is worth to his team:
 
-> "The Client 360 gives us an at-a-glance view of what's going on in our clients' worlds. We can then come up with ideas off the back of that. Previously, we were having to do lots of desk research, and that took an awfully long time."
+> "We have 65 clients, 45 which are active at any point in time. What we can learn about the future of what's happening in the client sector, what's happening with their audiences, what's happening in the media channels — that helps us shortcut some of the stuff we've done manually."
 >
-> \- Client Services Director, Agency Client B
+> \- James Smith, CEO, The Kite Factory
 
 Pulling that context together manually, call by call and email by email, is exactly the prep work that turns a QBR into a scramble the night before.
 
@@ -68,15 +69,15 @@ This is the second behaviour Kaizan's benchmark flags as a genuine marker of the
 
 ### Risks and blockers, named before the client names them
 
-If your QBR agenda has never once included a risk your team raised first, including challenges and potential issues before they escalate, that is not a sign of a clean account. It is a sign the risk section has become theater. Name the thing that's actually making you nervous about the account, even the one you'd rather not bring up, because the alternative is the client bringing it up for you at the worst possible moment.
+If your QBR agenda has never once included a risk your team raised first, including challenges and potential issues before they escalate, that is not a sign of a clean account. It is a sign the risk section has become theatre. Name the thing that's actually making you nervous about the account, even the one you'd rather not bring up, because the alternative is the client bringing it up for you at the worst possible moment. The signal is usually there to find: in Kaizan's analysis of 302 client accounts across 22 organisations (February to November 2026), 42% of what clients said in the 8 weeks before a budget cut was risk, against 29% before growth. [Client health scoring](https://kaizan.ai/blog/client-health/measuring-client-health-with-ai/) is one way to surface it before the review.
 
 ### Stakeholder and relationship coverage across the account
 
-A QBR is the natural moment to check who's actually in the room, on both sides, against who should be. A Head of Biddable Media at one agency client described what changes when that view stops living in one person's head:
+A QBR is the natural moment to check who's actually in the room, on both sides, against who should be. A Head of International Client Team at one agency client described what changes when that view stops depending on what one person chooses to report:
 
-> "Being across so many clients, I really struggled to make sure I had a good understanding across all of our different client interactions and touch points. Now I have much greater visibility into what's going on day-to-day, without the subjectivity of what my teams or even our clients are telling me."
+> "You can get a very good feedback from an account manager on what's happening. You get their view. If something is not going so well, they might not want to tell you, or maybe they themselves are nearly ignoring it. It's much easier now for me to jump in and look at it. You can see a bit more objective what is working, what is not working."
 >
-> \- Head of Biddable Media, Agency Client N
+> \- Head of International Client Team, Agency Client N
 
 Kaizan's benchmark data shows the client-to-team contact ratio holds remarkably steady across strong and weak accounts, at roughly nine client stakeholders per internal team member either way. What differs is scale: the strongest accounts simply run more of everything, roughly 1.7 times more client stakeholders engaged and nearly three times more client-initiated contact. The fix for a thin relationship usually isn't a different shape. It's more of the right kind of contact, and a QBR is one of the few moments that guarantees it.
 
@@ -116,11 +117,11 @@ A 60-person marketing agency runs a QBR with a tier 2 retail client every quarte
 
 The lesson generalises past this one account: a QBR built from the actual conversation history catches what a QBR built from memory or a monthly spreadsheet misses, and it does so precisely because the signal usually isn't hidden. It's scattered across calls and emails nobody went back to reread.
 
-That pattern shows up outside the composite example too. A VP Client Growth at another agency we work with, Agency Client C, described the same habit from their own renewal and QBR prep:
+That pattern shows up outside the composite example too. A Senior Client Partner at one agency we work with, Agency Client A, described the same habit from their own meeting prep:
 
-> "When you're having a call with NBC and you want to know what they pitched three months ago, that's what saves us the most time. We couldn't do that before."
+> "I probably on a daily basis interrogate Kaizan — take me back to this meeting where so-and-so was talking about such-and-such. Without Kaizan, what's the alternative? Just reaching into the deepest recesses of your mind, which is obviously flawed."
 >
-> \- VP Client Growth, Agency Client C
+> \- Senior Client Partner, Agency Client A
 
 ## How to measure QBR performance metrics to see if your QBRs are actually working
 
@@ -170,7 +171,7 @@ A strong agenda doesn't guarantee attendance, and a QBR nobody senior shows up t
 
 **Make the invitation specific to what's in it for them.** An invite that says "quarterly check-in" gets delegated. An invite that names the actual decision on the agenda, a budget conversation, a scope question, a strategic pivot, gets the right person to show up.
 
-**Build the habit between reviews, not just inside them.** A Senior Client Partner at one agency we work with, Agency Client A, described exactly this kind of ongoing rhythm:
+**Build the habit between reviews, not just inside them.** The same Senior Client Partner at Agency Client A described exactly this kind of ongoing rhythm:
 
 > "I use the sentiment tracking a lot in our weekly agency growth meetings to track sentiment. It's really, really invaluable."
 >
@@ -186,7 +187,7 @@ A QBR that's the only moment anyone looks at the relationship all quarter is sta
 
 **Preparing from memory instead of the record.** One Head of Client Service we spoke with described their agency's monthly health reporting as built in a spreadsheet, blended from weighted scores and whatever the account manager remembered feeling that week, always a few weeks behind the actual conversation. Reviews built this way miss exactly the kind of quiet signal covered in the worked example above, because nobody goes back through three months of calls to find it by hand.
 
-**No decision-maker in the room.** A QBR attended only by the day-to-day contact can still feel productive and still fail to move the number that matters most: whether the person who signs the renewal has any reason to trust your team beyond a status email. A Chief Operating Officer at another agency we work with, Agency Client B, put the underlying goal plainly:
+**No decision-maker in the room.** A QBR attended only by the day-to-day contact can still feel productive and still fail to move the number that matters most: whether the person who signs the renewal has any reason to trust your team beyond a status email. A Chief Operating Officer at another agency we work with, Agency Client H, put the underlying goal plainly:
 
 > "We're trying to be proactive in predicting which clients might be a churn risk."
 >
@@ -214,11 +215,11 @@ If you searched for the QBR meaning in business, or asked what is QBR in busines
 - **EBR (Executive Business Review).** A strategic, executive-level review, usually annual or semi-annual, focused on business impact and the renewal case rather than quarterly detail.
 - **MBR (Monthly Business Review).** A monthly, usually internal, operational review of metrics and delivery.
 - **RAG status.** A red, amber, green rating used to summarise account health, typically scored by memory on a spreadsheet rather than continuously from the underlying conversation.
-- **Stakeholder map.** A list of everyone on the client side who matters to the relationship, by role and influence, with the actual decision-maker explicitly named.
+- **Stakeholder map.** A list of everyone on the client side who matters to the relationship, by role and influence, with the actual decision-maker explicitly named. See [stakeholder mapping 101](https://kaizan.ai/blog/playbooks-and-templates/stakeholder-mapping-101/).
 - **Executive sponsor.** The senior person on each side, agency and client, who isn't in the day-to-day work but who owns the relationship at a strategic level.
 - **Action item.** A commitment made during a review, with a named owner and a date, tracked until it's closed.
 - **Growth opportunity.** A signal that the conditions are right to grow an account, whitespace, a stated new initiative, a budget cycle opening up, that only belongs on the agenda once the relationship's underlying health supports the conversation.
-- **Single-threading.** When only one person on either side carries the whole relationship. One of the most reliable predictors of a lost account, and one of the easiest things for a QBR's stakeholder check to catch.
+- **Single-threading.** When only one person on either side carries the whole relationship. A continuity risk if that person leaves (Kaizan's analysis of 302 accounts did not find it to be a warning sign of a budget cut on its own), and one of the easiest things for a QBR's stakeholder check to catch.
 
 ## Frequently asked questions
 
