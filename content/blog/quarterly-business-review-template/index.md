@@ -100,6 +100,8 @@ If you don't run Kaizan, the next best thing is a standing weekly habit rather t
 
 For more, see our guide to [client success plan template](https://kaizan.ai/blog/playbooks-and-templates/client-roadmap-template/).
 
+For worked formats to borrow, see our [ten QBR examples from agencies and consultancies](/blog/playbooks-and-templates/qbr-examples/). For the senior review that sits above the QBR, use the [executive business review template](/blog/playbooks-and-templates/executive-business-review/).
+
 ## Frequently asked questions
 
 **How do I fill in the quarterly business review template?**

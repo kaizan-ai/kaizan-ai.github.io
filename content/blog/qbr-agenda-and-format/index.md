@@ -217,6 +217,8 @@ The impartial read is the input. The decision on what to do with it in the room 
 
 **Treating Step 0 as optional when the quarter gets busy.** This is the step that gets cut first under pressure, and it's the one that determines whether the other six minutes are built from the real relationship or from whoever's memory happened to be freshest that week.
 
+For what to agree with a client between reviews, see our six-step guide on [how to manage client expectations](/blog/playbooks-and-templates/manage-client-expectations/).
+
 ## Frequently asked questions
 
 **What is the right quarterly business review format for a 45-minute meeting?**

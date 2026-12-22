@@ -169,6 +169,8 @@ Keep the judgement calls human: whether to grant a scope exception, how to word 
 | The account team promises a date nobody on delivery confirmed | Never agree a timeline before checking with whoever does the work |
 | The issue is fixed but the client still feels unheard | You fixed it but never told them. Always close the loop explicitly, in writing |
 
+Many complaints start with an expectation nobody agreed. See our six-step guide on [how to manage client expectations](/blog/playbooks-and-templates/manage-client-expectations/).
+
 ## FAQs
 
 ### What's the fastest way to handle a client complaint?
