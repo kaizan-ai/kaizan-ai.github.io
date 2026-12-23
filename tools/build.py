@@ -1010,6 +1010,7 @@ LD_SAMEAS = [
     'https://www.youtube.com/@kaizan-ai',
     'https://www.linkedin.com/company/70937532/',
     'https://www.crunchbase.com/organization/kaizan',
+    'https://www.wikidata.org/wiki/Q142406626',
 ]
 
 
